@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:21:21+00:00",
+ "generatedAt": "2026-12-07T15:23:45+00:00",
  "offers": [
   {
    "asin": "B0HBRN7DTG",
@@ -1107,13 +1107,13 @@
    "url": "https://www.amazon.it/dp/B0GWN8FYTQ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
-   "price": 999,
-   "referencePrice": 1281.35,
+   "price": 1149,
+   "referencePrice": 1280.15,
    "referenceSource": "avg90",
-   "saving": 282.35,
-   "discountPct": 22,
+   "saving": 131.15,
+   "discountPct": 10,
    "publishedAt": "2026-12-07T07:59:46.203Z",
-   "checkedAt": "2026-12-07T07:59:46.203Z",
+   "checkedAt": "2026-12-07T15:23:05.224Z",
    "rating": 4.3,
    "reviewCount": 41,
    "categoryPath": [
@@ -1744,8 +1744,8 @@
   {
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
-   "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GXLCJZWB",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 261,
    "referencePrice": 309,
@@ -1753,7 +1753,7 @@
    "saving": 48,
    "discountPct": 16,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-07T07:58:46.309Z",
+   "checkedAt": "2026-12-07T15:22:09.774Z",
    "rating": 4.2,
    "reviewCount": 517,
    "categoryPath": [
