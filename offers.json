@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T20:41:00+00:00",
+ "generatedAt": "2026-12-07T20:49:22+00:00",
  "offers": [
+  {
+   "asin": "B0CV15FP74",
+   "title": "Playstation 5 Stellar Blade",
+   "url": "https://www.amazon.it/dp/B0CV15FP74",
+   "imageUrl": "https://m.media-amazon.com/images/I/81f0wWYNmSL._AC_SX466_.jpg",
+   "category": "Videogiochi",
+   "price": 39.99,
+   "referencePrice": 58.79,
+   "referenceSource": "avg90",
+   "saving": 18.8,
+   "discountPct": 32,
+   "publishedAt": "2026-12-07T20:45:15.399Z",
+   "checkedAt": "2026-12-07T20:45:15.399Z",
+   "rating": 4.7,
+   "reviewCount": 378,
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ]
+  },
   {
    "asin": "B0HH9B158X",
    "title": "Lenovo LOQ 15AHP11 | Gaming Laptop | R7 | RTX 5060",
