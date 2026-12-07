@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T20:49:22+00:00",
+ "generatedAt": "2026-12-07T20:57:51+00:00",
  "offers": [
+  {
+   "asin": "B0CLH5NTDM",
+   "title": "UGREEN Cavo USB C a DisplayPort 2.1 16K 30Hz Thunderbolt 4 3 DP 2M",
+   "url": "https://www.amazon.it/dp/B0CLH5NTDM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/7190d5b3zBL._AC_SY355_.jpg",
+   "category": "Informatica",
+   "price": 23.09,
+   "referencePrice": 32.99,
+   "referenceSource": "min30",
+   "saving": 9.9,
+   "discountPct": 30,
+   "publishedAt": "2026-12-07T20:55:46.145Z",
+   "checkedAt": "2026-12-07T20:55:46.145Z",
+   "rating": 4.7,
+   "reviewCount": 900,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0CV15FP74",
    "title": "Playstation 5 Stellar Blade",
