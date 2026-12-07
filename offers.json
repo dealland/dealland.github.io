@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T22:26:00+00:00",
+ "generatedAt": "2026-12-07T23:16:00+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -784,16 +784,16 @@
   {
    "asin": "B0FJGBYK8B",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio Argento",
-   "url": "https://www.amazon.it/dp/B0FJGBYK8B",
+   "url": "https://www.amazon.it/dp/B0FJGBYK8B?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 227.24,
+   "referencePrice": 226.85,
    "referenceSource": "avg90",
-   "saving": 57.25,
+   "saving": 56.86,
    "discountPct": 25,
    "publishedAt": "2026-12-07T09:59:00.720Z",
-   "checkedAt": "2026-12-07T09:59:00.720Z",
+   "checkedAt": "2026-12-07T23:15:16.896Z",
    "rating": 4.4,
    "reviewCount": 1934,
    "categoryPath": [
