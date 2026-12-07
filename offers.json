@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:19:30+00:00",
+ "generatedAt": "2026-12-07T15:21:21+00:00",
  "offers": [
   {
    "asin": "B0HBRN7DTG",
@@ -1128,12 +1128,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 79,
-   "referencePrice": 100.93,
+   "referencePrice": 100.83,
    "referenceSource": "avg90",
-   "saving": 21.93,
+   "saving": 21.83,
    "discountPct": 22,
    "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-07T07:57:45.246Z",
+   "checkedAt": "2026-12-07T15:21:14.125Z",
    "rating": 4.4,
    "reviewCount": 394,
    "categoryPath": [
@@ -1793,7 +1793,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-07T07:53:46.044Z",
+   "checkedAt": "2026-12-07T15:20:18.248Z",
    "rating": 4.5,
    "reviewCount": 2177,
    "categoryPath": [
