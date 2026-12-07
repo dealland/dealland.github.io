@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T16:13:45+00:00",
+ "generatedAt": "2026-12-07T16:17:46+00:00",
  "offers": [
   {
    "asin": "B0F29V7L14",
@@ -1705,7 +1705,7 @@
    "asin": "B0CWS6WV23",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
    "url": "https://www.amazon.it/dp/B0CWS6WV23?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 29.32,
@@ -1713,7 +1713,7 @@
    "saving": 4.33,
    "discountPct": 15,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-07T08:05:45.439Z",
+   "checkedAt": "2026-12-07T16:16:56.503Z",
    "rating": 4.4,
    "reviewCount": 12592,
    "categoryPath": [
@@ -1725,7 +1725,7 @@
    "asin": "B0GVQMQY3W",
    "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash Cam/Action Camera",
    "url": "https://www.amazon.it/dp/B0GVQMQY3W?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 24.99,
@@ -1733,7 +1733,7 @@
    "saving": 5,
    "discountPct": 20,
    "publishedAt": "2026-12-06T07:33:47.762Z",
-   "checkedAt": "2026-12-07T08:04:45.385Z",
+   "checkedAt": "2026-12-07T16:16:03.843Z",
    "rating": 4.5,
    "reviewCount": 95,
    "categoryPath": [
@@ -1764,8 +1764,8 @@
   {
    "asin": "B0HJ4ZJ1YV",
    "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
-   "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV",
+   "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 32.99,
    "referencePrice": 47.49,
@@ -1773,7 +1773,7 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-07T08:01:15.757Z",
+   "checkedAt": "2026-12-07T16:15:15.622Z",
    "rating": 4.6,
    "reviewCount": 97,
    "categoryPath": [
