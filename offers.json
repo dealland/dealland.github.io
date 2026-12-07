@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:36:56+00:00",
+ "generatedAt": "2026-12-07T20:41:00+00:00",
  "offers": [
   {
    "asin": "B0HH9B158X",
@@ -505,15 +505,15 @@
    "asin": "B0GC7HM94K",
    "title": "Acer Aspire 16 AI | Laptop | 16\" | Ultra 5 | 16GB | 512GB",
    "url": "https://www.amazon.it/dp/B0GC7HM94K",
-   "imageUrl": "https://m.media-amazon.com/images/I/71L567-ptgL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71L567-ptgL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 762.66,
-   "referencePrice": 975.37,
+   "referencePrice": 974.14,
    "referenceSource": "avg90",
-   "saving": 212.71,
+   "saving": 211.48,
    "discountPct": 22,
    "publishedAt": "2026-12-07T12:46:08.464Z",
-   "checkedAt": "2026-12-07T12:46:08.464Z",
+   "checkedAt": "2026-12-07T20:38:39.752Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -879,26 +879,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0HBB3FL7N",
-   "title": "HKC Monitor Gaming OLED 27 Pollici QHD 240Hz, 0,03 ms GTG",
-   "url": "https://www.amazon.it/dp/B0HBB3FL7N",
-   "imageUrl": "https://m.media-amazon.com/images/I/812XJibTjUL._AC_SX679_.jpg",
-   "category": "Informatica",
-   "price": 319.99,
-   "referencePrice": 431.81,
-   "referenceSource": "avg90",
-   "saving": 111.82,
-   "discountPct": 26,
-   "publishedAt": "2026-12-07T08:58:16.722Z",
-   "checkedAt": "2026-12-07T08:58:16.722Z",
-   "rating": 4.6,
-   "reviewCount": 5,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
    ]
   },
   {
