@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T14:46:40+00:00",
+ "generatedAt": "2026-12-07T15:03:00+00:00",
  "offers": [
+  {
+   "asin": "B0CL929HFX",
+   "title": "Amazon Basics Batterie con caricabatterie a 4 alloggiamenti, spina UE, 4 AAA 800mAh + 4 AA 2000mAh, Nero, 8 unità",
+   "url": "https://www.amazon.it/dp/B0CL929HFX",
+   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 21,
+   "referencePrice": 30.75,
+   "referenceSource": "avg90",
+   "saving": 9.75,
+   "discountPct": 32,
+   "publishedAt": "2026-12-07T15:02:37.012Z",
+   "checkedAt": "2026-12-07T15:02:37.012Z",
+   "rating": 4.3,
+   "reviewCount": 1021,
+   "categoryPath": [
+    "Elettronica",
+    "Pile e caricabatterie"
+   ]
+  },
   {
    "asin": "B0CJ5W1MJ7",
    "title": "SanDisk Ultra Dual Drive Go 128GB Unità Flash (pendrive USB Type-C, per Android Smartphone, Tablet, Mac e Computer, fino a 400 MB/s, con connettori USB reversibili di Tipo C e Tipo A) Lavender",
