@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T17:45:57+00:00",
+ "generatedAt": "2026-12-07T17:50:00+00:00",
  "offers": [
+  {
+   "asin": "B0HBR8YSKG",
+   "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Bianco",
+   "url": "https://www.amazon.it/dp/B0HBR8YSKG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 39,
+   "referencePrice": 45,
+   "referenceSource": "min30",
+   "saving": 6,
+   "discountPct": 13,
+   "publishedAt": "2026-12-07T17:49:46.584Z",
+   "checkedAt": "2026-12-07T17:49:46.584Z",
+   "rating": 4.5,
+   "reviewCount": 288,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0G6KMGPL2",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio nebbia",
