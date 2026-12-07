@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T17:16:17+00:00",
+ "generatedAt": "2026-12-07T17:20:40+00:00",
  "offers": [
+  {
+   "asin": "B0GQB5KHWM",
+   "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
+   "url": "https://www.amazon.it/dp/B0GQB5KHWM",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 14.9,
+   "referencePrice": 21.83,
+   "referenceSource": "avg90",
+   "saving": 6.93,
+   "discountPct": 32,
+   "publishedAt": "2026-12-07T17:17:10.702Z",
+   "checkedAt": "2026-12-07T17:17:10.702Z",
+   "rating": 4.6,
+   "reviewCount": 303,
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ]
+  },
   {
    "asin": "B0G39ZXB2W",
    "title": "Star Wars Outlaws (Xbox X)",
@@ -1145,15 +1165,15 @@
    "asin": "B0GQM1RCYY",
    "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
    "url": "https://www.amazon.it/dp/B0GQM1RCYY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 54.39,
+   "referencePrice": 54.31,
    "referenceSource": "avg90",
-   "saving": 14.4,
+   "saving": 14.32,
    "discountPct": 26,
    "publishedAt": "2026-12-07T08:15:46.896Z",
-   "checkedAt": "2026-12-07T08:15:46.896Z",
+   "checkedAt": "2026-12-07T17:19:54.515Z",
    "rating": 4.4,
    "reviewCount": 467,
    "categoryPath": [
@@ -1602,26 +1622,6 @@
    ]
   },
   {
-   "asin": "B0FX86RJY2",
-   "title": "DOOGEE Cuffie Conduzione Ossea IP68 Impermeabili per Nuoto, Auricolari Sportive Bluetooth 5.4, MP3, 32GB, Comodo Silicone, Open-Ear per Corsa, Ciclismo, Palestra,Nero",
-   "url": "https://www.amazon.it/dp/B0FX86RJY2",
-   "imageUrl": "https://m.media-amazon.com/images/I/61vIa2YZpML._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 56.19,
-   "referencePrice": 72.99,
-   "referenceSource": "min30",
-   "saving": 16.8,
-   "discountPct": 23,
-   "publishedAt": "2026-12-06T22:52:01.463Z",
-   "checkedAt": "2026-12-07T08:14:45.682Z",
-   "rating": 4.8,
-   "reviewCount": 11,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
@@ -2025,7 +2025,7 @@
    "asin": "B0GVRB5HS2",
    "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
    "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX466_.jpg",
    "category": "Informatica",
    "price": 27.99,
    "referencePrice": 32.99,
@@ -2033,7 +2033,7 @@
    "saving": 5,
    "discountPct": 15,
    "publishedAt": "2026-12-04T14:52:23.502Z",
-   "checkedAt": "2026-12-07T08:13:45.418Z",
+   "checkedAt": "2026-12-07T17:18:09.621Z",
    "rating": 4.5,
    "reviewCount": 95,
    "categoryPath": [
