@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:19:12+00:00",
+ "generatedAt": "2026-12-07T21:23:21+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -844,8 +844,8 @@
   {
    "asin": "B0HBR9SZ58",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
-   "url": "https://www.amazon.it/dp/B0HBR9SZ58",
-   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBR9SZ58?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -853,7 +853,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:11:52.741Z",
-   "checkedAt": "2026-12-07T09:11:52.741Z",
+   "checkedAt": "2026-12-07T21:20:55.479Z",
    "rating": 4.5,
    "reviewCount": 288,
    "categoryPath": [
@@ -865,7 +865,7 @@
    "asin": "B079T5Q8D1",
    "title": "INTERPHONE LINK - Doppio - Interfono Bluetooth da Casco per Moto, Uso Pilota - Pilota, Distanza 300Mt, Autonomia Fino a 20 Ore, Mp3, GPS, Impermeabile, Universale.",
    "url": "https://www.amazon.it/dp/B079T5Q8D1?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 99.9,
    "referencePrice": 120.52,
@@ -873,7 +873,7 @@
    "saving": 20.62,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-07T09:09:22.644Z",
+   "checkedAt": "2026-12-07T21:20:03.735Z",
    "rating": 4.2,
    "reviewCount": 1205,
    "categoryPath": [
@@ -884,8 +884,8 @@
   {
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -893,7 +893,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-07T09:02:55.612Z",
+   "checkedAt": "2026-12-07T21:19:13.384Z",
    "rating": 4.5,
    "reviewCount": 2177,
    "categoryPath": [
@@ -2124,16 +2124,16 @@
   {
    "asin": "B0G6LCC42J",
    "title": "Nothing Headphone (a) Cuffie Wireless Over Ear con Cancellazione Attiva del Rumore, fino a 135h Autonomia, Hi-Res, Spatial Audio, Controlli Tattili – Nero",
-   "url": "https://www.amazon.it/dp/B0G6LCC42J",
-   "imageUrl": "https://m.media-amazon.com/images/I/71obo45RWxL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0G6LCC42J?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71obo45RWxL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 98,
-   "referencePrice": 132.57,
+   "referencePrice": 132.41,
    "referenceSource": "avg90",
-   "saving": 34.57,
+   "saving": 34.41,
    "discountPct": 26,
    "publishedAt": "2026-12-04T17:38:29.431Z",
-   "checkedAt": "2026-12-07T09:15:36.900Z",
+   "checkedAt": "2026-12-07T21:21:53.620Z",
    "rating": 4.5,
    "reviewCount": 888,
    "categoryPath": [
