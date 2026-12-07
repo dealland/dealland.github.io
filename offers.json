@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:03:10+00:00",
+ "generatedAt": "2026-12-07T20:15:58+00:00",
  "offers": [
   {
    "asin": "B0H11GH8T2",
@@ -924,16 +924,16 @@
   {
    "asin": "B0B9H572LC",
    "title": "Insta360 X3 Pack Standard - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0B9H572LC",
-   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0B9H572LC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 229,
-   "referencePrice": 301.71,
+   "referencePrice": 301.02,
    "referenceSource": "avg90",
-   "saving": 72.71,
+   "saving": 72.02,
    "discountPct": 24,
    "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-07T08:45:12.360Z",
+   "checkedAt": "2026-12-07T20:15:16.925Z",
    "rating": 4.6,
    "reviewCount": 4392,
    "categoryPath": [
