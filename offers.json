@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T16:30:10+00:00",
+ "generatedAt": "2026-12-07T16:34:16+00:00",
  "offers": [
+  {
+   "asin": "B0HRVT2HS8",
+   "title": "Tapo C550WS 4K 8MP Telecamera Wi-Fi Esterno 360° PTZ Starlight IP66",
+   "url": "https://www.amazon.it/dp/B0HRVT2HS8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SX466_.jpg",
+   "category": "Elettronica",
+   "price": 79.99,
+   "referencePrice": 99.99,
+   "referenceSource": "min30",
+   "saving": 20,
+   "discountPct": 20,
+   "publishedAt": "2026-12-07T16:33:15.735Z",
+   "checkedAt": "2026-12-07T16:33:15.735Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
