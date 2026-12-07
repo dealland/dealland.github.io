@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-07T14:04:58+00:00",
+ "generatedAt": "2026-12-07T14:09:00+00:00",
  "offers": [
+  {
+   "asin": "B0D2HZQ1L3",
+   "title": "OtterBox Cover React Folio per Samsung Galaxy Tab A9+, Nero",
+   "url": "https://www.amazon.it/dp/B0D2HZQ1L3",
+   "imageUrl": "https://m.media-amazon.com/images/I/9115K4n5nPL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 14.29,
+   "referencePrice": 32.35,
+   "referenceSource": "min30+avg90",
+   "saving": 18.06,
+   "discountPct": 56,
+   "publishedAt": "2026-12-07T14:08:21.685Z",
+   "checkedAt": "2026-12-07T14:08:21.685Z",
+   "rating": 4.7,
+   "reviewCount": 7,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
+  {
+   "asin": "B0FHK4PCHX",
+   "title": "Baseus Eli Sport2 Open Ear Headphones Sport con S-Komfortkurve, 45H Playtime, SuperBass 2.0, IPX7, Bluetooth 6.0, 4-Mic KI Chiamate Chiare, Cuffie Sportive per Fitness Corsa",
+   "url": "https://www.amazon.it/dp/B0FHK4PCHX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/31OEcaLZk2L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 23.74,
+   "referencePrice": 29.99,
+   "referenceSource": "min30",
+   "saving": 6.25,
+   "discountPct": 21,
+   "publishedAt": "2026-12-07T14:07:37.822Z",
+   "checkedAt": "2026-12-07T14:07:37.822Z",
+   "rating": 4.4,
+   "reviewCount": 187,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
