@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T14:38:10+00:00",
+ "generatedAt": "2026-12-07T14:42:29+00:00",
  "offers": [
+  {
+   "asin": "B0BHDRLPW7",
+   "title": "Marshall Acton III Altoparlante Bluetooth Crema",
+   "url": "https://www.amazon.it/dp/B0BHDRLPW7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/91a8PZr8sJL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 159.49,
+   "referencePrice": 255.77,
+   "referenceSource": "avg90",
+   "saving": 96.28,
+   "discountPct": 38,
+   "publishedAt": "2026-12-07T14:41:07.898Z",
+   "checkedAt": "2026-12-07T14:41:07.898Z",
+   "rating": 4.7,
+   "reviewCount": 2551,
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ]
+  },
   {
    "asin": "B0DDCJMDJC",
    "title": "Marshall Emberton III Altoparlanti Bluetooth portatili Wireless accoppiabili IP67 Resistente a polvere e acqua",
