@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T14:21:28+00:00",
+ "generatedAt": "2026-12-07T14:24:31+00:00",
  "offers": [
   {
    "asin": "B0D2HZQ1L3",
@@ -1108,12 +1108,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71moyaNS3dL._AC_SY879_.jpg",
    "category": "Elettronica",
    "price": 68.99,
-   "referencePrice": 76.51,
+   "referencePrice": 76.48,
    "referenceSource": "avg90",
-   "saving": 7.52,
+   "saving": 7.49,
    "discountPct": 10,
    "publishedAt": "2026-12-07T07:45:46.343Z",
-   "checkedAt": "2026-12-07T07:45:46.343Z",
+   "checkedAt": "2026-12-07T14:22:25.485Z",
    "rating": 4.6,
    "reviewCount": 1650,
    "categoryPath": [
