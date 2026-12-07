@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T17:24:59+00:00",
+ "generatedAt": "2026-12-07T17:33:19+00:00",
  "offers": [
+  {
+   "asin": "B0C9PS1F87",
+   "title": "Manfrotto Pro Light Cineloader Borsa a Spalla",
+   "url": "https://www.amazon.it/dp/B0C9PS1F87?th=1&psc=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AEX5funRL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 133,
+   "referencePrice": 193.26,
+   "referenceSource": "min30",
+   "saving": 60.26,
+   "discountPct": 31,
+   "publishedAt": "2026-12-07T17:33:15.731Z",
+   "checkedAt": "2026-12-07T17:33:15.731Z",
+   "rating": 4.8,
+   "reviewCount": 50,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0GQB5KHWM",
    "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
