@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:32:40+00:00",
+ "generatedAt": "2026-12-07T20:36:56+00:00",
  "offers": [
   {
    "asin": "B0HH9B158X",
@@ -93,7 +93,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-07T17:54:46.101Z",
+   "checkedAt": "2026-12-07T20:33:48.796Z",
    "rating": 4.7,
    "reviewCount": 3567,
    "categoryPath": [
@@ -153,7 +153,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-07T17:33:15.731Z",
+   "checkedAt": "2026-12-07T20:35:48.826Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
@@ -353,7 +353,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-07T16:25:25.820Z",
+   "checkedAt": "2026-12-07T20:32:56.085Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
@@ -1484,16 +1484,16 @@
   {
    "asin": "B0H294SMWD",
    "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Cream [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0H294SMWD?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/715yoQTTz4L._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0H294SMWD",
+   "imageUrl": "https://m.media-amazon.com/images/I/715yoQTTz4L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 1499,
-   "referencePrice": 1931.67,
+   "referencePrice": 1928.7,
    "referenceSource": "avg90",
-   "saving": 432.67,
+   "saving": 429.7,
    "discountPct": 22,
    "publishedAt": "2026-12-07T07:41:46.401Z",
-   "checkedAt": "2026-12-07T14:19:15.603Z",
+   "checkedAt": "2026-12-07T20:34:44.760Z",
    "rating": 4.8,
    "reviewCount": 30,
    "categoryPath": [
@@ -1524,16 +1524,16 @@
   {
    "asin": "B0H292PF7R",
    "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Violet Shadow [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0H292PF7R",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Z1XpR21WL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0H292PF7R?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Z1XpR21WL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1499,
-   "referencePrice": 1893.97,
+   "referencePrice": 1893.26,
    "referenceSource": "avg90",
-   "saving": 394.97,
+   "saving": 394.26,
    "discountPct": 21,
    "publishedAt": "2026-12-07T07:39:16.413Z",
-   "checkedAt": "2026-12-07T19:00:45.619Z",
+   "checkedAt": "2026-12-07T20:36:49.871Z",
    "rating": 4.8,
    "reviewCount": 30,
    "categoryPath": [
