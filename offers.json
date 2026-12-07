@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:20:10+00:00",
+ "generatedAt": "2026-12-07T23:24:30+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -644,16 +644,16 @@
   {
    "asin": "B07R7C3PW5",
    "title": "PNY 64GB PRO Elite U3 V30 A1 microSDXC Scheda di Memoria Flash",
-   "url": "https://www.amazon.it/dp/B07R7C3PW5",
-   "imageUrl": "https://m.media-amazon.com/images/I/51s5MP0RbAL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B07R7C3PW5?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51s5MP0RbAL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 9.99,
-   "referencePrice": 17.22,
+   "referencePrice": 17.2,
    "referenceSource": "min30+avg90",
-   "saving": 7.23,
+   "saving": 7.21,
    "discountPct": 42,
    "publishedAt": "2026-12-07T11:07:06.643Z",
-   "checkedAt": "2026-12-07T11:07:06.643Z",
+   "checkedAt": "2026-12-07T23:22:06.089Z",
    "rating": 4.6,
    "reviewCount": 4113,
    "categoryPath": [
@@ -668,12 +668,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 101.47,
+   "referencePrice": 101.25,
    "referenceSource": "avg90",
-   "saving": 21.48,
+   "saving": 21.26,
    "discountPct": 21,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-07T11:03:44.388Z",
+   "checkedAt": "2026-12-07T23:21:05.229Z",
    "rating": 4.5,
    "reviewCount": 676,
    "categoryPath": [
