@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T15:23:45+00:00",
+ "generatedAt": "2026-12-07T15:32:20+00:00",
  "offers": [
+  {
+   "asin": "B0CM28TPBY",
+   "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
+   "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 173,
+   "referencePrice": 197.33,
+   "referenceSource": "avg90",
+   "saving": 24.33,
+   "discountPct": 12,
+   "publishedAt": "2026-12-07T15:29:38.555Z",
+   "checkedAt": "2026-12-07T15:29:38.555Z",
+   "rating": 4.3,
+   "reviewCount": 1592,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
