@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T17:58:20+00:00",
+ "generatedAt": "2026-12-07T18:06:30+00:00",
  "offers": [
+  {
+   "asin": "B07GS6ZS8J",
+   "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
+   "url": "https://www.amazon.it/dp/B07GS6ZS8J",
+   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX450_.jpg",
+   "category": "Videogiochi",
+   "price": 32.9,
+   "referencePrice": 42.08,
+   "referenceSource": "avg90",
+   "saving": 9.18,
+   "discountPct": 22,
+   "publishedAt": "2026-12-07T18:05:17.254Z",
+   "checkedAt": "2026-12-07T18:05:17.254Z",
+   "rating": 4.7,
+   "reviewCount": 23453,
+   "categoryPath": [
+    "Videogiochi",
+    "Sistemi legacy"
+   ]
+  },
   {
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
