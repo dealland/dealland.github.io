@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T17:33:19+00:00",
+ "generatedAt": "2026-12-07T17:37:20+00:00",
  "offers": [
+  {
+   "asin": "B0G6KMGPL2",
+   "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio nebbia",
+   "url": "https://www.amazon.it/dp/B0G6KMGPL2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61vEDdif06L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 99.99,
+   "referencePrice": 120.05,
+   "referenceSource": "avg90",
+   "saving": 20.06,
+   "discountPct": 17,
+   "publishedAt": "2026-12-07T17:34:02.529Z",
+   "checkedAt": "2026-12-07T17:34:02.529Z",
+   "rating": 4.3,
+   "reviewCount": 897,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0C9PS1F87",
    "title": "Manfrotto Pro Light Cineloader Borsa a Spalla",
