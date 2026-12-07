@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:20:00+00:00",
+ "generatedAt": "2026-12-07T20:24:10+00:00",
  "offers": [
   {
    "asin": "B0H11GH8T2",
@@ -1622,38 +1622,18 @@
    ]
   },
   {
-   "asin": "B0HBXHB1TQ",
-   "title": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore",
-   "url": "https://www.amazon.it/dp/B0HBXHB1TQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61geKVSuZDL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 169,
-   "referencePrice": 233.05,
-   "referenceSource": "avg90",
-   "saving": 64.05,
-   "discountPct": 27,
-   "publishedAt": "2026-12-07T00:14:02.718Z",
-   "checkedAt": "2026-12-07T08:54:27.161Z",
-   "rating": 3.8,
-   "reviewCount": 204,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0DQ4VW5H9",
    "title": "THERMALRIGHT Peerless Assassin 120 Digital ARGB Nero Dissipatore per CPU, Raffreddamento a Doppia Torre e Doppia Ventola, Dissipatore d'aria per CPU, Schermo Digitale, per AM4/AM5, Intel LGA1851/1700",
    "url": "https://www.amazon.it/dp/B0DQ4VW5H9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mARDGfJDL._SX522_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ll68q+7oL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 38.32,
-   "referencePrice": 47.9,
+   "referencePrice": 47.84,
    "referenceSource": "avg90",
-   "saving": 9.58,
+   "saving": 9.52,
    "discountPct": 20,
    "publishedAt": "2026-12-07T00:09:31.038Z",
-   "checkedAt": "2026-12-07T08:53:40.199Z",
+   "checkedAt": "2026-12-07T20:20:58.704Z",
    "rating": 4.6,
    "reviewCount": 36,
    "categoryPath": [
