@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T13:45:24+00:00",
+ "generatedAt": "2026-12-07T13:48:09+00:00",
  "offers": [
+  {
+   "asin": "B089QP4QNB",
+   "title": "Razer Huntsman Mini (Interruttore Viola) - Tastiera da Gioco Compatta al 60% (Interruttori Ottico- a Scatto, Copri Tasti PBT Doubleshot, Cavo USB-C Staccabile) Layout QWERTY English (US), Nero",
+   "url": "https://www.amazon.it/dp/B089QP4QNB?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71uTvNMGjIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Videogiochi",
+   "price": 79.89,
+   "referencePrice": 104.28,
+   "referenceSource": "avg90",
+   "saving": 24.39,
+   "discountPct": 23,
+   "publishedAt": "2026-12-07T13:47:06.904Z",
+   "checkedAt": "2026-12-07T13:47:06.904Z",
+   "rating": 4.5,
+   "reviewCount": 979,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0GS2S167B",
    "title": "JBL Live Buds 4 Auricolari True Wireless con Cancellazione del Rumore, Blu",
