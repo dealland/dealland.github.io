@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T16:22:00+00:00",
+ "generatedAt": "2026-12-07T16:26:00+00:00",
  "offers": [
   {
    "asin": "B0F29V7L14",
@@ -45,7 +45,7 @@
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
    "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -53,7 +53,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-07T15:19:27.228Z",
+   "checkedAt": "2026-12-07T16:24:32.996Z",
    "rating": 4.5,
    "reviewCount": 288,
    "categoryPath": [
@@ -82,38 +82,18 @@
    ]
   },
   {
-   "asin": "B0CJ5W1MJ7",
-   "title": "SanDisk Ultra Dual Drive Go 128GB Unità Flash (pendrive USB Type-C, per Android Smartphone, Tablet, Mac e Computer, fino a 400 MB/s, con connettori USB reversibili di Tipo C e Tipo A) Lavender",
-   "url": "https://www.amazon.it/dp/B0CJ5W1MJ7",
-   "imageUrl": "https://m.media-amazon.com/images/I/61U+3yZQh5L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 33.9,
-   "referencePrice": 38.12,
-   "referenceSource": "avg90",
-   "saving": 4.22,
-   "discountPct": 11,
-   "publishedAt": "2026-12-07T14:46:07.333Z",
-   "checkedAt": "2026-12-07T14:46:07.333Z",
-   "rating": 4.5,
-   "reviewCount": 53331,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B0BHDRLPW7",
    "title": "Marshall Acton III Altoparlante Bluetooth Crema",
-   "url": "https://www.amazon.it/dp/B0BHDRLPW7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91a8PZr8sJL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0BHDRLPW7",
+   "imageUrl": "https://m.media-amazon.com/images/I/91a8PZr8sJL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 159.49,
-   "referencePrice": 255.77,
+   "referencePrice": 255.69,
    "referenceSource": "avg90",
-   "saving": 96.28,
+   "saving": 96.2,
    "discountPct": 38,
    "publishedAt": "2026-12-07T14:41:07.898Z",
-   "checkedAt": "2026-12-07T14:41:07.898Z",
+   "checkedAt": "2026-12-07T16:22:30.488Z",
    "rating": 4.7,
    "reviewCount": 2551,
    "categoryPath": [
@@ -153,7 +133,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-07T14:08:21.685Z",
+   "checkedAt": "2026-12-07T16:25:25.820Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
