@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T19:21:31+00:00",
+ "generatedAt": "2026-12-07T19:25:42+00:00",
  "offers": [
   {
    "asin": "B0DSPVK9QJ",
@@ -924,18 +924,18 @@
   {
    "asin": "B0DP5FBV4P",
    "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
-   "url": "https://www.amazon.it/dp/B0DP5FBV4P",
-   "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0DP5FBV4P?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 209.99,
-   "referencePrice": 258.71,
+   "referencePrice": 258.43,
    "referenceSource": "avg90",
-   "saving": 48.72,
+   "saving": 48.44,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:43:12.338Z",
-   "checkedAt": "2026-12-07T08:43:12.338Z",
+   "checkedAt": "2026-12-07T19:22:56.423Z",
    "rating": 4.7,
-   "reviewCount": 333,
+   "reviewCount": 332,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1525,7 +1525,7 @@
    "asin": "B07QHJ52X9",
    "title": "Amazon Basics Cavo da DisplayPort a HDMI, Unidirezionale, 4K 30Hz, 1920x1200, 1080p, Connettori Placcati in Oro, 3m, Confezione da 5, Nero",
    "url": "https://www.amazon.it/dp/B07QHJ52X9",
-   "imageUrl": "https://m.media-amazon.com/images/I/61lO1eKwdxL._SX522_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61lO1eKwdxL._SX342_.jpg",
    "category": "Informatica",
    "price": 28.22,
    "referencePrice": 34.27,
@@ -1533,7 +1533,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-07T08:44:10.877Z",
+   "checkedAt": "2026-12-07T19:23:44.790Z",
    "rating": 4.5,
    "reviewCount": 247,
    "categoryPath": [
@@ -1544,7 +1544,7 @@
   {
    "asin": "B0DB1NG88R",
    "title": "TCL NXTPAPER 14 - Tablet Wi-Fi Display NXTPAPER da 14 pollici 16GB RAM (8GB+8GB Ram expansion) 256GB ROM Batteria 10000mAh con fast charging 33W - Caricabatterie incluso, Grigio",
-   "url": "https://www.amazon.it/dp/B0DB1NG88R",
+   "url": "https://www.amazon.it/dp/B0DB1NG88R?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61A80jY2qYL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 269,
@@ -1553,7 +1553,7 @@
    "saving": 68.49,
    "discountPct": 20,
    "publishedAt": "2026-12-07T06:46:52.132Z",
-   "checkedAt": "2026-12-07T08:41:11.843Z",
+   "checkedAt": "2026-12-07T19:21:59.726Z",
    "rating": 4.2,
    "reviewCount": 348,
    "categoryPath": [
