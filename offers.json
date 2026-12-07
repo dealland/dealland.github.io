@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T19:25:42+00:00",
+ "generatedAt": "2026-12-07T20:03:10+00:00",
  "offers": [
+  {
+   "asin": "B0H11GH8T2",
+   "title": "vivo V70 5G Smartphone 8GB RAM + 256GB, Fotocamera ZEISS 50MP con Super Teleobiettivo, Video 4K, Display OLED 6,59\" 1.5K, Batteria 5400mAh, Sblocco Impronta Digitale 3D, IP68/IP69, Android 16,NFC",
+   "url": "https://www.amazon.it/dp/B0H11GH8T2",
+   "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 466.8,
+   "referencePrice": 534.16,
+   "referenceSource": "avg90",
+   "saving": 67.36,
+   "discountPct": 13,
+   "publishedAt": "2026-12-07T20:02:15.949Z",
+   "checkedAt": "2026-12-07T20:02:15.949Z",
+   "rating": 4.3,
+   "reviewCount": 32,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0DSPVK9QJ",
    "title": "Amazfit Active 2 Smartwatch 44mm, Pagamento NFC, AI, Controllo Vocale, GPS",
