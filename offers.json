@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:57:51+00:00",
+ "generatedAt": "2026-12-07T21:19:12+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -904,16 +904,16 @@
   {
    "asin": "B09BFQDN61",
    "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B09BFQDN61",
+   "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 164.99,
-   "referencePrice": 207.35,
+   "referencePrice": 207.05,
    "referenceSource": "avg90",
-   "saving": 42.36,
+   "saving": 42.06,
    "discountPct": 20,
    "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-07T08:59:58.529Z",
+   "checkedAt": "2026-12-07T21:18:14.966Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -925,7 +925,7 @@
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
    "url": "https://www.amazon.it/dp/B0C2C8YG8B",
-   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 259,
@@ -933,7 +933,7 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-07T08:57:16.386Z",
+   "checkedAt": "2026-12-07T21:17:12.656Z",
    "rating": 4.5,
    "reviewCount": 754,
    "categoryPath": [
@@ -1645,15 +1645,15 @@
    "asin": "B0FHHV7BTG",
    "title": "Logitech MX Master 4 per Mac, mouse Bluetooth ergonomico",
    "url": "https://www.amazon.it/dp/B0FHHV7BTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61-t8ez-qtL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61-t8ez-qtL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 91.35,
-   "referencePrice": 115.14,
+   "referencePrice": 114.97,
    "referenceSource": "avg90",
-   "saving": 23.79,
+   "saving": 23.62,
    "discountPct": 21,
    "publishedAt": "2026-12-07T00:15:02.258Z",
-   "checkedAt": "2026-12-07T08:55:29.776Z",
+   "checkedAt": "2026-12-07T21:15:17.044Z",
    "rating": 4.6,
    "reviewCount": 571,
    "categoryPath": [
@@ -2136,26 +2136,6 @@
    "checkedAt": "2026-12-07T09:15:36.900Z",
    "rating": 4.5,
    "reviewCount": 888,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B09Y2MYL5C",
-   "title": "Sony WH-1000XM5 Premium Cuffie bluetooth con Cancellazione Rumore",
-   "url": "https://www.amazon.it/dp/B09Y2MYL5C?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61fxPWFu6aL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 179,
-   "referencePrice": 214.46,
-   "referenceSource": "avg90",
-   "saving": 35.46,
-   "discountPct": 17,
-   "publishedAt": "2026-12-04T17:31:59.902Z",
-   "checkedAt": "2026-12-07T08:56:26.005Z",
-   "rating": 4.5,
-   "reviewCount": 12078,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
