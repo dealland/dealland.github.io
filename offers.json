@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T14:24:31+00:00",
+ "generatedAt": "2026-12-07T14:38:10+00:00",
  "offers": [
+  {
+   "asin": "B0DDCJMDJC",
+   "title": "Marshall Emberton III Altoparlanti Bluetooth portatili Wireless accoppiabili IP67 Resistente a polvere e acqua",
+   "url": "https://www.amazon.it/dp/B0DDCJMDJC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81A1OIQUTHL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 99,
+   "referencePrice": 124.32,
+   "referenceSource": "avg90",
+   "saving": 25.32,
+   "discountPct": 20,
+   "publishedAt": "2026-12-07T14:36:09.864Z",
+   "checkedAt": "2026-12-07T14:36:09.864Z",
+   "rating": 4.7,
+   "reviewCount": 1719,
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ]
+  },
   {
    "asin": "B0D2HZQ1L3",
    "title": "OtterBox Cover React Folio per Samsung Galaxy Tab A9+, Nero",
