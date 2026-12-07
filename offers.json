@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-07T15:32:20+00:00",
+ "generatedAt": "2026-12-07T16:13:45+00:00",
  "offers": [
+  {
+   "asin": "B0F29V7L14",
+   "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
+   "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 51.38,
+   "referencePrice": 61.37,
+   "referenceSource": "min30",
+   "saving": 9.99,
+   "discountPct": 16,
+   "publishedAt": "2026-12-07T16:11:11.912Z",
+   "checkedAt": "2026-12-07T16:11:11.912Z",
+   "rating": 3.9,
+   "reviewCount": 76,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
