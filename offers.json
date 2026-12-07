@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T14:09:00+00:00",
+ "generatedAt": "2026-12-07T14:17:24+00:00",
  "offers": [
   {
    "asin": "B0D2HZQ1L3",
@@ -1208,12 +1208,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71Z1XpR21WL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 1499,
-   "referencePrice": 1898.98,
+   "referencePrice": 1896.05,
    "referenceSource": "avg90",
-   "saving": 399.98,
+   "saving": 397.05,
    "discountPct": 21,
    "publishedAt": "2026-12-07T07:39:16.413Z",
-   "checkedAt": "2026-12-07T07:39:16.413Z",
+   "checkedAt": "2026-12-07T14:17:15.053Z",
    "rating": 4.8,
    "reviewCount": 30,
    "categoryPath": [
@@ -1228,37 +1228,17 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 21.99,
-   "referencePrice": 30.48,
+   "referencePrice": 30.45,
    "referenceSource": "avg90",
-   "saving": 8.49,
+   "saving": 8.46,
    "discountPct": 28,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-07T07:38:16.002Z",
-   "rating": 4.6,
-   "reviewCount": 839,
+   "checkedAt": "2026-12-07T14:16:26.393Z",
+   "rating": 4.7,
+   "reviewCount": 842,
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0D3VKDQSN",
-   "title": "moto buds auricolari wireless ANC 50dB Dolby Atmos PANTONE Starlight Blue",
-   "url": "https://www.amazon.it/dp/B0D3VKDQSN?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61fs7sV2iML._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 22.9,
-   "referencePrice": 49.99,
-   "referenceSource": "min30+avg90",
-   "saving": 27.09,
-   "discountPct": 54,
-   "publishedAt": "2026-12-07T07:36:45.625Z",
-   "checkedAt": "2026-12-07T07:36:45.625Z",
-   "rating": 4.5,
-   "reviewCount": 336,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
