@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:16:00+00:00",
+ "generatedAt": "2026-12-07T23:20:10+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -685,7 +685,7 @@
    "asin": "B0DCWBT22Y",
    "title": "SanDisk 256GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
    "url": "https://www.amazon.it/dp/B0DCWBT22Y?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 70.3,
    "referencePrice": 87.99,
@@ -693,9 +693,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-07T11:02:07.413Z",
+   "checkedAt": "2026-12-07T23:20:01.792Z",
    "rating": 4.7,
-   "reviewCount": 122323,
+   "reviewCount": 122321,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -705,7 +705,7 @@
    "asin": "B07JYHV373",
    "title": "Uncharted Collection - Classics - Playstation 4",
    "url": "https://www.amazon.it/dp/B07JYHV373",
-   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
    "referencePrice": 16.24,
@@ -713,7 +713,7 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-07T10:51:07.144Z",
+   "checkedAt": "2026-12-07T23:18:59.097Z",
    "rating": 4.7,
    "reviewCount": 2289,
    "categoryPath": [
@@ -725,7 +725,7 @@
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
    "url": "https://www.amazon.it/dp/B07XM8YMFJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX450_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
    "referencePrice": 57.25,
@@ -733,7 +733,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-07T10:45:37.342Z",
+   "checkedAt": "2026-12-07T23:18:09.872Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
@@ -745,7 +745,7 @@
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
    "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 23.99,
    "referencePrice": 27.99,
@@ -753,7 +753,7 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-07T10:41:28.704Z",
+   "checkedAt": "2026-12-07T23:17:13.515Z",
    "rating": 4.5,
    "reviewCount": 1371,
    "categoryPath": [
@@ -764,8 +764,8 @@
   {
    "asin": "B0F9KDG3GG",
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
-   "url": "https://www.amazon.it/dp/B0F9KDG3GG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0F9KDG3GG",
+   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 49,
    "referencePrice": 55,
@@ -773,7 +773,7 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-07T10:01:37.675Z",
+   "checkedAt": "2026-12-07T23:16:10.449Z",
    "rating": 4.1,
    "reviewCount": 355,
    "categoryPath": [
