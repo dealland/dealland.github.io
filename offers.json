@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:09:13+00:00",
+ "generatedAt": "2026-12-08T13:17:50+00:00",
  "offers": [
   {
    "asin": "B0HJ92P392",
@@ -1105,15 +1105,15 @@
    "asin": "B0DNNHVJY6",
    "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
    "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 101.25,
+   "referencePrice": 101.01,
    "referenceSource": "avg90",
-   "saving": 21.26,
+   "saving": 21.02,
    "discountPct": 21,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-07T23:21:05.229Z",
+   "checkedAt": "2026-12-08T13:17:21.026Z",
    "rating": 4.5,
    "reviewCount": 676,
    "categoryPath": [
@@ -1133,9 +1133,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-07T23:20:01.792Z",
+   "checkedAt": "2026-12-08T13:16:35.264Z",
    "rating": 4.7,
-   "reviewCount": 122321,
+   "reviewCount": 122368,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1165,7 +1165,7 @@
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
    "url": "https://www.amazon.it/dp/B07XM8YMFJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
    "referencePrice": 57.25,
@@ -1173,7 +1173,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-07T23:18:09.872Z",
+   "checkedAt": "2026-12-08T13:15:33.736Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
