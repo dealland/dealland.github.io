@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:21:50+00:00",
+ "generatedAt": "2026-12-08T23:25:57+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -2024,16 +2024,16 @@
   {
    "asin": "B0H294SMWD",
    "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Cream [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0H294SMWD?th=1",
+   "url": "https://www.amazon.it/dp/B0H294SMWD",
    "imageUrl": "https://m.media-amazon.com/images/I/715yoQTTz4L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 1499,
-   "referencePrice": 1922.18,
+   "referencePrice": 1915.92,
    "referenceSource": "avg90",
-   "saving": 423.18,
+   "saving": 416.92,
    "discountPct": 22,
    "publishedAt": "2026-12-07T07:41:46.401Z",
-   "checkedAt": "2026-12-08T10:15:50.700Z",
+   "checkedAt": "2026-12-08T23:23:19.793Z",
    "rating": 4.8,
    "reviewCount": 30,
    "categoryPath": [
