@@ -31,7 +31,14 @@ h2::before { content: ""; display: inline-block; width: 10px; height: 26px; bord
 .intro { color: var(--muted); margin: 4px 0 14px; }
 .phones { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
 @media (max-width: 440px) { .phones { grid-template-columns: 1fr; } }
-.phone { background: var(--panel); border: 1px solid var(--panel-line); border-radius: 16px; padding: 16px 18px; }
+.phone { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--panel-line);
+  border-radius: 16px; padding: 14px 18px 16px; }
+.shot { display: block; position: relative; aspect-ratio: 4 / 3; background: #fff; border-radius: 12px; margin: 0 -4px 12px; }
+.shot img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
+.go { margin-top: auto; display: block; text-align: center; padding: 10px; border-radius: 10px; background: var(--accent);
+  color: #fff; font-weight: 700; text-decoration: none; }
+.phone .but { margin-bottom: 14px; }
+.go:hover { filter: brightness(1.08); }
 .phone-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .phone h3 { margin: 0; font-size: 1.15rem; }
 .price { color: var(--accent); font-weight: 700; white-space: nowrap; }
