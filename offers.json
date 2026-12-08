@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:23:59+00:00",
+ "generatedAt": "2026-12-08T03:18:34+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -264,8 +264,8 @@
   {
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
-   "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0F29V7L14",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 51.38,
    "referencePrice": 61.37,
@@ -273,7 +273,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-07T16:11:11.912Z",
+   "checkedAt": "2026-12-08T03:17:13.252Z",
    "rating": 3.9,
    "reviewCount": 76,
    "categoryPath": [
@@ -285,15 +285,15 @@
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
    "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 197.33,
+   "referencePrice": 197.24,
    "referenceSource": "avg90",
-   "saving": 24.33,
+   "saving": 24.24,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-07T15:29:38.555Z",
+   "checkedAt": "2026-12-08T03:16:13.786Z",
    "rating": 4.3,
    "reviewCount": 1592,
    "categoryPath": [
@@ -1328,12 +1328,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1149,
-   "referencePrice": 1280.15,
+   "referencePrice": 1278.67,
    "referenceSource": "avg90",
-   "saving": 131.15,
+   "saving": 129.67,
    "discountPct": 10,
    "publishedAt": "2026-12-07T07:59:46.203Z",
-   "checkedAt": "2026-12-07T15:23:05.224Z",
+   "checkedAt": "2026-12-08T03:15:22.822Z",
    "rating": 4.3,
    "reviewCount": 41,
    "categoryPath": [
@@ -1904,7 +1904,7 @@
   {
    "asin": "B0HJ4ZJ1YV",
    "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
-   "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV",
+   "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 32.99,
@@ -1913,7 +1913,7 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-07T16:15:15.622Z",
+   "checkedAt": "2026-12-08T03:18:10.014Z",
    "rating": 4.6,
    "reviewCount": 97,
    "categoryPath": [
