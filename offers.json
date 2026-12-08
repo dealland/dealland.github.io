@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:17:15+00:00",
+ "generatedAt": "2026-12-08T18:21:20+00:00",
  "offers": [
   {
    "asin": "B0DHL7WWMQ",
@@ -1844,18 +1844,18 @@
   {
    "asin": "B07XZLN9KM",
    "title": "PNY CS900 500GB SSD interno SATA III 2.5\"",
-   "url": "https://www.amazon.it/dp/B07XZLN9KM?th=1",
+   "url": "https://www.amazon.it/dp/B07XZLN9KM",
    "imageUrl": "https://m.media-amazon.com/images/I/61cyHqB+KmL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 60.99,
-   "referencePrice": 80.64,
+   "referencePrice": 80.5,
    "referenceSource": "avg90",
-   "saving": 19.65,
+   "saving": 19.51,
    "discountPct": 24,
    "publishedAt": "2026-12-07T08:20:15.647Z",
-   "checkedAt": "2026-12-08T05:21:08.599Z",
+   "checkedAt": "2026-12-08T18:20:18.691Z",
    "rating": 4.6,
-   "reviewCount": 30813,
+   "reviewCount": 30818,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1868,13 +1868,13 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51uheyTZ18L._AC_SX522_.jpg",
    "category": "Elettronica",
    "price": 92.69,
-   "referencePrice": 112.5,
+   "referencePrice": 112.4,
    "referenceSource": "avg90",
-   "saving": 19.81,
+   "saving": 19.71,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:19:15.265Z",
-   "checkedAt": "2026-12-08T05:20:07.659Z",
-   "rating": 4.7,
+   "checkedAt": "2026-12-08T18:19:20.748Z",
+   "rating": 4.6,
    "reviewCount": 86,
    "categoryPath": [
     "Elettronica",
@@ -1888,12 +1888,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51oDp7-UruL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 32.87,
-   "referencePrice": 48.5,
+   "referencePrice": 48.56,
    "referenceSource": "avg90",
-   "saving": 15.63,
+   "saving": 15.69,
    "discountPct": 32,
    "publishedAt": "2026-12-07T08:18:15.368Z",
-   "checkedAt": "2026-12-08T05:19:17.260Z",
+   "checkedAt": "2026-12-08T18:18:15.293Z",
    "rating": 4.6,
    "reviewCount": 119,
    "categoryPath": [
@@ -1913,9 +1913,9 @@
    "saving": 16.92,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-08T05:18:17.130Z",
+   "checkedAt": "2026-12-08T18:17:18.037Z",
    "rating": 4.5,
-   "reviewCount": 10086,
+   "reviewCount": 10087,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
