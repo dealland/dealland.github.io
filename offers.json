@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:35:27+00:00",
+ "generatedAt": "2026-12-08T20:39:38+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -88,12 +88,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 140.36,
+   "referencePrice": 140.3,
    "referenceSource": "avg90",
-   "saving": 40.37,
+   "saving": 40.31,
    "discountPct": 29,
    "publishedAt": "2026-12-08T17:37:57.293Z",
-   "checkedAt": "2026-12-08T17:37:57.293Z",
+   "checkedAt": "2026-12-08T20:38:09.805Z",
    "rating": 4.1,
    "reviewCount": 684,
    "categoryPath": [
@@ -468,12 +468,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 399,
-   "referencePrice": 525.22,
+   "referencePrice": 524.53,
    "referenceSource": "avg90",
-   "saving": 126.22,
+   "saving": 125.53,
    "discountPct": 24,
    "publishedAt": "2026-12-08T10:37:51.828Z",
-   "checkedAt": "2026-12-08T10:37:51.828Z",
+   "checkedAt": "2026-12-08T20:37:14.566Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -485,15 +485,15 @@
    "asin": "B0CV15FP74",
    "title": "Playstation 5 Stellar Blade",
    "url": "https://www.amazon.it/dp/B0CV15FP74",
-   "imageUrl": "https://m.media-amazon.com/images/I/81f0wWYNmSL._AC_SX466_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81f0wWYNmSL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 35.9,
-   "referencePrice": 58.64,
+   "referencePrice": 58.51,
    "referenceSource": "avg90",
-   "saving": 22.74,
+   "saving": 22.61,
    "discountPct": 39,
    "publishedAt": "2026-12-08T10:19:25.187Z",
-   "checkedAt": "2026-12-08T10:19:25.187Z",
+   "checkedAt": "2026-12-08T20:36:12.429Z",
    "rating": 4.7,
    "reviewCount": 378,
    "categoryPath": [
@@ -579,26 +579,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0F21XXPDR",
-   "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
-   "url": "https://www.amazon.it/dp/B0F21XXPDR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51+UJ99v9+L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 71.01,
-   "referencePrice": 100.38,
-   "referenceSource": "avg90",
-   "saving": 29.37,
-   "discountPct": 29,
-   "publishedAt": "2026-12-08T08:32:51.350Z",
-   "checkedAt": "2026-12-08T08:32:51.350Z",
-   "rating": 4.4,
-   "reviewCount": 2535,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
