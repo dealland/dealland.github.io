@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-08T11:33:00+00:00",
+ "generatedAt": "2026-12-08T11:37:20+00:00",
  "offers": [
+  {
+   "asin": "B0F2212RJR",
+   "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
+   "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 79.7,
+   "referencePrice": 100.33,
+   "referenceSource": "avg90",
+   "saving": 20.63,
+   "discountPct": 21,
+   "publishedAt": "2026-12-08T11:36:21.477Z",
+   "checkedAt": "2026-12-08T11:36:21.477Z",
+   "rating": 4.4,
+   "reviewCount": 2535,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
+  {
+   "asin": "B0F222NPLV",
+   "title": "SANDISK Phone Drive Chiavetta USB-C, 1 TB, lettura fino a 150 MB/s",
+   "url": "https://www.amazon.it/dp/B0F222NPLV?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 127.68,
+   "referencePrice": 143.57,
+   "referenceSource": "avg90",
+   "saving": 15.89,
+   "discountPct": 11,
+   "publishedAt": "2026-12-08T11:35:30.801Z",
+   "checkedAt": "2026-12-08T11:35:30.801Z",
+   "rating": 4.4,
+   "reviewCount": 2535,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B09T935X38",
    "title": "Sennheiser MOMENTUM True Wireless 3 - Cuffie intrauricolari Bluetooth per musica e chiamate con cancellazione adattiva del rumore e durata della batteria di 28 ore, nere",
