@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:12:00+00:00",
+ "generatedAt": "2026-12-08T11:16:14+00:00",
  "offers": [
   {
    "asin": "B0HFXMYKBX",
@@ -1144,16 +1144,16 @@
   {
    "asin": "B09BFQDN61",
    "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61",
+   "url": "https://www.amazon.it/dp/B09BFQDN61?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 164.99,
-   "referencePrice": 207.05,
+   "referencePrice": 206.66,
    "referenceSource": "avg90",
-   "saving": 42.06,
+   "saving": 41.67,
    "discountPct": 20,
    "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-07T21:18:14.966Z",
+   "checkedAt": "2026-12-08T11:15:25.131Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
