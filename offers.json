@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-08T17:27:00+00:00",
+ "generatedAt": "2026-12-08T17:35:34+00:00",
  "offers": [
+  {
+   "asin": "B0F8B3Y9TS",
+   "title": "TP-Link WiFi 7 Deco BE25-Outdoor Sistema Mesh BE3600Mbps, PoE, IP65, 1pz",
+   "url": "https://www.amazon.it/dp/B0F8B3Y9TS",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 129.99,
+   "referencePrice": 149.99,
+   "referenceSource": "min30",
+   "saving": 20,
+   "discountPct": 13,
+   "publishedAt": "2026-12-08T17:33:17.113Z",
+   "checkedAt": "2026-12-08T17:33:17.113Z",
+   "rating": 4.5,
+   "reviewCount": 156,
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ]
+  },
+  {
+   "asin": "B0D9MCK4R8",
+   "title": "HyperX QuadCast 2, Microfono Gaming USB a Condensatore, Nero/Rosso",
+   "url": "https://www.amazon.it/dp/B0D9MCK4R8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71QjiAUqcGL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 89.9,
+   "referencePrice": 101.91,
+   "referenceSource": "avg90",
+   "saving": 12.01,
+   "discountPct": 12,
+   "publishedAt": "2026-12-08T17:32:24.393Z",
+   "checkedAt": "2026-12-08T17:32:24.393Z",
+   "rating": 4.6,
+   "reviewCount": 37815,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0F24Q8X73",
    "title": "Fossil - Orologio da uomo Fossil Everett a 3 lancette, cassa 42 mm, movimento al quarzo, cinturino in acciaio inossidabile",
@@ -1045,7 +1085,7 @@
    "asin": "B0DT1L6R8N",
    "title": "TP-Link Archer NX600 Router 5G con Sim WiFi 6 AX3600 Porta 2.5G Gigabit",
    "url": "https://www.amazon.it/dp/B0DT1L6R8N",
-   "imageUrl": "https://m.media-amazon.com/images/I/51unIt9drcL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51unIt9drcL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 269.99,
    "referencePrice": 299.99,
@@ -1053,7 +1093,7 @@
    "saving": 30,
    "discountPct": 10,
    "publishedAt": "2026-12-07T13:18:51.984Z",
-   "checkedAt": "2026-12-08T14:18:23.025Z",
+   "checkedAt": "2026-12-08T17:34:15.166Z",
    "rating": 4.4,
    "reviewCount": 499,
    "categoryPath": [
