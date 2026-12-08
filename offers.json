@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T06:10:26+00:00",
+ "generatedAt": "2026-12-08T06:18:49+00:00",
  "offers": [
+  {
+   "asin": "B0GVRB5HS2",
+   "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
+   "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX466_.jpg",
+   "category": "Informatica",
+   "price": 24.99,
+   "referencePrice": 32.99,
+   "referenceSource": "min30",
+   "saving": 8,
+   "discountPct": 24,
+   "publishedAt": "2026-12-08T06:15:21.799Z",
+   "checkedAt": "2026-12-08T06:15:21.799Z",
+   "rating": 4.5,
+   "reviewCount": 98,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
@@ -145,15 +165,15 @@
    "asin": "B0DSPVK9QJ",
    "title": "Amazfit Active 2 Smartwatch 44mm, Pagamento NFC, AI, Controllo Vocale, GPS",
    "url": "https://www.amazon.it/dp/B0DSPVK9QJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 101,
-   "referencePrice": 124.76,
+   "referencePrice": 124.42,
    "referenceSource": "avg90",
-   "saving": 23.76,
+   "saving": 23.42,
    "discountPct": 19,
    "publishedAt": "2026-12-07T18:15:17.078Z",
-   "checkedAt": "2026-12-07T18:15:17.078Z",
+   "checkedAt": "2026-12-08T06:18:20.639Z",
    "rating": 4.2,
    "reviewCount": 2668,
    "categoryPath": [
@@ -165,17 +185,17 @@
    "asin": "B07GS6ZS8J",
    "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
    "url": "https://www.amazon.it/dp/B07GS6ZS8J",
-   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 32.9,
-   "referencePrice": 42.08,
+   "referencePrice": 42.01,
    "referenceSource": "avg90",
-   "saving": 9.18,
+   "saving": 9.11,
    "discountPct": 22,
    "publishedAt": "2026-12-07T18:05:17.254Z",
-   "checkedAt": "2026-12-07T18:05:17.254Z",
+   "checkedAt": "2026-12-08T06:17:22.429Z",
    "rating": 4.7,
-   "reviewCount": 23453,
+   "reviewCount": 23460,
    "categoryPath": [
     "Videogiochi",
     "Sistemi legacy"
@@ -213,9 +233,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-07T17:49:46.584Z",
+   "checkedAt": "2026-12-08T06:16:22.517Z",
    "rating": 4.5,
-   "reviewCount": 288,
+   "reviewCount": 289,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2139,26 +2159,6 @@
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0GVRB5HS2",
-   "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX466_.jpg",
-   "category": "Informatica",
-   "price": 27.99,
-   "referencePrice": 32.99,
-   "referenceSource": "min30",
-   "saving": 5,
-   "discountPct": 15,
-   "publishedAt": "2026-12-04T14:52:23.502Z",
-   "checkedAt": "2026-12-07T17:44:45.210Z",
-   "rating": 4.5,
-   "reviewCount": 95,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
