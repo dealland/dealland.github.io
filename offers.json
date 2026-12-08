@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T19:36:22+00:00",
+ "generatedAt": "2026-12-08T20:01:52+00:00",
  "offers": [
+  {
+   "asin": "B076YRSWGW",
+   "title": "Amazon Basics Hub USB-A 3.1 con alimentatore - 65 W (20 V/3,25 A), Hub a 10 porte, Nero",
+   "url": "https://www.amazon.it/dp/B076YRSWGW",
+   "imageUrl": "https://m.media-amazon.com/images/I/71pN-e1hNnS._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 33.24,
+   "referencePrice": 40.37,
+   "referenceSource": "min30",
+   "saving": 7.13,
+   "discountPct": 18,
+   "publishedAt": "2026-12-08T20:00:40.495Z",
+   "checkedAt": "2026-12-08T20:00:40.495Z",
+   "rating": 4.3,
+   "reviewCount": 1740,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0B82MS3S4",
    "title": "Lowepro Trekker Lite HP 100, Zaino per Macchina Fotografica Compatto con Tasca per Tablet, Borsa per Fotocamere Mirrorless con Sensore a Goccia, Sistema di Compressione UltraCinch, Nero",
