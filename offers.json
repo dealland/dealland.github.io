@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:15:48+00:00",
+ "generatedAt": "2026-12-08T05:19:50+00:00",
  "offers": [
   {
    "asin": "B0DF2QL2GK",
@@ -248,12 +248,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 14.9,
-   "referencePrice": 21.83,
+   "referencePrice": 21.79,
    "referenceSource": "avg90",
-   "saving": 6.93,
+   "saving": 6.89,
    "discountPct": 32,
    "publishedAt": "2026-12-07T17:17:10.702Z",
-   "checkedAt": "2026-12-07T17:17:10.702Z",
+   "checkedAt": "2026-12-08T05:16:24.072Z",
    "rating": 4.6,
    "reviewCount": 303,
    "categoryPath": [
@@ -1308,12 +1308,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51oDp7-UruL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 32.87,
-   "referencePrice": 48.45,
+   "referencePrice": 48.5,
    "referenceSource": "avg90",
-   "saving": 15.58,
+   "saving": 15.63,
    "discountPct": 32,
    "publishedAt": "2026-12-07T08:18:15.368Z",
-   "checkedAt": "2026-12-07T17:21:39.088Z",
+   "checkedAt": "2026-12-08T05:19:17.260Z",
    "rating": 4.6,
    "reviewCount": 119,
    "categoryPath": [
@@ -1333,29 +1333,9 @@
    "saving": 16.92,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-07T17:20:53.932Z",
+   "checkedAt": "2026-12-08T05:18:17.130Z",
    "rating": 4.5,
    "reviewCount": 10086,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0GQM1RCYY",
-   "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
-   "url": "https://www.amazon.it/dp/B0GQM1RCYY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 39.99,
-   "referencePrice": 54.31,
-   "referenceSource": "avg90",
-   "saving": 14.32,
-   "discountPct": 26,
-   "publishedAt": "2026-12-07T08:15:46.896Z",
-   "checkedAt": "2026-12-07T17:19:54.515Z",
-   "rating": 4.4,
-   "reviewCount": 467,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
