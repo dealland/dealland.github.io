@@ -40,6 +40,12 @@
     background: #229ed9; color: #fff; text-decoration: none; font-weight: 600;
   }
   .telegram:hover { filter: brightness(1.1); }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .guides {
+    display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--panel-line);
+    background: var(--panel); color: #fff; text-decoration: none; font-weight: 600;
+  }
+  .guides:hover { border-color: var(--accent); }
   details.how { margin: 18px 0 0; background: var(--panel); border: 1px solid var(--panel-line); border-radius: 14px; padding: 12px 16px; }
   details.how summary { cursor: pointer; font-weight: 600; }
   details.how p { color: var(--muted); margin: 10px 0 2px; }
@@ -112,7 +118,10 @@
       <h1 class="brand">DEAL<span>-</span>LAND</h1>
       <p class="tagline">Offerte tecnologia su Amazon.it con lo <strong>sconto verificato sullo storico dei prezzi</strong>, mai sul prezzo consigliato.</p>
     </div>
-    <a class="telegram" href="https://t.me/deal_land_it" target="_blank" rel="noopener">✈ Segui il canale Telegram</a>
+    <div class="actions">
+      <a class="guides" href="guide/">📖 Guide all'acquisto</a>
+      <a class="telegram" href="https://t.me/deal_land_it" target="_blank" rel="noopener">✈ Segui il canale Telegram</a>
+    </div>
   </div>
   <details class="how">
     <summary>Come scegliamo le offerte</summary>
@@ -149,7 +158,7 @@
 
 <footer class="wrap">
   <p>I prezzi sono controllati automaticamente su Amazon.it e possono cambiare in ogni momento: vale quello che vedi su Amazon al momento dell'acquisto.</p>
-  <p>I link di questo sito non sono affiliati. Quelli del canale Telegram sì: <a href="disclaimer.html">Disclaimer prezzi</a>. <span id="updated"></span></p>
+  <p>I link di questo sito non sono affiliati. Quelli del canale Telegram sì: <a href="disclaimer.html">Disclaimer prezzi</a>. <a href="guide/">Guide all'acquisto</a>. <span id="updated"></span></p>
 </footer>
 
 <script>
