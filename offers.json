@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:20:00+00:00",
+ "generatedAt": "2026-12-08T07:24:00+00:00",
  "offers": [
   {
    "asin": "B0GWN2QK2Q",
@@ -1084,18 +1084,18 @@
   {
    "asin": "B0D2BJTX1L",
    "title": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB, Nero",
-   "url": "https://www.amazon.it/dp/B0D2BJTX1L",
-   "imageUrl": "https://m.media-amazon.com/images/I/61QPXQvpVTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0D2BJTX1L?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61QPXQvpVTL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 29.99,
-   "referencePrice": 37.99,
+   "referencePrice": 37.95,
    "referenceSource": "avg90",
-   "saving": 8,
+   "saving": 7.96,
    "discountPct": 21,
    "publishedAt": "2026-12-07T08:38:11.919Z",
-   "checkedAt": "2026-12-07T19:21:10.887Z",
+   "checkedAt": "2026-12-08T07:22:38.088Z",
    "rating": 4.5,
-   "reviewCount": 649,
+   "reviewCount": 651,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1113,9 +1113,9 @@
    "saving": 60,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:35:40.920Z",
-   "checkedAt": "2026-12-07T19:20:06.277Z",
-   "rating": 4,
-   "reviewCount": 15,
+   "checkedAt": "2026-12-08T07:21:49.186Z",
+   "rating": 3.9,
+   "reviewCount": 16,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1659,26 +1659,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0DB1NG88R",
-   "title": "TCL NXTPAPER 14 - Tablet Wi-Fi Display NXTPAPER da 14 pollici 16GB RAM (8GB+8GB Ram expansion) 256GB ROM Batteria 10000mAh con fast charging 33W - Caricabatterie incluso, Grigio",
-   "url": "https://www.amazon.it/dp/B0DB1NG88R?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61A80jY2qYL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 269,
-   "referencePrice": 337.49,
-   "referenceSource": "min30",
-   "saving": 68.49,
-   "discountPct": 20,
-   "publishedAt": "2026-12-07T06:46:52.132Z",
-   "checkedAt": "2026-12-07T19:21:59.726Z",
-   "rating": 4.2,
-   "reviewCount": 348,
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
    ]
   },
   {
