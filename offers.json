@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T12:19:18+00:00",
+ "generatedAt": "2026-12-08T12:23:27+00:00",
  "offers": [
   {
    "asin": "B0G58N7KFP",
@@ -1164,8 +1164,8 @@
   {
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 23.99,
    "referencePrice": 27.99,
@@ -1173,9 +1173,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-07T23:17:13.515Z",
+   "checkedAt": "2026-12-08T12:21:38.516Z",
    "rating": 4.5,
-   "reviewCount": 1371,
+   "reviewCount": 1375,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1184,7 +1184,7 @@
   {
    "asin": "B0F9KDG3GG",
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
-   "url": "https://www.amazon.it/dp/B0F9KDG3GG",
+   "url": "https://www.amazon.it/dp/B0F9KDG3GG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 49,
@@ -1193,7 +1193,7 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-07T23:16:10.449Z",
+   "checkedAt": "2026-12-08T12:20:51.152Z",
    "rating": 4.1,
    "reviewCount": 355,
    "categoryPath": [
@@ -1204,18 +1204,18 @@
   {
    "asin": "B0FJGBYK8B",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio Argento",
-   "url": "https://www.amazon.it/dp/B0FJGBYK8B?th=1",
+   "url": "https://www.amazon.it/dp/B0FJGBYK8B",
    "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 226.85,
+   "referencePrice": 226.41,
    "referenceSource": "avg90",
-   "saving": 56.86,
+   "saving": 56.42,
    "discountPct": 25,
    "publishedAt": "2026-12-07T09:59:00.720Z",
-   "checkedAt": "2026-12-07T23:15:16.896Z",
+   "checkedAt": "2026-12-08T12:19:59.508Z",
    "rating": 4.4,
-   "reviewCount": 1934,
+   "reviewCount": 1935,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
