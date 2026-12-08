@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T08:16:53+00:00",
+ "generatedAt": "2026-12-08T08:21:00+00:00",
  "offers": [
   {
    "asin": "B0GWN2QK2Q",
@@ -164,16 +164,16 @@
   {
    "asin": "B0H11GH8T2",
    "title": "vivo V70 5G Smartphone 8GB RAM + 256GB, Fotocamera ZEISS 50MP con Super Teleobiettivo, Video 4K, Display OLED 6,59\" 1.5K, Batteria 5400mAh, Sblocco Impronta Digitale 3D, IP68/IP69, Android 16,NFC",
-   "url": "https://www.amazon.it/dp/B0H11GH8T2",
-   "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0H11GH8T2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 466.8,
-   "referencePrice": 534.16,
+   "referencePrice": 532.95,
    "referenceSource": "avg90",
-   "saving": 67.36,
-   "discountPct": 13,
+   "saving": 66.15,
+   "discountPct": 12,
    "publishedAt": "2026-12-07T20:02:15.949Z",
-   "checkedAt": "2026-12-07T20:02:15.949Z",
+   "checkedAt": "2026-12-08T08:17:52.356Z",
    "rating": 4.3,
    "reviewCount": 32,
    "categoryPath": [
@@ -1022,40 +1022,20 @@
    ]
   },
   {
-   "asin": "B0GFXFKSR1",
-   "title": "ASUS PRIME 750W GOLD, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B0GFXFKSR1?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Aak7xENXL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 71.99,
-   "referencePrice": 84.99,
-   "referenceSource": "min30",
-   "saving": 13,
-   "discountPct": 15,
-   "publishedAt": "2026-12-07T08:47:41.712Z",
-   "checkedAt": "2026-12-07T20:16:15.127Z",
-   "rating": 4.8,
-   "reviewCount": 15,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
    "asin": "B0B9H572LC",
    "title": "Insta360 X3 Pack Standard - Videocamera 360, sensore da 1/2\", 360° 5.7K",
    "url": "https://www.amazon.it/dp/B0B9H572LC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 229,
-   "referencePrice": 301.02,
+   "referencePrice": 300.29,
    "referenceSource": "avg90",
-   "saving": 72.02,
+   "saving": 71.29,
    "discountPct": 24,
    "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-07T20:15:16.925Z",
+   "checkedAt": "2026-12-08T08:18:54.062Z",
    "rating": 4.6,
-   "reviewCount": 4392,
+   "reviewCount": 4394,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1644,7 +1624,7 @@
   {
    "asin": "B07QHJ52X9",
    "title": "Amazon Basics Cavo da DisplayPort a HDMI, Unidirezionale, 4K 30Hz, 1920x1200, 1080p, Connettori Placcati in Oro, 3m, Confezione da 5, Nero",
-   "url": "https://www.amazon.it/dp/B07QHJ52X9",
+   "url": "https://www.amazon.it/dp/B07QHJ52X9?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61lO1eKwdxL._SX342_.jpg",
    "category": "Informatica",
    "price": 28.22,
@@ -1653,7 +1633,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-07T19:23:44.790Z",
+   "checkedAt": "2026-12-08T08:16:55.321Z",
    "rating": 4.5,
    "reviewCount": 247,
    "categoryPath": [
