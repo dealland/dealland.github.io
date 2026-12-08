@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T13:21:59+00:00",
+ "generatedAt": "2026-12-08T14:15:30+00:00",
  "offers": [
+  {
+   "asin": "B00UPW8KE6",
+   "title": "Trackting SMART V3 Europa - Antifurto GPS localizzatore per Auto e Moto",
+   "url": "https://www.amazon.it/dp/B00UPW8KE6?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 211.65,
+   "referencePrice": 239.41,
+   "referenceSource": "avg90",
+   "saving": 27.76,
+   "discountPct": 12,
+   "publishedAt": "2026-12-08T14:14:49.378Z",
+   "checkedAt": "2026-12-08T14:14:49.378Z",
+   "rating": 4.6,
+   "reviewCount": 1196,
+   "categoryPath": [
+    "Elettronica",
+    "GPS, Trova oggetti e accessori"
+   ]
+  },
   {
    "asin": "B0HJ92P392",
    "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Rosa",
