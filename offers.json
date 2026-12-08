@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T03:18:34+00:00",
+ "generatedAt": "2026-12-08T03:22:46+00:00",
  "offers": [
+  {
+   "asin": "B0GVQMQY3W",
+   "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash Cam/Action Camera",
+   "url": "https://www.amazon.it/dp/B0GVQMQY3W",
+   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SX466_.jpg",
+   "category": "Informatica",
+   "price": 14.99,
+   "referencePrice": 24.48,
+   "referenceSource": "avg90",
+   "saving": 9.49,
+   "discountPct": 39,
+   "publishedAt": "2026-12-08T03:19:11.498Z",
+   "checkedAt": "2026-12-08T03:19:11.498Z",
+   "rating": 4.5,
+   "reviewCount": 95,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0CLH5NTDM",
    "title": "UGREEN Cavo USB C a DisplayPort 2.1 16K 30Hz Thunderbolt 4 3 DP 2M",
@@ -1804,7 +1824,7 @@
   {
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5JXBS8?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ5JXBS8",
    "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
@@ -1813,7 +1833,7 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-07T16:18:46.248Z",
+   "checkedAt": "2026-12-08T03:22:02.276Z",
    "rating": 4.6,
    "reviewCount": 79,
    "categoryPath": [
@@ -1833,7 +1853,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-06T09:37:19.587Z",
-   "checkedAt": "2026-12-07T16:17:55.365Z",
+   "checkedAt": "2026-12-08T03:21:01.432Z",
    "rating": 4.2,
    "reviewCount": 4489,
    "categoryPath": [
@@ -1844,7 +1864,7 @@
   {
    "asin": "B0CWS6WV23",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
-   "url": "https://www.amazon.it/dp/B0CWS6WV23?th=1",
+   "url": "https://www.amazon.it/dp/B0CWS6WV23",
    "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -1853,32 +1873,12 @@
    "saving": 4.33,
    "discountPct": 15,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-07T16:16:56.503Z",
+   "checkedAt": "2026-12-08T03:20:11.807Z",
    "rating": 4.4,
    "reviewCount": 12592,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
-   ]
-  },
-  {
-   "asin": "B0GVQMQY3W",
-   "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0GVQMQY3W?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 19.99,
-   "referencePrice": 24.99,
-   "referenceSource": "min30",
-   "saving": 5,
-   "discountPct": 20,
-   "publishedAt": "2026-12-06T07:33:47.762Z",
-   "checkedAt": "2026-12-07T16:16:03.843Z",
-   "rating": 4.5,
-   "reviewCount": 95,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
