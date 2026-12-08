@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:15:50+00:00",
+ "generatedAt": "2026-12-08T22:19:55+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -542,58 +542,18 @@
    ]
   },
   {
-   "asin": "B07RBMXVG2",
-   "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
-   "url": "https://www.amazon.it/dp/B07RBMXVG2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71RZNwAPk1L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 17.99,
-   "referencePrice": 23.9,
-   "referenceSource": "min30",
-   "saving": 5.91,
-   "discountPct": 25,
-   "publishedAt": "2026-12-08T09:07:05.728Z",
-   "checkedAt": "2026-12-08T09:07:05.728Z",
-   "rating": 4.5,
-   "reviewCount": 8499,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B0GVRZMDNP",
-   "title": "Baseus Enerfill - Caricatore USB C da 70 W, confezione da 2 caricabatterie rapido GaN6 a 3 porte, alimentatore compatto per MacBook Air, iPhone 17/16/15 Pro Max, iPad Pro, Galaxy S25/S24, Pixel",
-   "url": "https://www.amazon.it/dp/B0GVRZMDNP?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61TM++hs1SL._AC_SX466_.jpg",
-   "category": "Elettronica",
-   "price": 42.74,
-   "referencePrice": 51.54,
-   "referenceSource": "avg90",
-   "saving": 8.8,
-   "discountPct": 17,
-   "publishedAt": "2026-12-08T09:00:13.160Z",
-   "checkedAt": "2026-12-08T09:00:13.160Z",
-   "rating": 5,
-   "reviewCount": 4,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B0H83KCKKY",
    "title": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
    "url": "https://www.amazon.it/dp/B0H83KCKKY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 2950.99,
-   "referencePrice": 3379.74,
+   "referencePrice": 3377.51,
    "referenceSource": "avg90",
-   "saving": 428.75,
+   "saving": 426.52,
    "discountPct": 13,
    "publishedAt": "2026-12-08T08:25:50.769Z",
-   "checkedAt": "2026-12-08T08:25:50.769Z",
+   "checkedAt": "2026-12-08T22:16:20.186Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -2393,7 +2353,7 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-08T09:01:08.749Z",
+   "checkedAt": "2026-12-08T22:18:18.097Z",
    "rating": 4.4,
    "reviewCount": 80,
    "categoryPath": [
