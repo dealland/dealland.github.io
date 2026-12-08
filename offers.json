@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T09:18:53+00:00",
+ "generatedAt": "2026-12-08T09:23:00+00:00",
  "offers": [
+  {
+   "asin": "B086PKMZ21",
+   "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
+   "url": "https://www.amazon.it/dp/B086PKMZ21?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY450_.jpg",
+   "category": "Videogiochi",
+   "price": 39.9,
+   "referencePrice": 49.9,
+   "referenceSource": "avg90",
+   "saving": 10,
+   "discountPct": 20,
+   "publishedAt": "2026-12-08T09:19:47.877Z",
+   "checkedAt": "2026-12-08T09:19:47.877Z",
+   "rating": 4.5,
+   "reviewCount": 23647,
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 4"
+   ]
+  },
   {
    "asin": "B0DBJ2KD8X",
    "title": "Intenso Scheda microSD Premium da 64 GB, confezione da 3 con adattatore SD, velocità di lettura fino a 90 MB/s, classe 10 UHS-I, scheda di memoria per smartphone",
@@ -333,7 +353,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-07T20:33:48.796Z",
+   "checkedAt": "2026-12-08T09:22:35.017Z",
    "rating": 4.7,
    "reviewCount": 3567,
    "categoryPath": [
@@ -593,7 +613,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-07T20:32:56.085Z",
+   "checkedAt": "2026-12-08T09:21:40.492Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
@@ -1264,7 +1284,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -1273,7 +1293,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-07T20:32:10.676Z",
+   "checkedAt": "2026-12-08T09:20:38.844Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
