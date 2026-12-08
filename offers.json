@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T09:03:40+00:00",
+ "generatedAt": "2026-12-08T09:07:44+00:00",
  "offers": [
+  {
+   "asin": "B07RBMXVG2",
+   "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
+   "url": "https://www.amazon.it/dp/B07RBMXVG2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71RZNwAPk1L._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 17.99,
+   "referencePrice": 23.9,
+   "referenceSource": "min30",
+   "saving": 5.91,
+   "discountPct": 25,
+   "publishedAt": "2026-12-08T09:07:05.728Z",
+   "checkedAt": "2026-12-08T09:07:05.728Z",
+   "rating": 4.5,
+   "reviewCount": 8499,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0GVRZMDNP",
    "title": "Baseus Enerfill - Caricatore USB C da 70 W, confezione da 2 caricabatterie rapido GaN6 a 3 porte, alimentatore compatto per MacBook Air, iPhone 17/16/15 Pro Max, iPad Pro, Galaxy S25/S24, Pixel",
