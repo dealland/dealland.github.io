@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T11:20:26+00:00",
+ "generatedAt": "2026-12-08T11:24:30+00:00",
  "offers": [
+  {
+   "asin": "B0CZY1LRT4",
+   "title": "Kobo Clara Colour | eReader | Display antiriflesso a colori E Ink Kaleido™ 3 da 6” | Modalità Scura| I Audiolibri | Impermeabile (Nero)",
+   "url": "https://www.amazon.it/dp/B0CZY1LRT4",
+   "imageUrl": "https://m.media-amazon.com/images/I/51WLnH7dBqL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 169,
+   "referencePrice": 187.98,
+   "referenceSource": "avg90",
+   "saving": 18.98,
+   "discountPct": 10,
+   "publishedAt": "2026-12-08T11:23:56.140Z",
+   "checkedAt": "2026-12-08T11:23:56.140Z",
+   "rating": 4.6,
+   "reviewCount": 3008,
+   "categoryPath": [
+    "Elettronica",
+    "eBook Reader e accessori"
+   ]
+  },
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
@@ -2265,17 +2285,17 @@
    "asin": "B0CX94G62T",
    "title": "JBL Clip 5 Speaker Bluetooth Portatile, Altoparlante Wireless Compatto, Moschettone Integrato, Waterproof e Resistente alla Polvere IP67, fino a 12 h di Autonomia, App Portable, Nero",
    "url": "https://www.amazon.it/dp/B0CX94G62T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/719vYMx4xWL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/719vYMx4xWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 51.19,
+   "referencePrice": 51.15,
    "referenceSource": "avg90",
-   "saving": 6.2,
+   "saving": 6.16,
    "discountPct": 12,
    "publishedAt": "2026-12-04T17:47:59.725Z",
-   "checkedAt": "2026-12-07T22:16:15.798Z",
+   "checkedAt": "2026-12-08T11:22:01.511Z",
    "rating": 4.7,
-   "reviewCount": 9111,
+   "reviewCount": 9122,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -2284,18 +2304,18 @@
   {
    "asin": "B0CTP1XHBX",
    "title": "JBL Clip 5 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Integrated Carabiner, Up to 12 Hours of Play, Made i",
-   "url": "https://www.amazon.it/dp/B0CTP1XHBX",
+   "url": "https://www.amazon.it/dp/B0CTP1XHBX?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81MowyHkrJL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 67.23,
+   "referencePrice": 66.94,
    "referenceSource": "avg90",
-   "saving": 22.24,
+   "saving": 21.95,
    "discountPct": 33,
    "publishedAt": "2026-12-04T17:45:59.057Z",
-   "checkedAt": "2026-12-07T22:15:14.947Z",
+   "checkedAt": "2026-12-08T11:21:13.926Z",
    "rating": 4.7,
-   "reviewCount": 9111,
+   "reviewCount": 9122,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
