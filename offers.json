@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:16:02+00:00",
+ "generatedAt": "2026-12-08T16:20:10+00:00",
  "offers": [
   {
    "asin": "B0BRK9HPL4",
@@ -565,17 +565,17 @@
    "asin": "B0GVQMQY3W",
    "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash Cam/Action Camera",
    "url": "https://www.amazon.it/dp/B0GVQMQY3W",
-   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SX466_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 14.99,
-   "referencePrice": 24.48,
-   "referenceSource": "avg90",
-   "saving": 9.49,
-   "discountPct": 39,
+   "referencePrice": 24.99,
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 40,
    "publishedAt": "2026-12-08T03:19:11.498Z",
-   "checkedAt": "2026-12-08T03:19:11.498Z",
+   "checkedAt": "2026-12-08T16:19:37.929Z",
    "rating": 4.5,
-   "reviewCount": 95,
+   "reviewCount": 100,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -824,8 +824,8 @@
   {
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
-   "url": "https://www.amazon.it/dp/B0F29V7L14",
-   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 51.38,
    "referencePrice": 61.37,
@@ -833,9 +833,9 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-08T03:17:13.252Z",
+   "checkedAt": "2026-12-08T16:17:56.850Z",
    "rating": 3.9,
-   "reviewCount": 76,
+   "reviewCount": 77,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -848,14 +848,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 197.24,
+   "referencePrice": 197.15,
    "referenceSource": "avg90",
-   "saving": 24.24,
+   "saving": 24.15,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-08T03:16:13.786Z",
+   "checkedAt": "2026-12-08T16:16:52.254Z",
    "rating": 4.3,
-   "reviewCount": 1592,
+   "reviewCount": 1595,
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1808,12 +1808,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1149,
-   "referencePrice": 1278.67,
+   "referencePrice": 1277.16,
    "referenceSource": "avg90",
-   "saving": 129.67,
+   "saving": 128.16,
    "discountPct": 10,
    "publishedAt": "2026-12-07T07:59:46.203Z",
-   "checkedAt": "2026-12-08T03:15:22.822Z",
+   "checkedAt": "2026-12-08T16:16:02.832Z",
    "rating": 4.3,
    "reviewCount": 41,
    "categoryPath": [
@@ -2353,9 +2353,9 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-08T03:18:10.014Z",
+   "checkedAt": "2026-12-08T16:18:51.938Z",
    "rating": 4.6,
-   "reviewCount": 97,
+   "reviewCount": 98,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
