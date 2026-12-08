@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-08T11:54:00+00:00",
+ "generatedAt": "2026-12-08T11:58:30+00:00",
  "offers": [
+  {
+   "asin": "B0GFNNLKM5",
+   "title": "Lexar JumpDrive Chiavetta USB 64 GB, USB 3.0",
+   "url": "https://www.amazon.it/dp/B0GFNNLKM5",
+   "imageUrl": "https://m.media-amazon.com/images/I/51XzCZxCecL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 17.63,
+   "referencePrice": 22.01,
+   "referenceSource": "avg90",
+   "saving": 4.38,
+   "discountPct": 20,
+   "publishedAt": "2026-12-08T11:57:07.111Z",
+   "checkedAt": "2026-12-08T11:57:07.111Z",
+   "rating": 4.5,
+   "reviewCount": 64,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
+  {
+   "asin": "B0CWVLR5YV",
+   "title": "Hisense AX5125H Soundbar 5.1.2, 500W, 2 altoparlanti posteriore 2 altoparlanti upfiring 1Subwoofer Esterno wireless, Dolby Atmos e DTS:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
+   "url": "https://www.amazon.it/dp/B0CWVLR5YV",
+   "imageUrl": "https://m.media-amazon.com/images/I/81I5CEl3ltL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 241.32,
+   "referencePrice": 275.99,
+   "referenceSource": "avg90",
+   "saving": 34.67,
+   "discountPct": 13,
+   "publishedAt": "2026-12-08T11:56:22.520Z",
+   "checkedAt": "2026-12-08T11:56:22.520Z",
+   "rating": 4.4,
+   "reviewCount": 708,
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ]
+  },
   {
    "asin": "B0F2212RJR",
    "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
