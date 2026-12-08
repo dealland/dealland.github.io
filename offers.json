@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:19:51+00:00",
+ "generatedAt": "2026-12-08T19:24:00+00:00",
  "offers": [
   {
    "asin": "B07W6JNYXV",
@@ -1784,8 +1784,8 @@
   {
    "asin": "B0D8KTBGL7",
    "title": "Thermaltake Smart W3 500W | ATX 3.1 | 80Plus White",
-   "url": "https://www.amazon.it/dp/B0D8KTBGL7",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0D8KTBGL7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX450_.jpg",
    "category": "Informatica",
    "price": 44.8,
    "referencePrice": 51.23,
@@ -1793,7 +1793,7 @@
    "saving": 6.43,
    "discountPct": 13,
    "publishedAt": "2026-12-07T08:26:41.524Z",
-   "checkedAt": "2026-12-08T06:22:20.302Z",
+   "checkedAt": "2026-12-08T19:22:49.752Z",
    "rating": 4.8,
    "reviewCount": 23,
    "categoryPath": [
@@ -1804,18 +1804,18 @@
   {
    "asin": "B0HGG8KX8B",
    "title": "POCO C95 Pro, Smartphone 8+256GB, Verde, Batteria7500mAh,Ricarica Turbo 45W",
-   "url": "https://www.amazon.it/dp/B0HGG8KX8B?th=1",
+   "url": "https://www.amazon.it/dp/B0HGG8KX8B",
    "imageUrl": "https://m.media-amazon.com/images/I/710X4R9oggL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 236.98,
+   "referencePrice": 236.67,
    "referenceSource": "avg90",
-   "saving": 37.98,
+   "saving": 37.67,
    "discountPct": 16,
    "publishedAt": "2026-12-07T08:24:16.630Z",
-   "checkedAt": "2026-12-08T06:21:18.753Z",
-   "rating": 3.8,
-   "reviewCount": 109,
+   "checkedAt": "2026-12-08T19:21:01.937Z",
+   "rating": 3.9,
+   "reviewCount": 111,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1824,16 +1824,16 @@
   {
    "asin": "B07W6HSTNR",
    "title": "Logitech G G502 X Mouse Gaming Cablato",
-   "url": "https://www.amazon.it/dp/B07W6HSTNR",
+   "url": "https://www.amazon.it/dp/B07W6HSTNR?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 47.39,
-   "referencePrice": 53.46,
+   "referencePrice": 53.38,
    "referenceSource": "avg90",
-   "saving": 6.07,
+   "saving": 5.99,
    "discountPct": 11,
    "publishedAt": "2026-12-07T08:23:16.114Z",
-   "checkedAt": "2026-12-08T06:20:14.052Z",
+   "checkedAt": "2026-12-08T19:20:10.859Z",
    "rating": 4.3,
    "reviewCount": 1714,
    "categoryPath": [
