@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:23:10+00:00",
+ "generatedAt": "2026-12-08T01:17:48+00:00",
  "offers": [
   {
    "asin": "B0CLH5NTDM",
@@ -405,7 +405,7 @@
    "asin": "B0FHK4PCHX",
    "title": "Baseus Eli Sport2 Open Ear Headphones Sport con S-Komfortkurve, 45H Playtime, SuperBass 2.0, IPX7, Bluetooth 6.0, 4-Mic KI Chiamate Chiare, Cuffie Sportive per Fitness Corsa",
    "url": "https://www.amazon.it/dp/B0FHK4PCHX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/31OEcaLZk2L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/31OEcaLZk2L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 23.74,
    "referencePrice": 29.99,
@@ -413,7 +413,7 @@
    "saving": 6.25,
    "discountPct": 21,
    "publishedAt": "2026-12-07T14:07:37.822Z",
-   "checkedAt": "2026-12-07T14:07:37.822Z",
+   "checkedAt": "2026-12-08T01:17:24.724Z",
    "rating": 4.4,
    "reviewCount": 187,
    "categoryPath": [
@@ -442,30 +442,10 @@
    ]
   },
   {
-   "asin": "B089QP4QNB",
-   "title": "Razer Huntsman Mini (Interruttore Viola) - Tastiera da Gioco Compatta al 60% (Interruttori Ottico- a Scatto, Copri Tasti PBT Doubleshot, Cavo USB-C Staccabile) Layout QWERTY English (US), Nero",
-   "url": "https://www.amazon.it/dp/B089QP4QNB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71uTvNMGjIL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 79.89,
-   "referencePrice": 104.28,
-   "referenceSource": "avg90",
-   "saving": 24.39,
-   "discountPct": 23,
-   "publishedAt": "2026-12-07T13:47:06.904Z",
-   "checkedAt": "2026-12-07T13:47:06.904Z",
-   "rating": 4.5,
-   "reviewCount": 979,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ]
-  },
-  {
    "asin": "B0GS2S167B",
    "title": "JBL Live Buds 4 Auricolari True Wireless con Cancellazione del Rumore, Blu",
    "url": "https://www.amazon.it/dp/B0GS2S167B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71k1H107eTL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71k1H107eTL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 135.42,
    "referencePrice": 160.99,
@@ -473,7 +453,7 @@
    "saving": 25.57,
    "discountPct": 16,
    "publishedAt": "2026-12-07T13:24:08.509Z",
-   "checkedAt": "2026-12-07T13:24:08.509Z",
+   "checkedAt": "2026-12-08T01:15:22.983Z",
    "rating": 3.9,
    "reviewCount": 62,
    "categoryPath": [
