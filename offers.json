@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:22:01+00:00",
+ "generatedAt": "2026-12-08T15:26:08+00:00",
  "offers": [
   {
    "asin": "B0BRK9HPL4",
@@ -1824,16 +1824,16 @@
   {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
-   "url": "https://www.amazon.it/dp/B0F671CKSW",
+   "url": "https://www.amazon.it/dp/B0F671CKSW?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 79,
-   "referencePrice": 100.67,
+   "referencePrice": 100.48,
    "referenceSource": "avg90",
-   "saving": 21.67,
-   "discountPct": 22,
+   "saving": 21.48,
+   "discountPct": 21,
    "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-08T02:21:59.796Z",
+   "checkedAt": "2026-12-08T15:22:47.633Z",
    "rating": 4.4,
    "reviewCount": 394,
    "categoryPath": [
