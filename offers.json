@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T18:25:45+00:00",
+ "generatedAt": "2026-12-08T18:38:10+00:00",
  "offers": [
+  {
+   "asin": "B07W6JNYXV",
+   "title": "Logitech G PRO X SUPERLIGHT 2 - mouse gaming wireless",
+   "url": "https://www.amazon.it/dp/B07W6JNYXV",
+   "imageUrl": "https://m.media-amazon.com/images/I/515Qr+OxOCL._AC_SX522_.jpg",
+   "category": "Videogiochi",
+   "price": 99,
+   "referencePrice": 116.29,
+   "referenceSource": "avg90",
+   "saving": 17.29,
+   "discountPct": 15,
+   "publishedAt": "2026-12-08T18:36:52.677Z",
+   "checkedAt": "2026-12-08T18:36:52.677Z",
+   "rating": 4.5,
+   "reviewCount": 1331,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0DHL7WWMQ",
    "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
