@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T10:21:51+00:00",
+ "generatedAt": "2026-12-08T10:26:00+00:00",
  "offers": [
   {
    "asin": "B0CV15FP74",
@@ -1104,8 +1104,8 @@
   {
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0C2C8YG8B",
-   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0C2C8YG8B?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 259,
@@ -1113,9 +1113,9 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-07T21:17:12.656Z",
+   "checkedAt": "2026-12-08T10:23:59.409Z",
    "rating": 4.5,
-   "reviewCount": 754,
+   "reviewCount": 756,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1767,15 +1767,15 @@
    "url": "https://www.amazon.it/dp/B0FHHV7BTG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61-t8ez-qtL._AC_SY450_.jpg",
    "category": "Informatica",
-   "price": 91.35,
-   "referencePrice": 114.97,
+   "price": 91.87,
+   "referencePrice": 114.79,
    "referenceSource": "avg90",
-   "saving": 23.62,
-   "discountPct": 21,
+   "saving": 22.92,
+   "discountPct": 20,
    "publishedAt": "2026-12-07T00:15:02.258Z",
-   "checkedAt": "2026-12-07T21:15:17.044Z",
+   "checkedAt": "2026-12-08T10:22:54.652Z",
    "rating": 4.6,
-   "reviewCount": 571,
+   "reviewCount": 576,
    "categoryPath": [
     "Informatica",
     "Accessori"
