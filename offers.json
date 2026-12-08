@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T14:40:20+00:00",
+ "generatedAt": "2026-12-08T14:44:30+00:00",
  "offers": [
+  {
+   "asin": "B0BRK9HPL4",
+   "title": "Acer Nitro V 16 AI | Notebook Gaming | AMD Ryzen™ 7 | RTX 5050 | 16GB | 1TB",
+   "url": "https://www.amazon.it/dp/B0BRK9HPL4?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81Y0Zv0T8lL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 1088.08,
+   "referencePrice": 1459.23,
+   "referenceSource": "avg90",
+   "saving": 371.15,
+   "discountPct": 25,
+   "publishedAt": "2026-12-08T14:41:52.039Z",
+   "checkedAt": "2026-12-08T14:41:52.039Z",
+   "rating": 4,
+   "reviewCount": 2,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
