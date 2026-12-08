@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:24:00+00:00",
+ "generatedAt": "2026-12-08T23:17:41+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -685,7 +685,7 @@
    "asin": "B0HH9B158X",
    "title": "Lenovo LOQ 15AHP11 | Gaming Laptop | R7 | RTX 5060",
    "url": "https://www.amazon.it/dp/B0HH9B158X",
-   "imageUrl": "https://m.media-amazon.com/images/I/71fH47HcxsL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71fH47HcxsL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 1649,
    "referencePrice": 1899,
@@ -693,7 +693,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-08T09:17:12.055Z",
+   "checkedAt": "2026-12-08T23:15:21.932Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -982,26 +982,6 @@
    ]
   },
   {
-   "asin": "B0BHDRLPW7",
-   "title": "Marshall Acton III Altoparlante Bluetooth Crema",
-   "url": "https://www.amazon.it/dp/B0BHDRLPW7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91a8PZr8sJL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 159.49,
-   "referencePrice": 254.83,
-   "referenceSource": "avg90",
-   "saving": 95.34,
-   "discountPct": 37,
-   "publishedAt": "2026-12-07T14:41:07.898Z",
-   "checkedAt": "2026-12-08T09:18:45.249Z",
-   "rating": 4.7,
-   "reviewCount": 2554,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ]
-  },
-  {
    "asin": "B0DDCJMDJC",
    "title": "Marshall Emberton III Altoparlanti Bluetooth portatili Wireless accoppiabili IP67 Resistente a polvere e acqua",
    "url": "https://www.amazon.it/dp/B0DDCJMDJC?th=1",
@@ -1173,7 +1153,7 @@
    "saving": 850,
    "discountPct": 26,
    "publishedAt": "2026-12-07T12:18:03.894Z",
-   "checkedAt": "2026-12-08T09:17:58.345Z",
+   "checkedAt": "2026-12-08T23:16:19.416Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
