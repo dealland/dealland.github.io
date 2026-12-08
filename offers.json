@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T05:24:00+00:00",
+ "generatedAt": "2026-12-08T06:10:26+00:00",
  "offers": [
+  {
+   "asin": "B0DCW7JKGF",
+   "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
+   "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 49.17,
+   "referencePrice": 70,
+   "referenceSource": "min30",
+   "saving": 20.83,
+   "discountPct": 30,
+   "publishedAt": "2026-12-08T06:08:22.649Z",
+   "checkedAt": "2026-12-08T06:08:22.649Z",
+   "rating": 4.6,
+   "reviewCount": 2184,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
