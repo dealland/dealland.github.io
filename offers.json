@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T19:24:00+00:00",
+ "generatedAt": "2026-12-08T19:36:22+00:00",
  "offers": [
+  {
+   "asin": "B0B82MS3S4",
+   "title": "Lowepro Trekker Lite HP 100, Zaino per Macchina Fotografica Compatto con Tasca per Tablet, Borsa per Fotocamere Mirrorless con Sensore a Goccia, Sistema di Compressione UltraCinch, Nero",
+   "url": "https://www.amazon.it/dp/B0B82MS3S4?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 44,
+   "referencePrice": 55,
+   "referenceSource": "min30",
+   "saving": 11,
+   "discountPct": 20,
+   "publishedAt": "2026-12-08T19:32:22.797Z",
+   "checkedAt": "2026-12-08T19:32:22.797Z",
+   "rating": 4.2,
+   "reviewCount": 105,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B07W6JNYXV",
    "title": "Logitech G PRO X SUPERLIGHT 2 - mouse gaming wireless",
