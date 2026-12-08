@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:21:20+00:00",
+ "generatedAt": "2026-12-08T18:25:45+00:00",
  "offers": [
   {
    "asin": "B0DHL7WWMQ",
@@ -645,7 +645,7 @@
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
    "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 49.17,
    "referencePrice": 70,
@@ -653,9 +653,9 @@
    "saving": 20.83,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-08T06:08:22.649Z",
-   "rating": 4.6,
-   "reviewCount": 2184,
+   "checkedAt": "2026-12-08T18:23:15.081Z",
+   "rating": 4.7,
+   "reviewCount": 2188,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -844,18 +844,18 @@
   {
    "asin": "B0G6KMGPL2",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio nebbia",
-   "url": "https://www.amazon.it/dp/B0G6KMGPL2?th=1",
+   "url": "https://www.amazon.it/dp/B0G6KMGPL2",
    "imageUrl": "https://m.media-amazon.com/images/I/61vEDdif06L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 119.9,
+   "referencePrice": 119.72,
    "referenceSource": "avg90",
-   "saving": 19.91,
-   "discountPct": 17,
+   "saving": 19.73,
+   "discountPct": 16,
    "publishedAt": "2026-12-07T17:34:02.529Z",
-   "checkedAt": "2026-12-08T05:22:09.707Z",
-   "rating": 4.3,
-   "reviewCount": 897,
+   "checkedAt": "2026-12-08T18:22:12.111Z",
+   "rating": 4.4,
+   "reviewCount": 898,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
