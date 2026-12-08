@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:34:00+00:00",
+ "generatedAt": "2026-12-08T23:42:11+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -2208,12 +2208,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/4175qTIrT3L._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 37.92,
-   "referencePrice": 49.69,
+   "referencePrice": 49.68,
    "referenceSource": "avg90",
-   "saving": 11.77,
+   "saving": 11.76,
    "discountPct": 24,
    "publishedAt": "2026-12-07T00:05:00.978Z",
-   "checkedAt": "2026-12-08T22:15:21.762Z",
+   "checkedAt": "2026-12-08T23:41:30.314Z",
    "rating": 4.6,
    "reviewCount": 122,
    "categoryPath": [
