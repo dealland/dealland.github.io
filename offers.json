@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T11:07:41+00:00",
+ "generatedAt": "2026-12-08T11:12:00+00:00",
  "offers": [
+  {
+   "asin": "B0HFXMYKBX",
+   "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
+   "url": "https://www.amazon.it/dp/B0HFXMYKBX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/717e2mouhwL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 449.9,
+   "referencePrice": 749.43,
+   "referenceSource": "avg90",
+   "saving": 299.53,
+   "discountPct": 40,
+   "publishedAt": "2026-12-08T11:11:54.417Z",
+   "checkedAt": "2026-12-08T11:11:54.417Z",
+   "rating": 4.3,
+   "reviewCount": 5,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0H762BFXJ",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
