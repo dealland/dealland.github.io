@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:24:00+00:00",
+ "generatedAt": "2026-12-08T07:55:17+00:00",
  "offers": [
   {
    "asin": "B0GWN2QK2Q",
@@ -1884,8 +1884,8 @@
   {
    "asin": "B0CR6JND4M",
    "title": "UGREEN 9 in 1 Docking Station e Supporto per Console Portatili da Gioco",
-   "url": "https://www.amazon.it/dp/B0CR6JND4M?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CR6JND4M",
+   "imageUrl": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 44.99,
    "referencePrice": 49.99,
@@ -1893,9 +1893,9 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-06T09:37:19.587Z",
-   "checkedAt": "2026-12-08T03:21:01.432Z",
+   "checkedAt": "2026-12-08T07:54:48.661Z",
    "rating": 4.2,
-   "reviewCount": 4489,
+   "reviewCount": 4493,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
