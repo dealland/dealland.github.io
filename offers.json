@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T09:07:44+00:00",
+ "generatedAt": "2026-12-08T09:11:50+00:00",
  "offers": [
+  {
+   "asin": "B0DBJ2KD8X",
+   "title": "Intenso Scheda microSD Premium da 64 GB, confezione da 3 con adattatore SD, velocità di lettura fino a 90 MB/s, classe 10 UHS-I, scheda di memoria per smartphone",
+   "url": "https://www.amazon.it/dp/B0DBJ2KD8X?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61WVK1v1x0L._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 32.67,
+   "referencePrice": 39.43,
+   "referenceSource": "avg90",
+   "saving": 6.76,
+   "discountPct": 17,
+   "publishedAt": "2026-12-08T09:08:09.069Z",
+   "checkedAt": "2026-12-08T09:08:09.069Z",
+   "rating": 4.3,
+   "reviewCount": 348,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B07RBMXVG2",
    "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
