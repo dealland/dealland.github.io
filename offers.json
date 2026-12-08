@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:18:47+00:00",
+ "generatedAt": "2026-12-08T17:22:49+00:00",
  "offers": [
   {
    "asin": "B0F24Q8X73",
@@ -885,7 +885,7 @@
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
    "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -893,9 +893,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-08T04:18:05.260Z",
+   "checkedAt": "2026-12-08T17:19:51.696Z",
    "rating": 4.5,
-   "reviewCount": 288,
+   "reviewCount": 298,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -907,15 +907,15 @@
    "url": "https://www.amazon.it/dp/B0CL929HFX",
    "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY450_.jpg",
    "category": "Elettronica",
-   "price": 21,
-   "referencePrice": 30.68,
+   "price": 21.01,
+   "referencePrice": 30.62,
    "referenceSource": "avg90",
-   "saving": 9.68,
-   "discountPct": 32,
+   "saving": 9.61,
+   "discountPct": 31,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-08T04:18:57.541Z",
+   "checkedAt": "2026-12-08T17:20:42.701Z",
    "rating": 4.3,
-   "reviewCount": 1021,
+   "reviewCount": 1022,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -1013,9 +1013,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-08T04:19:48.481Z",
+   "checkedAt": "2026-12-08T17:22:23.793Z",
    "rating": 4.6,
-   "reviewCount": 155963,
+   "reviewCount": 156007,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2225,7 +2225,7 @@
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 799,
    "referencePrice": 1249,
@@ -2233,7 +2233,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-08T04:17:14.141Z",
+   "checkedAt": "2026-12-08T17:18:50.896Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
