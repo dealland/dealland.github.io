@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:31:00+00:00",
+ "generatedAt": "2026-12-08T20:35:27+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -188,12 +188,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81Y0Zv0T8lL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 1088.08,
-   "referencePrice": 1459.23,
+   "referencePrice": 1457.59,
    "referenceSource": "avg90",
-   "saving": 371.15,
+   "saving": 369.51,
    "discountPct": 25,
    "publishedAt": "2026-12-08T14:41:52.039Z",
-   "checkedAt": "2026-12-08T14:41:52.039Z",
+   "checkedAt": "2026-12-08T20:35:12.268Z",
    "rating": 4,
    "reviewCount": 2,
    "categoryPath": [
@@ -424,7 +424,7 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
    "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 839,
@@ -433,32 +433,12 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-08T11:18:11.920Z",
+   "checkedAt": "2026-12-08T20:32:10.884Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
     "Informatica",
     "Portatili"
-   ]
-  },
-  {
-   "asin": "B0HFXMYKBX",
-   "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
-   "url": "https://www.amazon.it/dp/B0HFXMYKBX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/717e2mouhwL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 449.9,
-   "referencePrice": 749.43,
-   "referenceSource": "avg90",
-   "saving": 299.53,
-   "discountPct": 40,
-   "publishedAt": "2026-12-08T11:11:54.417Z",
-   "checkedAt": "2026-12-08T11:11:54.417Z",
-   "rating": 4.3,
-   "reviewCount": 5,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
