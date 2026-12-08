@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T12:02:30+00:00",
+ "generatedAt": "2026-12-08T12:06:31+00:00",
  "offers": [
+  {
+   "asin": "B0G58N7KFP",
+   "title": "Samsung Silicone Magnet Case per Galaxy S26, Blue Violet",
+   "url": "https://www.amazon.it/dp/B0G58N7KFP",
+   "imageUrl": "https://m.media-amazon.com/images/I/614g862vO4L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 20.04,
+   "referencePrice": 23.51,
+   "referenceSource": "avg90",
+   "saving": 3.47,
+   "discountPct": 15,
+   "publishedAt": "2026-12-08T12:03:47.247Z",
+   "checkedAt": "2026-12-08T12:03:47.247Z",
+   "rating": 4.2,
+   "reviewCount": 293,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0D1RJYP78",
    "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
