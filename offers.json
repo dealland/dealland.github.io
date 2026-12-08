@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T10:26:00+00:00",
+ "generatedAt": "2026-12-08T10:38:25+00:00",
  "offers": [
+  {
+   "asin": "B0H4QFCPZ6",
+   "title": "Acer Aspire Go 15 | PC Portatile | 15.6\" | Snapdragon® | 8GB | 128 GB",
+   "url": "https://www.amazon.it/dp/B0H4QFCPZ6",
+   "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 399,
+   "referencePrice": 525.22,
+   "referenceSource": "avg90",
+   "saving": 126.22,
+   "discountPct": 24,
+   "publishedAt": "2026-12-08T10:37:51.828Z",
+   "checkedAt": "2026-12-08T10:37:51.828Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0CV15FP74",
    "title": "Playstation 5 Stellar Blade",
