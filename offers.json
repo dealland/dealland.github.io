@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T11:58:30+00:00",
+ "generatedAt": "2026-12-08T12:02:30+00:00",
  "offers": [
+  {
+   "asin": "B0D1RJYP78",
+   "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
+   "url": "https://www.amazon.it/dp/B0D1RJYP78",
+   "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX466_.jpg",
+   "category": "Elettronica",
+   "price": 39.99,
+   "referencePrice": 53.78,
+   "referenceSource": "avg90",
+   "saving": 13.79,
+   "discountPct": 26,
+   "publishedAt": "2026-12-08T12:01:51.351Z",
+   "checkedAt": "2026-12-08T12:01:51.351Z",
+   "rating": 4.6,
+   "reviewCount": 563,
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ]
+  },
   {
    "asin": "B0GFNNLKM5",
    "title": "Lexar JumpDrive Chiavetta USB 64 GB, USB 3.0",
