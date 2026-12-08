@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:21:02+00:00",
+ "generatedAt": "2026-12-08T04:25:32+00:00",
  "offers": [
   {
    "asin": "B0GVQMQY3W",
@@ -248,12 +248,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81a7kwbJhhL._AC_SY550_.jpg",
    "category": "Videogiochi",
    "price": 14.99,
-   "referencePrice": 24.07,
+   "referencePrice": 24.05,
    "referenceSource": "avg90",
-   "saving": 9.08,
+   "saving": 9.06,
    "discountPct": 38,
    "publishedAt": "2026-12-07T16:59:44.901Z",
-   "checkedAt": "2026-12-07T16:59:44.901Z",
+   "checkedAt": "2026-12-08T04:21:42.513Z",
    "rating": 4.3,
    "reviewCount": 7,
    "categoryPath": [
