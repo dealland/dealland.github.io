@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T17:39:49+00:00",
+ "generatedAt": "2026-12-08T18:13:05+00:00",
  "offers": [
+  {
+   "asin": "B0DHL7WWMQ",
+   "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
+   "url": "https://www.amazon.it/dp/B0DHL7WWMQ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51B0BUm83zL._AC_SX425_.jpg",
+   "category": "Elettronica",
+   "price": 49.99,
+   "referencePrice": 66.94,
+   "referenceSource": "avg90",
+   "saving": 16.95,
+   "discountPct": 25,
+   "publishedAt": "2026-12-08T18:10:23.060Z",
+   "checkedAt": "2026-12-08T18:10:23.060Z",
+   "rating": 4.2,
+   "reviewCount": 2148,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B09J2HPMVY",
    "title": "iZEEKER 4K Doppia Dash Cam a Specchietto, GPS, Touch 12\", SD 64GB Inclusa",
