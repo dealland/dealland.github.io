@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T08:36:52+00:00",
+ "generatedAt": "2026-12-08T09:03:40+00:00",
  "offers": [
+  {
+   "asin": "B0GVRZMDNP",
+   "title": "Baseus Enerfill - Caricatore USB C da 70 W, confezione da 2 caricabatterie rapido GaN6 a 3 porte, alimentatore compatto per MacBook Air, iPhone 17/16/15 Pro Max, iPad Pro, Galaxy S25/S24, Pixel",
+   "url": "https://www.amazon.it/dp/B0GVRZMDNP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61TM++hs1SL._AC_SX466_.jpg",
+   "category": "Elettronica",
+   "price": 42.74,
+   "referencePrice": 51.54,
+   "referenceSource": "avg90",
+   "saving": 8.8,
+   "discountPct": 17,
+   "publishedAt": "2026-12-08T09:00:13.160Z",
+   "checkedAt": "2026-12-08T09:00:13.160Z",
+   "rating": 5,
+   "reviewCount": 4,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0F21XXPDR",
    "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
@@ -1884,7 +1904,7 @@
   {
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5JXBS8",
+   "url": "https://www.amazon.it/dp/B0HJ5JXBS8?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
@@ -1893,9 +1913,9 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-08T03:22:02.276Z",
-   "rating": 4.6,
-   "reviewCount": 79,
+   "checkedAt": "2026-12-08T09:01:08.749Z",
+   "rating": 4.4,
+   "reviewCount": 80,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
