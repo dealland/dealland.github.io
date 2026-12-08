@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-08T17:35:34+00:00",
+ "generatedAt": "2026-12-08T17:39:49+00:00",
  "offers": [
+  {
+   "asin": "B09J2HPMVY",
+   "title": "iZEEKER 4K Doppia Dash Cam a Specchietto, GPS, Touch 12\", SD 64GB Inclusa",
+   "url": "https://www.amazon.it/dp/B09J2HPMVY",
+   "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 99.99,
+   "referencePrice": 140.36,
+   "referenceSource": "avg90",
+   "saving": 40.37,
+   "discountPct": 29,
+   "publishedAt": "2026-12-08T17:37:57.293Z",
+   "checkedAt": "2026-12-08T17:37:57.293Z",
+   "rating": 4.1,
+   "reviewCount": 684,
+   "categoryPath": [
+    "Elettronica",
+    "Elettronica per veicoli"
+   ]
+  },
+  {
+   "asin": "B0DZ72YXFY",
+   "title": "MERCUSYS ME80X Ripetitore Wi-Fi 6 AX3000Mbps, Dual-Band, Porta Gigabit",
+   "url": "https://www.amazon.it/dp/B0DZ72YXFY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51nMX-ADMXL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 37.99,
+   "referencePrice": 47.1,
+   "referenceSource": "min30",
+   "saving": 9.11,
+   "discountPct": 19,
+   "publishedAt": "2026-12-08T17:36:56.130Z",
+   "checkedAt": "2026-12-08T17:36:56.130Z",
+   "rating": 4.2,
+   "reviewCount": 10178,
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ]
+  },
   {
    "asin": "B0F8B3Y9TS",
    "title": "TP-Link WiFi 7 Deco BE25-Outdoor Sistema Mesh BE3600Mbps, PoE, IP65, 1pz",
