@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T14:15:30+00:00",
+ "generatedAt": "2026-12-08T14:19:45+00:00",
  "offers": [
   {
    "asin": "B00UPW8KE6",
@@ -973,9 +973,9 @@
    "saving": 30,
    "discountPct": 10,
    "publishedAt": "2026-12-07T13:18:51.984Z",
-   "checkedAt": "2026-12-08T00:21:35.118Z",
+   "checkedAt": "2026-12-08T14:18:23.025Z",
    "rating": 4.4,
-   "reviewCount": 498,
+   "reviewCount": 499,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -984,7 +984,7 @@
   {
    "asin": "B0CP7SD8SW",
    "title": "Amazon Basics Monitor da gaming, 24\", FHD 1080p, 165 Hz, compatibile con VESA, sincronizzazione adattiva, risposta in 1 ms, Nero",
-   "url": "https://www.amazon.it/dp/B0CP7SD8SW?th=1",
+   "url": "https://www.amazon.it/dp/B0CP7SD8SW",
    "imageUrl": "https://m.media-amazon.com/images/I/81lSJXDhgbL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 102.34,
@@ -993,7 +993,7 @@
    "saving": 21.93,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-08T00:20:37.215Z",
+   "checkedAt": "2026-12-08T14:17:36.851Z",
    "rating": 4.2,
    "reviewCount": 198,
    "categoryPath": [
@@ -1013,32 +1013,12 @@
    "saving": 11,
    "discountPct": 37,
    "publishedAt": "2026-12-07T13:08:34.930Z",
-   "checkedAt": "2026-12-08T00:19:47.236Z",
+   "checkedAt": "2026-12-08T14:16:40.883Z",
    "rating": 3.9,
    "reviewCount": 60,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0F4548TCQ",
-   "title": "XIAOMI TV F 32 2025, 32 pollici (81 cm), HD, Smart TV, Fire TV,Triple Tuner DVB-C/S/S2/T/T2, Dolby Audio, DTS Virtual:X, DTS-HD, Controllo Vocale Alexa, Compatibile con Apple AirPlay",
-   "url": "https://www.amazon.it/dp/B0F4548TCQ",
-   "imageUrl": "https://m.media-amazon.com/images/I/61esk1b7KtL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 122.55,
-   "referencePrice": 138.11,
-   "referenceSource": "avg90",
-   "saving": 15.56,
-   "discountPct": 11,
-   "publishedAt": "2026-12-07T12:30:11.239Z",
-   "checkedAt": "2026-12-08T00:18:51.758Z",
-   "rating": 4.2,
-   "reviewCount": 8591,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
