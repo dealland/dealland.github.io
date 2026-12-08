@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:22:50+00:00",
+ "generatedAt": "2026-12-08T20:31:00+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -259,26 +259,6 @@
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
-   ]
-  },
-  {
-   "asin": "B0HJ92P392",
-   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Rosa",
-   "url": "https://www.amazon.it/dp/B0HJ92P392?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81baaloJk9L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 99.99,
-   "referencePrice": 206.31,
-   "referenceSource": "min30+avg90",
-   "saving": 106.32,
-   "discountPct": 52,
-   "publishedAt": "2026-12-08T12:58:40.812Z",
-   "checkedAt": "2026-12-08T12:58:40.812Z",
-   "rating": 4.5,
-   "reviewCount": 358,
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
    ]
   },
   {
