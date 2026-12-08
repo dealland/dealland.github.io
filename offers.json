@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:17:00+00:00",
+ "generatedAt": "2026-12-08T04:21:02+00:00",
  "offers": [
   {
    "asin": "B0GVQMQY3W",
@@ -273,7 +273,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-07T16:33:15.735Z",
+   "checkedAt": "2026-12-08T04:20:44.919Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -325,7 +325,7 @@
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
    "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -333,7 +333,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-07T16:24:32.996Z",
+   "checkedAt": "2026-12-08T04:18:05.260Z",
    "rating": 4.5,
    "reviewCount": 288,
    "categoryPath": [
@@ -344,16 +344,16 @@
   {
    "asin": "B0CL929HFX",
    "title": "Amazon Basics Batterie con caricabatterie a 4 alloggiamenti, spina UE, 4 AAA 800mAh + 4 AA 2000mAh, Nero, 8 unità",
-   "url": "https://www.amazon.it/dp/B0CL929HFX?th=1",
+   "url": "https://www.amazon.it/dp/B0CL929HFX",
    "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 21,
-   "referencePrice": 30.74,
+   "referencePrice": 30.68,
    "referenceSource": "avg90",
-   "saving": 9.74,
+   "saving": 9.68,
    "discountPct": 32,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-07T16:26:17.513Z",
+   "checkedAt": "2026-12-08T04:18:57.541Z",
    "rating": 4.3,
    "reviewCount": 1021,
    "categoryPath": [
@@ -444,8 +444,8 @@
   {
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
-   "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0DFQG44Z6",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 21.99,
    "referencePrice": 24.99,
@@ -453,9 +453,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-07T16:27:14.296Z",
+   "checkedAt": "2026-12-08T04:19:48.481Z",
    "rating": 4.6,
-   "reviewCount": 155960,
+   "reviewCount": 155963,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1765,7 +1765,7 @@
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 799,
    "referencePrice": 1249,
@@ -1773,7 +1773,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-07T16:21:38.626Z",
+   "checkedAt": "2026-12-08T04:17:14.141Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
