@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:24:30+00:00",
+ "generatedAt": "2026-12-08T11:28:41+00:00",
  "offers": [
   {
    "asin": "B0CZY1LRT4",
@@ -2264,18 +2264,18 @@
   {
    "asin": "B0CX95S55W",
    "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
-   "url": "https://www.amazon.it/dp/B0CX95S55W?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CX95S55W",
+   "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 57.65,
+   "referencePrice": 57.56,
    "referenceSource": "avg90",
-   "saving": 12.66,
+   "saving": 12.57,
    "discountPct": 22,
    "publishedAt": "2026-12-04T17:49:27.952Z",
-   "checkedAt": "2026-12-07T22:17:07.542Z",
+   "checkedAt": "2026-12-08T11:24:47.585Z",
    "rating": 4.7,
-   "reviewCount": 9111,
+   "reviewCount": 9122,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
