@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:17:41+00:00",
+ "generatedAt": "2026-12-08T23:21:50+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -505,17 +505,17 @@
    "asin": "B086PKMZ21",
    "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
    "url": "https://www.amazon.it/dp/B086PKMZ21?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 39.9,
-   "referencePrice": 49.9,
+   "referencePrice": 49.81,
    "referenceSource": "avg90",
-   "saving": 10,
+   "saving": 9.91,
    "discountPct": 20,
    "publishedAt": "2026-12-08T09:19:47.877Z",
-   "checkedAt": "2026-12-08T09:19:47.877Z",
+   "checkedAt": "2026-12-08T23:18:15.608Z",
    "rating": 4.5,
-   "reviewCount": 23647,
+   "reviewCount": 23648,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -764,8 +764,8 @@
   {
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
-   "url": "https://www.amazon.it/dp/B07TKGGJ1T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B07TKGGJ1T",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 29.99,
    "referencePrice": 54.9,
@@ -773,7 +773,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-08T09:22:35.017Z",
+   "checkedAt": "2026-12-08T23:21:10.728Z",
    "rating": 4.7,
    "reviewCount": 3567,
    "categoryPath": [
@@ -1013,7 +1013,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-08T09:21:40.492Z",
+   "checkedAt": "2026-12-08T23:20:06.332Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
@@ -1644,7 +1644,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -1653,7 +1653,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-08T09:20:38.844Z",
+   "checkedAt": "2026-12-08T23:19:18.750Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
