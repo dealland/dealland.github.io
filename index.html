@@ -311,7 +311,14 @@
     const empty = document.getElementById('empty');
     empty.hidden = shown.length > 0;
     empty.textContent = state.offers.length ? 'Nessuna offerta con questi filtri.' : 'Nessuna offerta attiva in questo momento.';
-    document.getElementById('status').textContent = `${shown.length} offerte su ${state.offers.length}`;
+    // The time of the list next to the count, so the reload is visible (owner's screenshot, 2026-12-08).
+    let at = '';
+    if (generatedAt) {
+      const d = new Date(generatedAt);
+      at = d.toDateString() === new Date().toDateString()
+        ? ` · aggiornate alle ${d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' })}` : ` · aggiornate il ${when(generatedAt)}`;
+    }
+    document.getElementById('status').textContent = `${shown.length} offerte su ${state.offers.length}${at}`;
   }
 
   function choose(department, sub) {
