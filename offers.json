@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T11:16:14+00:00",
+ "generatedAt": "2026-12-08T11:20:26+00:00",
  "offers": [
+  {
+   "asin": "B0GK8V4PDZ",
+   "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 839,
+   "referencePrice": 1169,
+   "referenceSource": "min30",
+   "saving": 330,
+   "discountPct": 28,
+   "publishedAt": "2026-12-08T11:18:11.920Z",
+   "checkedAt": "2026-12-08T11:18:11.920Z",
+   "rating": 5,
+   "reviewCount": 2,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0HFXMYKBX",
    "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
@@ -1084,8 +1104,8 @@
   {
    "asin": "B0HBR9SZ58",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
-   "url": "https://www.amazon.it/dp/B0HBR9SZ58?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBR9SZ58",
+   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -1093,9 +1113,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:11:52.741Z",
-   "checkedAt": "2026-12-07T21:20:55.479Z",
+   "checkedAt": "2026-12-08T11:19:07.566Z",
    "rating": 4.5,
-   "reviewCount": 288,
+   "reviewCount": 296,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1113,7 +1133,7 @@
    "saving": 20.62,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-07T21:20:03.735Z",
+   "checkedAt": "2026-12-08T11:17:18.188Z",
    "rating": 4.2,
    "reviewCount": 1205,
    "categoryPath": [
@@ -1133,9 +1153,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-07T21:19:13.384Z",
+   "checkedAt": "2026-12-08T11:16:18.842Z",
    "rating": 4.5,
-   "reviewCount": 2177,
+   "reviewCount": 2179,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -2279,26 +2299,6 @@
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
-   ]
-  },
-  {
-   "asin": "B0G6LCC42J",
-   "title": "Nothing Headphone (a) Cuffie Wireless Over Ear con Cancellazione Attiva del Rumore, fino a 135h Autonomia, Hi-Res, Spatial Audio, Controlli Tattili – Nero",
-   "url": "https://www.amazon.it/dp/B0G6LCC42J?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71obo45RWxL._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 98,
-   "referencePrice": 132.41,
-   "referenceSource": "avg90",
-   "saving": 34.41,
-   "discountPct": 26,
-   "publishedAt": "2026-12-04T17:38:29.431Z",
-   "checkedAt": "2026-12-07T21:21:53.620Z",
-   "rating": 4.5,
-   "reviewCount": 888,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
