@@ -46,6 +46,8 @@
     background: var(--panel); color: #fff; text-decoration: none; font-weight: 600;
   }
   .guides:hover { border-color: var(--accent); }
+  .install { font: inherit; font-weight: 600; cursor: pointer; }
+  .install[hidden] { display: none; }
   details.how { margin: 18px 0 0; background: var(--panel); border: 1px solid var(--panel-line); border-radius: 14px; padding: 12px 16px; }
   details.how summary { cursor: pointer; font-weight: 600; }
   details.how p { color: var(--muted); margin: 10px 0 2px; }
@@ -110,6 +112,18 @@
   footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--panel-line); padding: 18px 0 32px; }
   footer p { margin: 4px 0; }
 </style>
+<!-- app -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#101826">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Deal Land">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));</script>
+<!-- /app -->
 </head>
 <body>
 <header class="wrap">
@@ -120,6 +134,7 @@
     </div>
     <div class="actions">
       <a class="guides" href="guide/">📖 Guide all'acquisto</a>
+      <button class="guides install" id="install" type="button" hidden>📲 Installa l'app</button>
       <a class="telegram" href="https://t.me/deal_land_it" target="_blank" rel="noopener">✈ Segui il canale Telegram</a>
     </div>
   </div>
@@ -314,6 +329,23 @@
 
   document.getElementById('search').addEventListener('input', (e) => { state.query = e.target.value; render(); });
   document.getElementById('sort').addEventListener('change', (e) => { state.sort = e.target.value; render(); });
+
+  // "Installa l'app": shown only where the browser offers installing (Chrome, Edge, Android); on iPhone it is
+  // Condividi > Aggiungi alla schermata Home.
+  let installPrompt = null;
+  addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    installPrompt = event;
+    document.getElementById('install').hidden = false;
+  });
+  document.getElementById('install').addEventListener('click', async () => {
+    if (!installPrompt) return;
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+    installPrompt = null;
+    document.getElementById('install').hidden = true;
+  });
+  addEventListener('appinstalled', () => { document.getElementById('install').hidden = true; });
 
   fetch('offers.json', { cache: 'no-store' })
     .then((r) => r.json())
