@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:43:49+00:00",
+ "generatedAt": "2026-12-08T21:17:14+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -2108,14 +2108,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81oDj0fZ8tL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 599,
-   "referencePrice": 678.04,
+   "referencePrice": 677.25,
    "referenceSource": "avg90",
-   "saving": 79.04,
+   "saving": 78.25,
    "discountPct": 12,
    "publishedAt": "2026-12-07T07:40:16.758Z",
-   "checkedAt": "2026-12-08T08:10:22.931Z",
-   "rating": 4.1,
-   "reviewCount": 24,
+   "checkedAt": "2026-12-08T21:16:16.461Z",
+   "rating": 4.2,
+   "reviewCount": 26,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2404,8 +2404,8 @@
   {
    "asin": "B0CR6JND4M",
    "title": "UGREEN 9 in 1 Docking Station e Supporto per Console Portatili da Gioco",
-   "url": "https://www.amazon.it/dp/B0CR6JND4M",
-   "imageUrl": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CR6JND4M?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44.99,
    "referencePrice": 49.99,
@@ -2413,7 +2413,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-06T09:37:19.587Z",
-   "checkedAt": "2026-12-08T07:54:48.661Z",
+   "checkedAt": "2026-12-08T21:15:23.216Z",
    "rating": 4.2,
    "reviewCount": 4493,
    "categoryPath": [
