@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T10:38:25+00:00",
+ "generatedAt": "2026-12-08T11:07:41+00:00",
  "offers": [
+  {
+   "asin": "B0H762BFXJ",
+   "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
+   "url": "https://www.amazon.it/dp/B0H762BFXJ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 459,
+   "referencePrice": 529,
+   "referenceSource": "min30",
+   "saving": 70,
+   "discountPct": 13,
+   "publishedAt": "2026-12-08T11:05:51.865Z",
+   "checkedAt": "2026-12-08T11:05:51.865Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0H4QFCPZ6",
    "title": "Acer Aspire Go 15 | PC Portatile | 15.6\" | Snapdragon® | 8GB | 128 GB",
