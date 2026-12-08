@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:00:58+00:00",
+ "generatedAt": "2026-12-08T13:09:13+00:00",
  "offers": [
   {
    "asin": "B0HJ92P392",
@@ -1145,7 +1145,7 @@
    "asin": "B07JYHV373",
    "title": "Uncharted Collection - Classics - Playstation 4",
    "url": "https://www.amazon.it/dp/B07JYHV373",
-   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX466_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
    "referencePrice": 16.24,
@@ -1153,9 +1153,9 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-07T23:18:59.097Z",
+   "checkedAt": "2026-12-08T13:07:40.737Z",
    "rating": 4.7,
-   "reviewCount": 2289,
+   "reviewCount": 2290,
    "categoryPath": [
     "Videogiochi",
     "PC"
