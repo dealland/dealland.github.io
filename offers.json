@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-08T08:25:25+00:00",
+ "generatedAt": "2026-12-08T08:29:28+00:00",
  "offers": [
+  {
+   "asin": "B0H83KCKKY",
+   "title": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
+   "url": "https://www.amazon.it/dp/B0H83KCKKY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 2950.99,
+   "referencePrice": 3379.74,
+   "referenceSource": "avg90",
+   "saving": 428.75,
+   "discountPct": 13,
+   "publishedAt": "2026-12-08T08:25:50.769Z",
+   "checkedAt": "2026-12-08T08:25:50.769Z",
+   "rating": 5,
+   "reviewCount": 1,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0GWN2QK2Q",
    "title": "LG NANO AI UHD 85 Pollici, Serie NU8E 2026 Smart TV 4K - 85NU8E0B3LA",
