@@ -347,15 +347,30 @@
   });
   addEventListener('appinstalled', () => { document.getElementById('install').hidden = true; });
 
-  fetch('offers.json', { cache: 'no-store' })
-    .then((r) => r.json())
-    .then((data) => {
-      state.offers = data.offers || [];
-      document.getElementById('updated').textContent = `Elenco aggiornato il ${when(data.generatedAt)}.`;
-      readHash();
-      render();
-    })
-    .catch(() => { render(); });
+  // The list reloads by itself: when the page (or the installed app, which phones resume from memory without
+  // reloading) comes back on screen, and every 2 minutes while it is on screen. Redrawn only when offers.json changed.
+  let loadedAt = 0, generatedAt = null, firstLoad = true;
+  function load() {
+    loadedAt = Date.now();
+    return fetch('offers.json', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((data) => {
+        document.getElementById('updated').textContent = `Elenco aggiornato il ${when(data.generatedAt)}.`;
+        if (!firstLoad && data.generatedAt === generatedAt) return;
+        generatedAt = data.generatedAt;
+        state.offers = data.offers || [];
+        if (firstLoad) readHash();
+        firstLoad = false;
+        render();
+      })
+      .catch(() => { if (firstLoad) render(); });
+  }
+  load();
+  const loadIfOld = () => { if (document.visibilityState === 'visible' && Date.now() - loadedAt > 30000) load(); };
+  document.addEventListener('visibilitychange', loadIfOld);
+  addEventListener('focus', loadIfOld);
+  addEventListener('pageshow', (event) => { if (event.persisted) load(); });
+  setInterval(() => { if (document.visibilityState === 'visible') load(); }, 120000);
   window.addEventListener('hashchange', () => { readHash(); render(); });
 </script>
 </body>

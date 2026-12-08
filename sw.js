@@ -12,7 +12,10 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;  // Amazon photos etc.
-  event.respondWith(fetch(request)
+  // Pages are asked to the server every time (no-cache: a quick check, the page comes again only if it changed);
+  // without it the browser would reuse its own copy for up to 10 minutes (GitHub Pages' cache time).
+  const fresh = request.mode === 'navigate' ? fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }) : fetch(request);
+  event.respondWith(fresh
     .then((response) => {
       if (response.ok) {
         const copy = response.clone();
