@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T10:50:56+00:00",
+ "generatedAt": "2026-12-09T10:59:05+00:00",
  "offers": [
+  {
+   "asin": "B0GQ43D3G8",
+   "title": "MAJORITY Orwell Pro DAB/DAB+ Radio Portatile con Bluetooth e 40 Preset",
+   "url": "https://www.amazon.it/dp/B0GQ43D3G8",
+   "imageUrl": "https://m.media-amazon.com/images/I/71CVvd4QPjL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 21.2,
+   "referencePrice": 33.95,
+   "referenceSource": "min30",
+   "saving": 12.75,
+   "discountPct": 38,
+   "publishedAt": "2026-12-09T10:56:13.600Z",
+   "checkedAt": "2026-12-09T10:56:13.600Z",
+   "rating": 4.3,
+   "reviewCount": 79,
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ]
+  },
   {
    "asin": "B0H262LDPL",
    "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
