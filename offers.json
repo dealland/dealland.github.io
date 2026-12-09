@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T09:19:24+00:00",
+ "generatedAt": "2026-12-09T09:23:43+00:00",
  "offers": [
   {
    "asin": "B0DBPF9LLS",
@@ -965,17 +965,17 @@
    "asin": "B0GQB5KHWM",
    "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
    "url": "https://www.amazon.it/dp/B0GQB5KHWM",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 14.9,
-   "referencePrice": 21.74,
+   "referencePrice": 21.68,
    "referenceSource": "avg90",
-   "saving": 6.84,
+   "saving": 6.78,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:17:10.702Z",
-   "checkedAt": "2026-12-08T18:16:17.471Z",
+   "checkedAt": "2026-12-09T09:20:56.704Z",
    "rating": 4.6,
-   "reviewCount": 309,
+   "reviewCount": 310,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -2705,7 +2705,7 @@
    "asin": "B0GLPX26C6",
    "title": "HP 302XL/304XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
    "url": "https://www.amazon.it/dp/B0GLPX26C6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 31.9,
    "referencePrice": 36.6,
@@ -2713,9 +2713,9 @@
    "saving": 4.7,
    "discountPct": 13,
    "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-08T18:15:23.177Z",
+   "checkedAt": "2026-12-09T09:20:09.605Z",
    "rating": 4.6,
-   "reviewCount": 277,
+   "reviewCount": 281,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
