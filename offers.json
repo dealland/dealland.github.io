@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T15:43:35+00:00",
+ "generatedAt": "2026-12-09T16:13:33+00:00",
  "offers": [
+  {
+   "asin": "B0F1YS1QFS",
+   "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
+   "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 89.99,
+   "referencePrice": 100.3,
+   "referenceSource": "avg90",
+   "saving": 10.31,
+   "discountPct": 10,
+   "publishedAt": "2026-12-09T16:09:13.203Z",
+   "checkedAt": "2026-12-09T16:09:13.203Z",
+   "rating": 4.5,
+   "reviewCount": 778,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0GLP6NG12",
    "title": "JBL Live 680NC Cuffie On‑Ear Wireless con Cancellazione del Rumore, Viola",
@@ -1424,7 +1444,7 @@
   {
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
-   "url": "https://www.amazon.it/dp/B0F29V7L14",
+   "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 51.38,
@@ -1433,7 +1453,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-09T07:17:59.447Z",
+   "checkedAt": "2026-12-09T16:10:01.957Z",
    "rating": 3.9,
    "reviewCount": 77,
    "categoryPath": [
