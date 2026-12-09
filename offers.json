@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T16:38:40+00:00",
+ "generatedAt": "2026-12-09T16:42:50+00:00",
  "offers": [
+  {
+   "asin": "B0DF7HZ6SJ",
+   "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
+   "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61CTfqXqLRL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 12.89,
+   "referencePrice": 30.53,
+   "referenceSource": "min30+avg90",
+   "saving": 17.64,
+   "discountPct": 58,
+   "publishedAt": "2026-12-09T16:42:17.182Z",
+   "checkedAt": "2026-12-09T16:42:17.182Z",
+   "rating": 4.2,
+   "reviewCount": 1258,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0GKCSW4X2",
    "title": "Dell All-in-One Desktop - Intel Core i5-1334U, 16GB RAM, 512GB SSD",
