@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T06:19:30+00:00",
+ "generatedAt": "2026-12-09T06:23:51+00:00",
  "offers": [
+  {
+   "asin": "B0H4WP8RJ8",
+   "title": "Nintendo Switch Sports Resort​ - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
+   "url": "https://www.amazon.it/dp/B0H4WP8RJ8",
+   "imageUrl": "https://m.media-amazon.com/images/I/61P+7BpDrhL._AC_SX466_.jpg",
+   "category": "Videogiochi",
+   "price": 49.99,
+   "referencePrice": 56.91,
+   "referenceSource": "avg90",
+   "saving": 6.92,
+   "discountPct": 12,
+   "publishedAt": "2026-12-09T06:21:00.811Z",
+   "checkedAt": "2026-12-09T06:21:00.811Z",
+   "rating": 4.7,
+   "reviewCount": 59,
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ]
+  },
   {
    "asin": "B076YRSWGW",
    "title": "Amazon Basics Hub USB-A 3.1 con alimentatore - 65 W (20 V/3,25 A), Hub a 10 porte, Nero",
@@ -1868,12 +1888,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 79,
-   "referencePrice": 100.48,
+   "referencePrice": 100.27,
    "referenceSource": "avg90",
-   "saving": 21.48,
+   "saving": 21.27,
    "discountPct": 21,
    "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-08T15:22:47.633Z",
+   "checkedAt": "2026-12-09T06:22:54.937Z",
    "rating": 4.4,
    "reviewCount": 394,
    "categoryPath": [
@@ -1885,17 +1905,17 @@
    "asin": "B0HM673K5D",
    "title": "2026 Cuffie Bluetooth 5.4, Auricolari Bluetooth Stereo HiFi Con 4 ENC Microfoni Anti-Rumore, Durata 56 Ore Cuffiette In Ear, Cuffiette Touch Control, LED-Display, Impermeabili IP7 Cuffie Senza Fili",
    "url": "https://www.amazon.it/dp/B0HM673K5D?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71kjUJDeRRL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71kjUJDeRRL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
-   "referencePrice": 29.28,
+   "referencePrice": 29.18,
    "referenceSource": "avg90",
-   "saving": 7.29,
+   "saving": 7.19,
    "discountPct": 25,
    "publishedAt": "2026-12-07T07:51:46.550Z",
-   "checkedAt": "2026-12-08T15:20:53.811Z",
+   "checkedAt": "2026-12-09T06:20:12.381Z",
    "rating": 4.3,
-   "reviewCount": 3646,
+   "reviewCount": 3645,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2464,8 +2484,8 @@
   {
    "asin": "B0HJ5F2ND8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5F2ND8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81L6RoUNrwL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HJ5F2ND8",
+   "imageUrl": "https://m.media-amazon.com/images/I/81L6RoUNrwL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
    "referencePrice": 47.49,
@@ -2473,7 +2493,7 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-04T20:52:28.310Z",
-   "checkedAt": "2026-12-08T15:21:57.321Z",
+   "checkedAt": "2026-12-09T06:22:05.792Z",
    "rating": 4.4,
    "reviewCount": 80,
    "categoryPath": [
