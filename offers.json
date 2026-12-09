@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-09T12:22:00+00:00",
+ "generatedAt": "2026-12-09T12:26:14+00:00",
  "offers": [
+  {
+   "asin": "B0HBZ4DSLC",
+   "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
+   "url": "https://www.amazon.it/dp/B0HBZ4DSLC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 89.99,
+   "referencePrice": 134.02,
+   "referenceSource": "avg90",
+   "saving": 44.03,
+   "discountPct": 33,
+   "publishedAt": "2026-12-09T12:26:13.474Z",
+   "checkedAt": "2026-12-09T12:26:13.474Z",
+   "rating": 4.5,
+   "reviewCount": 2,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
+  {
+   "asin": "B0DBLPBVVY",
+   "title": "Sony WF-C510 Auricolari True Wireless",
+   "url": "https://www.amazon.it/dp/B0DBLPBVVY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 29,
+   "referencePrice": 38.61,
+   "referenceSource": "avg90",
+   "saving": 9.61,
+   "discountPct": 25,
+   "publishedAt": "2026-12-09T12:25:22.844Z",
+   "checkedAt": "2026-12-09T12:25:22.844Z",
+   "rating": 4.3,
+   "reviewCount": 5177,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B09CMFKQJ2",
    "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
@@ -425,15 +465,15 @@
    "asin": "B09J2HPMVY",
    "title": "iZEEKER 4K Doppia Dash Cam a Specchietto, GPS, Touch 12\", SD 64GB Inclusa",
    "url": "https://www.amazon.it/dp/B09J2HPMVY",
-   "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 140.3,
+   "referencePrice": 140.01,
    "referenceSource": "avg90",
-   "saving": 40.31,
+   "saving": 40.02,
    "discountPct": 29,
    "publishedAt": "2026-12-08T17:37:57.293Z",
-   "checkedAt": "2026-12-08T20:38:09.805Z",
+   "checkedAt": "2026-12-09T12:23:45.943Z",
    "rating": 4.1,
    "reviewCount": 684,
    "categoryPath": [
@@ -765,40 +805,20 @@
    "asin": "B0H4QFCPZ6",
    "title": "Acer Aspire Go 15 | PC Portatile | 15.6\" | Snapdragon® | 8GB | 128 GB",
    "url": "https://www.amazon.it/dp/B0H4QFCPZ6",
-   "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 399,
-   "referencePrice": 524.53,
+   "referencePrice": 523.43,
    "referenceSource": "avg90",
-   "saving": 125.53,
+   "saving": 124.43,
    "discountPct": 24,
    "publishedAt": "2026-12-08T10:37:51.828Z",
-   "checkedAt": "2026-12-08T20:37:14.566Z",
+   "checkedAt": "2026-12-09T12:22:52.505Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
     "Informatica",
     "Portatili"
-   ]
-  },
-  {
-   "asin": "B0CV15FP74",
-   "title": "Playstation 5 Stellar Blade",
-   "url": "https://www.amazon.it/dp/B0CV15FP74",
-   "imageUrl": "https://m.media-amazon.com/images/I/81f0wWYNmSL._AC_SX342_SY445_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 35.9,
-   "referencePrice": 58.51,
-   "referenceSource": "avg90",
-   "saving": 22.61,
-   "discountPct": 39,
-   "publishedAt": "2026-12-08T10:19:25.187Z",
-   "checkedAt": "2026-12-08T20:36:12.429Z",
-   "rating": 4.7,
-   "reviewCount": 378,
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
    ]
   },
   {
