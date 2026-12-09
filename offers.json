@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T07:26:40+00:00",
+ "generatedAt": "2026-12-09T08:08:08+00:00",
  "offers": [
+  {
+   "asin": "B0HM35C1RB",
+   "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
+   "url": "https://www.amazon.it/dp/B0HM35C1RB?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 1486.41,
+   "referencePrice": 1694.88,
+   "referenceSource": "avg90",
+   "saving": 208.47,
+   "discountPct": 12,
+   "publishedAt": "2026-12-09T08:05:13.242Z",
+   "checkedAt": "2026-12-09T08:05:13.242Z",
+   "rating": 4.3,
+   "reviewCount": 16,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0DB1NG88R",
    "title": "TCL NXTPAPER 14 - Tablet Wi-Fi Display NXTPAPER da 14 pollici 16GB RAM (8GB+8GB Ram expansion) 256GB ROM Batteria 10000mAh con fast charging 33W - Caricabatterie incluso, Grigio",
