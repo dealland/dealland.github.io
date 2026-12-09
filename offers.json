@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T10:59:05+00:00",
+ "generatedAt": "2026-12-09T11:03:10+00:00",
  "offers": [
+  {
+   "asin": "B0C7Z279CP",
+   "title": "Lexar UDIMM RAM DDR4 16GB 3200 MHz, U-DIMM PC Memoria, DRAM 288-Pin RAM, Memoria Desktop, Memoria per Computer ad alte Prestazioni, Aggiornamento del Modulo RAM",
+   "url": "https://www.amazon.it/dp/B0C7Z279CP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61n-gmo9AuL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 109.99,
+   "referencePrice": 136.61,
+   "referenceSource": "min30",
+   "saving": 26.62,
+   "discountPct": 19,
+   "publishedAt": "2026-12-09T11:00:43.236Z",
+   "checkedAt": "2026-12-09T11:00:43.236Z",
+   "rating": 4.6,
+   "reviewCount": 582,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0GQ43D3G8",
    "title": "MAJORITY Orwell Pro DAB/DAB+ Radio Portatile con Bluetooth e 40 Preset",
