@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T06:57:10+00:00",
+ "generatedAt": "2026-12-09T07:18:18+00:00",
  "offers": [
   {
    "asin": "B0DB1NG88R",
@@ -924,7 +924,7 @@
   {
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
-   "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
+   "url": "https://www.amazon.it/dp/B0F29V7L14",
    "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 51.38,
@@ -933,7 +933,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-08T16:17:56.850Z",
+   "checkedAt": "2026-12-09T07:17:59.447Z",
    "rating": 3.9,
    "reviewCount": 77,
    "categoryPath": [
@@ -944,16 +944,16 @@
   {
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
-   "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CM28TPBY",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 197.15,
+   "referencePrice": 197.04,
    "referenceSource": "avg90",
-   "saving": 24.15,
+   "saving": 24.04,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-08T16:16:52.254Z",
+   "checkedAt": "2026-12-09T07:17:12.828Z",
    "rating": 4.3,
    "reviewCount": 1595,
    "categoryPath": [
@@ -1888,12 +1888,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1149,
-   "referencePrice": 1277.16,
+   "referencePrice": 1275.11,
    "referenceSource": "avg90",
-   "saving": 128.16,
+   "saving": 126.11,
    "discountPct": 10,
    "publishedAt": "2026-12-07T07:59:46.203Z",
-   "checkedAt": "2026-12-08T16:16:02.832Z",
+   "checkedAt": "2026-12-09T07:16:18.185Z",
    "rating": 4.3,
    "reviewCount": 41,
    "categoryPath": [
@@ -2444,8 +2444,8 @@
   {
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
-   "url": "https://www.amazon.it/dp/B0GXLCJZWB",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 261,
    "referencePrice": 309,
@@ -2453,9 +2453,9 @@
    "saving": 48,
    "discountPct": 16,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-08T16:15:09.142Z",
+   "checkedAt": "2026-12-09T07:15:12.257Z",
    "rating": 4.2,
-   "reviewCount": 520,
+   "reviewCount": 521,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
