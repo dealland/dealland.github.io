@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T14:23:20+00:00",
+ "generatedAt": "2026-12-09T14:27:41+00:00",
  "offers": [
+  {
+   "asin": "B0F38FQ1SZ",
+   "title": "XGIMI MoGo 4 Laser Proiettore Portatile con 4 Filtri, 550 Lumen ISO",
+   "url": "https://www.amazon.it/dp/B0F38FQ1SZ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61UYxyp8LLL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 499,
+   "referencePrice": 661.27,
+   "referenceSource": "avg90",
+   "saving": 162.27,
+   "discountPct": 25,
+   "publishedAt": "2026-12-09T14:23:58.196Z",
+   "checkedAt": "2026-12-09T14:23:58.196Z",
+   "rating": 4.4,
+   "reviewCount": 180,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0F5HDQPRV",
    "title": "XGIMI MoGo 4 Proiettore Portatile con Supporto PowerBase, Autonomia 5h",
