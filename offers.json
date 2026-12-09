@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T08:20:48+00:00",
+ "generatedAt": "2026-12-09T08:24:59+00:00",
  "offers": [
   {
    "asin": "B0F1W5FDW7",
@@ -945,7 +945,7 @@
    "asin": "B0HRVT2HS8",
    "title": "Tapo C550WS 4K 8MP Telecamera Wi-Fi Esterno 360° PTZ Starlight IP66",
    "url": "https://www.amazon.it/dp/B0HRVT2HS8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SX466_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 79.99,
    "referencePrice": 99.99,
@@ -953,7 +953,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-08T17:23:29.031Z",
+   "checkedAt": "2026-12-09T08:24:37.056Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -1104,8 +1104,8 @@
   {
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
-   "url": "https://www.amazon.it/dp/B0DFQG44Z6",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
    "referencePrice": 24.99,
@@ -1113,9 +1113,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-08T17:22:23.793Z",
+   "checkedAt": "2026-12-09T08:21:36.120Z",
    "rating": 4.6,
-   "reviewCount": 156007,
+   "reviewCount": 156048,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
