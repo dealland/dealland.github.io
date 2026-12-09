@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T19:17:01+00:00",
+ "generatedAt": "2026-12-09T19:21:08+00:00",
  "offers": [
+  {
+   "asin": "B01936N73I",
+   "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
+   "url": "https://www.amazon.it/dp/B01936N73I?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 78.57,
+   "referencePrice": 92.43,
+   "referenceSource": "min30",
+   "saving": 13.86,
+   "discountPct": 15,
+   "publishedAt": "2026-12-09T19:17:53.418Z",
+   "checkedAt": "2026-12-09T19:17:53.418Z",
+   "rating": 4.3,
+   "reviewCount": 7193,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B09TT3X7MF",
    "title": "Sony WI-C100 - Cuffie Wireless Bluetooth, Fino a 25 Ore di Autonomia, Microfono Integrato per Telefonate, Compatibile con Assistente Vocale (Crema)",
@@ -964,18 +984,18 @@
   {
    "asin": "B00UPW8KE6",
    "title": "Trackting SMART V3 Europa - Antifurto GPS localizzatore per Auto e Moto",
-   "url": "https://www.amazon.it/dp/B00UPW8KE6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B00UPW8KE6",
+   "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 211.65,
-   "referencePrice": 239.17,
+   "referencePrice": 238.91,
    "referenceSource": "avg90",
-   "saving": 27.52,
-   "discountPct": 12,
+   "saving": 27.26,
+   "discountPct": 11,
    "publishedAt": "2026-12-08T14:14:49.378Z",
-   "checkedAt": "2026-12-09T04:19:29.872Z",
+   "checkedAt": "2026-12-09T19:20:30.934Z",
    "rating": 4.6,
-   "reviewCount": 1196,
+   "reviewCount": 1197,
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -1833,7 +1853,7 @@
    "saving": 11,
    "discountPct": 37,
    "publishedAt": "2026-12-07T11:23:33.528Z",
-   "checkedAt": "2026-12-09T04:17:41.351Z",
+   "checkedAt": "2026-12-09T19:18:43.666Z",
    "rating": 3.9,
    "reviewCount": 60,
    "categoryPath": [
@@ -3053,7 +3073,7 @@
    "saving": 850,
    "discountPct": 30,
    "publishedAt": "2026-12-05T08:14:18.240Z",
-   "checkedAt": "2026-12-09T04:18:30.934Z",
+   "checkedAt": "2026-12-09T19:19:31.276Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
