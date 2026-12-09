@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T01:22:44+00:00",
+ "generatedAt": "2026-12-09T02:17:00+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -325,15 +325,15 @@
    "asin": "B0CWVLR5YV",
    "title": "Hisense AX5125H Soundbar 5.1.2, 500W, 2 altoparlanti posteriore 2 altoparlanti upfiring 1Subwoofer Esterno wireless, Dolby Atmos e DTS:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
    "url": "https://www.amazon.it/dp/B0CWVLR5YV",
-   "imageUrl": "https://m.media-amazon.com/images/I/81I5CEl3ltL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81I5CEl3ltL._AC_SX450_.jpg",
    "category": "Elettronica",
-   "price": 241.32,
-   "referencePrice": 275.99,
+   "price": 240.11,
+   "referencePrice": 275.74,
    "referenceSource": "avg90",
-   "saving": 34.67,
+   "saving": 35.63,
    "discountPct": 13,
    "publishedAt": "2026-12-08T11:56:22.520Z",
-   "checkedAt": "2026-12-08T11:56:22.520Z",
+   "checkedAt": "2026-12-09T02:16:09.788Z",
    "rating": 4.4,
    "reviewCount": 708,
    "categoryPath": [
@@ -2464,7 +2464,7 @@
   {
    "asin": "B0CWS5461M",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5461M?th=1",
+   "url": "https://www.amazon.it/dp/B0CWS5461M",
    "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -2473,7 +2473,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-08T11:49:49.680Z",
+   "checkedAt": "2026-12-09T02:15:21.602Z",
    "rating": 4.5,
    "reviewCount": 2179,
    "categoryPath": [
