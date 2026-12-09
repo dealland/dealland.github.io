@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T14:19:19+00:00",
+ "generatedAt": "2026-12-09T14:23:20+00:00",
  "offers": [
+  {
+   "asin": "B0F5HDQPRV",
+   "title": "XGIMI MoGo 4 Proiettore Portatile con Supporto PowerBase, Autonomia 5h",
+   "url": "https://www.amazon.it/dp/B0F5HDQPRV",
+   "imageUrl": "https://m.media-amazon.com/images/I/71HX4tIj-9L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 439,
+   "referencePrice": 576.72,
+   "referenceSource": "avg90",
+   "saving": 137.72,
+   "discountPct": 24,
+   "publishedAt": "2026-12-09T14:22:55.331Z",
+   "checkedAt": "2026-12-09T14:22:55.331Z",
+   "rating": 4.5,
+   "reviewCount": 91,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0F37QW5NF",
    "title": "XGIMI MoGo 4 Proiettore Portatile con Batteria, 450 Lumen ISO, Google TV",
@@ -928,14 +948,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 39.9,
-   "referencePrice": 49.81,
+   "referencePrice": 49.72,
    "referenceSource": "avg90",
-   "saving": 9.91,
+   "saving": 9.82,
    "discountPct": 20,
    "publishedAt": "2026-12-08T09:19:47.877Z",
-   "checkedAt": "2026-12-08T23:18:15.608Z",
+   "checkedAt": "2026-12-09T14:19:29.712Z",
    "rating": 4.5,
-   "reviewCount": 23648,
+   "reviewCount": 23660,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -1185,7 +1205,7 @@
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
    "url": "https://www.amazon.it/dp/B07TKGGJ1T",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 29.99,
    "referencePrice": 54.9,
@@ -1193,7 +1213,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-08T23:21:10.728Z",
+   "checkedAt": "2026-12-09T14:22:01.231Z",
    "rating": 4.7,
    "reviewCount": 3567,
    "categoryPath": [
@@ -1413,7 +1433,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-08T23:20:06.332Z",
+   "checkedAt": "2026-12-09T14:21:09.549Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
@@ -2045,7 +2065,7 @@
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
    "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 749,
    "referencePrice": 1049,
@@ -2053,7 +2073,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-08T23:19:18.750Z",
+   "checkedAt": "2026-12-09T14:20:24.588Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
