@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:03:10+00:00",
+ "generatedAt": "2026-12-09T11:07:27+00:00",
  "offers": [
   {
    "asin": "B0C7Z279CP",
@@ -1187,13 +1187,13 @@
    "url": "https://www.amazon.it/dp/B0CL929HFX?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SX679_.jpg",
    "category": "Elettronica",
-   "price": 21.01,
-   "referencePrice": 30.54,
+   "price": 21,
+   "referencePrice": 30.53,
    "referenceSource": "avg90",
    "saving": 9.53,
    "discountPct": 31,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-09T08:20:39.773Z",
+   "checkedAt": "2026-12-09T11:05:42.578Z",
    "rating": 4.3,
    "reviewCount": 1023,
    "categoryPath": [
