@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-09T14:06:44+00:00",
+ "generatedAt": "2026-12-09T14:15:00+00:00",
  "offers": [
+  {
+   "asin": "B0F37QW5NF",
+   "title": "XGIMI MoGo 4 Proiettore Portatile con Batteria, 450 Lumen ISO, Google TV",
+   "url": "https://www.amazon.it/dp/B0F37QW5NF",
+   "imageUrl": "https://m.media-amazon.com/images/I/71juEkzPy-L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 399,
+   "referencePrice": 494.86,
+   "referenceSource": "avg90",
+   "saving": 95.86,
+   "discountPct": 19,
+   "publishedAt": "2026-12-09T14:14:40.243Z",
+   "checkedAt": "2026-12-09T14:14:40.243Z",
+   "rating": 4.4,
+   "reviewCount": 83,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
+  {
+   "asin": "B0CYWD9PSM",
+   "title": "Turtle Beach Stealth 600 Nero PlayStation Cuffie da Gioco Wireless con 80 ora Batteria, Altoparlanti da 50mm e Bluetooth per PS5, PS4, PC e Mobile",
+   "url": "https://www.amazon.it/dp/B0CYWD9PSM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SX679_.jpg",
+   "category": "Videogiochi",
+   "price": 79.99,
+   "referencePrice": 103.71,
+   "referenceSource": "avg90",
+   "saving": 23.72,
+   "discountPct": 23,
+   "publishedAt": "2026-12-09T14:13:42.700Z",
+   "checkedAt": "2026-12-09T14:13:42.700Z",
+   "rating": 4.4,
+   "reviewCount": 2982,
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ]
+  },
   {
    "asin": "B0D4L8W1KY",
    "title": "SEHMUA Telecamera Wi-Fi Esterno Batteria Senza Fili",
