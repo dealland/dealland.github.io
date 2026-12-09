@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:24:10+00:00",
+ "generatedAt": "2026-12-09T04:18:12+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -1144,7 +1144,7 @@
   {
    "asin": "B0GHXTYFHM",
    "title": "Baseus BH1 NC Lite Cuffie Bluetooth, Cuffie Over-Ear con Active Noise Cancelling, Bassi Profondi, Comfort Nuvola, 40h di Riproduzione Modalità ANC, Bluetooth 6.0",
-   "url": "https://www.amazon.it/dp/B0GHXTYFHM?th=1",
+   "url": "https://www.amazon.it/dp/B0GHXTYFHM",
    "imageUrl": "https://m.media-amazon.com/images/I/41r14SWuuTL._AC_SX466_.jpg",
    "category": "Elettronica",
    "price": 18.99,
@@ -1153,7 +1153,7 @@
    "saving": 11,
    "discountPct": 37,
    "publishedAt": "2026-12-07T11:23:33.528Z",
-   "checkedAt": "2026-12-08T13:20:55.468Z",
+   "checkedAt": "2026-12-09T04:17:41.351Z",
    "rating": 3.9,
    "reviewCount": 60,
    "categoryPath": [
@@ -1165,15 +1165,15 @@
    "asin": "B07H3GFJJ2",
    "title": "HyperX Pulsefire Core, Mouse Gaming Cablato, Illuminazione RGB, 7 Tasti Personalizzabili, 6200 DPI, Resistenza fino a 20 Milioni di Clic, Design Simmetrico, Compatibile con Varie Piattaforme, Nero",
    "url": "https://www.amazon.it/dp/B07H3GFJJ2",
-   "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 16.49,
-   "referencePrice": 23.02,
+   "referencePrice": 22.96,
    "referenceSource": "avg90",
-   "saving": 6.53,
+   "saving": 6.47,
    "discountPct": 28,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-08T13:19:53.253Z",
+   "checkedAt": "2026-12-09T04:16:47.736Z",
    "rating": 4.6,
    "reviewCount": 8223,
    "categoryPath": [
@@ -1193,9 +1193,9 @@
    "saving": 7.21,
    "discountPct": 42,
    "publishedAt": "2026-12-07T11:07:06.643Z",
-   "checkedAt": "2026-12-08T13:18:11.174Z",
+   "checkedAt": "2026-12-09T04:15:12.762Z",
    "rating": 4.6,
-   "reviewCount": 4116,
+   "reviewCount": 4117,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2365,7 +2365,7 @@
    "asin": "B093CC7XJQ",
    "title": "DURACELL AA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR06",
    "url": "https://www.amazon.it/dp/B093CC7XJQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX355_.jpg",
    "category": "Elettronica",
    "price": 14.99,
    "referencePrice": 19.4,
@@ -2373,7 +2373,7 @@
    "saving": 4.41,
    "discountPct": 23,
    "publishedAt": "2026-12-05T16:57:49.055Z",
-   "checkedAt": "2026-12-08T13:19:06.470Z",
+   "checkedAt": "2026-12-09T04:16:02.904Z",
    "rating": 4.7,
    "reviewCount": 62674,
    "categoryPath": [
