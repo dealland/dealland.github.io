@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T18:18:49+00:00",
+ "generatedAt": "2026-12-09T18:23:00+00:00",
  "offers": [
+  {
+   "asin": "B09TT3X7MF",
+   "title": "Sony WI-C100 - Cuffie Wireless Bluetooth, Fino a 25 Ore di Autonomia, Microfono Integrato per Telefonate, Compatibile con Assistente Vocale (Crema)",
+   "url": "https://www.amazon.it/dp/B09TT3X7MF?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61QlseD-GAL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 27.9,
+   "referencePrice": 32.68,
+   "referenceSource": "avg90",
+   "saving": 4.78,
+   "discountPct": 15,
+   "publishedAt": "2026-12-09T18:18:54.080Z",
+   "checkedAt": "2026-12-09T18:18:54.080Z",
+   "rating": 4.3,
+   "reviewCount": 5340,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0HFWHQNNK",
    "title": "Samsung Monitor Gaming Odyssey G55H (LS32HG552EUXEN), Curvo, 32\"",
@@ -1905,7 +1925,7 @@
    "asin": "B07JYHV373",
    "title": "Uncharted Collection - Classics - Playstation 4",
    "url": "https://www.amazon.it/dp/B07JYHV373",
-   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
    "referencePrice": 16.24,
@@ -1913,7 +1933,7 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-09T03:18:43.579Z",
+   "checkedAt": "2026-12-09T18:22:32.050Z",
    "rating": 4.7,
    "reviewCount": 2290,
    "categoryPath": [
@@ -1945,7 +1965,7 @@
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
    "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 23.99,
    "referencePrice": 27.99,
@@ -1953,9 +1973,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-09T03:17:58.574Z",
+   "checkedAt": "2026-12-09T18:21:37.889Z",
    "rating": 4.5,
-   "reviewCount": 1375,
+   "reviewCount": 1379,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1964,8 +1984,8 @@
   {
    "asin": "B0F9KDG3GG",
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
-   "url": "https://www.amazon.it/dp/B0F9KDG3GG",
-   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0F9KDG3GG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 49,
    "referencePrice": 55,
@@ -1973,7 +1993,7 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-09T03:17:07.990Z",
+   "checkedAt": "2026-12-09T18:20:40.552Z",
    "rating": 4.1,
    "reviewCount": 355,
    "categoryPath": [
@@ -2745,15 +2765,15 @@
    "asin": "B0CC5F5Q7G",
    "title": "MSI MAG CORELIQUID E360 AIO CPU Liquid Cooler",
    "url": "https://www.amazon.it/dp/B0CC5F5Q7G?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61eO7NLjW0L._SX342_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61eO7NLjW0L._SX522_.jpg",
    "category": "Informatica",
    "price": 76,
-   "referencePrice": 108.43,
+   "referencePrice": 108.09,
    "referenceSource": "avg90",
-   "saving": 32.43,
+   "saving": 32.09,
    "discountPct": 30,
    "publishedAt": "2026-12-07T00:26:31.918Z",
-   "checkedAt": "2026-12-09T02:21:36.351Z",
+   "checkedAt": "2026-12-09T18:19:54.431Z",
    "rating": 4.7,
    "reviewCount": 289,
    "categoryPath": [
