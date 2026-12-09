@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T09:28:00+00:00",
+ "generatedAt": "2026-12-09T09:44:46+00:00",
  "offers": [
+  {
+   "asin": "B0F995JNBZ",
+   "title": "DJI Mic 3 (1 TX + 1 RX), microfono lavalier wireless",
+   "url": "https://www.amazon.it/dp/B0F995JNBZ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51ubB4+AyFL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 107.49,
+   "referencePrice": 119.34,
+   "referenceSource": "avg90",
+   "saving": 11.85,
+   "discountPct": 10,
+   "publishedAt": "2026-12-09T09:43:14.447Z",
+   "checkedAt": "2026-12-09T09:43:14.447Z",
+   "rating": 4.6,
+   "reviewCount": 244,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0DBPF9LLS",
    "title": "Udreamer Giradischi con 2 altoparlanti stereo doppio, giradischi vintage Bluetooth 5.3 supporta 3 velocità, AUX-In, RCA Line, USB, riproduzione wireless, nero",
