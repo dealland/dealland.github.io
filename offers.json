@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:19:44+00:00",
+ "generatedAt": "2026-12-09T23:23:57+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -1385,17 +1385,17 @@
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 149.99,
-   "referencePrice": 183.68,
+   "referencePrice": 183.35,
    "referenceSource": "avg90",
-   "saving": 33.69,
+   "saving": 33.36,
    "discountPct": 18,
    "publishedAt": "2026-12-08T05:12:22.733Z",
-   "checkedAt": "2026-12-09T08:26:31.924Z",
+   "checkedAt": "2026-12-09T23:22:36.064Z",
    "rating": 4.7,
-   "reviewCount": 830,
+   "reviewCount": 831,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1625,7 +1625,7 @@
    "asin": "B0HRVT2HS8",
    "title": "Tapo C550WS 4K 8MP Telecamera Wi-Fi Esterno 360° PTZ Starlight IP66",
    "url": "https://www.amazon.it/dp/B0HRVT2HS8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 79.99,
    "referencePrice": 99.99,
@@ -1633,7 +1633,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-09T08:24:37.056Z",
+   "checkedAt": "2026-12-09T23:21:49.867Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -1684,8 +1684,8 @@
   {
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
-   "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBRN7DTG",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -1693,9 +1693,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-09T08:19:49.137Z",
+   "checkedAt": "2026-12-09T23:19:59.691Z",
    "rating": 4.5,
-   "reviewCount": 306,
+   "reviewCount": 307,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1784,7 +1784,7 @@
   {
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
-   "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
+   "url": "https://www.amazon.it/dp/B0DFQG44Z6",
    "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
@@ -1793,9 +1793,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-09T08:21:36.120Z",
+   "checkedAt": "2026-12-09T23:21:01.327Z",
    "rating": 4.6,
-   "reviewCount": 156048,
+   "reviewCount": 156200,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
