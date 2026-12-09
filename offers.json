@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T08:12:26+00:00",
+ "generatedAt": "2026-12-09T08:16:32+00:00",
  "offers": [
   {
    "asin": "B0HM35C1RB",
@@ -2305,7 +2305,7 @@
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 799,
    "referencePrice": 1249,
@@ -2313,7 +2313,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-08T17:18:50.896Z",
+   "checkedAt": "2026-12-09T08:16:02.853Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2333,9 +2333,9 @@
    "saving": 5.58,
    "discountPct": 27,
    "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-08T17:17:48.736Z",
+   "checkedAt": "2026-12-09T08:15:11.541Z",
    "rating": 4.7,
-   "reviewCount": 10523,
+   "reviewCount": 10532,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
