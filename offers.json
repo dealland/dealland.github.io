@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T08:24:59+00:00",
+ "generatedAt": "2026-12-09T08:29:00+00:00",
  "offers": [
+  {
+   "asin": "B0GGJ3HCWV",
+   "title": "HUAWEI Band 11 Pro Smart Watch, Tracker di Fitness, 5ATM, Blu",
+   "url": "https://www.amazon.it/dp/B0GGJ3HCWV?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61BH7Q0lehL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 59.9,
+   "referencePrice": 66.35,
+   "referenceSource": "avg90",
+   "saving": 6.45,
+   "discountPct": 10,
+   "publishedAt": "2026-12-09T08:27:18.592Z",
+   "checkedAt": "2026-12-09T08:27:18.592Z",
+   "rating": 4.3,
+   "reviewCount": 719,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0F1W5FDW7",
    "title": "Hisense 40E43QT Smart TV 40\" Direct LED Full HD (1080p) HDR10 - Borderless",
@@ -685,17 +705,17 @@
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 149.99,
-   "referencePrice": 183.91,
+   "referencePrice": 183.68,
    "referenceSource": "avg90",
-   "saving": 33.92,
+   "saving": 33.69,
    "discountPct": 18,
    "publishedAt": "2026-12-08T05:12:22.733Z",
-   "checkedAt": "2026-12-08T17:25:13.306Z",
-   "rating": 4.6,
-   "reviewCount": 827,
+   "checkedAt": "2026-12-09T08:26:31.924Z",
+   "rating": 4.7,
+   "reviewCount": 830,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -919,26 +939,6 @@
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
-   ]
-  },
-  {
-   "asin": "B0G39ZXB2W",
-   "title": "Star Wars Outlaws (Xbox X)",
-   "url": "https://www.amazon.it/dp/B0G39ZXB2W",
-   "imageUrl": "https://m.media-amazon.com/images/I/81a7kwbJhhL._AC_SY445_SX342_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 14.99,
-   "referencePrice": 24.02,
-   "referenceSource": "avg90",
-   "saving": 9.03,
-   "discountPct": 38,
-   "publishedAt": "2026-12-07T16:59:44.901Z",
-   "checkedAt": "2026-12-08T17:24:19.799Z",
-   "rating": 4.3,
-   "reviewCount": 7,
-   "categoryPath": [
-    "Videogiochi",
-    "Xbox Series X e S"
    ]
   },
   {
