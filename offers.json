@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-09T16:25:50+00:00",
+ "generatedAt": "2026-12-09T16:38:40+00:00",
  "offers": [
+  {
+   "asin": "B0GKCSW4X2",
+   "title": "Dell All-in-One Desktop - Intel Core i5-1334U, 16GB RAM, 512GB SSD",
+   "url": "https://www.amazon.it/dp/B0GKCSW4X2",
+   "imageUrl": "https://m.media-amazon.com/images/I/71fRMJrGtBL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 739,
+   "referencePrice": 849.2,
+   "referenceSource": "min30",
+   "saving": 110.2,
+   "discountPct": 13,
+   "publishedAt": "2026-12-09T16:37:00.782Z",
+   "checkedAt": "2026-12-09T16:37:00.782Z",
+   "rating": 5,
+   "reviewCount": 1,
+   "categoryPath": [
+    "Informatica",
+    "Desktop"
+   ]
+  },
+  {
+   "asin": "B0C783YNW7",
+   "title": "DJI Osmo Action 4 Combo Standard, action cam 4K/120fps",
+   "url": "https://www.amazon.it/dp/B0C783YNW7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61l2P9RV24L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 179,
+   "referencePrice": 198.71,
+   "referenceSource": "avg90",
+   "saving": 19.71,
+   "discountPct": 10,
+   "publishedAt": "2026-12-09T16:35:14.545Z",
+   "checkedAt": "2026-12-09T16:35:14.545Z",
+   "rating": 4.6,
+   "reviewCount": 11014,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0GQHNLGB6",
    "title": "ASUS ROG Zephyrus Duo (2026), doppio display 16\" OLED, NVIDIA GeForce RTX 5070 Ti, processore Intel® Core™ Ultra 9 386H, 32GB di RAM, 1TB di SSD, WIN11 Home, Layout ITA.",
