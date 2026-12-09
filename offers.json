@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T06:23:51+00:00",
+ "generatedAt": "2026-12-09T06:57:10+00:00",
  "offers": [
+  {
+   "asin": "B0DB1NG88R",
+   "title": "TCL NXTPAPER 14 - Tablet Wi-Fi Display NXTPAPER da 14 pollici 16GB RAM (8GB+8GB Ram expansion) 256GB ROM Batteria 10000mAh con fast charging 33W - Caricabatterie incluso, Grigio",
+   "url": "https://www.amazon.it/dp/B0DB1NG88R?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61A80jY2qYL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 269,
+   "referencePrice": 337.49,
+   "referenceSource": "min30",
+   "saving": 68.49,
+   "discountPct": 20,
+   "publishedAt": "2026-12-09T06:53:42.864Z",
+   "checkedAt": "2026-12-09T06:53:42.864Z",
+   "rating": 4.2,
+   "reviewCount": 350,
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ]
+  },
   {
    "asin": "B0H4WP8RJ8",
    "title": "Nintendo Switch Sports Resort​ - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
