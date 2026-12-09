@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:20:49+00:00",
+ "generatedAt": "2026-12-09T05:25:00+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -1325,15 +1325,15 @@
    "asin": "B0FJGBYK8B",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio Argento",
    "url": "https://www.amazon.it/dp/B0FJGBYK8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 226.35,
+   "referencePrice": 225.91,
    "referenceSource": "avg90",
-   "saving": 56.36,
+   "saving": 55.92,
    "discountPct": 25,
    "publishedAt": "2026-12-07T09:59:00.720Z",
-   "checkedAt": "2026-12-08T14:36:26.458Z",
+   "checkedAt": "2026-12-09T05:20:53.493Z",
    "rating": 4.4,
    "reviewCount": 1935,
    "categoryPath": [
@@ -1385,7 +1385,7 @@
    "asin": "B0HBR9SZ58",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
    "url": "https://www.amazon.it/dp/B0HBR9SZ58?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -1393,7 +1393,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:11:52.741Z",
-   "checkedAt": "2026-12-08T14:50:04.501Z",
+   "checkedAt": "2026-12-09T05:21:44.024Z",
    "rating": 4.5,
    "reviewCount": 298,
    "categoryPath": [
