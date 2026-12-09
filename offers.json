@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T11:36:05+00:00",
+ "generatedAt": "2026-12-09T11:56:58+00:00",
  "offers": [
+  {
+   "asin": "B0GWN2MYKY",
+   "title": "LG NANO AI UHD 75 Pollici, Serie NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
+   "url": "https://www.amazon.it/dp/B0GWN2MYKY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81E-BUcubdL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 658.99,
+   "referencePrice": 754.72,
+   "referenceSource": "avg90",
+   "saving": 95.73,
+   "discountPct": 13,
+   "publishedAt": "2026-12-09T11:56:43.277Z",
+   "checkedAt": "2026-12-09T11:56:43.277Z",
+   "rating": 4,
+   "reviewCount": 37,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0H62T8RPM",
    "title": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
