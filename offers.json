@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T20:19:40+00:00",
+ "generatedAt": "2026-12-09T20:23:40+00:00",
  "offers": [
   {
    "asin": "B0H763RC81",
@@ -985,7 +985,7 @@
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
    "url": "https://www.amazon.it/dp/B076B3Q8JR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 32.2,
    "referencePrice": 39.1,
@@ -993,7 +993,7 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-09T05:19:51.665Z",
+   "checkedAt": "2026-12-09T20:19:54.353Z",
    "rating": 4.5,
    "reviewCount": 8841,
    "categoryPath": [
@@ -2045,17 +2045,17 @@
    "asin": "B0FJGBYK8B",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio Argento",
    "url": "https://www.amazon.it/dp/B0FJGBYK8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 225.91,
+   "referencePrice": 225.5,
    "referenceSource": "avg90",
-   "saving": 55.92,
+   "saving": 55.51,
    "discountPct": 25,
    "publishedAt": "2026-12-07T09:59:00.720Z",
-   "checkedAt": "2026-12-09T05:20:53.493Z",
+   "checkedAt": "2026-12-09T20:20:55.303Z",
    "rating": 4.4,
-   "reviewCount": 1935,
+   "reviewCount": 1937,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2113,9 +2113,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:11:52.741Z",
-   "checkedAt": "2026-12-09T05:21:44.024Z",
+   "checkedAt": "2026-12-09T20:21:40.632Z",
    "rating": 4.5,
-   "reviewCount": 298,
+   "reviewCount": 306,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2688,12 +2688,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 379,
-   "referencePrice": 494.13,
+   "referencePrice": 493.23,
    "referenceSource": "avg90",
-   "saving": 115.13,
+   "saving": 114.23,
    "discountPct": 23,
    "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-09T06:15:32.610Z",
+   "checkedAt": "2026-12-09T20:22:27.339Z",
    "rating": 4.7,
    "reviewCount": 187,
    "categoryPath": [
