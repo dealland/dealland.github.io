@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T13:24:40+00:00",
+ "generatedAt": "2026-12-09T14:06:44+00:00",
  "offers": [
+  {
+   "asin": "B0D4L8W1KY",
+   "title": "SEHMUA Telecamera Wi-Fi Esterno Batteria Senza Fili",
+   "url": "https://www.amazon.it/dp/B0D4L8W1KY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71W5dVMyGrL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 39.99,
+   "referencePrice": 66.02,
+   "referenceSource": "min30+avg90",
+   "saving": 26.03,
+   "discountPct": 39,
+   "publishedAt": "2026-12-09T14:05:24.715Z",
+   "checkedAt": "2026-12-09T14:05:24.715Z",
+   "rating": 4.5,
+   "reviewCount": 366,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0H41HFWW5",
    "title": "Corsair HARPOON v2 WIRELESS Mouse da Gioco – Nero",
@@ -665,15 +685,15 @@
    "asin": "B0D1RJYP78",
    "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
    "url": "https://www.amazon.it/dp/B0D1RJYP78?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 53.69,
+   "referencePrice": 53.61,
    "referenceSource": "avg90",
-   "saving": 13.7,
-   "discountPct": 26,
+   "saving": 13.62,
+   "discountPct": 25,
    "publishedAt": "2026-12-08T12:01:51.351Z",
-   "checkedAt": "2026-12-09T02:17:59.278Z",
+   "checkedAt": "2026-12-09T14:04:37.681Z",
    "rating": 4.6,
    "reviewCount": 562,
    "categoryPath": [
@@ -1193,7 +1213,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-09T00:15:22.126Z",
+   "checkedAt": "2026-12-09T14:03:42.065Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
