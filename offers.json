@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:17:40+00:00",
+ "generatedAt": "2026-12-09T16:21:49+00:00",
  "offers": [
   {
    "asin": "B0F1YS1QFS",
@@ -1025,15 +1025,15 @@
    "asin": "B0H762BFXJ",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
    "url": "https://www.amazon.it/dp/B0H762BFXJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SX679_.jpg",
    "category": "Informatica",
-   "price": 459,
+   "price": 439,
    "referencePrice": 529,
    "referenceSource": "min30",
-   "saving": 70,
-   "discountPct": 13,
+   "saving": 90,
+   "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-09T00:21:06.511Z",
+   "checkedAt": "2026-12-09T16:19:59.472Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -1985,7 +1985,7 @@
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
    "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -1993,9 +1993,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-09T00:22:50.597Z",
+   "checkedAt": "2026-12-09T16:21:02.512Z",
    "rating": 4.5,
-   "reviewCount": 2179,
+   "reviewCount": 2183,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -2025,7 +2025,7 @@
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
    "url": "https://www.amazon.it/dp/B0C2C8YG8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 259,
@@ -2033,7 +2033,7 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-09T00:20:04.103Z",
+   "checkedAt": "2026-12-09T16:19:03.658Z",
    "rating": 4.5,
    "reviewCount": 756,
    "categoryPath": [
@@ -2659,26 +2659,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0FHHV7BTG",
-   "title": "Logitech MX Master 4 per Mac, mouse Bluetooth ergonomico",
-   "url": "https://www.amazon.it/dp/B0FHHV7BTG",
-   "imageUrl": "https://m.media-amazon.com/images/I/61-t8ez-qtL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 99.99,
-   "referencePrice": 114.6,
-   "referenceSource": "avg90",
-   "saving": 14.61,
-   "discountPct": 13,
-   "publishedAt": "2026-12-07T00:15:02.258Z",
-   "checkedAt": "2026-12-09T00:18:59.672Z",
-   "rating": 4.6,
-   "reviewCount": 576,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
