@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:22:28+00:00",
+ "generatedAt": "2026-12-09T22:16:41+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -799,26 +799,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0DB1NG88R",
-   "title": "TCL NXTPAPER 14 - Tablet Wi-Fi Display NXTPAPER da 14 pollici 16GB RAM (8GB+8GB Ram expansion) 256GB ROM Batteria 10000mAh con fast charging 33W - Caricabatterie incluso, Grigio",
-   "url": "https://www.amazon.it/dp/B0DB1NG88R?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61A80jY2qYL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 269,
-   "referencePrice": 337.49,
-   "referenceSource": "min30",
-   "saving": 68.49,
-   "discountPct": 20,
-   "publishedAt": "2026-12-09T06:53:42.864Z",
-   "checkedAt": "2026-12-09T06:53:42.864Z",
-   "rating": 4.2,
-   "reviewCount": 350,
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
    ]
   },
   {
@@ -3105,7 +3085,7 @@
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 261,
    "referencePrice": 309,
@@ -3113,7 +3093,7 @@
    "saving": 48,
    "discountPct": 16,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-09T07:15:12.257Z",
+   "checkedAt": "2026-12-09T22:16:03.200Z",
    "rating": 4.2,
    "reviewCount": 521,
    "categoryPath": [
