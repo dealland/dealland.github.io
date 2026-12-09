@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T10:26:11+00:00",
+ "generatedAt": "2026-12-09T10:38:41+00:00",
  "offers": [
+  {
+   "asin": "B0H7656PXT",
+   "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS Intel Core 7 350, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
+   "url": "https://www.amazon.it/dp/B0H7656PXT",
+   "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 649,
+   "referencePrice": 837.8,
+   "referenceSource": "avg90",
+   "saving": 188.8,
+   "discountPct": 23,
+   "publishedAt": "2026-12-09T10:34:42.508Z",
+   "checkedAt": "2026-12-09T10:34:42.508Z",
+   "rating": 4.1,
+   "reviewCount": 13,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B08YFKP9FN",
    "title": "HP Renew, Zaino per Notebook Fino a 15.6”, Creato con Materiale Reciclato, Scomparto Computer o Tablet Dedicato, Tasche Interne ed Esterne Imbottite, Spallacci Regolabili, Impermeabile, Grigio",
