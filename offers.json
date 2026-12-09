@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T16:42:50+00:00",
+ "generatedAt": "2026-12-09T16:59:38+00:00",
  "offers": [
+  {
+   "asin": "B0HFWHQNNK",
+   "title": "Samsung Monitor Gaming Odyssey G55H (LS32HG552EUXEN), Curvo, 32\"",
+   "url": "https://www.amazon.it/dp/B0HFWHQNNK?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/814NercCxML._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 209.06,
+   "referencePrice": 249.3,
+   "referenceSource": "avg90",
+   "saving": 40.24,
+   "discountPct": 16,
+   "publishedAt": "2026-12-09T16:57:14.076Z",
+   "checkedAt": "2026-12-09T16:57:14.076Z",
+   "rating": 4.3,
+   "reviewCount": 1595,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B0DF7HZ6SJ",
    "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
