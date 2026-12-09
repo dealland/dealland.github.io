@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T16:21:49+00:00",
+ "generatedAt": "2026-12-09T16:25:50+00:00",
  "offers": [
+  {
+   "asin": "B0GQHNLGB6",
+   "title": "ASUS ROG Zephyrus Duo (2026), doppio display 16\" OLED, NVIDIA GeForce RTX 5070 Ti, processore Intel® Core™ Ultra 9 386H, 32GB di RAM, 1TB di SSD, WIN11 Home, Layout ITA.",
+   "url": "https://www.amazon.it/dp/B0GQHNLGB6",
+   "imageUrl": "https://m.media-amazon.com/images/I/710DkzEC3-L._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 3320.19,
+   "referencePrice": 4028.89,
+   "referenceSource": "avg90",
+   "saving": 708.7,
+   "discountPct": 18,
+   "publishedAt": "2026-12-09T16:23:00.094Z",
+   "checkedAt": "2026-12-09T16:23:00.094Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
@@ -1965,7 +1985,7 @@
    "asin": "B079T5Q8D1",
    "title": "INTERPHONE LINK - Doppio - Interfono Bluetooth da Casco per Moto, Uso Pilota - Pilota, Distanza 300Mt, Autonomia Fino a 20 Ore, Mp3, GPS, Impermeabile, Universale.",
    "url": "https://www.amazon.it/dp/B079T5Q8D1?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 99.9,
    "referencePrice": 120.52,
@@ -1973,7 +1993,7 @@
    "saving": 20.62,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-09T01:15:22.637Z",
+   "checkedAt": "2026-12-09T16:21:59.525Z",
    "rating": 4.2,
    "reviewCount": 1205,
    "categoryPath": [
