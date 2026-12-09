@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:17:58+00:00",
+ "generatedAt": "2026-12-09T12:22:00+00:00",
  "offers": [
   {
    "asin": "B09CMFKQJ2",
@@ -522,26 +522,6 @@
    ]
   },
   {
-   "asin": "B0BRK9HPL4",
-   "title": "Acer Nitro V 16 AI | Notebook Gaming | AMD Ryzen™ 7 | RTX 5050 | 16GB | 1TB",
-   "url": "https://www.amazon.it/dp/B0BRK9HPL4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81Y0Zv0T8lL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 1088.08,
-   "referencePrice": 1457.59,
-   "referenceSource": "avg90",
-   "saving": 369.51,
-   "discountPct": 25,
-   "publishedAt": "2026-12-08T14:41:52.039Z",
-   "checkedAt": "2026-12-08T20:35:12.268Z",
-   "rating": 4,
-   "reviewCount": 2,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
    "url": "https://www.amazon.it/dp/B076B3Q8JR?th=1",
@@ -744,8 +724,8 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 839,
    "referencePrice": 1169,
@@ -753,7 +733,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-08T20:32:10.884Z",
+   "checkedAt": "2026-12-09T12:18:13.933Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
@@ -1664,18 +1644,18 @@
   {
    "asin": "B0CKTYX6RG",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Rosa peonia",
-   "url": "https://www.amazon.it/dp/B0CKTYX6RG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61Kn0llwKHL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CKTYX6RG",
+   "imageUrl": "https://m.media-amazon.com/images/I/61Kn0llwKHL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 169,
-   "referencePrice": 203.33,
+   "referencePrice": 203.01,
    "referenceSource": "avg90",
-   "saving": 34.33,
+   "saving": 34.01,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:58:05.413Z",
-   "checkedAt": "2026-12-09T03:16:11.765Z",
+   "checkedAt": "2026-12-09T12:20:59.572Z",
    "rating": 4.4,
-   "reviewCount": 1935,
+   "reviewCount": 1937,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1688,14 +1668,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 198.93,
+   "referencePrice": 198.81,
    "referenceSource": "avg90",
-   "saving": 28.94,
-   "discountPct": 15,
+   "saving": 28.82,
+   "discountPct": 14,
    "publishedAt": "2026-12-07T09:57:01.518Z",
-   "checkedAt": "2026-12-09T03:15:13.273Z",
+   "checkedAt": "2026-12-09T12:20:07.651Z",
    "rating": 4.4,
-   "reviewCount": 1935,
+   "reviewCount": 1937,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
