@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:15:42+00:00",
+ "generatedAt": "2026-12-09T11:19:50+00:00",
  "offers": [
   {
    "asin": "B0C7Z279CP",
@@ -265,7 +265,7 @@
    "asin": "B076YRSWGW",
    "title": "Amazon Basics Hub USB-A 3.1 con alimentatore - 65 W (20 V/3,25 A), Hub a 10 porte, Nero",
    "url": "https://www.amazon.it/dp/B076YRSWGW",
-   "imageUrl": "https://m.media-amazon.com/images/I/71pN-e1hNnS._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71pN-e1hNnS._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 33.24,
    "referencePrice": 40.37,
@@ -273,7 +273,7 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-08T20:00:40.495Z",
+   "checkedAt": "2026-12-09T11:18:58.291Z",
    "rating": 4.3,
    "reviewCount": 1740,
    "categoryPath": [
@@ -284,8 +284,8 @@
   {
    "asin": "B0B82MS3S4",
    "title": "Lowepro Trekker Lite HP 100, Zaino per Macchina Fotografica Compatto con Tasca per Tablet, Borsa per Fotocamere Mirrorless con Sensore a Goccia, Sistema di Compressione UltraCinch, Nero",
-   "url": "https://www.amazon.it/dp/B0B82MS3S4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0B82MS3S4",
+   "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 44,
    "referencePrice": 55,
@@ -293,7 +293,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-08T19:32:22.797Z",
+   "checkedAt": "2026-12-09T11:18:00.643Z",
    "rating": 4.2,
    "reviewCount": 105,
    "categoryPath": [
@@ -1964,18 +1964,18 @@
   {
    "asin": "B07W6HSTNR",
    "title": "Logitech G G502 X Mouse Gaming Cablato",
-   "url": "https://www.amazon.it/dp/B07W6HSTNR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07W6HSTNR",
+   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 47.39,
-   "referencePrice": 53.38,
+   "referencePrice": 53.29,
    "referenceSource": "avg90",
-   "saving": 5.99,
+   "saving": 5.9,
    "discountPct": 11,
    "publishedAt": "2026-12-07T08:23:16.114Z",
-   "checkedAt": "2026-12-08T19:20:10.859Z",
+   "checkedAt": "2026-12-09T11:16:56.305Z",
    "rating": 4.3,
-   "reviewCount": 1714,
+   "reviewCount": 1715,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1984,18 +1984,18 @@
   {
    "asin": "B0FDKRX5G9",
    "title": "Bose QuietComfort Ultra (2ª Gen) cuffie wireless over-ear con Bluetooth, audio spaziale, cancellazione del rumore, microfono, durata della batteria fino a 30 ore, bianco fumo",
-   "url": "https://www.amazon.it/dp/B0FDKRX5G9",
-   "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0FDKRX5G9?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 329,
-   "referencePrice": 381.81,
+   "referencePrice": 381.43,
    "referenceSource": "avg90",
-   "saving": 52.81,
+   "saving": 52.43,
    "discountPct": 14,
    "publishedAt": "2026-12-07T08:22:15.880Z",
-   "checkedAt": "2026-12-08T19:19:13.430Z",
+   "checkedAt": "2026-12-09T11:16:11.766Z",
    "rating": 4.3,
-   "reviewCount": 3263,
+   "reviewCount": 3274,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
