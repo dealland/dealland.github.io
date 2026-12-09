@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:20:14+00:00",
+ "generatedAt": "2026-12-09T17:24:25+00:00",
  "offers": [
   {
    "asin": "B0HFWHQNNK",
@@ -1027,15 +1027,15 @@
    "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 80.4,
-   "referencePrice": 100.32,
+   "price": 83.35,
+   "referencePrice": 100.33,
    "referenceSource": "avg90",
-   "saving": 19.92,
-   "discountPct": 20,
+   "saving": 16.98,
+   "discountPct": 17,
    "publishedAt": "2026-12-08T11:36:21.477Z",
-   "checkedAt": "2026-12-09T01:21:25.384Z",
+   "checkedAt": "2026-12-09T17:20:48.338Z",
    "rating": 4.4,
-   "reviewCount": 2535,
+   "reviewCount": 2541,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3065,7 +3065,7 @@
    "asin": "B0CWS5461M",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
    "url": "https://www.amazon.it/dp/B0CWS5461M",
-   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -3073,9 +3073,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-09T02:15:21.602Z",
+   "checkedAt": "2026-12-09T17:21:43.347Z",
    "rating": 4.5,
-   "reviewCount": 2179,
+   "reviewCount": 2183,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
