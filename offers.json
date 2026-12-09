@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T11:32:00+00:00",
+ "generatedAt": "2026-12-09T11:36:05+00:00",
  "offers": [
+  {
+   "asin": "B0H62T8RPM",
+   "title": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
+   "url": "https://www.amazon.it/dp/B0H62T8RPM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 848.99,
+   "referencePrice": 1003.59,
+   "referenceSource": "avg90",
+   "saving": 154.6,
+   "discountPct": 15,
+   "publishedAt": "2026-12-09T11:34:39.892Z",
+   "checkedAt": "2026-12-09T11:34:39.892Z",
+   "rating": 4.5,
+   "reviewCount": 229,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0DCW7MST8",
    "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
