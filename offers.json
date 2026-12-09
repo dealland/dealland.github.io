@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:18:03+00:00",
+ "generatedAt": "2026-12-09T15:22:20+00:00",
  "offers": [
   {
    "asin": "B08S9BLC36",
@@ -2045,15 +2045,15 @@
    "asin": "B0HHMHVTQM",
    "title": "S200 Smartwatch Uomo con Pompa ad Aria, Pressione Sanguigna, ECG HRV, Nero",
    "url": "https://www.amazon.it/dp/B0HHMHVTQM",
-   "imageUrl": "https://m.media-amazon.com/images/I/7122-OGZM7L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/7122-OGZM7L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 199.99,
-   "referencePrice": 259.87,
+   "referencePrice": 259.41,
    "referenceSource": "avg90",
-   "saving": 59.88,
+   "saving": 59.42,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:35:40.920Z",
-   "checkedAt": "2026-12-08T23:59:22.288Z",
+   "checkedAt": "2026-12-09T15:19:33.589Z",
    "rating": 3.9,
    "reviewCount": 16,
    "categoryPath": [
@@ -2124,7 +2124,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -2133,7 +2133,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-09T14:20:24.588Z",
+   "checkedAt": "2026-12-09T15:20:34.255Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2193,7 +2193,7 @@
    "saving": 6.43,
    "discountPct": 13,
    "publishedAt": "2026-12-07T08:26:41.524Z",
-   "checkedAt": "2026-12-08T23:53:51.915Z",
+   "checkedAt": "2026-12-09T15:18:28.879Z",
    "rating": 4.8,
    "reviewCount": 23,
    "categoryPath": [
