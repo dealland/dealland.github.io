@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T20:23:40+00:00",
+ "generatedAt": "2026-12-09T20:27:55+00:00",
  "offers": [
+  {
+   "asin": "B07VSV1346",
+   "title": "Amazon Basics, 200 batterie alcaline industriali AA, 1,5 Volt, durata 5 anni",
+   "url": "https://www.amazon.it/dp/B07VSV1346?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81FmUDq0AsL._AC_SY355_.jpg",
+   "category": "Elettronica",
+   "price": 30.98,
+   "referencePrice": 34.81,
+   "referenceSource": "min30",
+   "saving": 3.83,
+   "discountPct": 11,
+   "publishedAt": "2026-12-09T20:24:16.441Z",
+   "checkedAt": "2026-12-09T20:24:16.441Z",
+   "rating": 4.6,
+   "reviewCount": 103395,
+   "categoryPath": [
+    "Elettronica",
+    "Pile e caricabatterie"
+   ]
+  },
   {
    "asin": "B0H763RC81",
    "title": "Lenovo IdeaPad 5 2in1 Notebook Display 14\" Touch IPS, Intel Core Ultra 5 322, RAM 16GB, 512GB SSD, Digital Pen inclusa, Windows 11, Tastiera italiana QWERTY,Chassis in alluminio-Caricatore non incluso",
