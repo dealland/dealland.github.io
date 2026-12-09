@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:19:56+00:00",
+ "generatedAt": "2026-12-09T00:24:00+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -444,7 +444,7 @@
   {
    "asin": "B0H762BFXJ",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H762BFXJ",
+   "url": "https://www.amazon.it/dp/B0H762BFXJ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 459,
@@ -453,7 +453,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-08T11:05:51.865Z",
+   "checkedAt": "2026-12-09T00:21:06.511Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -1444,7 +1444,7 @@
   {
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
+   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
    "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -1453,7 +1453,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-08T11:16:18.842Z",
+   "checkedAt": "2026-12-09T00:22:50.597Z",
    "rating": 4.5,
    "reviewCount": 2179,
    "categoryPath": [
@@ -1464,16 +1464,16 @@
   {
    "asin": "B09BFQDN61",
    "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B09BFQDN61",
+   "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 164.99,
-   "referencePrice": 206.66,
+   "referencePrice": 206.29,
    "referenceSource": "avg90",
-   "saving": 41.67,
+   "saving": 41.3,
    "discountPct": 20,
    "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-08T11:15:25.131Z",
+   "checkedAt": "2026-12-09T00:21:54.684Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -1493,7 +1493,7 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-08T10:23:59.409Z",
+   "checkedAt": "2026-12-09T00:20:04.103Z",
    "rating": 4.5,
    "reviewCount": 756,
    "categoryPath": [
