@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T14:36:00+00:00",
+ "generatedAt": "2026-12-09T15:09:47+00:00",
  "offers": [
+  {
+   "asin": "B08S9BLC36",
+   "title": "Corsair Corsair Vengeance RGB PRO 32GB (2 x 16GB) DDR4 Fino a 3200MHz (PC4-25600) CL16 Memoria Desktop - Bianco, 2 x 16GB",
+   "url": "https://www.amazon.it/dp/B08S9BLC36?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71C1X+25Q+L._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 294.99,
+   "referencePrice": 330.78,
+   "referenceSource": "min30",
+   "saving": 35.79,
+   "discountPct": 11,
+   "publishedAt": "2026-12-09T15:09:12.476Z",
+   "checkedAt": "2026-12-09T15:09:12.476Z",
+   "rating": 4.7,
+   "reviewCount": 10060,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0F2NCQYTX",
    "title": "Xbox Controller Wireless – Robot White Series X|S, One, PC, TV, dispositivi mobili e altro",
