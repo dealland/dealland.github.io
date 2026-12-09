@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T14:27:41+00:00",
+ "generatedAt": "2026-12-09T14:36:00+00:00",
  "offers": [
+  {
+   "asin": "B0F2NCQYTX",
+   "title": "Xbox Controller Wireless – Robot White Series X|S, One, PC, TV, dispositivi mobili e altro",
+   "url": "https://www.amazon.it/dp/B0F2NCQYTX",
+   "imageUrl": "https://m.media-amazon.com/images/I/61HY+V2taqL._AC_SX342_SY445_QL70_ML2_.jpg",
+   "category": "Videogiochi",
+   "price": 47.99,
+   "referencePrice": 54.65,
+   "referenceSource": "avg90",
+   "saving": 6.66,
+   "discountPct": 12,
+   "publishedAt": "2026-12-09T14:32:42.083Z",
+   "checkedAt": "2026-12-09T14:32:42.083Z",
+   "rating": 4.6,
+   "reviewCount": 2551,
+   "categoryPath": [
+    "Videogiochi",
+    "Xbox Series X e S"
+   ]
+  },
   {
    "asin": "B0F38FQ1SZ",
    "title": "XGIMI MoGo 4 Laser Proiettore Portatile con 4 Filtri, 550 Lumen ISO",
