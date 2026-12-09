@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:15:30+00:00",
+ "generatedAt": "2026-12-09T23:19:44+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -765,7 +765,7 @@
    "asin": "B0F1W5FDW7",
    "title": "Hisense 40E43QT Smart TV 40\" Direct LED Full HD (1080p) HDR10 - Borderless",
    "url": "https://www.amazon.it/dp/B0F1W5FDW7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Il-1fGAJL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il-1fGAJL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 199,
    "referencePrice": 233.06,
@@ -773,7 +773,7 @@
    "saving": 34.06,
    "discountPct": 15,
    "publishedAt": "2026-12-09T08:18:53.250Z",
-   "checkedAt": "2026-12-09T08:18:53.250Z",
+   "checkedAt": "2026-12-09T23:18:04.761Z",
    "rating": 4.3,
    "reviewCount": 512,
    "categoryPath": [
@@ -2925,7 +2925,7 @@
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 799,
    "referencePrice": 1249,
@@ -2933,7 +2933,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-09T08:16:02.853Z",
+   "checkedAt": "2026-12-09T23:16:58.623Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2944,7 +2944,7 @@
   {
    "asin": "B0FG2J9ZNM",
    "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
-   "url": "https://www.amazon.it/dp/B0FG2J9ZNM",
+   "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 14.99,
@@ -2953,9 +2953,9 @@
    "saving": 5.58,
    "discountPct": 27,
    "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-09T08:15:11.541Z",
+   "checkedAt": "2026-12-09T23:16:04.769Z",
    "rating": 4.7,
-   "reviewCount": 10532,
+   "reviewCount": 10530,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
