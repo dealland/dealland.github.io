@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T20:40:36+00:00",
+ "generatedAt": "2026-12-09T21:05:26+00:00",
  "offers": [
+  {
+   "asin": "B0DG9X4WHW",
+   "title": "HyperX QuadCast 2 S, Microfono USB-C, 32 bit/192 kHz, 100+ LED aRGB, Nero",
+   "url": "https://www.amazon.it/dp/B0DG9X4WHW",
+   "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 141.36,
+   "referencePrice": 160.69,
+   "referenceSource": "avg90",
+   "saving": 19.33,
+   "discountPct": 12,
+   "publishedAt": "2026-12-09T21:02:14.755Z",
+   "checkedAt": "2026-12-09T21:02:14.755Z",
+   "rating": 4.6,
+   "reviewCount": 37827,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B07VSV1346",
    "title": "Amazon Basics, 200 batterie alcaline industriali AA, 1,5 Volt, durata 5 anni",
