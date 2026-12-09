@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T10:46:50+00:00",
+ "generatedAt": "2026-12-09T10:50:56+00:00",
  "offers": [
+  {
+   "asin": "B0H262LDPL",
+   "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
+   "url": "https://www.amazon.it/dp/B0H262LDPL",
+   "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 449,
+   "referencePrice": 519.94,
+   "referenceSource": "avg90",
+   "saving": 70.94,
+   "discountPct": 14,
+   "publishedAt": "2026-12-09T10:50:12.158Z",
+   "checkedAt": "2026-12-09T10:50:12.158Z",
+   "rating": 4,
+   "reviewCount": 19,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0H7656PXT",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS Intel Core 7 350, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
