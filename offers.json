@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T19:25:11+00:00",
+ "generatedAt": "2026-12-09T20:02:57+00:00",
  "offers": [
+  {
+   "asin": "B0DH59QTR6",
+   "title": "AOC Gaming Monitor AG346UCDAM 34\" Curvo 3440x1440, UW-QHD, 175Hz, QD-OLED Panel, 0.03ms GtG, USB Hub Speakers, Height Adjustment, (HDMI2x 2.0 DP 1x 1.4) HDR400 TB, FreeSync Prem. G-Sync Comp., Nero",
+   "url": "https://www.amazon.it/dp/B0DH59QTR6?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71268JXMQeL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 519.76,
+   "referencePrice": 601.91,
+   "referenceSource": "avg90",
+   "saving": 82.15,
+   "discountPct": 14,
+   "publishedAt": "2026-12-09T20:02:14.248Z",
+   "checkedAt": "2026-12-09T20:02:14.248Z",
+   "rating": 4.5,
+   "reviewCount": 53,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
