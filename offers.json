@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T08:29:00+00:00",
+ "generatedAt": "2026-12-09T08:41:44+00:00",
  "offers": [
+  {
+   "asin": "B0BWSRLXXC",
+   "title": "HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox, Nero",
+   "url": "https://www.amazon.it/dp/B0BWSRLXXC",
+   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX342_SY445_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 19.99,
+   "referencePrice": 33.49,
+   "referenceSource": "avg90",
+   "saving": 13.5,
+   "discountPct": 40,
+   "publishedAt": "2026-12-09T08:38:12.182Z",
+   "checkedAt": "2026-12-09T08:38:12.182Z",
+   "rating": 4.4,
+   "reviewCount": 2333,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0GGJ3HCWV",
    "title": "HUAWEI Band 11 Pro Smart Watch, Tracker di Fitness, 5ATM, Blu",
