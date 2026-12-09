@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:26:14+00:00",
+ "generatedAt": "2026-12-09T12:30:37+00:00",
  "offers": [
   {
    "asin": "B0HBZ4DSLC",
@@ -1544,8 +1544,8 @@
   {
    "asin": "B0DCWBT22Y",
    "title": "SanDisk 256GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCWBT22Y?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SY355_.jpg",
+   "url": "https://www.amazon.it/dp/B0DCWBT22Y",
+   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 70.3,
    "referencePrice": 87.99,
@@ -1553,9 +1553,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-09T03:20:25.236Z",
+   "checkedAt": "2026-12-09T12:29:00.810Z",
    "rating": 4.7,
-   "reviewCount": 122368,
+   "reviewCount": 122410,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
