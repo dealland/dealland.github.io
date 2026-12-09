@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T22:16:41+00:00",
+ "generatedAt": "2026-12-09T22:21:01+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -993,7 +993,7 @@
    "saving": 26.74,
    "discountPct": 25,
    "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-09T07:24:02.274Z",
+   "checkedAt": "2026-12-09T22:20:43.845Z",
    "rating": 4.4,
    "reviewCount": 170,
    "categoryPath": [
@@ -1664,16 +1664,16 @@
   {
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
-   "url": "https://www.amazon.it/dp/B0CM28TPBY",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 197.04,
+   "referencePrice": 196.93,
    "referenceSource": "avg90",
-   "saving": 24.04,
+   "saving": 23.93,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-09T07:17:12.828Z",
+   "checkedAt": "2026-12-09T22:17:01.295Z",
    "rating": 4.3,
    "reviewCount": 1595,
    "categoryPath": [
@@ -2964,7 +2964,7 @@
   {
    "asin": "B08XJPC2Y6",
    "title": "UGREEN Cavo USB Type-C 3.0 5Gbps 3A Ricarica Rapida Nylon Intrecciato (2M)",
-   "url": "https://www.amazon.it/dp/B08XJPC2Y6?th=1",
+   "url": "https://www.amazon.it/dp/B08XJPC2Y6",
    "imageUrl": "https://m.media-amazon.com/images/I/61bDJpFDUQL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 10.99,
@@ -2973,7 +2973,7 @@
    "saving": 3,
    "discountPct": 21,
    "publishedAt": "2026-12-06T11:24:18.478Z",
-   "checkedAt": "2026-12-09T07:23:04.204Z",
+   "checkedAt": "2026-12-09T22:19:48.234Z",
    "rating": 4.6,
    "reviewCount": 7319,
    "categoryPath": [
@@ -3033,7 +3033,7 @@
    "saving": 4.33,
    "discountPct": 15,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-09T07:19:52.207Z",
+   "checkedAt": "2026-12-09T22:18:57.644Z",
    "rating": 4.4,
    "reviewCount": 12599,
    "categoryPath": [
@@ -3073,7 +3073,7 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-09T07:18:49.432Z",
+   "checkedAt": "2026-12-09T22:18:05.289Z",
    "rating": 4.6,
    "reviewCount": 98,
    "categoryPath": [
