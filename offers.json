@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-09T08:16:32+00:00",
+ "generatedAt": "2026-12-09T08:20:48+00:00",
  "offers": [
+  {
+   "asin": "B0F1W5FDW7",
+   "title": "Hisense 40E43QT Smart TV 40\" Direct LED Full HD (1080p) HDR10 - Borderless",
+   "url": "https://www.amazon.it/dp/B0F1W5FDW7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il-1fGAJL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 199,
+   "referencePrice": 233.06,
+   "referenceSource": "min30",
+   "saving": 34.06,
+   "discountPct": 15,
+   "publishedAt": "2026-12-09T08:18:53.250Z",
+   "checkedAt": "2026-12-09T08:18:53.250Z",
+   "rating": 4.3,
+   "reviewCount": 512,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0HM35C1RB",
    "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
@@ -993,9 +1013,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-08T17:19:51.696Z",
+   "checkedAt": "2026-12-09T08:19:49.137Z",
    "rating": 4.5,
-   "reviewCount": 298,
+   "reviewCount": 306,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1004,18 +1024,18 @@
   {
    "asin": "B0CL929HFX",
    "title": "Amazon Basics Batterie con caricabatterie a 4 alloggiamenti, spina UE, 4 AAA 800mAh + 4 AA 2000mAh, Nero, 8 unità",
-   "url": "https://www.amazon.it/dp/B0CL929HFX",
-   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CL929HFX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 21.01,
-   "referencePrice": 30.62,
+   "referencePrice": 30.54,
    "referenceSource": "avg90",
-   "saving": 9.61,
+   "saving": 9.53,
    "discountPct": 31,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-08T17:20:42.701Z",
+   "checkedAt": "2026-12-09T08:20:39.773Z",
    "rating": 4.3,
-   "reviewCount": 1022,
+   "reviewCount": 1023,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
