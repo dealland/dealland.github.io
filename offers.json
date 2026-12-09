@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-09T12:30:37+00:00",
+ "generatedAt": "2026-12-09T13:08:00+00:00",
  "offers": [
+  {
+   "asin": "B0H41HFWW5",
+   "title": "Corsair HARPOON v2 WIRELESS Mouse da Gioco – Nero",
+   "url": "https://www.amazon.it/dp/B0H41HFWW5",
+   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SX679_.jpg",
+   "category": "Videogiochi",
+   "price": 49.99,
+   "referencePrice": 69.99,
+   "referenceSource": "min30",
+   "saving": 20,
+   "discountPct": 29,
+   "publishedAt": "2026-12-09T13:05:02.991Z",
+   "checkedAt": "2026-12-09T13:05:02.991Z",
+   "rating": 4.4,
+   "reviewCount": 97,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
+  {
+   "asin": "B0C53DNY4X",
+   "title": "Lexar NM620 SSD Interno 256GB, M.2 2280 PCIe Gen3x4 NVMe 1.4, Fino a 3500 MB/s in Lettura, 1300 MB/s in Scrittura, Unità a stato Solido Interno 3D Flash NAND per appassionati di PC e giocatori",
+   "url": "https://www.amazon.it/dp/B0C53DNY4X",
+   "imageUrl": "https://m.media-amazon.com/images/I/617O6QE6K2L._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 49.99,
+   "referencePrice": 85.85,
+   "referenceSource": "min30+avg90",
+   "saving": 35.86,
+   "discountPct": 42,
+   "publishedAt": "2026-12-09T13:04:04.840Z",
+   "checkedAt": "2026-12-09T13:04:04.840Z",
+   "rating": 4.6,
+   "reviewCount": 496,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0HBZ4DSLC",
    "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
