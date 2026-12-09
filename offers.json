@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:20:02+00:00",
+ "generatedAt": "2026-12-09T03:24:10+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -1205,15 +1205,15 @@
    "asin": "B0DNNHVJY6",
    "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
    "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 101.01,
+   "referencePrice": 100.76,
    "referenceSource": "avg90",
-   "saving": 21.02,
+   "saving": 20.77,
    "discountPct": 21,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-08T13:17:21.026Z",
+   "checkedAt": "2026-12-09T03:21:26.662Z",
    "rating": 4.5,
    "reviewCount": 676,
    "categoryPath": [
@@ -1225,7 +1225,7 @@
    "asin": "B0DCWBT22Y",
    "title": "SanDisk 256GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
    "url": "https://www.amazon.it/dp/B0DCWBT22Y?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 70.3,
    "referencePrice": 87.99,
@@ -1233,7 +1233,7 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-08T13:16:35.264Z",
+   "checkedAt": "2026-12-09T03:20:25.236Z",
    "rating": 4.7,
    "reviewCount": 122368,
    "categoryPath": [
