@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:24:25+00:00",
+ "generatedAt": "2026-12-09T17:36:51+00:00",
  "offers": [
   {
    "asin": "B0HFWHQNNK",
@@ -2084,7 +2084,7 @@
   {
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
+   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -2093,7 +2093,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-09T16:21:02.512Z",
+   "checkedAt": "2026-12-09T17:36:01.581Z",
    "rating": 4.5,
    "reviewCount": 2183,
    "categoryPath": [
