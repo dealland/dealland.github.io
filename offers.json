@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:16:00+00:00",
+ "generatedAt": "2026-12-09T03:20:02+00:00",
  "offers": [
   {
    "asin": "B076YRSWGW",
@@ -1245,7 +1245,7 @@
    "asin": "B07JYHV373",
    "title": "Uncharted Collection - Classics - Playstation 4",
    "url": "https://www.amazon.it/dp/B07JYHV373",
-   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX466_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
    "referencePrice": 16.24,
@@ -1253,7 +1253,7 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-08T13:07:40.737Z",
+   "checkedAt": "2026-12-09T03:18:43.579Z",
    "rating": 4.7,
    "reviewCount": 2290,
    "categoryPath": [
@@ -1265,7 +1265,7 @@
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
    "url": "https://www.amazon.it/dp/B07XM8YMFJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX450_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
    "referencePrice": 57.25,
@@ -1273,7 +1273,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-08T13:15:33.736Z",
+   "checkedAt": "2026-12-09T03:19:33.285Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
@@ -1284,7 +1284,7 @@
   {
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
+   "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 23.99,
@@ -1293,7 +1293,7 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-08T12:21:38.516Z",
+   "checkedAt": "2026-12-09T03:17:58.574Z",
    "rating": 4.5,
    "reviewCount": 1375,
    "categoryPath": [
@@ -1304,7 +1304,7 @@
   {
    "asin": "B0F9KDG3GG",
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
-   "url": "https://www.amazon.it/dp/B0F9KDG3GG?th=1",
+   "url": "https://www.amazon.it/dp/B0F9KDG3GG",
    "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 49,
@@ -1313,7 +1313,7 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-08T12:20:51.152Z",
+   "checkedAt": "2026-12-09T03:17:07.990Z",
    "rating": 4.1,
    "reviewCount": 355,
    "categoryPath": [
@@ -1344,16 +1344,16 @@
   {
    "asin": "B0CKTYX6RG",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Rosa peonia",
-   "url": "https://www.amazon.it/dp/B0CKTYX6RG",
+   "url": "https://www.amazon.it/dp/B0CKTYX6RG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61Kn0llwKHL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 169,
-   "referencePrice": 203.86,
+   "referencePrice": 203.33,
    "referenceSource": "avg90",
-   "saving": 34.86,
+   "saving": 34.33,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:58:05.413Z",
-   "checkedAt": "2026-12-08T12:19:01.628Z",
+   "checkedAt": "2026-12-09T03:16:11.765Z",
    "rating": 4.4,
    "reviewCount": 1935,
    "categoryPath": [
