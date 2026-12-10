@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T02:48:40+00:00",
+ "generatedAt": "2026-12-10T03:18:00+00:00",
  "offers": [
   {
    "asin": "B0D72YCKCT",
@@ -633,7 +633,7 @@
    "saving": 12.75,
    "discountPct": 38,
    "publishedAt": "2026-12-09T10:56:13.600Z",
-   "checkedAt": "2026-12-09T10:56:13.600Z",
+   "checkedAt": "2026-12-10T03:17:07.662Z",
    "rating": 4.3,
    "reviewCount": 79,
    "categoryPath": [
@@ -645,15 +645,15 @@
    "asin": "B0H262LDPL",
    "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
    "url": "https://www.amazon.it/dp/B0H262LDPL",
-   "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SX679_.jpg",
    "category": "Informatica",
-   "price": 449,
-   "referencePrice": 519.94,
+   "price": 429,
+   "referencePrice": 517.79,
    "referenceSource": "avg90",
-   "saving": 70.94,
-   "discountPct": 14,
+   "saving": 88.79,
+   "discountPct": 17,
    "publishedAt": "2026-12-09T10:50:12.158Z",
-   "checkedAt": "2026-12-09T10:50:12.158Z",
+   "checkedAt": "2026-12-10T03:16:10.698Z",
    "rating": 4,
    "reviewCount": 19,
    "categoryPath": [
@@ -2004,8 +2004,8 @@
   {
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
-   "url": "https://www.amazon.it/dp/B07XM8YMFJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07XM8YMFJ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
    "referencePrice": 57.25,
@@ -2013,7 +2013,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-09T10:44:12.062Z",
+   "checkedAt": "2026-12-10T03:15:20.634Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
