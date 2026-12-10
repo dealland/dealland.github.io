@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T10:24:28+00:00",
+ "generatedAt": "2026-12-10T10:58:01+00:00",
  "offers": [
   {
    "asin": "B0982YB4HZ",
@@ -2584,18 +2584,18 @@
   {
    "asin": "B07W6HSTNR",
    "title": "Logitech G G502 X Mouse Gaming Cablato",
-   "url": "https://www.amazon.it/dp/B07W6HSTNR",
-   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07W6HSTNR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 47.39,
-   "referencePrice": 53.2,
+   "referencePrice": 53.15,
    "referenceSource": "avg90",
-   "saving": 5.81,
+   "saving": 5.76,
    "discountPct": 11,
    "publishedAt": "2026-12-07T08:23:16.114Z",
-   "checkedAt": "2026-12-10T03:21:47.583Z",
+   "checkedAt": "2026-12-10T10:54:25.435Z",
    "rating": 4.3,
-   "reviewCount": 1715,
+   "reviewCount": 1716,
    "categoryPath": [
     "Videogiochi",
     "PC"
