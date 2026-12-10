@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T16:32:07+00:00",
+ "generatedAt": "2026-12-10T16:48:37+00:00",
  "offers": [
+  {
+   "asin": "B0DD3WC9MB",
+   "title": "Cudy 4G N300 Wi-Fi Router, USB-C, Slot Nano SIM, OpenWRT, LT300",
+   "url": "https://www.amazon.it/dp/B0DD3WC9MB",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 36.46,
+   "referencePrice": 42.9,
+   "referenceSource": "min30",
+   "saving": 6.44,
+   "discountPct": 15,
+   "publishedAt": "2026-12-10T16:45:11.429Z",
+   "checkedAt": "2026-12-10T16:45:11.429Z",
+   "rating": 4.2,
+   "reviewCount": 1563,
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ]
+  },
   {
    "asin": "B09Y9FJDG9",
    "title": "Fractal Design North Chalk White Tempered Glass Clear - Frontale in rovere - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
