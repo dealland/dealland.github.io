@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:02:28+00:00",
+ "generatedAt": "2026-12-10T11:10:49+00:00",
  "offers": [
   {
    "asin": "B0GQLWNHY9",
@@ -1665,7 +1665,7 @@
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
    "url": "https://www.amazon.it/dp/B07TKGGJ1T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 29.99,
    "referencePrice": 54.9,
@@ -1673,7 +1673,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-10T08:21:52.195Z",
+   "checkedAt": "2026-12-10T11:09:25.404Z",
    "rating": 4.7,
    "reviewCount": 3568,
    "categoryPath": [
@@ -3304,18 +3304,18 @@
   {
    "asin": "B0CX95S55W",
    "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
-   "url": "https://www.amazon.it/dp/B0CX95S55W",
+   "url": "https://www.amazon.it/dp/B0CX95S55W?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 57.35,
+   "referencePrice": 57.23,
    "referenceSource": "avg90",
-   "saving": 12.36,
-   "discountPct": 22,
+   "saving": 12.24,
+   "discountPct": 21,
    "publishedAt": "2026-12-04T17:49:27.952Z",
-   "checkedAt": "2026-12-09T17:18:12.944Z",
+   "checkedAt": "2026-12-10T11:10:14.682Z",
    "rating": 4.7,
-   "reviewCount": 8758,
+   "reviewCount": 8508,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
