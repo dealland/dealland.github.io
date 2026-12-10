@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:23:54+00:00",
+ "generatedAt": "2026-12-10T18:28:01+00:00",
  "offers": [
   {
    "asin": "B0GQM1RCYY",
@@ -1284,8 +1284,8 @@
   {
    "asin": "B0F24Q8X73",
    "title": "Fossil - Orologio da uomo Fossil Everett a 3 lancette, cassa 42 mm, movimento al quarzo, cinturino in acciaio inossidabile",
-   "url": "https://www.amazon.it/dp/B0F24Q8X73?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61YpS9BzgNL._AC_SX522_.jpg",
+   "url": "https://www.amazon.it/dp/B0F24Q8X73",
+   "imageUrl": "https://m.media-amazon.com/images/I/61YpS9BzgNL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 79.91,
    "referencePrice": 106.65,
@@ -1293,7 +1293,7 @@
    "saving": 26.74,
    "discountPct": 25,
    "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-09T22:20:43.845Z",
+   "checkedAt": "2026-12-10T18:24:07.702Z",
    "rating": 4.4,
    "reviewCount": 170,
    "categoryPath": [
@@ -3245,7 +3245,7 @@
    "asin": "B093CC7XJQ",
    "title": "DURACELL AA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR06",
    "url": "https://www.amazon.it/dp/B093CC7XJQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX355_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 14.99,
    "referencePrice": 19.4,
@@ -3253,9 +3253,9 @@
    "saving": 4.41,
    "discountPct": 23,
    "publishedAt": "2026-12-05T16:57:49.055Z",
-   "checkedAt": "2026-12-09T23:15:05.690Z",
+   "checkedAt": "2026-12-10T18:25:09.617Z",
    "rating": 4.7,
-   "reviewCount": 62698,
+   "reviewCount": 62727,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
