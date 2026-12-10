@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:24:42+00:00",
+ "generatedAt": "2026-12-10T20:32:57+00:00",
  "offers": [
   {
    "asin": "B07W6G822T",
@@ -185,15 +185,15 @@
    "asin": "B00PS0LSM6",
    "title": "D-Link AQUILA PRO AI BE9500 Wi-Fi 7 Router (R95), Router Tri-Banda Mesh AI con porte 2.5GbE, connettività ultra-veloce, sicurezza avanzata, controllo genitori, compatibile con Alexa & Google Assistant",
    "url": "https://www.amazon.it/dp/B00PS0LSM6",
-   "imageUrl": "https://m.media-amazon.com/images/I/51QQIT83iYL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51QQIT83iYL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 133.82,
-   "referencePrice": 199.88,
+   "referencePrice": 199.7,
    "referenceSource": "avg90",
-   "saving": 66.06,
+   "saving": 65.88,
    "discountPct": 33,
    "publishedAt": "2026-12-10T13:55:24.023Z",
-   "checkedAt": "2026-12-10T13:55:24.023Z",
+   "checkedAt": "2026-12-10T20:32:09.134Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -333,7 +333,7 @@
    "saving": 68.44,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-10T10:22:47.181Z",
+   "checkedAt": "2026-12-10T20:31:18.846Z",
    "rating": 4.5,
    "reviewCount": 185,
    "categoryPath": [
@@ -433,7 +433,7 @@
    "saving": 240,
    "discountPct": 28,
    "publishedAt": "2026-12-10T06:05:20.736Z",
-   "checkedAt": "2026-12-10T06:05:20.736Z",
+   "checkedAt": "2026-12-10T20:30:24.122Z",
    "rating": 5,
    "reviewCount": 3,
    "categoryPath": [
