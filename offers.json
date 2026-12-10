@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T01:15:39+00:00",
+ "generatedAt": "2026-12-10T01:19:46+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -682,26 +682,6 @@
    ]
   },
   {
-   "asin": "B0F995JNBZ",
-   "title": "DJI Mic 3 (1 TX + 1 RX), microfono lavalier wireless",
-   "url": "https://www.amazon.it/dp/B0F995JNBZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51ubB4+AyFL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 107.49,
-   "referencePrice": 119.34,
-   "referenceSource": "avg90",
-   "saving": 11.85,
-   "discountPct": 10,
-   "publishedAt": "2026-12-09T09:43:14.447Z",
-   "checkedAt": "2026-12-09T09:43:14.447Z",
-   "rating": 4.6,
-   "reviewCount": 244,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ]
-  },
-  {
    "asin": "B0DBPF9LLS",
    "title": "Udreamer Giradischi con 2 altoparlanti stereo doppio, giradischi vintage Bluetooth 5.3 supporta 3 velocità, AUX-In, RCA Line, USB, riproduzione wireless, nero",
    "url": "https://www.amazon.it/dp/B0DBPF9LLS",
@@ -888,14 +868,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51B0BUm83zL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 49.99,
-   "referencePrice": 66.74,
+   "referencePrice": 66.54,
    "referenceSource": "avg90",
-   "saving": 16.75,
+   "saving": 16.55,
    "discountPct": 25,
    "publishedAt": "2026-12-08T18:10:23.060Z",
-   "checkedAt": "2026-12-09T09:19:09.291Z",
+   "checkedAt": "2026-12-10T01:16:02.603Z",
    "rating": 4.2,
-   "reviewCount": 2157,
+   "reviewCount": 2156,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1605,17 +1585,17 @@
    "asin": "B0GQB5KHWM",
    "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
    "url": "https://www.amazon.it/dp/B0GQB5KHWM",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 14.9,
-   "referencePrice": 21.68,
+   "referencePrice": 21.62,
    "referenceSource": "avg90",
-   "saving": 6.78,
+   "saving": 6.72,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:17:10.702Z",
-   "checkedAt": "2026-12-09T09:20:56.704Z",
+   "checkedAt": "2026-12-10T01:17:48.049Z",
    "rating": 4.6,
-   "reviewCount": 310,
+   "reviewCount": 311,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -2565,7 +2545,7 @@
    "asin": "B07Q7S7247",
    "title": "Sennheiser HD 599 SE Refurbished",
    "url": "https://www.amazon.it/dp/B07Q7S7247",
-   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 74.99,
    "referencePrice": 91.91,
@@ -2573,9 +2553,9 @@
    "saving": 16.92,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-09T09:23:46.850Z",
+   "checkedAt": "2026-12-10T01:18:50.401Z",
    "rating": 4.5,
-   "reviewCount": 10087,
+   "reviewCount": 10086,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3264,16 +3244,16 @@
   {
    "asin": "B0GLPX26C6",
    "title": "HP 302XL/304XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
-   "url": "https://www.amazon.it/dp/B0GLPX26C6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GLPX26C6",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 31.9,
-   "referencePrice": 36.6,
-   "referenceSource": "min30",
-   "saving": 4.7,
-   "discountPct": 13,
+   "price": 31,
+   "referencePrice": 38.34,
+   "referenceSource": "avg90",
+   "saving": 7.34,
+   "discountPct": 19,
    "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-09T09:20:09.605Z",
+   "checkedAt": "2026-12-10T01:16:48.612Z",
    "rating": 4.6,
    "reviewCount": 281,
    "categoryPath": [
