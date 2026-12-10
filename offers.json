@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:34:01+00:00",
+ "generatedAt": "2026-12-10T10:16:01+00:00",
  "offers": [
   {
    "asin": "B0BX98STTD",
@@ -2408,14 +2408,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/719VGwCEvpL._SX522_.jpg",
    "category": "Informatica",
    "price": 18.32,
-   "referencePrice": 22.76,
+   "referencePrice": 22.73,
    "referenceSource": "avg90",
-   "saving": 4.44,
-   "discountPct": 20,
+   "saving": 4.41,
+   "discountPct": 19,
    "publishedAt": "2026-12-07T08:34:42.148Z",
-   "checkedAt": "2026-12-09T15:24:26.057Z",
+   "checkedAt": "2026-12-10T10:15:24.984Z",
    "rating": 4.7,
-   "reviewCount": 517,
+   "reviewCount": 519,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
