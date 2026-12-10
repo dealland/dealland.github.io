@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T06:26:00+00:00",
+ "generatedAt": "2026-12-10T06:34:33+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -2964,8 +2964,8 @@
   {
    "asin": "B08XJPC2Y6",
    "title": "UGREEN Cavo USB Type-C 3.0 5Gbps 3A Ricarica Rapida Nylon Intrecciato (2M)",
-   "url": "https://www.amazon.it/dp/B08XJPC2Y6",
-   "imageUrl": "https://m.media-amazon.com/images/I/61bDJpFDUQL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B08XJPC2Y6?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61bDJpFDUQL._AC_SY879_.jpg",
    "category": "Informatica",
    "price": 10.99,
    "referencePrice": 13.99,
@@ -2973,9 +2973,9 @@
    "saving": 3,
    "discountPct": 21,
    "publishedAt": "2026-12-06T11:24:18.478Z",
-   "checkedAt": "2026-12-09T22:19:48.234Z",
+   "checkedAt": "2026-12-10T06:32:51.265Z",
    "rating": 4.6,
-   "reviewCount": 7319,
+   "reviewCount": 7324,
    "categoryPath": [
     "Informatica",
     "Accessori"
