@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T06:17:38+00:00",
+ "generatedAt": "2026-12-10T06:22:00+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -493,7 +493,7 @@
    "saving": 20,
    "discountPct": 29,
    "publishedAt": "2026-12-09T13:05:02.991Z",
-   "checkedAt": "2026-12-09T13:05:02.991Z",
+   "checkedAt": "2026-12-10T06:18:51.922Z",
    "rating": 4.4,
    "reviewCount": 97,
    "categoryPath": [
@@ -1433,9 +1433,9 @@
    "saving": 10,
    "discountPct": 40,
    "publishedAt": "2026-12-08T03:19:11.498Z",
-   "checkedAt": "2026-12-09T13:16:15.016Z",
+   "checkedAt": "2026-12-10T06:19:48.289Z",
    "rating": 4.5,
-   "reviewCount": 106,
+   "reviewCount": 110,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1984,8 +1984,8 @@
   {
    "asin": "B0DCWBT22Y",
    "title": "SanDisk 256GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCWBT22Y",
-   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DCWBT22Y?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 70.3,
    "referencePrice": 87.99,
@@ -1993,9 +1993,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-09T12:29:00.810Z",
+   "checkedAt": "2026-12-10T06:17:55.764Z",
    "rating": 4.7,
-   "reviewCount": 122410,
+   "reviewCount": 122432,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3013,9 +3013,9 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-06T09:37:19.587Z",
-   "checkedAt": "2026-12-09T13:17:10.619Z",
+   "checkedAt": "2026-12-10T06:20:46.924Z",
    "rating": 4.2,
-   "reviewCount": 4499,
+   "reviewCount": 4501,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
