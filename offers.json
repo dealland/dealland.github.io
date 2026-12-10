@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T12:17:46+00:00",
+ "generatedAt": "2026-12-10T12:21:50+00:00",
  "offers": [
   {
    "asin": "B07L953VTQ",
@@ -948,12 +948,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1486.41,
-   "referencePrice": 1692.61,
+   "referencePrice": 1690.43,
    "referenceSource": "avg90",
-   "saving": 206.2,
+   "saving": 204.02,
    "discountPct": 12,
    "publishedAt": "2026-12-09T08:05:13.242Z",
-   "checkedAt": "2026-12-09T22:21:48.911Z",
+   "checkedAt": "2026-12-10T12:20:41.556Z",
    "rating": 4.3,
    "reviewCount": 16,
    "categoryPath": [
@@ -1287,15 +1287,15 @@
    "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 83.35,
-   "referencePrice": 100.33,
+   "price": 83.65,
+   "referencePrice": 100.35,
    "referenceSource": "avg90",
-   "saving": 16.98,
+   "saving": 16.7,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:36:21.477Z",
-   "checkedAt": "2026-12-09T17:20:48.338Z",
+   "checkedAt": "2026-12-10T12:18:01.737Z",
    "rating": 4.4,
-   "reviewCount": 2541,
+   "reviewCount": 2547,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2313,9 +2313,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-09T17:36:01.581Z",
+   "checkedAt": "2026-12-10T12:19:51.369Z",
    "rating": 4.5,
-   "reviewCount": 2183,
+   "reviewCount": 2187,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -3233,9 +3233,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-09T17:21:43.347Z",
+   "checkedAt": "2026-12-10T12:18:55.154Z",
    "rating": 4.5,
-   "reviewCount": 2183,
+   "reviewCount": 2187,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
