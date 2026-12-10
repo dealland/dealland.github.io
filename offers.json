@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T11:23:24+00:00",
+ "generatedAt": "2026-12-10T11:27:30+00:00",
  "offers": [
+  {
+   "asin": "B07L953VTQ",
+   "title": "Sega Mega Drive Classics Nsw - Nintendo Switch",
+   "url": "https://www.amazon.it/dp/B07L953VTQ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Gnc54sOTL._AC_SY879_.jpg",
+   "category": "Videogiochi",
+   "price": 19.99,
+   "referencePrice": 28.93,
+   "referenceSource": "avg90",
+   "saving": 8.94,
+   "discountPct": 31,
+   "publishedAt": "2026-12-10T11:25:08.552Z",
+   "checkedAt": "2026-12-10T11:25:08.552Z",
+   "rating": 4.5,
+   "reviewCount": 1629,
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ]
+  },
   {
    "asin": "B0GQLWNHY9",
    "title": "XIAOMI Redmi Headphones Neo, Wireless Over-Ear, Cancellazione rumore, Nero",
@@ -1328,14 +1348,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51WLnH7dBqL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 169,
-   "referencePrice": 187.7,
+   "referencePrice": 187.53,
    "referenceSource": "avg90",
-   "saving": 18.7,
+   "saving": 18.53,
    "discountPct": 10,
    "publishedAt": "2026-12-08T11:23:56.140Z",
-   "checkedAt": "2026-12-09T17:17:10.165Z",
+   "checkedAt": "2026-12-10T11:24:22.557Z",
    "rating": 4.6,
-   "reviewCount": 3009,
+   "reviewCount": 3016,
    "categoryPath": [
     "Elettronica",
     "eBook Reader e accessori"
@@ -3324,18 +3344,18 @@
   {
    "asin": "B0CX94G62T",
    "title": "JBL Clip 5 Speaker Bluetooth Portatile, Altoparlante Wireless Compatto, Moschettone Integrato, Waterproof e Resistente alla Polvere IP67, fino a 12 h di Autonomia, App Portable, Nero",
-   "url": "https://www.amazon.it/dp/B0CX94G62T?th=1",
+   "url": "https://www.amazon.it/dp/B0CX94G62T",
    "imageUrl": "https://m.media-amazon.com/images/I/719vYMx4xWL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 51.04,
+   "referencePrice": 50.98,
    "referenceSource": "avg90",
-   "saving": 6.05,
+   "saving": 5.99,
    "discountPct": 12,
    "publishedAt": "2026-12-04T17:47:59.725Z",
-   "checkedAt": "2026-12-09T17:16:15.110Z",
+   "checkedAt": "2026-12-10T11:23:27.745Z",
    "rating": 4.7,
-   "reviewCount": 8758,
+   "reviewCount": 8508,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
