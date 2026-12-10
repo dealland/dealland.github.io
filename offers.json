@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:03:09+00:00",
+ "generatedAt": "2026-12-10T16:15:36+00:00",
  "offers": [
   {
    "asin": "B0GL1MX4N2",
@@ -359,26 +359,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B07VSV1346",
-   "title": "Amazon Basics, 200 batterie alcaline industriali AA, 1,5 Volt, durata 5 anni",
-   "url": "https://www.amazon.it/dp/B07VSV1346?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81FmUDq0AsL._AC_SY355_.jpg",
-   "category": "Elettronica",
-   "price": 30.98,
-   "referencePrice": 34.81,
-   "referenceSource": "min30",
-   "saving": 3.83,
-   "discountPct": 11,
-   "publishedAt": "2026-12-09T20:24:16.441Z",
-   "checkedAt": "2026-12-09T20:24:16.441Z",
-   "rating": 4.6,
-   "reviewCount": 103395,
-   "categoryPath": [
-    "Elettronica",
-    "Pile e caricabatterie"
    ]
   },
   {
