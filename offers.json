@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T05:23:37+00:00",
+ "generatedAt": "2026-12-10T06:09:23+00:00",
  "offers": [
+  {
+   "asin": "B0H2LFDTN3",
+   "title": "GMKtec K15 AI Mini PC Oculink con processore Intel Core Ultra 5 125U, 16GB DDR5 RAM, 512GB SSD, Mini Computer AI Boost, 3X espansione memoria M.2 2280, Dual NIC 2,5 GbE, HDMI 2.1, USB4",
+   "url": "https://www.amazon.it/dp/B0H2LFDTN3",
+   "imageUrl": "https://m.media-amazon.com/images/I/61gJRw6KfVL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 608.96,
+   "referencePrice": 848.96,
+   "referenceSource": "min30",
+   "saving": 240,
+   "discountPct": 28,
+   "publishedAt": "2026-12-10T06:05:20.736Z",
+   "checkedAt": "2026-12-10T06:05:20.736Z",
+   "rating": 5,
+   "reviewCount": 3,
+   "categoryPath": [
+    "Informatica",
+    "Desktop"
+   ]
+  },
   {
    "asin": "B09CMFKQJ2",
    "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
