@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T18:28:01+00:00",
+ "generatedAt": "2026-12-10T18:44:39+00:00",
  "offers": [
+  {
+   "asin": "B0H75Y47N1",
+   "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Intel Core 5 320, RAM 8GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
+   "url": "https://www.amazon.it/dp/B0H75Y47N1?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61UG1WrfGTL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 499,
+   "referencePrice": 597,
+   "referenceSource": "min30",
+   "saving": 98,
+   "discountPct": 16,
+   "publishedAt": "2026-12-10T18:43:58.856Z",
+   "checkedAt": "2026-12-10T18:43:58.856Z",
+   "rating": 4,
+   "reviewCount": 8,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0GQM1RCYY",
    "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
