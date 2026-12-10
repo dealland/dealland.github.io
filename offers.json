@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T17:26:08+00:00",
+ "generatedAt": "2026-12-10T17:34:23+00:00",
  "offers": [
+  {
+   "asin": "B0GQM1RCYY",
+   "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
+   "url": "https://www.amazon.it/dp/B0GQM1RCYY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 39.99,
+   "referencePrice": 53.72,
+   "referenceSource": "avg90",
+   "saving": 13.73,
+   "discountPct": 26,
+   "publishedAt": "2026-12-10T17:31:55.357Z",
+   "checkedAt": "2026-12-10T17:31:55.357Z",
+   "rating": 4.3,
+   "reviewCount": 485,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0HNZP7MFP",
    "title": "fanxiang SSD 120GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
