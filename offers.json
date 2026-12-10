@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:19:41+00:00",
+ "generatedAt": "2026-12-10T16:23:52+00:00",
  "offers": [
   {
    "asin": "B0GL1MX4N2",
@@ -625,15 +625,15 @@
    "asin": "B0F38FQ1SZ",
    "title": "XGIMI MoGo 4 Laser Proiettore Portatile con 4 Filtri, 550 Lumen ISO",
    "url": "https://www.amazon.it/dp/B0F38FQ1SZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61UYxyp8LLL._AC_SY606_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61UYxyp8LLL._AC_SY879_.jpg",
    "category": "Elettronica",
    "price": 499,
-   "referencePrice": 660.64,
+   "referencePrice": 658.61,
    "referenceSource": "avg90",
-   "saving": 161.64,
+   "saving": 159.61,
    "discountPct": 24,
    "publishedAt": "2026-12-09T14:23:58.196Z",
-   "checkedAt": "2026-12-09T20:32:56.827Z",
+   "checkedAt": "2026-12-10T16:23:37.614Z",
    "rating": 4.4,
    "reviewCount": 180,
    "categoryPath": [
@@ -704,18 +704,18 @@
   {
    "asin": "B0D4L8W1KY",
    "title": "SEHMUA Telecamera Wi-Fi Esterno Batteria Senza Fili",
-   "url": "https://www.amazon.it/dp/B0D4L8W1KY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71W5dVMyGrL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0D4L8W1KY",
+   "imageUrl": "https://m.media-amazon.com/images/I/71W5dVMyGrL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 65.77,
+   "referencePrice": 64.99,
    "referenceSource": "min30+avg90",
-   "saving": 25.78,
-   "discountPct": 39,
+   "saving": 25,
+   "discountPct": 38,
    "publishedAt": "2026-12-09T14:05:24.715Z",
-   "checkedAt": "2026-12-09T20:32:05.542Z",
-   "rating": 4.5,
-   "reviewCount": 366,
+   "checkedAt": "2026-12-10T16:21:28.730Z",
+   "rating": null,
+   "reviewCount": null,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
