@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:20:51+00:00",
+ "generatedAt": "2026-12-10T04:25:00+00:00",
  "offers": [
   {
    "asin": "B0D72YCKCT",
@@ -568,12 +568,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 848.99,
-   "referencePrice": 1003.59,
+   "referencePrice": 1000.67,
    "referenceSource": "avg90",
-   "saving": 154.6,
+   "saving": 151.68,
    "discountPct": 15,
    "publishedAt": "2026-12-09T11:34:39.892Z",
-   "checkedAt": "2026-12-09T11:34:39.892Z",
+   "checkedAt": "2026-12-10T04:21:46.942Z",
    "rating": 4.5,
    "reviewCount": 229,
    "categoryPath": [
@@ -593,9 +593,9 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-09T11:29:04.641Z",
+   "checkedAt": "2026-12-10T04:20:54.990Z",
    "rating": 4.7,
-   "reviewCount": 122410,
+   "reviewCount": 122411,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
