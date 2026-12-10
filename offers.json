@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T02:19:03+00:00",
+ "generatedAt": "2026-12-10T02:23:33+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -848,12 +848,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/515Qr+OxOCL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 99,
-   "referencePrice": 116.22,
+   "referencePrice": 116.14,
    "referenceSource": "avg90",
-   "saving": 17.22,
+   "saving": 17.14,
    "discountPct": 15,
    "publishedAt": "2026-12-08T18:36:52.677Z",
-   "checkedAt": "2026-12-09T10:20:39.878Z",
+   "checkedAt": "2026-12-10T02:19:06.566Z",
    "rating": 4.5,
    "reviewCount": 1332,
    "categoryPath": [
@@ -1325,7 +1325,7 @@
    "asin": "B0GVRB5HS2",
    "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
    "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 24.99,
    "referencePrice": 32.99,
@@ -1333,7 +1333,7 @@
    "saving": 8,
    "discountPct": 24,
    "publishedAt": "2026-12-08T06:15:21.799Z",
-   "checkedAt": "2026-12-09T10:21:26.161Z",
+   "checkedAt": "2026-12-10T02:19:59.540Z",
    "rating": 4.5,
    "reviewCount": 106,
    "categoryPath": [
@@ -1485,15 +1485,15 @@
    "asin": "B07GS6ZS8J",
    "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
    "url": "https://www.amazon.it/dp/B07GS6ZS8J",
-   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX450_.jpg",
    "category": "Videogiochi",
    "price": 32.9,
-   "referencePrice": 41.87,
+   "referencePrice": 41.79,
    "referenceSource": "avg90",
-   "saving": 8.97,
+   "saving": 8.89,
    "discountPct": 21,
    "publishedAt": "2026-12-07T18:05:17.254Z",
-   "checkedAt": "2026-12-09T10:25:02.417Z",
+   "checkedAt": "2026-12-10T02:21:39.424Z",
    "rating": 4.7,
    "reviewCount": 23467,
    "categoryPath": [
@@ -1533,9 +1533,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-09T10:24:08.772Z",
+   "checkedAt": "2026-12-10T02:20:50.715Z",
    "rating": 4.5,
-   "reviewCount": 306,
+   "reviewCount": 307,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
