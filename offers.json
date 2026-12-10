@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T20:20:40+00:00",
+ "generatedAt": "2026-12-10T20:24:42+00:00",
  "offers": [
+  {
+   "asin": "B07W6G822T",
+   "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
+   "url": "https://www.amazon.it/dp/B07W6G822T?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 26.99,
+   "referencePrice": 32.34,
+   "referenceSource": "avg90",
+   "saving": 5.35,
+   "discountPct": 17,
+   "publishedAt": "2026-12-10T20:22:42.726Z",
+   "checkedAt": "2026-12-10T20:22:42.726Z",
+   "rating": 4.5,
+   "reviewCount": 13468,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0H349PF2F",
    "title": "PHILIPS 55PQS8501/12 55 Inch Ambilight 4K QLED Smart TV",
@@ -1925,17 +1945,17 @@
    "asin": "B0GQB5KHWM",
    "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
    "url": "https://www.amazon.it/dp/B0GQB5KHWM",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 14.9,
-   "referencePrice": 21.62,
+   "referencePrice": 21.55,
    "referenceSource": "avg90",
-   "saving": 6.72,
+   "saving": 6.65,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:17:10.702Z",
-   "checkedAt": "2026-12-10T01:17:48.049Z",
+   "checkedAt": "2026-12-10T20:21:47.237Z",
    "rating": 4.6,
-   "reviewCount": 311,
+   "reviewCount": 315,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -3504,18 +3524,18 @@
   {
    "asin": "B0GLPX26C6",
    "title": "HP 302XL/304XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
-   "url": "https://www.amazon.it/dp/B0GLPX26C6",
+   "url": "https://www.amazon.it/dp/B0GLPX26C6?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 31,
-   "referencePrice": 38.34,
+   "referencePrice": 38.24,
    "referenceSource": "avg90",
-   "saving": 7.34,
+   "saving": 7.24,
    "discountPct": 19,
    "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-10T01:16:48.612Z",
+   "checkedAt": "2026-12-10T20:20:45.511Z",
    "rating": 4.6,
-   "reviewCount": 281,
+   "reviewCount": 283,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
