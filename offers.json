@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T10:58:01+00:00",
+ "generatedAt": "2026-12-10T11:02:28+00:00",
  "offers": [
+  {
+   "asin": "B0GQLWNHY9",
+   "title": "XIAOMI Redmi Headphones Neo, Wireless Over-Ear, Cancellazione rumore, Nero",
+   "url": "https://www.amazon.it/dp/B0GQLWNHY9?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61FFi6MlBXL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 39.99,
+   "referencePrice": 54.87,
+   "referenceSource": "avg90",
+   "saving": 14.88,
+   "discountPct": 27,
+   "publishedAt": "2026-12-10T10:58:55.635Z",
+   "checkedAt": "2026-12-10T10:58:55.635Z",
+   "rating": 4.3,
+   "reviewCount": 485,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0982YB4HZ",
    "title": "Lowepro PhotoSport BP 24L AW III, Zaino Fotografico da Hiking con Accesso Laterale, Inserto per Fotocamera Mirrorless Rimovibile, Sistema di Cinghie per Accessori, Blu e Nero, Compatibile con Sony α7",
