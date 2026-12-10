@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T20:41:13+00:00",
+ "generatedAt": "2026-12-10T20:49:44+00:00",
  "offers": [
+  {
+   "asin": "B0GKHGX2G7",
+   "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Verde Acqua (9198)",
+   "url": "https://www.amazon.it/dp/B0GKHGX2G7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 99.99,
+   "referencePrice": 118.45,
+   "referenceSource": "avg90",
+   "saving": 18.46,
+   "discountPct": 16,
+   "publishedAt": "2026-12-10T20:49:24.611Z",
+   "checkedAt": "2026-12-10T20:49:24.611Z",
+   "rating": 4.3,
+   "reviewCount": 38,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B07W6G822T",
    "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
