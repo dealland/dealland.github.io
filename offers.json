@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:20:47+00:00",
+ "generatedAt": "2026-12-10T13:24:48+00:00",
  "offers": [
   {
    "asin": "B0H498C4FS",
@@ -2273,7 +2273,7 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-09T18:20:40.552Z",
+   "checkedAt": "2026-12-10T13:21:59.599Z",
    "rating": 4.1,
    "reviewCount": 355,
    "categoryPath": [
@@ -2988,12 +2988,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61eO7NLjW0L._SX522_.jpg",
    "category": "Informatica",
    "price": 76,
-   "referencePrice": 108.09,
+   "referencePrice": 107.69,
    "referenceSource": "avg90",
-   "saving": 32.09,
-   "discountPct": 30,
+   "saving": 31.69,
+   "discountPct": 29,
    "publishedAt": "2026-12-07T00:26:31.918Z",
-   "checkedAt": "2026-12-09T18:19:54.431Z",
+   "checkedAt": "2026-12-10T13:21:10.492Z",
    "rating": 4.7,
    "reviewCount": 289,
    "categoryPath": [
@@ -3353,7 +3353,7 @@
    "saving": 149,
    "discountPct": 22,
    "publishedAt": "2026-12-04T17:57:58.444Z",
-   "checkedAt": "2026-12-10T13:15:45.985Z",
+   "checkedAt": "2026-12-10T13:23:51.449Z",
    "rating": 3.4,
    "reviewCount": 10,
    "categoryPath": [
