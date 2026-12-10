@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T02:23:33+00:00",
+ "generatedAt": "2026-12-10T02:48:40+00:00",
  "offers": [
+  {
+   "asin": "B0D72YCKCT",
+   "title": "Thermalright Frozen Infinity 360 BLACK Dissipatore ad acqua per CPU, Raffreddatore CPU AIO 360, Triple ventole PWM TL-M12, Dissipatore CPU a specchio infinito, per AM4/AM5, Intel LGA1851/1700/115x",
+   "url": "https://www.amazon.it/dp/B0D72YCKCT?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/610sEITGP9L._SX342_.jpg",
+   "category": "Informatica",
+   "price": 60.4,
+   "referencePrice": 82.49,
+   "referenceSource": "avg90",
+   "saving": 22.09,
+   "discountPct": 27,
+   "publishedAt": "2026-12-10T02:48:34.797Z",
+   "checkedAt": "2026-12-10T02:48:34.797Z",
+   "rating": 4.7,
+   "reviewCount": 232,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0DG9X4WHW",
    "title": "HyperX QuadCast 2 S, Microfono USB-C, 32 bit/192 kHz, 100+ LED aRGB, Nero",
