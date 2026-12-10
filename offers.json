@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T19:17:56+00:00",
+ "generatedAt": "2026-12-10T19:22:01+00:00",
  "offers": [
   {
    "asin": "B0H75Y47N1",
@@ -1065,17 +1065,17 @@
    "asin": "B0BWSRLXXC",
    "title": "HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox, Nero",
    "url": "https://www.amazon.it/dp/B0BWSRLXXC",
-   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX522_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 19.99,
-   "referencePrice": 33.45,
+   "referencePrice": 33.27,
    "referenceSource": "avg90",
-   "saving": 13.46,
+   "saving": 13.28,
    "discountPct": 40,
    "publishedAt": "2026-12-09T08:38:12.182Z",
-   "checkedAt": "2026-12-10T00:15:57.218Z",
+   "checkedAt": "2026-12-10T19:21:02.633Z",
    "rating": 4.4,
-   "reviewCount": 2333,
+   "reviewCount": 2335,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1085,7 +1085,7 @@
    "asin": "B0GGJ3HCWV",
    "title": "HUAWEI Band 11 Pro Smart Watch, Tracker di Fitness, 5ATM, Blu",
    "url": "https://www.amazon.it/dp/B0GGJ3HCWV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61BH7Q0lehL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61BH7Q0lehL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 59.9,
    "referencePrice": 66.35,
@@ -1093,9 +1093,9 @@
    "saving": 6.45,
    "discountPct": 10,
    "publishedAt": "2026-12-09T08:27:18.592Z",
-   "checkedAt": "2026-12-10T00:15:06.156Z",
+   "checkedAt": "2026-12-10T19:20:16.216Z",
    "rating": 4.3,
-   "reviewCount": 719,
+   "reviewCount": 720,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1925,7 +1925,7 @@
    "asin": "B0HRVT2HS8",
    "title": "Tapo C550WS 4K 8MP Telecamera Wi-Fi Esterno 360° PTZ Starlight IP66",
    "url": "https://www.amazon.it/dp/B0HRVT2HS8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 79.99,
    "referencePrice": 99.99,
@@ -1933,7 +1933,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-09T23:21:49.867Z",
+   "checkedAt": "2026-12-10T19:19:23.365Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2084,7 +2084,7 @@
   {
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
-   "url": "https://www.amazon.it/dp/B0DFQG44Z6",
+   "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
@@ -2093,9 +2093,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-09T23:21:01.327Z",
+   "checkedAt": "2026-12-10T19:18:20.460Z",
    "rating": 4.6,
-   "reviewCount": 156200,
+   "reviewCount": 156229,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
