@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T12:26:00+00:00",
+ "generatedAt": "2026-12-10T12:30:21+00:00",
  "offers": [
+  {
+   "asin": "B0GY8F68S5",
+   "title": "Insta360 Luna Pro - Videocamera per vlog 8K con obiettivo Leica, Nero notte",
+   "url": "https://www.amazon.it/dp/B0GY8F68S5?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61cgomLeB3L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 449,
+   "referencePrice": 515.92,
+   "referenceSource": "avg90",
+   "saving": 66.92,
+   "discountPct": 13,
+   "publishedAt": "2026-12-10T12:27:14.364Z",
+   "checkedAt": "2026-12-10T12:27:14.364Z",
+   "rating": 4.6,
+   "reviewCount": 274,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B07L953VTQ",
    "title": "Sega Mega Drive Classics Nsw - Nintendo Switch",
@@ -2724,16 +2744,16 @@
   {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
-   "url": "https://www.amazon.it/dp/B0F671CKSW",
-   "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0F671CKSW?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 79,
-   "referencePrice": 100.05,
+   "referencePrice": 99.84,
    "referenceSource": "avg90",
-   "saving": 21.05,
+   "saving": 20.84,
    "discountPct": 21,
    "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-09T21:21:39.913Z",
+   "checkedAt": "2026-12-10T12:28:05.287Z",
    "rating": 4.4,
    "reviewCount": 394,
    "categoryPath": [
