@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:24:48+00:00",
+ "generatedAt": "2026-12-10T13:29:01+00:00",
  "offers": [
   {
    "asin": "B0H498C4FS",
@@ -365,7 +365,7 @@
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
    "url": "https://www.amazon.it/dp/B01936N73I?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 78.57,
    "referencePrice": 92.43,
@@ -373,7 +373,7 @@
    "saving": 13.86,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-09T19:17:53.418Z",
+   "checkedAt": "2026-12-10T13:28:42.694Z",
    "rating": 4.3,
    "reviewCount": 7193,
    "categoryPath": [
@@ -2165,15 +2165,15 @@
    "asin": "B0DNNHVJY6",
    "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
    "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 100.48,
+   "referencePrice": 100.15,
    "referenceSource": "avg90",
-   "saving": 20.49,
+   "saving": 20.16,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-09T19:15:13.148Z",
+   "checkedAt": "2026-12-10T13:26:56.536Z",
    "rating": 4.5,
    "reviewCount": 676,
    "categoryPath": [
@@ -2204,8 +2204,8 @@
   {
    "asin": "B07JYHV373",
    "title": "Uncharted Collection - Classics - Playstation 4",
-   "url": "https://www.amazon.it/dp/B07JYHV373",
-   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B07JYHV373?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
    "referencePrice": 16.24,
@@ -2213,9 +2213,9 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-09T18:22:32.050Z",
+   "checkedAt": "2026-12-10T13:25:57.421Z",
    "rating": 4.7,
-   "reviewCount": 2290,
+   "reviewCount": 2292,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2253,9 +2253,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-09T18:21:37.889Z",
+   "checkedAt": "2026-12-10T13:24:52.371Z",
    "rating": 4.5,
-   "reviewCount": 1379,
+   "reviewCount": 1382,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
