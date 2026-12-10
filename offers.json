@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:17:37+00:00",
+ "generatedAt": "2026-12-10T22:21:45+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1013,7 +1013,7 @@
    "saving": 26.62,
    "discountPct": 19,
    "publishedAt": "2026-12-09T11:00:43.236Z",
-   "checkedAt": "2026-12-10T03:18:10.246Z",
+   "checkedAt": "2026-12-10T22:19:59.391Z",
    "rating": 4.6,
    "reviewCount": 582,
    "categoryPath": [
@@ -1033,9 +1033,9 @@
    "saving": 12.75,
    "discountPct": 38,
    "publishedAt": "2026-12-09T10:56:13.600Z",
-   "checkedAt": "2026-12-10T03:17:07.662Z",
-   "rating": 4.3,
-   "reviewCount": 79,
+   "checkedAt": "2026-12-10T22:19:12.210Z",
+   "rating": 4.4,
+   "reviewCount": 80,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -1048,14 +1048,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 429,
-   "referencePrice": 517.79,
+   "referencePrice": 515.26,
    "referenceSource": "avg90",
-   "saving": 88.79,
+   "saving": 86.26,
    "discountPct": 17,
    "publishedAt": "2026-12-09T10:50:12.158Z",
-   "checkedAt": "2026-12-10T03:16:10.698Z",
+   "checkedAt": "2026-12-10T22:18:16.551Z",
    "rating": 4,
-   "reviewCount": 19,
+   "reviewCount": 20,
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1848,14 +1848,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 101,
-   "referencePrice": 123.13,
+   "referencePrice": 122.61,
    "referenceSource": "avg90",
-   "saving": 22.13,
+   "saving": 21.61,
    "discountPct": 18,
    "publishedAt": "2026-12-07T18:15:17.078Z",
-   "checkedAt": "2026-12-10T03:19:48.267Z",
+   "checkedAt": "2026-12-10T22:21:38.559Z",
    "rating": 4.2,
-   "reviewCount": 2673,
+   "reviewCount": 2677,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2068,14 +2068,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 21,
-   "referencePrice": 30.45,
+   "referencePrice": 30.35,
    "referenceSource": "avg90",
-   "saving": 9.45,
+   "saving": 9.35,
    "discountPct": 31,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-10T03:18:56.964Z",
+   "checkedAt": "2026-12-10T22:20:43.494Z",
    "rating": 4.3,
-   "reviewCount": 1023,
+   "reviewCount": 1025,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
