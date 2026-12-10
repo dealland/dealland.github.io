@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:27:30+00:00",
+ "generatedAt": "2026-12-10T12:17:46+00:00",
  "offers": [
   {
    "asin": "B07L953VTQ",
@@ -1305,40 +1305,20 @@
    "asin": "B0F222NPLV",
    "title": "SANDISK Phone Drive Chiavetta USB-C, 1 TB, lettura fino a 150 MB/s",
    "url": "https://www.amazon.it/dp/B0F222NPLV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 127.68,
-   "referencePrice": 143.56,
+   "price": 128.06,
+   "referencePrice": 143.55,
    "referenceSource": "avg90",
-   "saving": 15.88,
+   "saving": 15.49,
    "discountPct": 11,
    "publishedAt": "2026-12-08T11:35:30.801Z",
-   "checkedAt": "2026-12-09T17:19:57.805Z",
+   "checkedAt": "2026-12-10T12:17:13.472Z",
    "rating": 4.4,
-   "reviewCount": 2541,
+   "reviewCount": 2547,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B09T935X38",
-   "title": "Sennheiser MOMENTUM True Wireless 3 - Cuffie intrauricolari Bluetooth per musica e chiamate con cancellazione adattiva del rumore e durata della batteria di 28 ore, nere",
-   "url": "https://www.amazon.it/dp/B09T935X38",
-   "imageUrl": "https://m.media-amazon.com/images/I/6165ykR16dL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 77.4,
-   "referencePrice": 93.97,
-   "referenceSource": "avg90",
-   "saving": 16.57,
-   "discountPct": 18,
-   "publishedAt": "2026-12-08T11:28:51.622Z",
-   "checkedAt": "2026-12-09T17:19:00.937Z",
-   "rating": 3.6,
-   "reviewCount": 5805,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
