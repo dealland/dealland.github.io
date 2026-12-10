@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-10T12:47:00+00:00",
+ "generatedAt": "2026-12-10T12:51:19+00:00",
  "offers": [
+  {
+   "asin": "B0H498C4FS",
+   "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Nero",
+   "url": "https://www.amazon.it/dp/B0H498C4FS?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/7157AoBi6iL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 299,
+   "referencePrice": 349.9,
+   "referenceSource": "min30",
+   "saving": 50.9,
+   "discountPct": 15,
+   "publishedAt": "2026-12-10T12:50:16.038Z",
+   "checkedAt": "2026-12-10T12:50:16.038Z",
+   "rating": 4.2,
+   "reviewCount": 26,
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ]
+  },
+  {
+   "asin": "B0H49GX54W",
+   "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
+   "url": "https://www.amazon.it/dp/B0H49GX54W?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 299,
+   "referencePrice": 349.9,
+   "referenceSource": "min30",
+   "saving": 50.9,
+   "discountPct": 15,
+   "publishedAt": "2026-12-10T12:49:25.508Z",
+   "checkedAt": "2026-12-10T12:49:25.508Z",
+   "rating": 4.2,
+   "reviewCount": 26,
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ]
+  },
   {
    "asin": "B0HJ8LFQY2",
    "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
