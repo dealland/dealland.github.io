@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T23:19:51+00:00",
+ "generatedAt": "2026-12-10T23:24:01+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -965,17 +965,17 @@
    "asin": "B0H62T8RPM",
    "title": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
    "url": "https://www.amazon.it/dp/B0H62T8RPM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
-   "price": 848.99,
-   "referencePrice": 1000.67,
+   "price": 848.79,
+   "referencePrice": 997.36,
    "referenceSource": "avg90",
-   "saving": 151.68,
+   "saving": 148.57,
    "discountPct": 15,
    "publishedAt": "2026-12-09T11:34:39.892Z",
-   "checkedAt": "2026-12-10T04:21:46.942Z",
+   "checkedAt": "2026-12-10T23:22:01.351Z",
    "rating": 4.5,
-   "reviewCount": 229,
+   "reviewCount": 231,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -984,8 +984,8 @@
   {
    "asin": "B0DCW7MST8",
    "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7MST8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81ONJ9yRT0L._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DCW7MST8",
+   "imageUrl": "https://m.media-amazon.com/images/I/81ONJ9yRT0L._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 34.99,
    "referencePrice": 40.9,
@@ -993,9 +993,9 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-10T04:20:54.990Z",
+   "checkedAt": "2026-12-10T23:20:59.441Z",
    "rating": 4.7,
-   "reviewCount": 122411,
+   "reviewCount": 122465,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2245,17 +2245,17 @@
    "asin": "B07H3GFJJ2",
    "title": "HyperX Pulsefire Core, Mouse Gaming Cablato, Illuminazione RGB, 7 Tasti Personalizzabili, 6200 DPI, Resistenza fino a 20 Milioni di Clic, Design Simmetrico, Compatibile con Varie Piattaforme, Nero",
    "url": "https://www.amazon.it/dp/B07H3GFJJ2",
-   "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 16.49,
-   "referencePrice": 22.86,
+   "referencePrice": 22.79,
    "referenceSource": "avg90",
-   "saving": 6.37,
+   "saving": 6.3,
    "discountPct": 28,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-10T04:20:06.100Z",
+   "checkedAt": "2026-12-10T23:20:03.777Z",
    "rating": 4.6,
-   "reviewCount": 8223,
+   "reviewCount": 8225,
    "categoryPath": [
     "Videogiochi",
     "PC"
