@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T08:27:30+00:00",
+ "generatedAt": "2026-12-10T08:36:00+00:00",
  "offers": [
+  {
+   "asin": "B0GCML9P2R",
+   "title": "TARION Zaino Fotografico Grande per Fotocamera: Borsa Fotografica per Obiettivi Treppiede Laptop 17,3\" Zaino Fotocamera Reflex Grande Capacità Viaggio Trekking Camping Pro PB02",
+   "url": "https://www.amazon.it/dp/B0GCML9P2R?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71NWKG2Q7kL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 120.82,
+   "referencePrice": 134.32,
+   "referenceSource": "min30",
+   "saving": 13.5,
+   "discountPct": 10,
+   "publishedAt": "2026-12-10T08:32:27.343Z",
+   "checkedAt": "2026-12-10T08:32:27.343Z",
+   "rating": 4.6,
+   "reviewCount": 5654,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B096Y3NQ57",
    "title": "MSI FORGE GM320 Mouse Gaming con sensore ottico da 12800 DPI",
