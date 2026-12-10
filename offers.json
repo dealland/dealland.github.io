@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T09:17:42+00:00",
+ "generatedAt": "2026-12-10T09:21:50+00:00",
  "offers": [
+  {
+   "asin": "B0FLKJ7FH7",
+   "title": "HyperX SoloCast 2, Microfono USB-C a Condensatore, Plug-and-Play, Nero",
+   "url": "https://www.amazon.it/dp/B0FLKJ7FH7",
+   "imageUrl": "https://m.media-amazon.com/images/I/61B-VIQ5iNL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 32.9,
+   "referencePrice": 38.03,
+   "referenceSource": "avg90",
+   "saving": 5.13,
+   "discountPct": 13,
+   "publishedAt": "2026-12-10T09:20:44.424Z",
+   "checkedAt": "2026-12-10T09:20:44.424Z",
+   "rating": 4.6,
+   "reviewCount": 1086,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0GCML9P2R",
    "title": "TARION Zaino Fotografico Grande per Fotocamera: Borsa Fotografica per Obiettivi Treppiede Laptop 17,3\" Zaino Fotocamera Reflex Grande Capacità Viaggio Trekking Camping Pro PB02",
@@ -2348,12 +2368,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/7122-OGZM7L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 199.99,
-   "referencePrice": 259.41,
+   "referencePrice": 258.87,
    "referenceSource": "avg90",
-   "saving": 59.42,
+   "saving": 58.88,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:35:40.920Z",
-   "checkedAt": "2026-12-09T15:19:33.589Z",
+   "checkedAt": "2026-12-10T09:19:49.417Z",
    "rating": 3.9,
    "reviewCount": 16,
    "categoryPath": [
@@ -2424,7 +2444,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -2433,7 +2453,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-09T15:20:34.255Z",
+   "checkedAt": "2026-12-10T09:21:45.314Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2485,7 +2505,7 @@
    "asin": "B0D8KTBGL7",
    "title": "Thermaltake Smart W3 500W | ATX 3.1 | 80Plus White",
    "url": "https://www.amazon.it/dp/B0D8KTBGL7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 44.8,
    "referencePrice": 51.23,
@@ -2493,7 +2513,7 @@
    "saving": 6.43,
    "discountPct": 13,
    "publishedAt": "2026-12-07T08:26:41.524Z",
-   "checkedAt": "2026-12-09T15:18:28.879Z",
+   "checkedAt": "2026-12-10T09:18:58.665Z",
    "rating": 4.8,
    "reviewCount": 23,
    "categoryPath": [
@@ -2884,16 +2904,16 @@
   {
    "asin": "B0CP95ZN78",
    "title": "THERMALRIGHT Aqua Elite 240 ARGB-Raffreddatore per CPU liquido, 240mm Aio, 2 ventole PWM da 120mm, per AM4/AM5, Intel LGA1150/1151/1155/1156/1200/1851/1700",
-   "url": "https://www.amazon.it/dp/B0CP95ZN78?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/4175qTIrT3L._SX342_SY445_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CP95ZN78",
+   "imageUrl": "https://m.media-amazon.com/images/I/4175qTIrT3L._SX522_.jpg",
    "category": "Informatica",
    "price": 37.92,
-   "referencePrice": 49.59,
+   "referencePrice": 49.49,
    "referenceSource": "avg90",
-   "saving": 11.67,
-   "discountPct": 24,
+   "saving": 11.57,
+   "discountPct": 23,
    "publishedAt": "2026-12-07T00:05:00.978Z",
-   "checkedAt": "2026-12-09T15:17:37.793Z",
+   "checkedAt": "2026-12-10T09:18:06.152Z",
    "rating": 4.6,
    "reviewCount": 122,
    "categoryPath": [
