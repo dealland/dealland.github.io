@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:10:49+00:00",
+ "generatedAt": "2026-12-10T11:19:00+00:00",
  "offers": [
   {
    "asin": "B0GQLWNHY9",
@@ -353,7 +353,7 @@
    "saving": 110.2,
    "discountPct": 13,
    "publishedAt": "2026-12-09T16:37:00.782Z",
-   "checkedAt": "2026-12-09T16:37:00.782Z",
+   "checkedAt": "2026-12-10T11:18:34.790Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -365,17 +365,17 @@
    "asin": "B0C783YNW7",
    "title": "DJI Osmo Action 4 Combo Standard, action cam 4K/120fps",
    "url": "https://www.amazon.it/dp/B0C783YNW7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61l2P9RV24L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61l2P9RV24L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 179,
-   "referencePrice": 198.71,
+   "referencePrice": 198.53,
    "referenceSource": "avg90",
-   "saving": 19.71,
+   "saving": 19.53,
    "discountPct": 10,
    "publishedAt": "2026-12-09T16:35:14.545Z",
-   "checkedAt": "2026-12-09T16:35:14.545Z",
+   "checkedAt": "2026-12-10T11:17:33.411Z",
    "rating": 4.6,
-   "reviewCount": 11014,
+   "reviewCount": 11034,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1373,7 +1373,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-09T16:19:59.472Z",
+   "checkedAt": "2026-12-10T11:15:40.829Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2293,7 +2293,7 @@
    "saving": 20.62,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-09T16:21:59.525Z",
+   "checkedAt": "2026-12-10T11:16:44.263Z",
    "rating": 4.2,
    "reviewCount": 1205,
    "categoryPath": [
