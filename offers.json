@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:19:10+00:00",
+ "generatedAt": "2026-12-10T14:23:26+00:00",
  "offers": [
   {
    "asin": "B0GXLJSQXW",
@@ -379,26 +379,6 @@
    "categoryPath": [
     "Informatica",
     "Portatili"
-   ]
-  },
-  {
-   "asin": "B0DH59QTR6",
-   "title": "AOC Gaming Monitor AG346UCDAM 34\" Curvo 3440x1440, UW-QHD, 175Hz, QD-OLED Panel, 0.03ms GtG, USB Hub Speakers, Height Adjustment, (HDMI2x 2.0 DP 1x 1.4) HDR400 TB, FreeSync Prem. G-Sync Comp., Nero",
-   "url": "https://www.amazon.it/dp/B0DH59QTR6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71268JXMQeL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 519.76,
-   "referencePrice": 601.91,
-   "referenceSource": "avg90",
-   "saving": 82.15,
-   "discountPct": 14,
-   "publishedAt": "2026-12-09T20:02:14.248Z",
-   "checkedAt": "2026-12-09T20:02:14.248Z",
-   "rating": 4.5,
-   "reviewCount": 53,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
    ]
   },
   {
@@ -2065,7 +2045,7 @@
    "asin": "B0GS2S167B",
    "title": "JBL Live Buds 4 Auricolari True Wireless con Cancellazione del Rumore, Blu",
    "url": "https://www.amazon.it/dp/B0GS2S167B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71k1H107eTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71k1H107eTL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 135.42,
    "referencePrice": 160.99,
@@ -2073,7 +2053,7 @@
    "saving": 25.57,
    "discountPct": 16,
    "publishedAt": "2026-12-07T13:24:08.509Z",
-   "checkedAt": "2026-12-09T19:24:14.939Z",
+   "checkedAt": "2026-12-10T14:21:54.426Z",
    "rating": 4,
    "reviewCount": 64,
    "categoryPath": [
@@ -2113,32 +2093,12 @@
    "saving": 21.93,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-09T19:23:10.595Z",
+   "checkedAt": "2026-12-10T14:21:02.880Z",
    "rating": 4.2,
    "reviewCount": 199,
    "categoryPath": [
     "Informatica",
     "Monitor"
-   ]
-  },
-  {
-   "asin": "B0GL8FGWRX",
-   "title": "Baseus BH1 NC Lite Cuffie Bluetooth, Cuffie Over-Ear con Active Noise Cancelling, Bassi Profondi, Comfort Nuvola, 40h di Riproduzione Modalità ANC, Bluetooth 6.0",
-   "url": "https://www.amazon.it/dp/B0GL8FGWRX",
-   "imageUrl": "https://m.media-amazon.com/images/I/41r14SWuuTL._AC_SX466_.jpg",
-   "category": "Elettronica",
-   "price": 18.99,
-   "referencePrice": 29.99,
-   "referenceSource": "min30",
-   "saving": 11,
-   "discountPct": 37,
-   "publishedAt": "2026-12-07T13:08:34.930Z",
-   "checkedAt": "2026-12-09T19:21:16.769Z",
-   "rating": 3.9,
-   "reviewCount": 60,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
