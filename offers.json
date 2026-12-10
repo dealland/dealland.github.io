@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T21:23:13+00:00",
+ "generatedAt": "2026-12-10T22:17:37+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1705,7 +1705,7 @@
    "asin": "B0GVRB5HS2",
    "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
    "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 24.99,
    "referencePrice": 32.99,
@@ -1713,9 +1713,9 @@
    "saving": 8,
    "discountPct": 24,
    "publishedAt": "2026-12-08T06:15:21.799Z",
-   "checkedAt": "2026-12-10T02:19:59.540Z",
+   "checkedAt": "2026-12-10T22:15:24.665Z",
    "rating": 4.5,
-   "reviewCount": 106,
+   "reviewCount": 111,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1865,17 +1865,17 @@
    "asin": "B07GS6ZS8J",
    "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
    "url": "https://www.amazon.it/dp/B07GS6ZS8J",
-   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 32.9,
-   "referencePrice": 41.79,
+   "referencePrice": 41.71,
    "referenceSource": "avg90",
-   "saving": 8.89,
+   "saving": 8.81,
    "discountPct": 21,
    "publishedAt": "2026-12-07T18:05:17.254Z",
-   "checkedAt": "2026-12-10T02:21:39.424Z",
+   "checkedAt": "2026-12-10T22:16:22.470Z",
    "rating": 4.7,
-   "reviewCount": 23467,
+   "reviewCount": 23478,
    "categoryPath": [
     "Videogiochi",
     "Sistemi legacy"
@@ -2324,7 +2324,7 @@
   {
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
-   "url": "https://www.amazon.it/dp/B07XM8YMFJ",
+   "url": "https://www.amazon.it/dp/B07XM8YMFJ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
@@ -2333,7 +2333,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-10T03:15:20.634Z",
+   "checkedAt": "2026-12-10T22:17:18.190Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
