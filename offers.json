@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:15:36+00:00",
+ "generatedAt": "2026-12-10T16:19:41+00:00",
  "offers": [
   {
    "asin": "B0GL1MX4N2",
@@ -444,18 +444,18 @@
   {
    "asin": "B0DF7HZ6SJ",
    "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
-   "url": "https://www.amazon.it/dp/B0DF7HZ6SJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/61CTfqXqLRL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61CTfqXqLRL._AC_SX679_.jpg",
    "category": "Elettronica",
-   "price": 12.89,
-   "referencePrice": 30.49,
-   "referenceSource": "min30+avg90",
-   "saving": 17.6,
-   "discountPct": 58,
+   "price": 22.7,
+   "referencePrice": 30.28,
+   "referenceSource": "avg90",
+   "saving": 7.58,
+   "discountPct": 25,
    "publishedAt": "2026-12-09T16:42:17.182Z",
-   "checkedAt": "2026-12-09T20:30:11.578Z",
+   "checkedAt": "2026-12-10T16:16:11.808Z",
    "rating": 4.2,
-   "reviewCount": 1258,
+   "reviewCount": 1260,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -739,26 +739,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0C53DNY4X",
-   "title": "Lexar NM620 SSD Interno 256GB, M.2 2280 PCIe Gen3x4 NVMe 1.4, Fino a 3500 MB/s in Lettura, 1300 MB/s in Scrittura, Unità a stato Solido Interno 3D Flash NAND per appassionati di PC e giocatori",
-   "url": "https://www.amazon.it/dp/B0C53DNY4X?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/617O6QE6K2L._AC_SX450_.jpg",
-   "category": "Informatica",
-   "price": 49.99,
-   "referencePrice": 85.85,
-   "referenceSource": "min30+avg90",
-   "saving": 35.86,
-   "discountPct": 42,
-   "publishedAt": "2026-12-09T13:04:04.840Z",
-   "checkedAt": "2026-12-09T20:31:06.242Z",
-   "rating": 4.6,
-   "reviewCount": 496,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
