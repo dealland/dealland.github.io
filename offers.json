@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:19:06+00:00",
+ "generatedAt": "2026-12-10T05:23:37+00:00",
  "offers": [
   {
    "asin": "B09CMFKQJ2",
@@ -1204,8 +1204,8 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 839,
    "referencePrice": 1169,
@@ -1213,7 +1213,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-09T12:18:13.933Z",
+   "checkedAt": "2026-12-10T05:19:49.934Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
@@ -2084,16 +2084,16 @@
   {
    "asin": "B0CKTYX6RG",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Rosa peonia",
-   "url": "https://www.amazon.it/dp/B0CKTYX6RG",
+   "url": "https://www.amazon.it/dp/B0CKTYX6RG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61Kn0llwKHL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 169,
-   "referencePrice": 203.01,
+   "referencePrice": 202.41,
    "referenceSource": "avg90",
-   "saving": 34.01,
+   "saving": 33.41,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:58:05.413Z",
-   "checkedAt": "2026-12-09T12:20:59.572Z",
+   "checkedAt": "2026-12-10T05:21:40.936Z",
    "rating": 4.4,
    "reviewCount": 1937,
    "categoryPath": [
@@ -2108,12 +2108,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 198.81,
+   "referencePrice": 198.58,
    "referenceSource": "avg90",
-   "saving": 28.82,
+   "saving": 28.59,
    "discountPct": 14,
    "publishedAt": "2026-12-07T09:57:01.518Z",
-   "checkedAt": "2026-12-09T12:20:07.651Z",
+   "checkedAt": "2026-12-10T05:20:37.921Z",
    "rating": 4.4,
    "reviewCount": 1937,
    "categoryPath": [
