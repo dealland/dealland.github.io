@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:36:00+00:00",
+ "generatedAt": "2026-12-10T08:40:00+00:00",
  "offers": [
   {
    "asin": "B0GCML9P2R",
@@ -2984,8 +2984,8 @@
   {
    "asin": "B0FG2J9ZNM",
    "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
-   "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0FG2J9ZNM",
+   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 14.99,
    "referencePrice": 20.57,
@@ -2993,9 +2993,9 @@
    "saving": 5.58,
    "discountPct": 27,
    "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-09T23:16:04.769Z",
+   "checkedAt": "2026-12-10T08:39:25.957Z",
    "rating": 4.7,
-   "reviewCount": 10530,
+   "reviewCount": 10541,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
