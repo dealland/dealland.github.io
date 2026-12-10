@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:21:50+00:00",
+ "generatedAt": "2026-12-10T15:26:00+00:00",
  "offers": [
   {
    "asin": "B0GL1MX4N2",
@@ -2885,15 +2885,15 @@
    "asin": "B08TP4QYT2",
    "title": "Fujifilm Fujinon XF27mm F2.8 R WR",
    "url": "https://www.amazon.it/dp/B08TP4QYT2",
-   "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 379,
-   "referencePrice": 493.23,
+   "referencePrice": 492,
    "referenceSource": "avg90",
-   "saving": 114.23,
+   "saving": 113,
    "discountPct": 23,
    "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-09T20:22:27.339Z",
+   "checkedAt": "2026-12-10T15:24:21.016Z",
    "rating": 4.7,
    "reviewCount": 187,
    "categoryPath": [
