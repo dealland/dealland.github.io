@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:24:40+00:00",
+ "generatedAt": "2026-12-10T07:37:09+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -1225,7 +1225,7 @@
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
    "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 839,
    "referencePrice": 1169,
@@ -1233,7 +1233,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-10T05:19:49.934Z",
+   "checkedAt": "2026-12-10T07:33:53.788Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
