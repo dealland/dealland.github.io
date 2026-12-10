@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T09:25:57+00:00",
+ "generatedAt": "2026-12-10T09:34:01+00:00",
  "offers": [
+  {
+   "asin": "B0BX98STTD",
+   "title": "Lexar Scheda Micro SD 128 GB microSDXC UHS-I con Adattatore SD",
+   "url": "https://www.amazon.it/dp/B0BX98STTD?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61iNFIpAdgL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 30.99,
+   "referencePrice": 42.48,
+   "referenceSource": "avg90",
+   "saving": 11.49,
+   "discountPct": 27,
+   "publishedAt": "2026-12-10T09:32:42.572Z",
+   "checkedAt": "2026-12-10T09:32:42.572Z",
+   "rating": 4.6,
+   "reviewCount": 22688,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0FLKJ7FH7",
    "title": "HyperX SoloCast 2, Microfono USB-C a Condensatore, Plug-and-Play, Nero",
