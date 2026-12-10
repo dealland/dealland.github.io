@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T16:28:01+00:00",
+ "generatedAt": "2026-12-10T16:32:07+00:00",
  "offers": [
+  {
+   "asin": "B09Y9FJDG9",
+   "title": "Fractal Design North Chalk White Tempered Glass Clear - Frontale in rovere - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
+   "url": "https://www.amazon.it/dp/B09Y9FJDG9?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71pH1e8YtBL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 127,
+   "referencePrice": 151.22,
+   "referenceSource": "avg90",
+   "saving": 24.22,
+   "discountPct": 16,
+   "publishedAt": "2026-12-10T16:29:13.814Z",
+   "checkedAt": "2026-12-10T16:29:13.814Z",
+   "rating": 4.8,
+   "reviewCount": 2603,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0GL1MX4N2",
    "title": "DJI Osmo 360 II Combo Standard, nuovissima fotocamera 8K 360°",
