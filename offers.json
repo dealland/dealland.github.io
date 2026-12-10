@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T19:26:11+00:00",
+ "generatedAt": "2026-12-10T20:04:00+00:00",
  "offers": [
+  {
+   "asin": "B0H349PF2F",
+   "title": "PHILIPS 55PQS8501/12 55 Inch Ambilight 4K QLED Smart TV",
+   "url": "https://www.amazon.it/dp/B0H349PF2F?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81KT0mQt-xL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 435.16,
+   "referencePrice": 486.37,
+   "referenceSource": "avg90",
+   "saving": 51.21,
+   "discountPct": 11,
+   "publishedAt": "2026-12-10T20:01:26.452Z",
+   "checkedAt": "2026-12-10T20:01:26.452Z",
+   "rating": 4.1,
+   "reviewCount": 72,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0H75Y47N1",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Intel Core 5 320, RAM 8GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
