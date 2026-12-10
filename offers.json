@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:23:26+00:00",
+ "generatedAt": "2026-12-10T08:27:30+00:00",
  "offers": [
   {
    "asin": "B096Y3NQ57",
@@ -388,14 +388,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61HY+V2taqL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 47.99,
-   "referencePrice": 54.65,
+   "referencePrice": 54.58,
    "referenceSource": "avg90",
-   "saving": 6.66,
+   "saving": 6.59,
    "discountPct": 12,
    "publishedAt": "2026-12-09T14:32:42.083Z",
-   "checkedAt": "2026-12-09T14:32:42.083Z",
+   "checkedAt": "2026-12-10T08:23:32.141Z",
    "rating": 4.6,
-   "reviewCount": 2551,
+   "reviewCount": 2560,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
