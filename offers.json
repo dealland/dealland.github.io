@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T10:20:11+00:00",
+ "generatedAt": "2026-12-10T10:24:28+00:00",
  "offers": [
+  {
+   "asin": "B0982YB4HZ",
+   "title": "Lowepro PhotoSport BP 24L AW III, Zaino Fotografico da Hiking con Accesso Laterale, Inserto per Fotocamera Mirrorless Rimovibile, Sistema di Cinghie per Accessori, Blu e Nero, Compatibile con Sony α7",
+   "url": "https://www.amazon.it/dp/B0982YB4HZ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51aVNO7iK-L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 129,
+   "referencePrice": 197.44,
+   "referenceSource": "min30",
+   "saving": 68.44,
+   "discountPct": 35,
+   "publishedAt": "2026-12-10T10:22:47.181Z",
+   "checkedAt": "2026-12-10T10:22:47.181Z",
+   "rating": 4.5,
+   "reviewCount": 185,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0BX98STTD",
    "title": "Lexar Scheda Micro SD 128 GB microSDXC UHS-I con Adattatore SD",
@@ -1525,7 +1545,7 @@
    "asin": "B0CLH5NTDM",
    "title": "UGREEN Cavo USB C a DisplayPort 2.1 16K 30Hz Thunderbolt 4 3 DP 2M",
    "url": "https://www.amazon.it/dp/B0CLH5NTDM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/7190d5b3zBL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/7190d5b3zBL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 23.09,
    "referencePrice": 32.99,
@@ -1533,9 +1553,9 @@
    "saving": 9.9,
    "discountPct": 30,
    "publishedAt": "2026-12-07T20:55:46.145Z",
-   "checkedAt": "2026-12-09T16:17:09.215Z",
+   "checkedAt": "2026-12-10T10:20:50.963Z",
    "rating": 4.7,
-   "reviewCount": 901,
+   "reviewCount": 902,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2304,8 +2324,8 @@
   {
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0C2C8YG8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0C2C8YG8B",
+   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 259,
@@ -2313,9 +2333,9 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-09T16:19:03.658Z",
+   "checkedAt": "2026-12-10T10:23:33.498Z",
    "rating": 4.5,
-   "reviewCount": 756,
+   "reviewCount": 646,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
