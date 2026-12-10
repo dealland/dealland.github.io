@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T06:34:33+00:00",
+ "generatedAt": "2026-12-10T07:03:24+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -1564,8 +1564,8 @@
   {
    "asin": "B0HBR8YSKG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B0HBR8YSKG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBR8YSKG",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -1573,9 +1573,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-10T02:20:50.715Z",
+   "checkedAt": "2026-12-10T07:00:50.806Z",
    "rating": 4.5,
-   "reviewCount": 307,
+   "reviewCount": 313,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
