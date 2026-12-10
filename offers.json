@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:25:45+00:00",
+ "generatedAt": "2026-12-10T01:15:39+00:00",
  "offers": [
   {
    "asin": "B0DG9X4WHW",
@@ -924,8 +924,8 @@
   {
    "asin": "B0DZ72YXFY",
    "title": "MERCUSYS ME80X Ripetitore Wi-Fi 6 AX3000Mbps, Dual-Band, Porta Gigabit",
-   "url": "https://www.amazon.it/dp/B0DZ72YXFY",
-   "imageUrl": "https://m.media-amazon.com/images/I/51nMX-ADMXL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DZ72YXFY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51nMX-ADMXL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 37.99,
    "referencePrice": 47.1,
@@ -933,9 +933,9 @@
    "saving": 9.11,
    "discountPct": 19,
    "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-09T09:18:05.413Z",
+   "checkedAt": "2026-12-10T01:15:04.699Z",
    "rating": 4.2,
-   "reviewCount": 10189,
+   "reviewCount": 10188,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
