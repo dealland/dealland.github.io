@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tag Amazon · Strumenti · DEAL-LAND</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg-top: #101826; --bg-bottom: #1e2c46; --panel: #172238; --panel-line: #26344f;
+    --accent: #ff6a2b; --text: #fff; --muted: #aab6cc; --bad: #ff8a8a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--text);
+    font: 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(var(--bg-top), var(--bg-bottom)) fixed;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 28px 0 8px; }
+  .brand { font-weight: 800; font-size: 1.9rem; letter-spacing: .02em; margin: 0; }
+  .brand a { color: var(--text); text-decoration: none; }
+  .brand span { color: var(--accent); }
+  h2 { font-size: 1.5rem; margin: 18px 0 6px; }
+  main { background: var(--panel); border: 1px solid var(--panel-line); border-radius: 16px; padding: 18px 24px 22px; margin: 12px 0 24px; }
+  label { display: block; font-weight: 600; margin-bottom: 8px; }
+  textarea {
+    width: 100%; min-height: 110px; resize: vertical; padding: 12px; border-radius: 10px;
+    border: 1px solid var(--panel-line); background: #0f1726; color: var(--text); font: inherit;
+  }
+  textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+  .hint { color: var(--muted); font-size: .9rem; margin: 8px 0 0; }
+  #results { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
+  #results li { background: #0f1726; border: 1px solid var(--panel-line); border-radius: 10px; padding: 10px 12px; }
+  .out { display: flex; gap: 10px; align-items: center; }
+  .out code { flex: 1; word-break: break-all; font-size: .92rem; }
+  .from { color: var(--muted); font-size: .8rem; word-break: break-all; margin-top: 4px; }
+  .bad { color: var(--bad); }
+  button {
+    flex: none; border: 0; border-radius: 8px; padding: 8px 14px; font: inherit; font-weight: 700;
+    background: var(--accent); color: #111; cursor: pointer;
+  }
+  button.done { background: #3ccf7a; }
+  footer { color: var(--muted); font-size: .85rem; padding: 0 0 32px; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1 class="brand"><a href="../../">DEAL<span>-</span>LAND</a></h1>
+  <h2>Tag Amazon</h2>
+</header>
+
+<div class="wrap">
+<main>
+  <label for="input">Incolla uno o più link di amazon.it</label>
+  <textarea id="input" placeholder="https://www.amazon.it/…/dp/B0…&#10;oppure il testo di «Condividi» dell'app Amazon, o solo il codice ASIN" autofocus></textarea>
+  <p class="hint">Vanno bene le pagine prodotto (anche dall'app e con tutti i parametri), il testo copiato con «Condividi»
+    e il codice ASIN da solo. Le altre pagine di amazon.it tengono l'indirizzo e cambiano solo il tag. I link corti
+    (amzn.to, amzn.eu, a.co) il browser non li può aprire: aprili, copia l'indirizzo completo e incollalo qui, oppure
+    mandali al bot.</p>
+  <ul id="results"></ul>
+</main>
+<footer>
+  <p><a href="../../">← Tutte le offerte</a></p>
+</footer>
+</div>
+
+<script>
+  const TAG = 'dealland02-21';
+  const URL_IN_TEXT = /https?:\/\/[^\s<>"']+/gi;
+  const ASIN_IN_PATH = /\/(?:dp|gp\/product|gp\/aw\/d|exec\/obidos\/ASIN|o\/ASIN)\/([A-Z0-9]{10})(?:[/?#]|$)/i;
+  const BARE_ASIN = /^\s*(B0[A-Z0-9]{8}|\d{9}[\dX])\s*$/i;
+  const SHORT_HOSTS = ['amzn.to', 'amzn.eu', 'a.co'];
+
+  // One pasted piece → {ok, url} or {ok: false, why}.
+  function tagged(raw) {
+    let url;
+    try { url = new URL(raw.replace(/[).,;]+$/, '')); } catch { return { ok: false, why: 'non è un indirizzo valido' }; }
+    const host = url.hostname.toLowerCase();
+    if (SHORT_HOSTS.includes(host)) return { ok: false, why: 'link corto: aprilo e incolla l\'indirizzo completo, o mandalo al bot' };
+    if (!/(^|\.)amazon\.it$/.test(host)) return { ok: false, why: 'non è un link di amazon.it (il tag vale solo per amazon.it)' };
+    const asin = (url.pathname + '/').match(ASIN_IN_PATH);
+    if (asin) return { ok: true, url: `https://www.amazon.it/dp/${asin[1].toUpperCase()}?tag=${TAG}` };
+    url.searchParams.set('tag', TAG);
+    return { ok: true, url: url.toString() };
+  }
+
+  function pieces(text) {
+    const urls = text.match(URL_IN_TEXT) || [];
+    if (urls.length) return [...new Set(urls)];
+    const asin = text.match(BARE_ASIN);
+    return asin ? [`https://www.amazon.it/dp/${asin[1].toUpperCase()}`] : (text.trim() ? [text.trim()] : []);
+  }
+
+  function row(raw) {
+    const result = tagged(raw);
+    const li = document.createElement('li');
+    const out = document.createElement('div');
+    out.className = 'out';
+    const code = document.createElement('code');
+    code.textContent = result.ok ? result.url : result.why;
+    if (!result.ok) code.className = 'bad';
+    out.append(code);
+    if (result.ok) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = 'Copia';
+      button.addEventListener('click', async () => {
+        await navigator.clipboard.writeText(result.url);
+        button.textContent = 'Copiato';
+        button.classList.add('done');
+      });
+      out.append(button);
+    }
+    const from = document.createElement('div');
+    from.className = 'from';
+    from.textContent = raw;
+    li.append(out, from);
+    return li;
+  }
+
+  const input = document.getElementById('input');
+  const results = document.getElementById('results');
+  input.addEventListener('input', () => results.replaceChildren(...pieces(input.value).map(row)));
+</script>
+</body>
+</html>
