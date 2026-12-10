@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:19:01+00:00",
+ "generatedAt": "2026-12-10T08:23:26+00:00",
  "offers": [
   {
    "asin": "B096Y3NQ57",
@@ -1305,17 +1305,17 @@
    "asin": "B086PKMZ21",
    "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
    "url": "https://www.amazon.it/dp/B086PKMZ21?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 39.9,
-   "referencePrice": 49.72,
+   "referencePrice": 49.6,
    "referenceSource": "avg90",
-   "saving": 9.82,
+   "saving": 9.7,
    "discountPct": 20,
    "publishedAt": "2026-12-08T09:19:47.877Z",
-   "checkedAt": "2026-12-09T14:19:29.712Z",
+   "checkedAt": "2026-12-10T08:19:49.742Z",
    "rating": 4.5,
-   "reviewCount": 23660,
+   "reviewCount": 23667,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -1564,8 +1564,8 @@
   {
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
-   "url": "https://www.amazon.it/dp/B07TKGGJ1T",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B07TKGGJ1T?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 29.99,
    "referencePrice": 54.9,
@@ -1573,9 +1573,9 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-09T14:22:01.231Z",
+   "checkedAt": "2026-12-10T08:21:52.195Z",
    "rating": 4.7,
-   "reviewCount": 3567,
+   "reviewCount": 3568,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1793,7 +1793,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-09T14:21:09.549Z",
+   "checkedAt": "2026-12-10T08:20:48.108Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
