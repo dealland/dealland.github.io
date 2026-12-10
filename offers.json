@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:20:30+00:00",
+ "generatedAt": "2026-12-10T07:24:40+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -444,18 +444,18 @@
   {
    "asin": "B0CYWD9PSM",
    "title": "Turtle Beach Stealth 600 Nero PlayStation Cuffie da Gioco Wireless con 80 ora Batteria, Altoparlanti da 50mm e Bluetooth per PS5, PS4, PC e Mobile",
-   "url": "https://www.amazon.it/dp/B0CYWD9PSM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0CYWD9PSM",
+   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 79.99,
-   "referencePrice": 103.71,
+   "referencePrice": 103.48,
    "referenceSource": "avg90",
-   "saving": 23.72,
+   "saving": 23.49,
    "discountPct": 23,
    "publishedAt": "2026-12-09T14:13:42.700Z",
-   "checkedAt": "2026-12-09T14:13:42.700Z",
-   "rating": 4.4,
-   "reviewCount": 2982,
+   "checkedAt": "2026-12-10T07:22:05.512Z",
+   "rating": 4.3,
+   "reviewCount": 2991,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1085,15 +1085,15 @@
    "asin": "B0D1RJYP78",
    "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
    "url": "https://www.amazon.it/dp/B0D1RJYP78?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX466_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 53.61,
+   "referencePrice": 53.49,
    "referenceSource": "avg90",
-   "saving": 13.62,
+   "saving": 13.5,
    "discountPct": 25,
    "publishedAt": "2026-12-08T12:01:51.351Z",
-   "checkedAt": "2026-12-09T14:04:37.681Z",
+   "checkedAt": "2026-12-10T07:21:09.806Z",
    "rating": 4.6,
    "reviewCount": 562,
    "categoryPath": [
