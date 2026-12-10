@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-10T13:58:30+00:00",
+ "generatedAt": "2026-12-10T14:02:45+00:00",
  "offers": [
+  {
+   "asin": "B0GXLJSQXW",
+   "title": "Meta Glasses, AI glasses Adventurer Large, Tartarugato, Lenti marroni",
+   "url": "https://www.amazon.it/dp/B0GXLJSQXW",
+   "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 262,
+   "referencePrice": 309,
+   "referenceSource": "min30",
+   "saving": 47,
+   "discountPct": 15,
+   "publishedAt": "2026-12-10T14:00:24.467Z",
+   "checkedAt": "2026-12-10T14:00:24.467Z",
+   "rating": 4.3,
+   "reviewCount": 142,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B00PS0LSM6",
    "title": "D-Link AQUILA PRO AI BE9500 Wi-Fi 7 Router (R95), Router Tri-Banda Mesh AI con porte 2.5GbE, connettività ultra-veloce, sicurezza avanzata, controllo genitori, compatibile con Alexa & Google Assistant",
