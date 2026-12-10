@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:40:00+00:00",
+ "generatedAt": "2026-12-10T09:17:42+00:00",
  "offers": [
   {
    "asin": "B0GCML9P2R",
@@ -393,7 +393,7 @@
    "saving": 35.79,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-09T15:09:12.476Z",
+   "checkedAt": "2026-12-10T09:15:29.025Z",
    "rating": 4.7,
    "reviewCount": 10060,
    "categoryPath": [
@@ -2762,26 +2762,6 @@
    ]
   },
   {
-   "asin": "B0H294SMWD",
-   "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Cream [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0H294SMWD",
-   "imageUrl": "https://m.media-amazon.com/images/I/715yoQTTz4L._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 1499,
-   "referencePrice": 1908.37,
-   "referenceSource": "avg90",
-   "saving": 409.37,
-   "discountPct": 21,
-   "publishedAt": "2026-12-07T07:41:46.401Z",
-   "checkedAt": "2026-12-09T15:15:47.160Z",
-   "rating": 4.8,
-   "reviewCount": 30,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B0GWMW2FLR",
    "title": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B",
    "url": "https://www.amazon.it/dp/B0GWMW2FLR?th=1",
@@ -2864,16 +2844,16 @@
   {
    "asin": "B0DQ4VW5H9",
    "title": "THERMALRIGHT Peerless Assassin 120 Digital ARGB Nero Dissipatore per CPU, Raffreddamento a Doppia Torre e Doppia Ventola, Dissipatore d'aria per CPU, Schermo Digitale, per AM4/AM5, Intel LGA1851/1700",
-   "url": "https://www.amazon.it/dp/B0DQ4VW5H9",
+   "url": "https://www.amazon.it/dp/B0DQ4VW5H9?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71mARDGfJDL._SX522_.jpg",
    "category": "Informatica",
    "price": 38.32,
-   "referencePrice": 47.65,
+   "referencePrice": 47.57,
    "referenceSource": "avg90",
-   "saving": 9.33,
-   "discountPct": 20,
+   "saving": 9.25,
+   "discountPct": 19,
    "publishedAt": "2026-12-07T00:09:31.038Z",
-   "checkedAt": "2026-12-09T15:16:40.505Z",
+   "checkedAt": "2026-12-10T09:17:20.159Z",
    "rating": 4.6,
    "reviewCount": 36,
    "categoryPath": [
