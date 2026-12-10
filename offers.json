@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:15:39+00:00",
+ "generatedAt": "2026-12-10T18:19:52+00:00",
  "offers": [
   {
    "asin": "B0GQM1RCYY",
@@ -1948,14 +1948,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 196.93,
+   "referencePrice": 196.78,
    "referenceSource": "avg90",
-   "saving": 23.93,
+   "saving": 23.78,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-09T22:17:01.295Z",
+   "checkedAt": "2026-12-10T18:18:24.702Z",
    "rating": 4.3,
-   "reviewCount": 1595,
+   "reviewCount": 1597,
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -3265,7 +3265,7 @@
    "asin": "B0HJ4ZJ1YV",
    "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
    "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 32.99,
    "referencePrice": 47.49,
@@ -3273,9 +3273,9 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-09T22:18:05.289Z",
+   "checkedAt": "2026-12-10T18:19:13.562Z",
    "rating": 4.6,
-   "reviewCount": 98,
+   "reviewCount": 99,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3285,7 +3285,7 @@
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 261,
    "referencePrice": 309,
@@ -3293,9 +3293,9 @@
    "saving": 48,
    "discountPct": 16,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-09T22:16:03.200Z",
+   "checkedAt": "2026-12-10T18:17:21.117Z",
    "rating": 4.2,
-   "reviewCount": 521,
+   "reviewCount": 522,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3344,8 +3344,8 @@
   {
    "asin": "B0HJ5F2ND8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5F2ND8",
-   "imageUrl": "https://m.media-amazon.com/images/I/81L6RoUNrwL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HJ5F2ND8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81L6RoUNrwL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 29.99,
    "referencePrice": 47.49,
@@ -3353,7 +3353,7 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-04T20:52:28.310Z",
-   "checkedAt": "2026-12-09T21:20:37.575Z",
+   "checkedAt": "2026-12-10T18:16:20.758Z",
    "rating": 4.4,
    "reviewCount": 80,
    "categoryPath": [
