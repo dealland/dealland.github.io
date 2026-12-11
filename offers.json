@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:25:27+00:00",
+ "generatedAt": "2026-12-11T04:19:38+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -404,8 +404,8 @@
   {
    "asin": "B0GCML9P2R",
    "title": "TARION Zaino Fotografico Grande per Fotocamera: Borsa Fotografica per Obiettivi Treppiede Laptop 17,3\" Zaino Fotocamera Reflex Grande Capacità Viaggio Trekking Camping Pro PB02",
-   "url": "https://www.amazon.it/dp/B0GCML9P2R?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71NWKG2Q7kL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GCML9P2R",
+   "imageUrl": "https://m.media-amazon.com/images/I/71NWKG2Q7kL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 120.82,
    "referencePrice": 134.32,
@@ -413,7 +413,7 @@
    "saving": 13.5,
    "discountPct": 10,
    "publishedAt": "2026-12-10T08:32:27.343Z",
-   "checkedAt": "2026-12-10T08:32:27.343Z",
+   "checkedAt": "2026-12-11T04:17:15.832Z",
    "rating": 4.6,
    "reviewCount": 5654,
    "categoryPath": [
@@ -745,7 +745,7 @@
    "asin": "B08S9BLC36",
    "title": "Corsair Corsair Vengeance RGB PRO 32GB (2 x 16GB) DDR4 Fino a 3200MHz (PC4-25600) CL16 Memoria Desktop - Bianco, 2 x 16GB",
    "url": "https://www.amazon.it/dp/B08S9BLC36?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71C1X+25Q+L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71C1X+25Q+L._AC_SX450_.jpg",
    "category": "Informatica",
    "price": 294.99,
    "referencePrice": 330.78,
@@ -753,7 +753,7 @@
    "saving": 35.79,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-10T09:15:29.025Z",
+   "checkedAt": "2026-12-11T04:18:52.535Z",
    "rating": 4.7,
    "reviewCount": 10060,
    "categoryPath": [
@@ -765,17 +765,17 @@
    "asin": "B0F2NCQYTX",
    "title": "Xbox Controller Wireless – Robot White Series X|S, One, PC, TV, dispositivi mobili e altro",
    "url": "https://www.amazon.it/dp/B0F2NCQYTX",
-   "imageUrl": "https://m.media-amazon.com/images/I/61HY+V2taqL._AC_SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61HY+V2taqL._AC_SX522_.jpg",
    "category": "Videogiochi",
    "price": 47.99,
-   "referencePrice": 54.58,
+   "referencePrice": 54.49,
    "referenceSource": "avg90",
-   "saving": 6.59,
+   "saving": 6.5,
    "discountPct": 12,
    "publishedAt": "2026-12-09T14:32:42.083Z",
-   "checkedAt": "2026-12-10T08:23:32.141Z",
+   "checkedAt": "2026-12-11T04:16:22.264Z",
    "rating": 4.6,
-   "reviewCount": 2560,
+   "reviewCount": 2559,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -2113,7 +2113,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-10T08:20:48.108Z",
+   "checkedAt": "2026-12-11T04:15:29.896Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
@@ -3204,8 +3204,8 @@
   {
    "asin": "B0FG2J9ZNM",
    "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
-   "url": "https://www.amazon.it/dp/B0FG2J9ZNM",
-   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY355_.jpg",
    "category": "Elettronica",
    "price": 14.99,
    "referencePrice": 20.57,
@@ -3213,9 +3213,9 @@
    "saving": 5.58,
    "discountPct": 27,
    "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-10T08:39:25.957Z",
+   "checkedAt": "2026-12-11T04:18:04.594Z",
    "rating": 4.7,
-   "reviewCount": 10541,
+   "reviewCount": 10542,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
