@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T14:09:14+00:00",
+ "generatedAt": "2026-12-11T14:17:27+00:00",
  "offers": [
   {
    "asin": "B0HJZ8WQGN",
@@ -2205,17 +2205,17 @@
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
    "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 196.78,
+   "referencePrice": 196.63,
    "referenceSource": "avg90",
-   "saving": 23.78,
+   "saving": 23.63,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-10T18:18:24.702Z",
+   "checkedAt": "2026-12-11T14:15:16.096Z",
    "rating": 4.3,
-   "reviewCount": 1597,
+   "reviewCount": 1598,
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -3505,7 +3505,7 @@
    "asin": "B0HJ4ZJ1YV",
    "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
    "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91Bd9FZgEXL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 32.99,
    "referencePrice": 47.49,
@@ -3513,9 +3513,9 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-10T18:19:13.562Z",
+   "checkedAt": "2026-12-11T14:17:00.596Z",
    "rating": 4.6,
-   "reviewCount": 99,
+   "reviewCount": 100,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
