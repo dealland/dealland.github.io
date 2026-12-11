@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T11:22:01+00:00",
+ "generatedAt": "2026-12-11T11:26:26+00:00",
  "offers": [
+  {
+   "asin": "B0D37R7X6Z",
+   "title": "Sonos Ace - Cuffie Bluetooth Wireless con cancellazione attiva del rumore - Batteria con un’autonomia fino a 30 ore - Audio spaziale con rilevamento dinamico della posizione della testa - Bianco",
+   "url": "https://www.amazon.it/dp/B0D37R7X6Z?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51vbNaqQxmL._AC_SX450_.jpg",
+   "category": "Elettronica",
+   "price": 199,
+   "referencePrice": 267.16,
+   "referenceSource": "avg90",
+   "saving": 68.16,
+   "discountPct": 26,
+   "publishedAt": "2026-12-11T11:22:39.332Z",
+   "checkedAt": "2026-12-11T11:22:39.332Z",
+   "rating": 4.4,
+   "reviewCount": 1011,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0G29GRPZ8",
    "title": "PSU SAMA B850 850W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
