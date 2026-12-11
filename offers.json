@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:16:01+00:00",
+ "generatedAt": "2026-12-11T15:20:14+00:00",
  "offers": [
   {
    "asin": "B0F98H331S",
@@ -319,26 +319,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0H349PF2F",
-   "title": "PHILIPS 55PQS8501/12 55 Inch Ambilight 4K QLED Smart TV",
-   "url": "https://www.amazon.it/dp/B0H349PF2F?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81KT0mQt-xL._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 435.16,
-   "referencePrice": 486.37,
-   "referenceSource": "avg90",
-   "saving": 51.21,
-   "discountPct": 11,
-   "publishedAt": "2026-12-10T20:01:26.452Z",
-   "checkedAt": "2026-12-10T20:01:26.452Z",
-   "rating": 4.1,
-   "reviewCount": 72,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
@@ -1345,7 +1325,7 @@
    "asin": "B0DBPF9LLS",
    "title": "Udreamer Giradischi con 2 altoparlanti stereo doppio, giradischi vintage Bluetooth 5.3 supporta 3 velocità, AUX-In, RCA Line, USB, riproduzione wireless, nero",
    "url": "https://www.amazon.it/dp/B0DBPF9LLS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UitqBq6kL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UitqBq6kL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 80.28,
    "referencePrice": 88.96,
@@ -1353,9 +1333,9 @@
    "saving": 8.68,
    "discountPct": 10,
    "publishedAt": "2026-12-09T08:56:30.084Z",
-   "checkedAt": "2026-12-10T20:15:25.396Z",
+   "checkedAt": "2026-12-11T15:18:55.460Z",
    "rating": 3.9,
-   "reviewCount": 1367,
+   "reviewCount": 1370,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1365,17 +1345,17 @@
    "asin": "B0BWSRLXXC",
    "title": "HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox, Nero",
    "url": "https://www.amazon.it/dp/B0BWSRLXXC",
-   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX522_.jpg",
    "category": "Informatica",
    "price": 19.99,
-   "referencePrice": 33.27,
+   "referencePrice": 33.09,
    "referenceSource": "avg90",
-   "saving": 13.28,
+   "saving": 13.1,
    "discountPct": 40,
    "publishedAt": "2026-12-09T08:38:12.182Z",
-   "checkedAt": "2026-12-10T19:21:02.633Z",
+   "checkedAt": "2026-12-11T15:17:10.530Z",
    "rating": 4.4,
-   "reviewCount": 2335,
+   "reviewCount": 2338,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1384,7 +1364,7 @@
   {
    "asin": "B0GGJ3HCWV",
    "title": "HUAWEI Band 11 Pro Smart Watch, Tracker di Fitness, 5ATM, Blu",
-   "url": "https://www.amazon.it/dp/B0GGJ3HCWV?th=1",
+   "url": "https://www.amazon.it/dp/B0GGJ3HCWV",
    "imageUrl": "https://m.media-amazon.com/images/I/61BH7Q0lehL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 59.9,
@@ -1393,9 +1373,9 @@
    "saving": 6.45,
    "discountPct": 10,
    "publishedAt": "2026-12-09T08:27:18.592Z",
-   "checkedAt": "2026-12-10T19:20:16.216Z",
+   "checkedAt": "2026-12-11T15:16:17.481Z",
    "rating": 4.3,
-   "reviewCount": 720,
+   "reviewCount": 723,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1587,15 +1567,15 @@
    "url": "https://www.amazon.it/dp/B0D9MCK4R8?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71QjiAUqcGL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 89.9,
-   "referencePrice": 101.51,
+   "price": 89.99,
+   "referencePrice": 101.36,
    "referenceSource": "avg90",
-   "saving": 11.61,
+   "saving": 11.37,
    "discountPct": 11,
    "publishedAt": "2026-12-08T17:32:24.393Z",
-   "checkedAt": "2026-12-10T20:17:17.447Z",
+   "checkedAt": "2026-12-11T15:19:44.374Z",
    "rating": 4.6,
-   "reviewCount": 37838,
+   "reviewCount": 37845,
    "categoryPath": [
     "Informatica",
     "Accessori"
