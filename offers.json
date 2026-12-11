@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T14:25:45+00:00",
+ "generatedAt": "2026-12-11T14:50:51+00:00",
  "offers": [
+  {
+   "asin": "B0F98H331S",
+   "title": "PSU SAMA P850 850W Platinum, ATX 3.1, PCIe 5.1, Modulare, Nero",
+   "url": "https://www.amazon.it/dp/B0F98H331S?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71H2luUV24L._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 89.9,
+   "referencePrice": 120.76,
+   "referenceSource": "avg90",
+   "saving": 30.86,
+   "discountPct": 26,
+   "publishedAt": "2026-12-11T14:49:15.816Z",
+   "checkedAt": "2026-12-11T14:49:15.816Z",
+   "rating": 5,
+   "reviewCount": 16,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0HHDXF6DW",
    "title": "Haulvean Smartwatch Uomo Donna, 1,91\" Schermo Curvo HD Orologio",
