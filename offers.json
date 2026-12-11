@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T19:25:01+00:00",
+ "generatedAt": "2026-12-11T19:50:22+00:00",
  "offers": [
+  {
+   "asin": "B0GVBG1FLC",
+   "title": "Dell 15 Laptop - AMD Ryzen 5 130, 8GB RAM, 512GB SSD",
+   "url": "https://www.amazon.it/dp/B0GVBG1FLC",
+   "imageUrl": "https://m.media-amazon.com/images/I/71kMiFWXOeL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 476.28,
+   "referencePrice": 597.89,
+   "referenceSource": "avg90",
+   "saving": 121.61,
+   "discountPct": 20,
+   "publishedAt": "2026-12-11T19:50:15.565Z",
+   "checkedAt": "2026-12-11T19:50:15.565Z",
+   "rating": 4,
+   "reviewCount": 2,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0HJTYDRV3",
    "title": "Smartwatch Bambini 4G con Videochiamata e GPS, SOS, Impermeabile, Messaggi Vocali, Modalità Scuola, Controllo Genitori, Sveglia, Foto, Calcolatrice, Calendario – Regalo per Bambini 4-15 Anni",
