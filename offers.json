@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T20:07:01+00:00",
+ "generatedAt": "2026-12-11T20:15:08+00:00",
  "offers": [
+  {
+   "asin": "B07VNMTPBR",
+   "title": "Amazon Basics, 250 batterie alcaline industriali AAA, 1,5 Volt, durata 5 anni",
+   "url": "https://www.amazon.it/dp/B07VNMTPBR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81n4Hq1jJ+L._AC_SX355_.jpg",
+   "category": "Elettronica",
+   "price": 31.73,
+   "referencePrice": 35.54,
+   "referenceSource": "min30",
+   "saving": 3.81,
+   "discountPct": 11,
+   "publishedAt": "2026-12-11T20:14:06.419Z",
+   "checkedAt": "2026-12-11T20:14:06.419Z",
+   "rating": 4.6,
+   "reviewCount": 66190,
+   "categoryPath": [
+    "Elettronica",
+    "Pile e caricabatterie"
+   ]
+  },
   {
    "asin": "B0F992B8RS",
    "title": "PSU SAMA P1000 1000W Platinum, ATX 3.1, PCIe 5.1, Modulare, Nero",
@@ -2608,14 +2628,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 16.49,
-   "referencePrice": 22.79,
+   "referencePrice": 22.71,
    "referenceSource": "avg90",
-   "saving": 6.3,
-   "discountPct": 28,
+   "saving": 6.22,
+   "discountPct": 27,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-10T23:20:03.777Z",
+   "checkedAt": "2026-12-11T20:15:08.065Z",
    "rating": 4.6,
-   "reviewCount": 8225,
+   "reviewCount": 8226,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -3653,7 +3673,7 @@
    "saving": 4.41,
    "discountPct": 23,
    "publishedAt": "2026-12-05T16:57:49.055Z",
-   "checkedAt": "2026-12-11T14:19:57.173Z",
+   "checkedAt": "2026-12-11T20:13:17.467Z",
    "rating": 4.7,
    "reviewCount": 62752,
    "categoryPath": [
