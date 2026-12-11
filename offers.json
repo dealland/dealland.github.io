@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T19:50:22+00:00",
+ "generatedAt": "2026-12-11T20:07:01+00:00",
  "offers": [
+  {
+   "asin": "B0F992B8RS",
+   "title": "PSU SAMA P1000 1000W Platinum, ATX 3.1, PCIe 5.1, Modulare, Nero",
+   "url": "https://www.amazon.it/dp/B0F992B8RS?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51ipIZa-1TL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 109.9,
+   "referencePrice": 140.27,
+   "referenceSource": "avg90",
+   "saving": 30.37,
+   "discountPct": 22,
+   "publishedAt": "2026-12-11T20:06:46.115Z",
+   "checkedAt": "2026-12-11T20:06:46.115Z",
+   "rating": 4.2,
+   "reviewCount": 22,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0GVBG1FLC",
    "title": "Dell 15 Laptop - AMD Ryzen 5 130, 8GB RAM, 512GB SSD",
