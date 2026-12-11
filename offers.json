@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T16:30:48+00:00",
+ "generatedAt": "2026-12-11T16:39:01+00:00",
  "offers": [
+  {
+   "asin": "B0HBRCHBG7",
+   "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
+   "url": "https://www.amazon.it/dp/B0HBRCHBG7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 39,
+   "referencePrice": 45,
+   "referenceSource": "min30",
+   "saving": 6,
+   "discountPct": 13,
+   "publishedAt": "2026-12-11T16:36:58.700Z",
+   "checkedAt": "2026-12-11T16:36:58.700Z",
+   "rating": 4.5,
+   "reviewCount": 320,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B00009KH63",
    "title": "Kensington Mouse Trackball Expert con cavo, Ambidestro, Tracciamento Ottico",
