@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:52:46+00:00",
+ "generatedAt": "2026-12-11T11:01:01+00:00",
  "offers": [
   {
    "asin": "B07TNQXQ6N",
@@ -2764,7 +2764,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -2773,7 +2773,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-11T04:21:21.484Z",
+   "checkedAt": "2026-12-11T11:00:15.286Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
