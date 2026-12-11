@@ -61,8 +61,12 @@ h2::before { content: ""; display: inline-block; width: 10px; height: 26px; bord
 .cta .more { color: #fff; border: 1px solid rgba(255,255,255,.7); }
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 0; background: var(--panel); border: 1px solid var(--panel-line);
   border-radius: 20px; overflow: hidden; margin: 18px 0 8px; }
-.mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 14px; background: #0c1320; }
-.tile { position: relative; aspect-ratio: 1; background: #fff; border-radius: 12px; }
+.hero > * { min-width: 0; }
+/* align-content/align-self: a square tile stretched to a tall row would take its width from that height and spill
+   over the text column. */
+.mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 14px; background: #0c1320;
+  align-content: center; }
+.tile { position: relative; aspect-ratio: 1; align-self: start; background: #fff; border-radius: 12px; }
 .tile img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
 .hero-body { display: flex; flex-direction: column; padding: 22px 24px; }
 .kicker { color: var(--accent); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; margin: 0; }
