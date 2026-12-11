@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:21:31+00:00",
+ "generatedAt": "2026-12-11T09:25:40+00:00",
  "offers": [
   {
    "asin": "B07TNQXQ6N",
@@ -324,8 +324,8 @@
   {
    "asin": "B0GXLJSQXW",
    "title": "Meta Glasses, AI glasses Adventurer Large, Tartarugato, Lenti marroni",
-   "url": "https://www.amazon.it/dp/B0GXLJSQXW",
-   "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GXLJSQXW?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 262,
    "referencePrice": 309,
@@ -333,7 +333,7 @@
    "saving": 47,
    "discountPct": 15,
    "publishedAt": "2026-12-10T14:00:24.467Z",
-   "checkedAt": "2026-12-10T14:00:24.467Z",
+   "checkedAt": "2026-12-11T09:22:24.617Z",
    "rating": 4.3,
    "reviewCount": 142,
    "categoryPath": [
