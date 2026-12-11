@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:21:07+00:00",
+ "generatedAt": "2026-12-11T03:25:27+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1625,15 +1625,15 @@
    "asin": "B086PKMZ21",
    "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
    "url": "https://www.amazon.it/dp/B086PKMZ21?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 39.9,
-   "referencePrice": 49.6,
+   "referencePrice": 49.48,
    "referenceSource": "avg90",
-   "saving": 9.7,
-   "discountPct": 20,
+   "saving": 9.58,
+   "discountPct": 19,
    "publishedAt": "2026-12-08T09:19:47.877Z",
-   "checkedAt": "2026-12-10T08:19:49.742Z",
+   "checkedAt": "2026-12-11T03:22:28.864Z",
    "rating": 4.5,
    "reviewCount": 23667,
    "categoryPath": [
@@ -2225,7 +2225,7 @@
    "asin": "B0H9MMYZM1",
    "title": "ASUS ROG Strix G16 G615LR#B0H9MMYZM1 |Notebook con display 16\" IPS 300Hz | Intel® Core™ Ultra 9 290HX Plus | RAM 16GB | NVIDIA® GeForce RTX™ 5070 Ti | 1TB SSD | WIN11 HOME| GRAY",
    "url": "https://www.amazon.it/dp/B0H9MMYZM1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81CKc8emhfL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81CKc8emhfL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 2449,
    "referencePrice": 3299,
@@ -2233,7 +2233,7 @@
    "saving": 850,
    "discountPct": 26,
    "publishedAt": "2026-12-07T12:18:03.894Z",
-   "checkedAt": "2026-12-10T08:18:59.077Z",
+   "checkedAt": "2026-12-11T03:21:39.858Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
