@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T15:53:25+00:00",
+ "generatedAt": "2026-12-11T16:06:01+00:00",
  "offers": [
+  {
+   "asin": "B0H114RZZC",
+   "title": "Fujifilm instax SQUARE 2 Brick Red, Fotocamera a Sviluppo Istantaneo",
+   "url": "https://www.amazon.it/dp/B0H114RZZC",
+   "imageUrl": "https://m.media-amazon.com/images/I/51CmNJwUSPL._AC_SX425_.jpg",
+   "category": "Elettronica",
+   "price": 99.9,
+   "referencePrice": 118.39,
+   "referenceSource": "avg90",
+   "saving": 18.49,
+   "discountPct": 16,
+   "publishedAt": "2026-12-11T16:03:01.344Z",
+   "checkedAt": "2026-12-11T16:03:01.344Z",
+   "rating": 4.4,
+   "reviewCount": 19,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0F98H331S",
    "title": "PSU SAMA P850 850W Platinum, ATX 3.1, PCIe 5.1, Modulare, Nero",
