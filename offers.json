@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T12:49:35+00:00",
+ "generatedAt": "2026-12-11T13:11:12+00:00",
  "offers": [
+  {
+   "asin": "B0HJZ8WQGN",
+   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°,Rosa",
+   "url": "https://www.amazon.it/dp/B0HJZ8WQGN?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/818rNOpaMeL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 99.99,
+   "referencePrice": 224.59,
+   "referenceSource": "min30+avg90",
+   "saving": 124.6,
+   "discountPct": 55,
+   "publishedAt": "2026-12-11T13:10:07.545Z",
+   "checkedAt": "2026-12-11T13:10:07.545Z",
+   "rating": 4.5,
+   "reviewCount": 358,
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ]
+  },
   {
    "asin": "B0DYV9NTG5",
    "title": "CORSAIR VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
