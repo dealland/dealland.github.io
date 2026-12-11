@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T06:24:11+00:00",
+ "generatedAt": "2026-12-11T07:17:41+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1487,35 +1487,15 @@
    "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 83.65,
-   "referencePrice": 100.35,
+   "price": 83.84,
+   "referencePrice": 100.34,
    "referenceSource": "avg90",
-   "saving": 16.7,
-   "discountPct": 17,
+   "saving": 16.5,
+   "discountPct": 16,
    "publishedAt": "2026-12-08T11:36:21.477Z",
-   "checkedAt": "2026-12-10T12:18:01.737Z",
+   "checkedAt": "2026-12-11T07:17:09.472Z",
    "rating": 4.4,
-   "reviewCount": 2547,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B0F222NPLV",
-   "title": "SANDISK Phone Drive Chiavetta USB-C, 1 TB, lettura fino a 150 MB/s",
-   "url": "https://www.amazon.it/dp/B0F222NPLV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 128.06,
-   "referencePrice": 143.55,
-   "referenceSource": "avg90",
-   "saving": 15.49,
-   "discountPct": 11,
-   "publishedAt": "2026-12-08T11:35:30.801Z",
-   "checkedAt": "2026-12-10T12:17:13.472Z",
-   "rating": 4.4,
-   "reviewCount": 2547,
+   "reviewCount": 2550,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1525,17 +1505,17 @@
    "asin": "B0CZY1LRT4",
    "title": "Kobo Clara Colour | eReader | Display antiriflesso a colori E Ink Kaleido™ 3 da 6” | Modalità Scura| I Audiolibri | Impermeabile (Nero)",
    "url": "https://www.amazon.it/dp/B0CZY1LRT4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51WLnH7dBqL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51WLnH7dBqL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169,
-   "referencePrice": 187.53,
+   "referencePrice": 187.35,
    "referenceSource": "avg90",
-   "saving": 18.53,
+   "saving": 18.35,
    "discountPct": 10,
    "publishedAt": "2026-12-08T11:23:56.140Z",
-   "checkedAt": "2026-12-10T11:24:22.557Z",
+   "checkedAt": "2026-12-11T07:15:15.942Z",
    "rating": 4.6,
-   "reviewCount": 3016,
+   "reviewCount": 3019,
    "categoryPath": [
     "Elettronica",
     "eBook Reader e accessori"
