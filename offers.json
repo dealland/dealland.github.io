@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T16:22:42+00:00",
+ "generatedAt": "2026-12-11T16:26:45+00:00",
  "offers": [
+  {
+   "asin": "B00009KH63",
+   "title": "Kensington Mouse Trackball Expert con cavo, Ambidestro, Tracciamento Ottico",
+   "url": "https://www.amazon.it/dp/B00009KH63?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 79.57,
+   "referencePrice": 93.61,
+   "referenceSource": "min30",
+   "saving": 14.04,
+   "discountPct": 15,
+   "publishedAt": "2026-12-11T16:25:25.713Z",
+   "checkedAt": "2026-12-11T16:25:25.713Z",
+   "rating": 4.2,
+   "reviewCount": 11175,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0H114RZZC",
    "title": "Fujifilm instax SQUARE 2 Brick Red, Fotocamera a Sviluppo Istantaneo",
@@ -765,15 +785,15 @@
    "asin": "B0D72YCKCT",
    "title": "Thermalright Frozen Infinity 360 BLACK Dissipatore ad acqua per CPU, Raffreddatore CPU AIO 360, Triple ventole PWM TL-M12, Dissipatore CPU a specchio infinito, per AM4/AM5, Intel LGA1851/1700/115x",
    "url": "https://www.amazon.it/dp/B0D72YCKCT?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/610sEITGP9L._SX522_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/41yCaYtkNjL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 60.4,
-   "referencePrice": 82.43,
+   "referencePrice": 82.36,
    "referenceSource": "avg90",
-   "saving": 22.03,
+   "saving": 21.96,
    "discountPct": 27,
    "publishedAt": "2026-12-10T02:48:34.797Z",
-   "checkedAt": "2026-12-10T20:34:05.944Z",
+   "checkedAt": "2026-12-11T16:22:43.714Z",
    "rating": 4.7,
    "reviewCount": 232,
    "categoryPath": [
