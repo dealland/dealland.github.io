@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T06:15:55+00:00",
+ "generatedAt": "2026-12-11T06:20:01+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -587,13 +587,13 @@
    "url": "https://www.amazon.it/dp/B0HFWHQNNK?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/814NercCxML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 209.06,
-   "referencePrice": 248.7,
+   "price": 215.6,
+   "referencePrice": 248.16,
    "referenceSource": "avg90",
-   "saving": 39.64,
-   "discountPct": 16,
+   "saving": 32.56,
+   "discountPct": 13,
    "publishedAt": "2026-12-09T16:57:14.076Z",
-   "checkedAt": "2026-12-10T11:19:33.806Z",
+   "checkedAt": "2026-12-11T06:19:12.562Z",
    "rating": 4.3,
    "reviewCount": 1597,
    "categoryPath": [
@@ -624,8 +624,8 @@
   {
    "asin": "B0GKCSW4X2",
    "title": "Dell All-in-One Desktop - Intel Core i5-1334U, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0GKCSW4X2",
-   "imageUrl": "https://m.media-amazon.com/images/I/71fRMJrGtBL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GKCSW4X2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71fRMJrGtBL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 739,
    "referencePrice": 849.2,
@@ -633,32 +633,12 @@
    "saving": 110.2,
    "discountPct": 13,
    "publishedAt": "2026-12-09T16:37:00.782Z",
-   "checkedAt": "2026-12-10T11:18:34.790Z",
+   "checkedAt": "2026-12-11T06:18:16.706Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
     "Informatica",
     "Desktop"
-   ]
-  },
-  {
-   "asin": "B0C783YNW7",
-   "title": "DJI Osmo Action 4 Combo Standard, action cam 4K/120fps",
-   "url": "https://www.amazon.it/dp/B0C783YNW7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61l2P9RV24L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 179,
-   "referencePrice": 198.53,
-   "referenceSource": "avg90",
-   "saving": 19.53,
-   "discountPct": 10,
-   "publishedAt": "2026-12-09T16:35:14.545Z",
-   "checkedAt": "2026-12-10T11:17:33.411Z",
-   "rating": 4.6,
-   "reviewCount": 11034,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
    ]
   },
   {
@@ -2464,8 +2444,8 @@
   {
    "asin": "B079T5Q8D1",
    "title": "INTERPHONE LINK - Doppio - Interfono Bluetooth da Casco per Moto, Uso Pilota - Pilota, Distanza 300Mt, Autonomia Fino a 20 Ore, Mp3, GPS, Impermeabile, Universale.",
-   "url": "https://www.amazon.it/dp/B079T5Q8D1?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B079T5Q8D1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 99.9,
    "referencePrice": 120.52,
@@ -2473,7 +2453,7 @@
    "saving": 20.62,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-10T11:16:44.263Z",
+   "checkedAt": "2026-12-11T06:16:23.343Z",
    "rating": 4.2,
    "reviewCount": 1205,
    "categoryPath": [
