@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T07:21:57+00:00",
+ "generatedAt": "2026-12-11T07:34:20+00:00",
  "offers": [
+  {
+   "asin": "B0GTR33L2Y",
+   "title": "XIAOMI Monitor Gaming Curvo 2K 34 Pollici,180Hz,1ms GTG,1500R, C34WQDA-RGGL",
+   "url": "https://www.amazon.it/dp/B0GTR33L2Y",
+   "imageUrl": "https://m.media-amazon.com/images/I/71NL2ats3XL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 229,
+   "referencePrice": 287.39,
+   "referenceSource": "avg90",
+   "saving": 58.39,
+   "discountPct": 20,
+   "publishedAt": "2026-12-11T07:34:15.927Z",
+   "checkedAt": "2026-12-11T07:34:15.927Z",
+   "rating": 4.8,
+   "reviewCount": 42,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B0GKHGX2G7",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Verde Acqua (9198)",
