@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T14:17:27+00:00",
+ "generatedAt": "2026-12-11T14:21:34+00:00",
  "offers": [
+  {
+   "asin": "B0HHDXF6DW",
+   "title": "Haulvean Smartwatch Uomo Donna, 1,91\" Schermo Curvo HD Orologio",
+   "url": "https://www.amazon.it/dp/B0HHDXF6DW",
+   "imageUrl": "https://m.media-amazon.com/images/I/713IF3oaKFL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 39.99,
+   "referencePrice": 108.73,
+   "referenceSource": "min30+avg90",
+   "saving": 68.74,
+   "discountPct": 63,
+   "publishedAt": "2026-12-11T14:20:52.427Z",
+   "checkedAt": "2026-12-11T14:20:52.427Z",
+   "rating": 4.8,
+   "reviewCount": 67,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0HJZ8WQGN",
    "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°,Rosa",
@@ -1564,8 +1584,8 @@
   {
    "asin": "B0F24Q8X73",
    "title": "Fossil - Orologio da uomo Fossil Everett a 3 lancette, cassa 42 mm, movimento al quarzo, cinturino in acciaio inossidabile",
-   "url": "https://www.amazon.it/dp/B0F24Q8X73",
-   "imageUrl": "https://m.media-amazon.com/images/I/61YpS9BzgNL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0F24Q8X73?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61YpS9BzgNL._AC_SX522_.jpg",
    "category": "Elettronica",
    "price": 79.91,
    "referencePrice": 106.65,
@@ -1573,7 +1593,7 @@
    "saving": 26.74,
    "discountPct": 25,
    "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-10T18:24:07.702Z",
+   "checkedAt": "2026-12-11T14:18:59.269Z",
    "rating": 4.4,
    "reviewCount": 170,
    "categoryPath": [
@@ -3465,7 +3485,7 @@
    "asin": "B0CWS6WV23",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
    "url": "https://www.amazon.it/dp/B0CWS6WV23?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 29.32,
@@ -3473,9 +3493,9 @@
    "saving": 4.33,
    "discountPct": 15,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-10T18:20:10.520Z",
+   "checkedAt": "2026-12-11T14:17:59.596Z",
    "rating": 4.4,
-   "reviewCount": 12605,
+   "reviewCount": 12611,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -3485,7 +3505,7 @@
    "asin": "B093CC7XJQ",
    "title": "DURACELL AA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR06",
    "url": "https://www.amazon.it/dp/B093CC7XJQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX355_.jpg",
    "category": "Elettronica",
    "price": 14.99,
    "referencePrice": 19.4,
@@ -3493,9 +3513,9 @@
    "saving": 4.41,
    "discountPct": 23,
    "publishedAt": "2026-12-05T16:57:49.055Z",
-   "checkedAt": "2026-12-10T18:25:09.617Z",
+   "checkedAt": "2026-12-11T14:19:57.173Z",
    "rating": 4.7,
-   "reviewCount": 62727,
+   "reviewCount": 62752,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
