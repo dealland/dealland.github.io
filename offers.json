@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-11T09:04:50+00:00",
+ "generatedAt": "2026-12-11T09:09:01+00:00",
  "offers": [
+  {
+   "asin": "B07TNQXQ6N",
+   "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
+   "url": "https://www.amazon.it/dp/B07TNQXQ6N",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 37.99,
+   "referencePrice": 44.99,
+   "referenceSource": "min30",
+   "saving": 7,
+   "discountPct": 16,
+   "publishedAt": "2026-12-11T09:07:26.271Z",
+   "checkedAt": "2026-12-11T09:07:26.271Z",
+   "rating": 4.6,
+   "reviewCount": 3154,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
+  {
+   "asin": "B07RBMXVG2",
+   "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
+   "url": "https://www.amazon.it/dp/B07RBMXVG2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71RZNwAPk1L._AC_SY355_.jpg",
+   "category": "Informatica",
+   "price": 17.99,
+   "referencePrice": 23.9,
+   "referenceSource": "min30",
+   "saving": 5.91,
+   "discountPct": 25,
+   "publishedAt": "2026-12-11T09:06:31.472Z",
+   "checkedAt": "2026-12-11T09:06:31.472Z",
+   "rating": 4.5,
+   "reviewCount": 8510,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0FHHSZ8WM",
    "title": "Logitech MX Master 4, mouse wireless ergonomico",
@@ -1784,8 +1824,8 @@
   {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DCW7JKGF",
+   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 49.17,
    "referencePrice": 70,
@@ -1793,9 +1833,9 @@
    "saving": 20.83,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-10T21:16:26.036Z",
+   "checkedAt": "2026-12-11T09:05:33.161Z",
    "rating": 4.7,
-   "reviewCount": 2206,
+   "reviewCount": 2207,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
