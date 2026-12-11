@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:21:51+00:00",
+ "generatedAt": "2026-12-11T21:25:52+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -1988,12 +1988,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 399,
-   "referencePrice": 520.93,
+   "referencePrice": 519.47,
    "referenceSource": "avg90",
-   "saving": 121.93,
+   "saving": 120.47,
    "discountPct": 23,
    "publishedAt": "2026-12-08T10:37:51.828Z",
-   "checkedAt": "2026-12-11T00:22:55.457Z",
+   "checkedAt": "2026-12-11T21:21:58.683Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
