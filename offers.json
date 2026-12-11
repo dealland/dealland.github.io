@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T01:24:49+00:00",
+ "generatedAt": "2026-12-11T02:19:20+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1668,12 +1668,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 2950.99,
-   "referencePrice": 3372.22,
+   "referencePrice": 3368.28,
    "referenceSource": "avg90",
-   "saving": 421.23,
+   "saving": 417.29,
    "discountPct": 12,
    "publishedAt": "2026-12-08T08:25:50.769Z",
-   "checkedAt": "2026-12-10T07:18:12.044Z",
+   "checkedAt": "2026-12-11T02:19:20.075Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -1825,17 +1825,17 @@
    "asin": "B0H11GH8T2",
    "title": "vivo V70 5G Smartphone 8GB RAM + 256GB, Fotocamera ZEISS 50MP con Super Teleobiettivo, Video 4K, Display OLED 6,59\" 1.5K, Batteria 5400mAh, Sblocco Impronta Digitale 3D, IP68/IP69, Android 16,NFC",
    "url": "https://www.amazon.it/dp/B0H11GH8T2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 466.8,
-   "referencePrice": 528.33,
+   "referencePrice": 526.46,
    "referenceSource": "avg90",
-   "saving": 61.53,
-   "discountPct": 12,
+   "saving": 59.66,
+   "discountPct": 11,
    "publishedAt": "2026-12-07T20:02:15.949Z",
-   "checkedAt": "2026-12-10T07:16:20.785Z",
+   "checkedAt": "2026-12-11T02:17:24.600Z",
    "rating": 4.3,
-   "reviewCount": 32,
+   "reviewCount": 33,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1905,7 +1905,7 @@
    "asin": "B0HBR8YSKG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Bianco",
    "url": "https://www.amazon.it/dp/B0HBR8YSKG",
-   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -1913,9 +1913,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-10T07:00:50.806Z",
+   "checkedAt": "2026-12-11T02:15:31.778Z",
    "rating": 4.5,
-   "reviewCount": 313,
+   "reviewCount": 315,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2553,9 +2553,9 @@
    "saving": 69.45,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-10T07:17:10.416Z",
+   "checkedAt": "2026-12-11T02:18:20.549Z",
    "rating": 4.6,
-   "reviewCount": 4401,
+   "reviewCount": 4402,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3053,7 +3053,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-10T07:15:24.190Z",
+   "checkedAt": "2026-12-11T02:16:29.795Z",
    "rating": 4.5,
    "reviewCount": 247,
    "categoryPath": [
