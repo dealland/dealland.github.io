@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T00:17:40+00:00",
+ "generatedAt": "2026-12-11T00:21:48+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1685,7 +1685,7 @@
    "asin": "B0GWN2QK2Q",
    "title": "LG NANO AI UHD 85 Pollici, Serie NU8E 2026 Smart TV 4K - 85NU8E0B3LA",
    "url": "https://www.amazon.it/dp/B0GWN2QK2Q?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81zzh6TiRyL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81zzh6TiRyL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 849,
    "referencePrice": 949,
@@ -1693,7 +1693,7 @@
    "saving": 100,
    "discountPct": 11,
    "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-10T05:18:07.078Z",
+   "checkedAt": "2026-12-11T00:19:20.933Z",
    "rating": 4,
    "reviewCount": 37,
    "categoryPath": [
@@ -2425,17 +2425,17 @@
    "asin": "B0CKTYFCJV",
    "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio creta",
    "url": "https://www.amazon.it/dp/B0CKTYFCJV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 198.58,
+   "referencePrice": 198.32,
    "referenceSource": "avg90",
-   "saving": 28.59,
+   "saving": 28.33,
    "discountPct": 14,
    "publishedAt": "2026-12-07T09:57:01.518Z",
-   "checkedAt": "2026-12-10T05:20:37.921Z",
+   "checkedAt": "2026-12-11T00:21:19.472Z",
    "rating": 4.4,
-   "reviewCount": 1937,
+   "reviewCount": 1938,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2579,26 +2579,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0D2BJTX1L",
-   "title": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB, Nero",
-   "url": "https://www.amazon.it/dp/B0D2BJTX1L?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61QPXQvpVTL._AC_SX679_.jpg",
-   "category": "Informatica",
-   "price": 29.99,
-   "referencePrice": 37.8,
-   "referenceSource": "avg90",
-   "saving": 7.81,
-   "discountPct": 21,
-   "publishedAt": "2026-12-07T08:38:11.919Z",
-   "checkedAt": "2026-12-10T05:18:54.910Z",
-   "rating": 4.5,
-   "reviewCount": 652,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
@@ -2765,15 +2745,15 @@
    "asin": "B0HGG8KX8B",
    "title": "POCO C95 Pro, Smartphone 8+256GB, Verde, Batteria7500mAh,Ricarica Turbo 45W",
    "url": "https://www.amazon.it/dp/B0HGG8KX8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/710X4R9oggL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/710X4R9oggL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 235.77,
+   "referencePrice": 235.45,
    "referenceSource": "avg90",
-   "saving": 36.77,
-   "discountPct": 16,
+   "saving": 36.45,
+   "discountPct": 15,
    "publishedAt": "2026-12-07T08:24:16.630Z",
-   "checkedAt": "2026-12-10T10:19:47.663Z",
+   "checkedAt": "2026-12-11T00:18:26.144Z",
    "rating": 3.8,
    "reviewCount": 123,
    "categoryPath": [
