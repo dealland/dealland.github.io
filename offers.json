@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T16:43:09+00:00",
+ "generatedAt": "2026-12-11T17:16:34+00:00",
  "offers": [
   {
    "asin": "B0HBRCHBG7",
@@ -424,8 +424,8 @@
   {
    "asin": "B0HNZP7MFP",
    "title": "fanxiang SSD 120GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
-   "url": "https://www.amazon.it/dp/B0HNZP7MFP?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0HNZP7MFP",
+   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 29.99,
@@ -433,9 +433,9 @@
    "saving": 10,
    "discountPct": 33,
    "publishedAt": "2026-12-10T17:24:42.126Z",
-   "checkedAt": "2026-12-10T20:36:03.208Z",
+   "checkedAt": "2026-12-11T17:16:06.263Z",
    "rating": 4.6,
-   "reviewCount": 5722,
+   "reviewCount": 5734,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -779,26 +779,6 @@
    "categoryPath": [
     "Informatica",
     "Desktop"
-   ]
-  },
-  {
-   "asin": "B09CMFKQJ2",
-   "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
-   "url": "https://www.amazon.it/dp/B09CMFKQJ2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81kaerpxXYL._AC_SX679_.jpg",
-   "category": "Informatica",
-   "price": 177.09,
-   "referencePrice": 241.29,
-   "referenceSource": "avg90",
-   "saving": 64.2,
-   "discountPct": 27,
-   "publishedAt": "2026-12-10T05:16:10.970Z",
-   "checkedAt": "2026-12-10T20:34:58.387Z",
-   "rating": 4.5,
-   "reviewCount": 39,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
