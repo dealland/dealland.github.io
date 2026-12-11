@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T07:34:20+00:00",
+ "generatedAt": "2026-12-11T07:42:23+00:00",
  "offers": [
+  {
+   "asin": "B0DSWGPHB4",
+   "title": "GXTrust Forta Cuffie PS5 Cablate Licenza Ufficiale PlayStation 5, Rosa",
+   "url": "https://www.amazon.it/dp/B0DSWGPHB4?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71x3qKtxlHL._AC_SY450_.jpg",
+   "category": "Videogiochi",
+   "price": 29.89,
+   "referencePrice": 36.04,
+   "referenceSource": "avg90",
+   "saving": 6.15,
+   "discountPct": 17,
+   "publishedAt": "2026-12-11T07:39:16.942Z",
+   "checkedAt": "2026-12-11T07:39:16.942Z",
+   "rating": 4.4,
+   "reviewCount": 5366,
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ]
+  },
   {
    "asin": "B0GTR33L2Y",
    "title": "XIAOMI Monitor Gaming Curvo 2K 34 Pollici,180Hz,1ms GTG,1500R, C34WQDA-RGGL",
