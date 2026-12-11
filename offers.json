@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T08:40:04+00:00",
+ "generatedAt": "2026-12-11T08:56:29+00:00",
  "offers": [
+  {
+   "asin": "B0FHHSZ8WM",
+   "title": "Logitech MX Master 4, mouse wireless ergonomico",
+   "url": "https://www.amazon.it/dp/B0FHHSZ8WM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61d2doM6U8L._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 99.99,
+   "referencePrice": 121.28,
+   "referenceSource": "avg90",
+   "saving": 21.29,
+   "discountPct": 18,
+   "publishedAt": "2026-12-11T08:54:02.694Z",
+   "checkedAt": "2026-12-11T08:54:02.694Z",
+   "rating": 4.5,
+   "reviewCount": 1868,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0GJD62M6N",
    "title": "Lenovo Yoga Pro 27UD‑10 Monitor 27 Pollici 4K QD‑OLED, 120Hz, USB4 con Power Delivery 140W, Webcam 4K, Dolby Atmos, Ideale per Lavoro Creativo e Home Office - Colori precalibrati",
@@ -2608,14 +2628,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 209.99,
-   "referencePrice": 256.45,
+   "referencePrice": 256.08,
    "referenceSource": "avg90",
-   "saving": 46.46,
+   "saving": 46.09,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:43:12.338Z",
-   "checkedAt": "2026-12-10T19:23:37.112Z",
+   "checkedAt": "2026-12-11T08:54:55.540Z",
    "rating": 4.7,
-   "reviewCount": 334,
+   "reviewCount": 336,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
