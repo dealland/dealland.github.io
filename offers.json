@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:21:54+00:00",
+ "generatedAt": "2026-12-11T05:26:01+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1885,7 +1885,7 @@
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
    "url": "https://www.amazon.it/dp/B07TKGGJ1T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 29.99,
    "referencePrice": 54.9,
@@ -1893,7 +1893,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-10T11:09:25.404Z",
+   "checkedAt": "2026-12-11T05:22:08.379Z",
    "rating": 4.7,
    "reviewCount": 3568,
    "categoryPath": [
