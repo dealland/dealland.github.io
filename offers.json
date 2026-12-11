@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T01:20:45+00:00",
+ "generatedAt": "2026-12-11T01:24:49+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -3005,15 +3005,15 @@
    "asin": "B0GWMW2FLR",
    "title": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B",
    "url": "https://www.amazon.it/dp/B0GWMW2FLR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81oDj0fZ8tL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81oDj0fZ8tL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 599,
-   "referencePrice": 675.26,
+   "referencePrice": 674.14,
    "referenceSource": "avg90",
-   "saving": 76.26,
+   "saving": 75.14,
    "discountPct": 11,
    "publishedAt": "2026-12-07T07:40:16.758Z",
-   "checkedAt": "2026-12-10T06:22:53.769Z",
+   "checkedAt": "2026-12-11T01:21:02.500Z",
    "rating": 4.2,
    "reviewCount": 26,
    "categoryPath": [
@@ -3225,7 +3225,7 @@
    "asin": "B08XJPC2Y6",
    "title": "UGREEN Cavo USB Type-C 3.0 5Gbps 3A Ricarica Rapida Nylon Intrecciato (2M)",
    "url": "https://www.amazon.it/dp/B08XJPC2Y6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61bDJpFDUQL._AC_SY879_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61bDJpFDUQL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 10.99,
    "referencePrice": 13.99,
@@ -3233,9 +3233,9 @@
    "saving": 3,
    "discountPct": 21,
    "publishedAt": "2026-12-06T11:24:18.478Z",
-   "checkedAt": "2026-12-10T06:32:51.265Z",
+   "checkedAt": "2026-12-11T01:21:57.453Z",
    "rating": 4.6,
-   "reviewCount": 7324,
+   "reviewCount": 7329,
    "categoryPath": [
     "Informatica",
     "Accessori"
