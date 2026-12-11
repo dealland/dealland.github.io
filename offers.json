@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:50:56+00:00",
+ "generatedAt": "2026-12-11T08:15:31+00:00",
  "offers": [
   {
    "asin": "B0D3WLV9Q1",
@@ -1504,18 +1504,18 @@
   {
    "asin": "B0GFNNLKM5",
    "title": "Lexar JumpDrive Chiavetta USB 64 GB, USB 3.0",
-   "url": "https://www.amazon.it/dp/B0GFNNLKM5",
-   "imageUrl": "https://m.media-amazon.com/images/I/51XzCZxCecL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GFNNLKM5?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51XzCZxCecL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 17.63,
-   "referencePrice": 21.82,
+   "referencePrice": 21.75,
    "referenceSource": "avg90",
-   "saving": 4.19,
+   "saving": 4.12,
    "discountPct": 19,
    "publishedAt": "2026-12-08T11:57:07.111Z",
-   "checkedAt": "2026-12-10T12:24:17.557Z",
+   "checkedAt": "2026-12-11T08:15:14.837Z",
    "rating": 4.5,
-   "reviewCount": 64,
+   "reviewCount": 65,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
