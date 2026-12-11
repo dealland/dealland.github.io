@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T12:24:54+00:00",
+ "generatedAt": "2026-12-11T12:49:35+00:00",
  "offers": [
+  {
+   "asin": "B0DYV9NTG5",
+   "title": "CORSAIR VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
+   "url": "https://www.amazon.it/dp/B0DYV9NTG5?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71DK+cbVYHL._AC_SY450_.jpg",
+   "category": "Videogiochi",
+   "price": 89.99,
+   "referencePrice": 101.94,
+   "referenceSource": "min30",
+   "saving": 11.95,
+   "discountPct": 12,
+   "publishedAt": "2026-12-11T12:47:16.616Z",
+   "checkedAt": "2026-12-11T12:47:16.616Z",
+   "rating": 4.2,
+   "reviewCount": 2552,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0CHZ8ZXFB",
    "title": "OtterBox Cover Slim MagSafe per iPhone 14 Plus, Electric Vibes",
