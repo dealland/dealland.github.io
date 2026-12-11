@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T17:37:10+00:00",
+ "generatedAt": "2026-12-11T17:53:59+00:00",
  "offers": [
+  {
+   "asin": "B0HFJ7NVPB",
+   "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
+   "url": "https://www.amazon.it/dp/B0HFJ7NVPB",
+   "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 152.98,
+   "referencePrice": 171.23,
+   "referenceSource": "avg90",
+   "saving": 18.25,
+   "discountPct": 11,
+   "publishedAt": "2026-12-11T17:53:16.173Z",
+   "checkedAt": "2026-12-11T17:53:16.173Z",
+   "rating": 4.6,
+   "reviewCount": 1037,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0GWMY7FZF",
    "title": "LG QNED AI MiniLED 55 Pollici, Serie QNED7EB 2026 Smart TV 4K - 55QNED7EB3C",
