@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:19:43+00:00",
+ "generatedAt": "2026-12-11T08:23:57+00:00",
  "offers": [
   {
    "asin": "B0D3WLV9Q1",
@@ -285,7 +285,7 @@
    "asin": "B0H498C4FS",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Nero",
    "url": "https://www.amazon.it/dp/B0H498C4FS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/7157AoBi6iL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/7157AoBi6iL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 299,
    "referencePrice": 349.9,
@@ -293,9 +293,9 @@
    "saving": 50.9,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:50:16.038Z",
-   "checkedAt": "2026-12-10T12:50:16.038Z",
-   "rating": 4.2,
-   "reviewCount": 26,
+   "checkedAt": "2026-12-11T08:20:40.063Z",
+   "rating": 4.3,
+   "reviewCount": 27,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -624,18 +624,18 @@
   {
    "asin": "B09TT3X7MF",
    "title": "Sony WI-C100 - Cuffie Wireless Bluetooth, Fino a 25 Ore di Autonomia, Microfono Integrato per Telefonate, Compatibile con Assistente Vocale (Crema)",
-   "url": "https://www.amazon.it/dp/B09TT3X7MF?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61QlseD-GAL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B09TT3X7MF",
+   "imageUrl": "https://m.media-amazon.com/images/I/61QlseD-GAL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 27.9,
-   "referencePrice": 32.64,
+   "referencePrice": 32.59,
    "referenceSource": "avg90",
-   "saving": 4.74,
-   "discountPct": 15,
+   "saving": 4.69,
+   "discountPct": 14,
    "publishedAt": "2026-12-09T18:18:54.080Z",
-   "checkedAt": "2026-12-10T13:20:11.121Z",
+   "checkedAt": "2026-12-11T08:21:35.629Z",
    "rating": 4.3,
-   "reviewCount": 5345,
+   "reviewCount": 5351,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
