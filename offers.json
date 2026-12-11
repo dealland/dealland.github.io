@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T11:26:26+00:00",
+ "generatedAt": "2026-12-11T12:04:01+00:00",
  "offers": [
+  {
+   "asin": "B0CHZ8ZXFB",
+   "title": "OtterBox Cover Slim MagSafe per iPhone 14 Plus, Electric Vibes",
+   "url": "https://www.amazon.it/dp/B0CHZ8ZXFB",
+   "imageUrl": "https://m.media-amazon.com/images/I/61h4wZBcA-L._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 12.27,
+   "referencePrice": 25.74,
+   "referenceSource": "min30+avg90",
+   "saving": 13.47,
+   "discountPct": 52,
+   "publishedAt": "2026-12-11T12:02:00.868Z",
+   "checkedAt": "2026-12-11T12:02:00.868Z",
+   "rating": 4.3,
+   "reviewCount": 944,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0D37R7X6Z",
    "title": "Sonos Ace - Cuffie Bluetooth Wireless con cancellazione attiva del rumore - Batteria con un’autonomia fino a 30 ore - Audio spaziale con rilevamento dinamico della posizione della testa - Bianco",
