@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T18:23:30+00:00",
+ "generatedAt": "2026-12-11T18:31:42+00:00",
  "offers": [
   {
    "asin": "B0H262LDPL",
@@ -2268,12 +2268,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 14.9,
-   "referencePrice": 21.48,
+   "referencePrice": 21.47,
    "referenceSource": "avg90",
-   "saving": 6.58,
+   "saving": 6.57,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:17:10.702Z",
-   "checkedAt": "2026-12-11T16:17:08.289Z",
+   "checkedAt": "2026-12-11T18:29:31.214Z",
    "rating": 4.6,
    "reviewCount": 317,
    "categoryPath": [
