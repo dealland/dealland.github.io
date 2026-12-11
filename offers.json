@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T11:01:01+00:00",
+ "generatedAt": "2026-12-11T11:13:47+00:00",
  "offers": [
+  {
+   "asin": "B0G29GRPZ8",
+   "title": "PSU SAMA B850 850W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
+   "url": "https://www.amazon.it/dp/B0G29GRPZ8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71aOnP3me0L._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 49.9,
+   "referencePrice": 74.57,
+   "referenceSource": "avg90",
+   "saving": 24.67,
+   "discountPct": 33,
+   "publishedAt": "2026-12-11T11:11:15.717Z",
+   "checkedAt": "2026-12-11T11:11:15.717Z",
+   "rating": 3.2,
+   "reviewCount": 5,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
