@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:25:40+00:00",
+ "generatedAt": "2026-12-11T09:38:01+00:00",
  "offers": [
   {
    "asin": "B07TNQXQ6N",
@@ -3125,17 +3125,17 @@
    "asin": "B07RYKZ6NK",
    "title": "Kensington Supporto per monitor scrivania ergonomico fino a 32\" e 20 kg",
    "url": "https://www.amazon.it/dp/B07RYKZ6NK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 21.99,
-   "referencePrice": 30.1,
+   "referencePrice": 30.02,
    "referenceSource": "avg90",
-   "saving": 8.11,
+   "saving": 8.03,
    "discountPct": 27,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-10T15:15:24.725Z",
+   "checkedAt": "2026-12-11T09:37:39.276Z",
    "rating": 4.7,
-   "reviewCount": 843,
+   "reviewCount": 844,
    "categoryPath": [
     "Informatica",
     "Accessori"
