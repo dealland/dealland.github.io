@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T14:50:51+00:00",
+ "generatedAt": "2026-12-11T15:03:21+00:00",
  "offers": [
   {
    "asin": "B0F98H331S",
@@ -2284,18 +2284,18 @@
   {
    "asin": "B0CL929HFX",
    "title": "Amazon Basics Batterie con caricabatterie a 4 alloggiamenti, spina UE, 4 AAA 800mAh + 4 AA 2000mAh, Nero, 8 unità",
-   "url": "https://www.amazon.it/dp/B0CL929HFX",
-   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0CL929HFX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 21,
-   "referencePrice": 30.35,
+   "referencePrice": 30.27,
    "referenceSource": "avg90",
-   "saving": 9.35,
+   "saving": 9.27,
    "discountPct": 31,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-10T22:20:43.494Z",
-   "rating": 4.3,
-   "reviewCount": 1025,
+   "checkedAt": "2026-12-11T15:00:45.881Z",
+   "rating": 4.4,
+   "reviewCount": 1028,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
