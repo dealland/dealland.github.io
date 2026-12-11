@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:19:21+00:00",
+ "generatedAt": "2026-12-11T13:23:35+00:00",
  "offers": [
   {
    "asin": "B0HJZ8WQGN",
@@ -325,17 +325,17 @@
    "asin": "B0GQM1RCYY",
    "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
    "url": "https://www.amazon.it/dp/B0GQM1RCYY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 53.72,
+   "referencePrice": 53.54,
    "referenceSource": "avg90",
-   "saving": 13.73,
-   "discountPct": 26,
+   "saving": 13.55,
+   "discountPct": 25,
    "publishedAt": "2026-12-10T17:31:55.357Z",
-   "checkedAt": "2026-12-10T17:31:55.357Z",
-   "rating": 4.3,
-   "reviewCount": 485,
+   "checkedAt": "2026-12-11T13:20:45.844Z",
+   "rating": 4.4,
+   "reviewCount": 490,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3084,18 +3084,18 @@
   {
    "asin": "B0HM673K5D",
    "title": "2026 Cuffie Bluetooth 5.4, Auricolari Bluetooth Stereo HiFi Con 4 ENC Microfoni Anti-Rumore, Durata 56 Ore Cuffiette In Ear, Cuffiette Touch Control, LED-Display, Impermeabili IP7 Cuffie Senza Fili",
-   "url": "https://www.amazon.it/dp/B0HM673K5D",
-   "imageUrl": "https://m.media-amazon.com/images/I/71kjUJDeRRL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0HM673K5D?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71kjUJDeRRL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
-   "referencePrice": 28.94,
+   "referencePrice": 28.82,
    "referenceSource": "avg90",
-   "saving": 6.95,
+   "saving": 6.83,
    "discountPct": 24,
    "publishedAt": "2026-12-07T07:51:46.550Z",
-   "checkedAt": "2026-12-10T17:23:09.721Z",
+   "checkedAt": "2026-12-11T13:19:45.485Z",
    "rating": 4.3,
-   "reviewCount": 3652,
+   "reviewCount": 3654,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3525,7 +3525,7 @@
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 261,
    "referencePrice": 309,
@@ -3533,9 +3533,9 @@
    "saving": 48,
    "discountPct": 16,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-10T18:17:21.117Z",
+   "checkedAt": "2026-12-11T13:22:23.405Z",
    "rating": 4.2,
-   "reviewCount": 522,
+   "reviewCount": 529,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3585,7 +3585,7 @@
    "asin": "B0HJ5F2ND8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
    "url": "https://www.amazon.it/dp/B0HJ5F2ND8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81L6RoUNrwL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81L6RoUNrwL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
    "referencePrice": 47.49,
@@ -3593,9 +3593,9 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-04T20:52:28.310Z",
-   "checkedAt": "2026-12-10T18:16:20.758Z",
+   "checkedAt": "2026-12-11T13:21:29.616Z",
    "rating": 4.4,
-   "reviewCount": 80,
+   "reviewCount": 81,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
