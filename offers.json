@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:19:20+00:00",
+ "generatedAt": "2026-12-11T02:23:20+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1448,14 +1448,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX466_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 53.49,
+   "referencePrice": 53.37,
    "referenceSource": "avg90",
-   "saving": 13.5,
+   "saving": 13.38,
    "discountPct": 25,
    "publishedAt": "2026-12-08T12:01:51.351Z",
-   "checkedAt": "2026-12-10T07:21:09.806Z",
+   "checkedAt": "2026-12-11T02:21:54.344Z",
    "rating": 4.6,
-   "reviewCount": 562,
+   "reviewCount": 563,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -1953,7 +1953,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-10T07:20:07.801Z",
+   "checkedAt": "2026-12-11T02:21:03.787Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
@@ -3244,7 +3244,7 @@
   {
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5JXBS8",
+   "url": "https://www.amazon.it/dp/B0HJ5JXBS8?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
@@ -3253,7 +3253,7 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-10T07:19:06.636Z",
+   "checkedAt": "2026-12-11T02:20:11.950Z",
    "rating": 4.4,
    "reviewCount": 80,
    "categoryPath": [
