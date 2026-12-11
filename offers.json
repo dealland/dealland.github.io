@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T22:23:42+00:00",
+ "generatedAt": "2026-12-11T23:17:47+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -2208,12 +2208,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 466.8,
-   "referencePrice": 526.46,
+   "referencePrice": 524.4,
    "referenceSource": "avg90",
-   "saving": 59.66,
+   "saving": 57.6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T20:02:15.949Z",
-   "checkedAt": "2026-12-11T02:17:24.600Z",
+   "checkedAt": "2026-12-11T23:16:29.180Z",
    "rating": 4.3,
    "reviewCount": 33,
    "categoryPath": [
@@ -2924,8 +2924,8 @@
   {
    "asin": "B0B9H572LC",
    "title": "Insta360 X3 Pack Standard - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0B9H572LC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0B9H572LC",
+   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 298.45,
@@ -2933,9 +2933,9 @@
    "saving": 69.45,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-11T02:18:20.549Z",
+   "checkedAt": "2026-12-11T23:17:32.524Z",
    "rating": 4.6,
-   "reviewCount": 4402,
+   "reviewCount": 4403,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3404,7 +3404,7 @@
   {
    "asin": "B07QHJ52X9",
    "title": "Amazon Basics Cavo da DisplayPort a HDMI, Unidirezionale, 4K 30Hz, 1920x1200, 1080p, Connettori Placcati in Oro, 3m, Confezione da 5, Nero",
-   "url": "https://www.amazon.it/dp/B07QHJ52X9",
+   "url": "https://www.amazon.it/dp/B07QHJ52X9?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61lO1eKwdxL._SX342_.jpg",
    "category": "Informatica",
    "price": 28.22,
@@ -3413,7 +3413,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-11T02:16:29.795Z",
+   "checkedAt": "2026-12-11T23:15:33.760Z",
    "rating": 4.5,
    "reviewCount": 247,
    "categoryPath": [
