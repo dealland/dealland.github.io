@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T17:24:45+00:00",
+ "generatedAt": "2026-12-11T17:37:10+00:00",
  "offers": [
+  {
+   "asin": "B0GWMY7FZF",
+   "title": "LG QNED AI MiniLED 55 Pollici, Serie QNED7EB 2026 Smart TV 4K - 55QNED7EB3C",
+   "url": "https://www.amazon.it/dp/B0GWMY7FZF?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81-Jb5cdVaL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 399,
+   "referencePrice": 472.26,
+   "referenceSource": "avg90",
+   "saving": 73.26,
+   "discountPct": 16,
+   "publishedAt": "2026-12-11T17:36:46.575Z",
+   "checkedAt": "2026-12-11T17:36:46.575Z",
+   "rating": 2.6,
+   "reviewCount": 17,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0HBRCHBG7",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
