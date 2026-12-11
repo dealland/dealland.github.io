@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:20:14+00:00",
+ "generatedAt": "2026-12-11T15:24:15+00:00",
  "offers": [
   {
    "asin": "B0F98H331S",
@@ -1524,8 +1524,8 @@
   {
    "asin": "B0DZ72YXFY",
    "title": "MERCUSYS ME80X Ripetitore Wi-Fi 6 AX3000Mbps, Dual-Band, Porta Gigabit",
-   "url": "https://www.amazon.it/dp/B0DZ72YXFY",
-   "imageUrl": "https://m.media-amazon.com/images/I/51nMX-ADMXL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DZ72YXFY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51nMX-ADMXL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 37.99,
    "referencePrice": 47.1,
@@ -1533,9 +1533,9 @@
    "saving": 9.11,
    "discountPct": 19,
    "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-10T20:18:55.827Z",
+   "checkedAt": "2026-12-11T15:21:42.040Z",
    "rating": 4.2,
-   "reviewCount": 10197,
+   "reviewCount": 10211,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1545,7 +1545,7 @@
    "asin": "B0F8B3Y9TS",
    "title": "TP-Link WiFi 7 Deco BE25-Outdoor Sistema Mesh BE3600Mbps, PoE, IP65, 1pz",
    "url": "https://www.amazon.it/dp/B0F8B3Y9TS",
-   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 129.99,
    "referencePrice": 149.99,
@@ -1553,9 +1553,9 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-08T17:33:17.113Z",
-   "checkedAt": "2026-12-10T20:18:10.077Z",
+   "checkedAt": "2026-12-11T15:20:43.082Z",
    "rating": 4.5,
-   "reviewCount": 158,
+   "reviewCount": 160,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
