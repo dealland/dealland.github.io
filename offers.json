@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:23:35+00:00",
+ "generatedAt": "2026-12-11T20:31:58+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -245,15 +245,15 @@
    "asin": "B0HHDXF6DW",
    "title": "Haulvean Smartwatch Uomo Donna, 1,91\" Schermo Curvo HD Orologio",
    "url": "https://www.amazon.it/dp/B0HHDXF6DW",
-   "imageUrl": "https://m.media-amazon.com/images/I/713IF3oaKFL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713IF3oaKFL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 108.73,
+   "referencePrice": 108.15,
    "referenceSource": "min30+avg90",
-   "saving": 68.74,
+   "saving": 68.16,
    "discountPct": 63,
    "publishedAt": "2026-12-11T14:20:52.427Z",
-   "checkedAt": "2026-12-11T14:20:52.427Z",
+   "checkedAt": "2026-12-11T20:30:14.836Z",
    "rating": 4.8,
    "reviewCount": 67,
    "categoryPath": [
@@ -263,17 +263,17 @@
   },
   {
    "asin": "B0HJZ8WQGN",
-   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°,Rosa",
-   "url": "https://www.amazon.it/dp/B0HJZ8WQGN?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/818rNOpaMeL._AC_SY450_.jpg",
+   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Blu",
+   "url": "https://www.amazon.it/dp/B0HKS86B2Z?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81rQ0ZED2vL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 99.99,
-   "referencePrice": 224.59,
+   "referencePrice": 220.21,
    "referenceSource": "min30+avg90",
-   "saving": 124.6,
+   "saving": 120.22,
    "discountPct": 55,
    "publishedAt": "2026-12-11T13:10:07.545Z",
-   "checkedAt": "2026-12-11T13:10:07.545Z",
+   "checkedAt": "2026-12-11T20:31:05.067Z",
    "rating": 4.5,
    "reviewCount": 358,
    "categoryPath": [
@@ -304,7 +304,7 @@
   {
    "asin": "B0CHZ8ZXFB",
    "title": "OtterBox Cover Slim MagSafe per iPhone 14 Plus, Electric Vibes",
-   "url": "https://www.amazon.it/dp/B0CHZ8ZXFB",
+   "url": "https://www.amazon.it/dp/B0CHZ8ZXFB?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61h4wZBcA-L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 12.27,
@@ -313,7 +313,7 @@
    "saving": 13.47,
    "discountPct": 52,
    "publishedAt": "2026-12-11T12:02:00.868Z",
-   "checkedAt": "2026-12-11T12:02:00.868Z",
+   "checkedAt": "2026-12-11T20:31:57.653Z",
    "rating": 4.3,
    "reviewCount": 944,
    "categoryPath": [
