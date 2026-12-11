@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:11:12+00:00",
+ "generatedAt": "2026-12-11T13:19:21+00:00",
  "offers": [
   {
    "asin": "B0HJZ8WQGN",
@@ -745,7 +745,7 @@
    "asin": "B0DG9X4WHW",
    "title": "HyperX QuadCast 2 S, Microfono USB-C, 32 bit/192 kHz, 100+ LED aRGB, Nero",
    "url": "https://www.amazon.it/dp/B0DG9X4WHW?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 141.36,
    "referencePrice": 160.7,
@@ -753,9 +753,9 @@
    "saving": 19.34,
    "discountPct": 12,
    "publishedAt": "2026-12-09T21:02:14.755Z",
-   "checkedAt": "2026-12-10T17:18:56.461Z",
+   "checkedAt": "2026-12-11T13:16:05.533Z",
    "rating": 4.6,
-   "reviewCount": 37838,
+   "reviewCount": 37845,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2264,18 +2264,18 @@
   {
    "asin": "B0DDCJMDJC",
    "title": "Marshall Emberton III Altoparlanti Bluetooth portatili Wireless accoppiabili IP67 Resistente a polvere e acqua",
-   "url": "https://www.amazon.it/dp/B0DDCJMDJC",
-   "imageUrl": "https://m.media-amazon.com/images/I/81A1OIQUTHL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DDCJMDJC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81A1OIQUTHL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 99,
-   "referencePrice": 122.84,
+   "referencePrice": 122.3,
    "referenceSource": "avg90",
-   "saving": 23.84,
+   "saving": 23.3,
    "discountPct": 19,
    "publishedAt": "2026-12-07T14:36:09.864Z",
-   "checkedAt": "2026-12-10T17:19:40.718Z",
+   "checkedAt": "2026-12-11T13:16:59.516Z",
    "rating": 4.7,
-   "reviewCount": 1736,
+   "reviewCount": 1738,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -3104,18 +3104,18 @@
   {
    "asin": "B0H4HCWZVX",
    "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Sky Blue, Batteria da 8340 mAh",
-   "url": "https://www.amazon.it/dp/B0H4HCWZVX?th=1",
+   "url": "https://www.amazon.it/dp/B0H4HCWZVX",
    "imageUrl": "https://m.media-amazon.com/images/I/61E9FYWXmnL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 379.9,
-   "referencePrice": 424.15,
+   "referencePrice": 423.04,
    "referenceSource": "avg90",
-   "saving": 44.25,
+   "saving": 43.14,
    "discountPct": 10,
    "publishedAt": "2026-12-07T07:49:15.781Z",
-   "checkedAt": "2026-12-10T17:22:15.775Z",
+   "checkedAt": "2026-12-11T13:18:55.085Z",
    "rating": 4.2,
-   "reviewCount": 94,
+   "reviewCount": 99,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3128,14 +3128,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71+eUZNnnkL._AC_SY879_.jpg",
    "category": "Elettronica",
    "price": 68.99,
-   "referencePrice": 82.05,
+   "referencePrice": 81.86,
    "referenceSource": "avg90",
-   "saving": 13.06,
+   "saving": 12.87,
    "discountPct": 16,
    "publishedAt": "2026-12-07T07:46:46.328Z",
-   "checkedAt": "2026-12-10T17:21:25.801Z",
+   "checkedAt": "2026-12-11T13:17:55.902Z",
    "rating": 4.6,
-   "reviewCount": 1672,
+   "reviewCount": 1678,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
