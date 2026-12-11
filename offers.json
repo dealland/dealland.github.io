@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:23:20+00:00",
+ "generatedAt": "2026-12-11T03:17:01+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -844,18 +844,18 @@
   {
    "asin": "B0CYWD9PSM",
    "title": "Turtle Beach Stealth 600 Nero PlayStation Cuffie da Gioco Wireless con 80 ora Batteria, Altoparlanti da 50mm e Bluetooth per PS5, PS4, PC e Mobile",
-   "url": "https://www.amazon.it/dp/B0CYWD9PSM",
-   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CYWD9PSM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 79.99,
-   "referencePrice": 103.48,
+   "referencePrice": 103.21,
    "referenceSource": "avg90",
-   "saving": 23.49,
-   "discountPct": 23,
+   "saving": 23.22,
+   "discountPct": 22,
    "publishedAt": "2026-12-09T14:13:42.700Z",
-   "checkedAt": "2026-12-10T07:22:05.512Z",
+   "checkedAt": "2026-12-11T03:15:30.718Z",
    "rating": 4.3,
-   "reviewCount": 2991,
+   "reviewCount": 2994,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1564,7 +1564,7 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 839,
@@ -1573,7 +1573,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-10T07:33:53.788Z",
+   "checkedAt": "2026-12-11T03:16:22.322Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
