@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-11T18:19:01+00:00",
+ "generatedAt": "2026-12-11T18:23:30+00:00",
  "offers": [
+  {
+   "asin": "B0H262LDPL",
+   "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
+   "url": "https://www.amazon.it/dp/B0H262LDPL",
+   "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 399.99,
+   "referencePrice": 512.39,
+   "referenceSource": "avg90",
+   "saving": 112.4,
+   "discountPct": 22,
+   "publishedAt": "2026-12-11T18:21:11.869Z",
+   "checkedAt": "2026-12-11T18:21:11.869Z",
+   "rating": 4,
+   "reviewCount": 20,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0FZCF6F5R",
    "title": "Eastpak Back To Work 27L Zaino Laptop Lavoro Pendolari 15\" Organizer",
@@ -1362,26 +1382,6 @@
    ]
   },
   {
-   "asin": "B0H262LDPL",
-   "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H262LDPL",
-   "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SX679_.jpg",
-   "category": "Informatica",
-   "price": 429,
-   "referencePrice": 515.26,
-   "referenceSource": "avg90",
-   "saving": 86.26,
-   "discountPct": 17,
-   "publishedAt": "2026-12-09T10:50:12.158Z",
-   "checkedAt": "2026-12-10T22:18:16.551Z",
-   "rating": 4,
-   "reviewCount": 20,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B0H7656PXT",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS Intel Core 7 350, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
    "url": "https://www.amazon.it/dp/B0H7656PXT",
@@ -1568,14 +1568,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/515Qr+OxOCL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 99,
-   "referencePrice": 115.96,
+   "referencePrice": 115.97,
    "referenceSource": "avg90",
-   "saving": 16.96,
+   "saving": 16.97,
    "discountPct": 15,
    "publishedAt": "2026-12-08T18:36:52.677Z",
-   "checkedAt": "2026-12-10T21:22:06.664Z",
+   "checkedAt": "2026-12-11T18:19:22.429Z",
    "rating": 4.5,
-   "reviewCount": 1334,
+   "reviewCount": 1337,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2165,17 +2165,17 @@
    "asin": "B07GS6ZS8J",
    "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
    "url": "https://www.amazon.it/dp/B07GS6ZS8J",
-   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 32.9,
-   "referencePrice": 41.71,
+   "referencePrice": 41.62,
    "referenceSource": "avg90",
-   "saving": 8.81,
+   "saving": 8.72,
    "discountPct": 21,
    "publishedAt": "2026-12-07T18:05:17.254Z",
-   "checkedAt": "2026-12-10T22:16:22.470Z",
+   "checkedAt": "2026-12-11T18:20:10.524Z",
    "rating": 4.7,
-   "reviewCount": 23478,
+   "reviewCount": 23491,
    "categoryPath": [
     "Videogiochi",
     "Sistemi legacy"
