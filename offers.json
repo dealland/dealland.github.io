@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:17:41+00:00",
+ "generatedAt": "2026-12-11T07:21:57+00:00",
  "offers": [
   {
    "asin": "B0GKHGX2G7",
@@ -1168,14 +1168,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1486.41,
-   "referencePrice": 1690.43,
+   "referencePrice": 1687.55,
    "referenceSource": "avg90",
-   "saving": 204.02,
+   "saving": 201.14,
    "discountPct": 12,
    "publishedAt": "2026-12-09T08:05:13.242Z",
-   "checkedAt": "2026-12-10T12:20:41.556Z",
-   "rating": 4.3,
-   "reviewCount": 16,
+   "checkedAt": "2026-12-11T07:19:53.389Z",
+   "rating": 4.2,
+   "reviewCount": 17,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1468,12 +1468,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81I5CEl3ltL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 240.11,
-   "referencePrice": 275.14,
+   "referencePrice": 274.81,
    "referenceSource": "avg90",
-   "saving": 35.03,
+   "saving": 34.7,
    "discountPct": 13,
    "publishedAt": "2026-12-08T11:56:22.520Z",
-   "checkedAt": "2026-12-10T12:23:30.669Z",
+   "checkedAt": "2026-12-11T07:21:42.151Z",
    "rating": 4.4,
    "reviewCount": 714,
    "categoryPath": [
@@ -1544,8 +1544,8 @@
   {
    "asin": "B0H762BFXJ",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H762BFXJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0H762BFXJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 439,
    "referencePrice": 529,
@@ -1553,7 +1553,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-10T12:22:29.543Z",
+   "checkedAt": "2026-12-11T07:20:45.936Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2445,7 +2445,7 @@
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
    "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -2453,9 +2453,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-10T12:19:51.369Z",
+   "checkedAt": "2026-12-11T07:18:57.122Z",
    "rating": 4.5,
-   "reviewCount": 2187,
+   "reviewCount": 2188,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -3345,7 +3345,7 @@
    "asin": "B0CWS5461M",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
    "url": "https://www.amazon.it/dp/B0CWS5461M",
-   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -3353,9 +3353,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-10T12:18:55.154Z",
+   "checkedAt": "2026-12-11T07:18:04.688Z",
    "rating": 4.5,
-   "reviewCount": 2187,
+   "reviewCount": 2188,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
