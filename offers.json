@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:23:51+00:00",
+ "generatedAt": "2026-12-11T10:28:01+00:00",
  "offers": [
   {
    "asin": "B07TNQXQ6N",
@@ -1504,8 +1504,8 @@
   {
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
-   "url": "https://www.amazon.it/dp/B076B3Q8JR",
-   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B076B3Q8JR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 32.2,
    "referencePrice": 39.1,
@@ -1513,9 +1513,9 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-10T15:19:49.220Z",
+   "checkedAt": "2026-12-11T10:24:30.576Z",
    "rating": 4.5,
-   "reviewCount": 8842,
+   "reviewCount": 8844,
    "categoryPath": [
     "Informatica",
     "Accessori"
