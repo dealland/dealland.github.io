@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:04:01+00:00",
+ "generatedAt": "2026-12-11T12:16:45+00:00",
  "offers": [
   {
    "asin": "B0CHZ8ZXFB",
@@ -1084,16 +1084,16 @@
   {
    "asin": "B0HBZ4DSLC",
    "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
-   "url": "https://www.amazon.it/dp/B0HBZ4DSLC",
-   "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBZ4DSLC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 133.37,
+   "referencePrice": 132.91,
    "referenceSource": "avg90",
-   "saving": 43.38,
-   "discountPct": 33,
+   "saving": 42.92,
+   "discountPct": 32,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-10T16:24:40.565Z",
+   "checkedAt": "2026-12-11T12:15:15.036Z",
    "rating": 4.5,
    "reviewCount": 2,
    "categoryPath": [
@@ -1245,17 +1245,17 @@
    "asin": "B0H7656PXT",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS Intel Core 7 350, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
    "url": "https://www.amazon.it/dp/B0H7656PXT",
-   "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 649,
-   "referencePrice": 835.64,
+   "referencePrice": 834.2,
    "referenceSource": "avg90",
-   "saving": 186.64,
+   "saving": 185.2,
    "discountPct": 22,
    "publishedAt": "2026-12-09T10:34:42.508Z",
-   "checkedAt": "2026-12-10T16:25:43.054Z",
-   "rating": 4,
-   "reviewCount": 12,
+   "checkedAt": "2026-12-11T12:16:19.879Z",
+   "rating": 4.1,
+   "reviewCount": 13,
    "categoryPath": [
     "Informatica",
     "Portatili"
