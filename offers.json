@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:16:55+00:00",
+ "generatedAt": "2026-12-11T19:21:01+00:00",
  "offers": [
   {
    "asin": "B0H262LDPL",
@@ -1533,7 +1533,7 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-10T23:17:25.094Z",
+   "checkedAt": "2026-12-11T19:19:52.368Z",
    "rating": 4.3,
    "reviewCount": 1740,
    "categoryPath": [
@@ -1544,7 +1544,7 @@
   {
    "asin": "B0B82MS3S4",
    "title": "Lowepro Trekker Lite HP 100, Zaino per Macchina Fotografica Compatto con Tasca per Tablet, Borsa per Fotocamere Mirrorless con Sensore a Goccia, Sistema di Compressione UltraCinch, Nero",
-   "url": "https://www.amazon.it/dp/B0B82MS3S4",
+   "url": "https://www.amazon.it/dp/B0B82MS3S4?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 44,
@@ -1553,7 +1553,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-10T23:16:25.854Z",
+   "checkedAt": "2026-12-11T19:19:00.928Z",
    "rating": 4.2,
    "reviewCount": 105,
    "categoryPath": [
@@ -2145,17 +2145,17 @@
    "asin": "B0DSPVK9QJ",
    "title": "Amazfit Active 2 Smartwatch 44mm, Pagamento NFC, AI, Controllo Vocale, GPS",
    "url": "https://www.amazon.it/dp/B0DSPVK9QJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 101,
-   "referencePrice": 122.61,
+   "referencePrice": 122.01,
    "referenceSource": "avg90",
-   "saving": 21.61,
-   "discountPct": 18,
+   "saving": 21.01,
+   "discountPct": 17,
    "publishedAt": "2026-12-07T18:15:17.078Z",
-   "checkedAt": "2026-12-10T22:21:38.559Z",
+   "checkedAt": "2026-12-11T19:17:11.465Z",
    "rating": 4.2,
-   "reviewCount": 2677,
+   "reviewCount": 2681,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2984,16 +2984,16 @@
   {
    "asin": "B0D93ZLGGY",
    "title": "Ventila di raffreddamento per CPU Thermalright Burst Assassin 120 SE, 6 tubi di calore, TL-C12C PWM, ventola silenziosa per CPU con velocità di 1550RPM, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
-   "url": "https://www.amazon.it/dp/B0D93ZLGGY?th=1",
+   "url": "https://www.amazon.it/dp/B0D93ZLGGY",
    "imageUrl": "https://m.media-amazon.com/images/I/61fZatotMxL._SX342_.jpg",
    "category": "Informatica",
    "price": 20.72,
-   "referencePrice": 25.71,
+   "referencePrice": 25.66,
    "referenceSource": "avg90",
-   "saving": 4.99,
+   "saving": 4.94,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:29:11.375Z",
-   "checkedAt": "2026-12-10T23:18:19.465Z",
+   "checkedAt": "2026-12-11T19:20:45.849Z",
    "rating": 4.8,
    "reviewCount": 49,
    "categoryPath": [
@@ -3088,14 +3088,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 329,
-   "referencePrice": 380.59,
+   "referencePrice": 380.12,
    "referenceSource": "avg90",
-   "saving": 51.59,
-   "discountPct": 14,
+   "saving": 51.12,
+   "discountPct": 13,
    "publishedAt": "2026-12-07T08:22:15.880Z",
-   "checkedAt": "2026-12-10T23:15:34.418Z",
+   "checkedAt": "2026-12-11T19:18:03.989Z",
    "rating": 4.2,
-   "reviewCount": 3291,
+   "reviewCount": 3302,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
