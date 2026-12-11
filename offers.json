@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T14:21:34+00:00",
+ "generatedAt": "2026-12-11T14:25:45+00:00",
  "offers": [
   {
    "asin": "B0HHDXF6DW",
@@ -2244,8 +2244,8 @@
   {
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
-   "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBRN7DTG",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -2253,9 +2253,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-10T19:17:22.742Z",
+   "checkedAt": "2026-12-11T14:22:31.561Z",
    "rating": 4.5,
-   "reviewCount": 314,
+   "reviewCount": 320,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2345,7 +2345,7 @@
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
    "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 21.99,
    "referencePrice": 24.99,
@@ -2353,9 +2353,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-10T19:18:20.460Z",
+   "checkedAt": "2026-12-11T14:23:22.654Z",
    "rating": 4.6,
-   "reviewCount": 156229,
+   "reviewCount": 156270,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3385,7 +3385,7 @@
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 799,
    "referencePrice": 1249,
@@ -3393,7 +3393,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-10T19:15:24.279Z",
+   "checkedAt": "2026-12-11T14:21:45.634Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
