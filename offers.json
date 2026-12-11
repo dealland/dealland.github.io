@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:31:58+00:00",
+ "generatedAt": "2026-12-11T20:36:01+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -104,16 +104,16 @@
   {
    "asin": "B0FZCF6F5R",
    "title": "Eastpak Back To Work 27L Zaino Laptop Lavoro Pendolari 15\" Organizer",
-   "url": "https://www.amazon.it/dp/B0FZCF6F5R?th=1",
+   "url": "https://www.amazon.it/dp/B0FZCF6F5R",
    "imageUrl": "https://m.media-amazon.com/images/I/51x4GkQgf-L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 25.88,
-   "referencePrice": 42.88,
+   "referencePrice": 42.86,
    "referenceSource": "avg90",
-   "saving": 17,
+   "saving": 16.98,
    "discountPct": 40,
    "publishedAt": "2026-12-11T17:54:16.104Z",
-   "checkedAt": "2026-12-11T17:54:16.104Z",
+   "checkedAt": "2026-12-11T20:32:49.077Z",
    "rating": 4.8,
    "reviewCount": 70,
    "categoryPath": [
@@ -328,14 +328,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51vbNaqQxmL._AC_SX450_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 267.16,
+   "referencePrice": 266.55,
    "referenceSource": "avg90",
-   "saving": 68.16,
-   "discountPct": 26,
+   "saving": 67.55,
+   "discountPct": 25,
    "publishedAt": "2026-12-11T11:22:39.332Z",
-   "checkedAt": "2026-12-11T11:22:39.332Z",
+   "checkedAt": "2026-12-11T20:34:35.792Z",
    "rating": 4.4,
-   "reviewCount": 1011,
+   "reviewCount": 1010,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -348,12 +348,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71aOnP3me0L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 49.9,
-   "referencePrice": 74.57,
+   "referencePrice": 74.48,
    "referenceSource": "avg90",
-   "saving": 24.67,
+   "saving": 24.58,
    "discountPct": 33,
    "publishedAt": "2026-12-11T11:11:15.717Z",
-   "checkedAt": "2026-12-11T11:11:15.717Z",
+   "checkedAt": "2026-12-11T20:35:24.047Z",
    "rating": 3.2,
    "reviewCount": 5,
    "categoryPath": [
@@ -2193,7 +2193,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-11T03:20:53.714Z",
+   "checkedAt": "2026-12-11T20:33:36.527Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
