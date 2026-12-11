@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:20:49+00:00",
+ "generatedAt": "2026-12-11T12:24:54+00:00",
  "offers": [
   {
    "asin": "B0CHZ8ZXFB",
@@ -882,38 +882,18 @@
    ]
   },
   {
-   "asin": "B0GLP6NG12",
-   "title": "JBL Live 680NC Cuffie On‑Ear Wireless con Cancellazione del Rumore, Viola",
-   "url": "https://www.amazon.it/dp/B0GLP6NG12?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61pe-uDz4EL._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 94.21,
-   "referencePrice": 134.12,
-   "referenceSource": "avg90",
-   "saving": 39.91,
-   "discountPct": 30,
-   "publishedAt": "2026-12-09T15:42:12.229Z",
-   "checkedAt": "2026-12-10T17:17:17.620Z",
-   "rating": 4.5,
-   "reviewCount": 139,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0DY1KZ6SM",
    "title": "Mars Gaming MC-3GF, Case da Gioco ATX, Triplo Vetro Temperato, 2X Ventole ARGB Posteriori da 120 mm, Supporto verticale per Schede Grafiche, PC Tower Raffreddamento a Liquido fino a 360 mm, Bianco",
-   "url": "https://www.amazon.it/dp/B0DY1KZ6SM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71G9KyJOIAL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DY1KZ6SM",
+   "imageUrl": "https://m.media-amazon.com/images/I/71G9KyJOIAL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 76.46,
-   "referencePrice": 111.65,
+   "referencePrice": 111.43,
    "referenceSource": "avg90",
-   "saving": 35.19,
-   "discountPct": 32,
+   "saving": 34.97,
+   "discountPct": 31,
    "publishedAt": "2026-12-09T15:25:23.817Z",
-   "checkedAt": "2026-12-10T17:18:04.918Z",
+   "checkedAt": "2026-12-11T12:21:51.857Z",
    "rating": 4.8,
    "reviewCount": 7,
    "categoryPath": [
