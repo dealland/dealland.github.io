@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:17:20+00:00",
+ "generatedAt": "2026-12-11T09:21:31+00:00",
  "offers": [
   {
    "asin": "B07TNQXQ6N",
@@ -685,7 +685,7 @@
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
    "url": "https://www.amazon.it/dp/B01936N73I?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX450_.jpg",
    "category": "Informatica",
    "price": 78.57,
    "referencePrice": 92.43,
@@ -693,9 +693,9 @@
    "saving": 13.86,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-10T13:28:42.694Z",
+   "checkedAt": "2026-12-11T09:20:41.508Z",
    "rating": 4.3,
-   "reviewCount": 7193,
+   "reviewCount": 7196,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2364,16 +2364,16 @@
   {
    "asin": "B0DNNHVJY6",
    "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
-   "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0DNNHVJY6",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 100.15,
+   "referencePrice": 99.8,
    "referenceSource": "avg90",
-   "saving": 20.16,
+   "saving": 19.81,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-10T13:26:56.536Z",
+   "checkedAt": "2026-12-11T09:19:43.775Z",
    "rating": 4.5,
    "reviewCount": 676,
    "categoryPath": [
@@ -2404,7 +2404,7 @@
   {
    "asin": "B07JYHV373",
    "title": "Uncharted Collection - Classics - Playstation 4",
-   "url": "https://www.amazon.it/dp/B07JYHV373?th=1",
+   "url": "https://www.amazon.it/dp/B07JYHV373",
    "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
@@ -2413,7 +2413,7 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-10T13:25:57.421Z",
+   "checkedAt": "2026-12-11T09:18:48.145Z",
    "rating": 4.7,
    "reviewCount": 2292,
    "categoryPath": [
@@ -2444,8 +2444,8 @@
   {
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 23.99,
    "referencePrice": 27.99,
@@ -2453,9 +2453,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-10T13:24:52.371Z",
-   "rating": 4.5,
-   "reviewCount": 1382,
+   "checkedAt": "2026-12-11T09:17:59.188Z",
+   "rating": 4.6,
+   "reviewCount": 1385,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
