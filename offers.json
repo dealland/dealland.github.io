@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:23:55+00:00",
+ "generatedAt": "2026-12-12T06:17:56+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -2693,7 +2693,7 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-11T09:18:48.145Z",
+   "checkedAt": "2026-12-12T06:17:54.444Z",
    "rating": 4.7,
    "reviewCount": 2292,
    "categoryPath": [
@@ -2724,8 +2724,8 @@
   {
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 23.99,
    "referencePrice": 27.99,
@@ -2733,7 +2733,7 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-11T09:17:59.188Z",
+   "checkedAt": "2026-12-12T06:16:03.194Z",
    "rating": 4.6,
    "reviewCount": 1385,
    "categoryPath": [
@@ -3788,12 +3788,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61chNFc4D6L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 539.96,
-   "referencePrice": 697.75,
+   "referencePrice": 696.82,
    "referenceSource": "avg90",
-   "saving": 157.79,
+   "saving": 156.86,
    "discountPct": 23,
    "publishedAt": "2026-12-04T17:57:58.444Z",
-   "checkedAt": "2026-12-11T09:17:02.905Z",
+   "checkedAt": "2026-12-12T06:15:14.958Z",
    "rating": 4.8,
    "reviewCount": 32,
    "categoryPath": [
