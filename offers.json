@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T09:20:16+00:00",
+ "generatedAt": "2026-12-12T09:24:31+00:00",
  "offers": [
+  {
+   "asin": "B0H7J27HPD",
+   "title": "HUAWEI WATCH GT 7 46mm Smartwatch, Fino a 21 giorni, EasyCross Strap,Giallo",
+   "url": "https://www.amazon.it/dp/B0H7J27HPD?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71h-SgYtLbL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 218.69,
+   "referencePrice": 265.95,
+   "referenceSource": "avg90",
+   "saving": 47.26,
+   "discountPct": 18,
+   "publishedAt": "2026-12-12T09:23:50.054Z",
+   "checkedAt": "2026-12-12T09:23:50.054Z",
+   "rating": 4.6,
+   "reviewCount": 119,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0DY1KZ6SM",
    "title": "Mars Gaming MC-3GF, Case da Gioco ATX, Triplo Vetro Temperato, 2X Ventole ARGB Posteriori da 120 mm, Supporto verticale per Schede Grafiche, PC Tower Raffreddamento a Liquido fino a 360 mm, Bianco",
@@ -1048,14 +1068,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 141.36,
-   "referencePrice": 160.7,
+   "referencePrice": 160.71,
    "referenceSource": "avg90",
-   "saving": 19.34,
+   "saving": 19.35,
    "discountPct": 12,
    "publishedAt": "2026-12-09T21:02:14.755Z",
-   "checkedAt": "2026-12-11T13:16:05.533Z",
+   "checkedAt": "2026-12-12T09:20:53.624Z",
    "rating": 4.6,
-   "reviewCount": 37845,
+   "reviewCount": 37853,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2519,26 +2539,6 @@
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
-   ]
-  },
-  {
-   "asin": "B0DDCJMDJC",
-   "title": "Marshall Emberton III Altoparlanti Bluetooth portatili Wireless accoppiabili IP67 Resistente a polvere e acqua",
-   "url": "https://www.amazon.it/dp/B0DDCJMDJC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81A1OIQUTHL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 99,
-   "referencePrice": 122.3,
-   "referenceSource": "avg90",
-   "saving": 23.3,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T14:36:09.864Z",
-   "checkedAt": "2026-12-11T13:16:59.516Z",
-   "rating": 4.7,
-   "reviewCount": 1738,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
    ]
   },
   {
