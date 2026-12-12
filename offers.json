@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:21:57+00:00",
+ "generatedAt": "2026-12-12T18:26:01+00:00",
  "offers": [
   {
    "asin": "B0HJWTP1JK",
@@ -3288,12 +3288,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/719VGwCEvpL._SX342_.jpg",
    "category": "Informatica",
    "price": 18.32,
-   "referencePrice": 22.65,
+   "referencePrice": 22.61,
    "referenceSource": "avg90",
-   "saving": 4.33,
+   "saving": 4.29,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:34:42.148Z",
-   "checkedAt": "2026-12-11T20:19:26.771Z",
+   "checkedAt": "2026-12-12T18:22:23.217Z",
    "rating": 4.7,
    "reviewCount": 519,
    "categoryPath": [
@@ -3804,18 +3804,18 @@
   {
    "asin": "B0B5L3K293",
    "title": "Thermalright Assassin King 120 SE ARGB CPU-Luftkühler",
-   "url": "https://www.amazon.it/dp/B0B5L3K293",
+   "url": "https://www.amazon.it/dp/B0B5L3K293?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/6102qkCf6qL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 15.77,
-   "referencePrice": 25.54,
+   "referencePrice": 25.41,
    "referenceSource": "avg90",
-   "saving": 9.77,
+   "saving": 9.64,
    "discountPct": 38,
    "publishedAt": "2026-12-07T00:03:31.420Z",
-   "checkedAt": "2026-12-11T20:20:28.105Z",
+   "checkedAt": "2026-12-12T18:23:24.712Z",
    "rating": 4.6,
-   "reviewCount": 428,
+   "reviewCount": 429,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
