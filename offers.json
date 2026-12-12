@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T16:00:49+00:00",
+ "generatedAt": "2026-12-12T16:09:01+00:00",
  "offers": [
+  {
+   "asin": "B0FV3QWBJN",
+   "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Bianco",
+   "url": "https://www.amazon.it/dp/B0FV3QWBJN?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51YJMm28oTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 59.98,
+   "referencePrice": 74.04,
+   "referenceSource": "avg90",
+   "saving": 14.06,
+   "discountPct": 19,
+   "publishedAt": "2026-12-12T16:05:00.285Z",
+   "checkedAt": "2026-12-12T16:05:00.285Z",
+   "rating": 4.4,
+   "reviewCount": 405,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B09WNFVB87",
    "title": "Amazon Basics Supporto per Laptop Ergonomico Ventilato, Regolabile su 7 Livelli, Griglia di Raffreddamento, Per la Visualizzazione e la Digitazione Leggera, Laptop da 10” a 17,3”(25,4-43,9cm), Nero",
