@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T09:16:01+00:00",
+ "generatedAt": "2026-12-12T09:20:16+00:00",
  "offers": [
+  {
+   "asin": "B0DY1KZ6SM",
+   "title": "Mars Gaming MC-3GF, Case da Gioco ATX, Triplo Vetro Temperato, 2X Ventole ARGB Posteriori da 120 mm, Supporto verticale per Schede Grafiche, PC Tower Raffreddamento a Liquido fino a 360 mm, Bianco",
+   "url": "https://www.amazon.it/dp/B0DY1KZ6SM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71G9KyJOIAL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 68.81,
+   "referencePrice": 111.18,
+   "referenceSource": "avg90",
+   "saving": 42.37,
+   "discountPct": 38,
+   "publishedAt": "2026-12-12T09:18:57.712Z",
+   "checkedAt": "2026-12-12T09:18:57.712Z",
+   "rating": 4.8,
+   "reviewCount": 7,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B07TJB41BY",
    "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
@@ -345,7 +365,7 @@
    "asin": "B0DYV9NTG5",
    "title": "CORSAIR VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
    "url": "https://www.amazon.it/dp/B0DYV9NTG5?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71DK+cbVYHL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71DK+cbVYHL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 89.99,
    "referencePrice": 101.94,
@@ -353,9 +373,9 @@
    "saving": 11.95,
    "discountPct": 12,
    "publishedAt": "2026-12-11T12:47:16.616Z",
-   "checkedAt": "2026-12-11T12:47:16.616Z",
+   "checkedAt": "2026-12-12T09:19:50.348Z",
    "rating": 4.2,
-   "reviewCount": 2552,
+   "reviewCount": 2555,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -688,14 +708,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71pH1e8YtBL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 127,
-   "referencePrice": 151.06,
+   "referencePrice": 150.88,
    "referenceSource": "avg90",
-   "saving": 24.06,
+   "saving": 23.88,
    "discountPct": 16,
    "publishedAt": "2026-12-10T16:29:13.814Z",
-   "checkedAt": "2026-12-11T12:18:17.029Z",
+   "checkedAt": "2026-12-12T09:17:15.657Z",
    "rating": 4.8,
-   "reviewCount": 2606,
+   "reviewCount": 2607,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1168,12 +1188,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/710DkzEC3-L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 3566.13,
-   "referencePrice": 3965.34,
+   "referencePrice": 3948.37,
    "referenceSource": "avg90",
-   "saving": 399.21,
+   "saving": 382.24,
    "discountPct": 10,
    "publishedAt": "2026-12-09T16:23:00.094Z",
-   "checkedAt": "2026-12-11T12:20:07.641Z",
+   "checkedAt": "2026-12-12T09:18:04.296Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -1199,26 +1219,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0DY1KZ6SM",
-   "title": "Mars Gaming MC-3GF, Case da Gioco ATX, Triplo Vetro Temperato, 2X Ventole ARGB Posteriori da 120 mm, Supporto verticale per Schede Grafiche, PC Tower Raffreddamento a Liquido fino a 360 mm, Bianco",
-   "url": "https://www.amazon.it/dp/B0DY1KZ6SM",
-   "imageUrl": "https://m.media-amazon.com/images/I/71G9KyJOIAL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 76.46,
-   "referencePrice": 111.43,
-   "referenceSource": "avg90",
-   "saving": 34.97,
-   "discountPct": 31,
-   "publishedAt": "2026-12-09T15:25:23.817Z",
-   "checkedAt": "2026-12-11T12:21:51.857Z",
-   "rating": 4.8,
-   "reviewCount": 7,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
@@ -1288,14 +1288,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71HX4tIj-9L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 439,
-   "referencePrice": 571.77,
+   "referencePrice": 569.44,
    "referenceSource": "avg90",
-   "saving": 132.77,
+   "saving": 130.44,
    "discountPct": 23,
    "publishedAt": "2026-12-09T14:22:55.331Z",
-   "checkedAt": "2026-12-11T12:17:22.323Z",
+   "checkedAt": "2026-12-12T09:16:17.833Z",
    "rating": 4.5,
-   "reviewCount": 91,
+   "reviewCount": 93,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
