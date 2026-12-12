@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:21:01+00:00",
+ "generatedAt": "2026-12-12T21:25:01+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -1705,17 +1705,17 @@
    "asin": "B0DBLPBVVY",
    "title": "Sony WF-C510 Auricolari True Wireless",
    "url": "https://www.amazon.it/dp/B0DBLPBVVY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
-   "price": 30.99,
-   "referencePrice": 38.22,
+   "price": 31.99,
+   "referencePrice": 38.08,
    "referenceSource": "avg90",
-   "saving": 7.23,
-   "discountPct": 19,
+   "saving": 6.09,
+   "discountPct": 16,
    "publishedAt": "2026-12-09T12:25:22.844Z",
-   "checkedAt": "2026-12-11T22:16:14.788Z",
+   "checkedAt": "2026-12-12T21:21:51.696Z",
    "rating": 4.3,
-   "reviewCount": 5196,
+   "reviewCount": 5207,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
