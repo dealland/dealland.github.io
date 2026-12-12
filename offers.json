@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T19:19:43+00:00",
+ "generatedAt": "2026-12-12T19:23:51+00:00",
  "offers": [
+  {
+   "asin": "B0H1RF5Q8Q",
+   "title": "OPPO Reno16 F 5G Smartphone 8+256GB 6500mAh 120Hz 50MP, Pop White",
+   "url": "https://www.amazon.it/dp/B0H1RF5Q8Q?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/611Ro0cYW+L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 399.99,
+   "referencePrice": 445,
+   "referenceSource": "min30",
+   "saving": 45.01,
+   "discountPct": 10,
+   "publishedAt": "2026-12-12T19:23:11.795Z",
+   "checkedAt": "2026-12-12T19:23:11.795Z",
+   "rating": 4.4,
+   "reviewCount": 16,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0HJWTP1JK",
    "title": "POCO X8, Smartphone 6+128GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
@@ -502,26 +522,6 @@
    ]
   },
   {
-   "asin": "B0FZCF6F5R",
-   "title": "Eastpak Back To Work 27L Zaino Laptop Lavoro Pendolari 15\" Organizer",
-   "url": "https://www.amazon.it/dp/B0FZCF6F5R",
-   "imageUrl": "https://m.media-amazon.com/images/I/51x4GkQgf-L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 25.88,
-   "referencePrice": 42.86,
-   "referenceSource": "avg90",
-   "saving": 16.98,
-   "discountPct": 40,
-   "publishedAt": "2026-12-11T17:54:16.104Z",
-   "checkedAt": "2026-12-11T20:32:49.077Z",
-   "rating": 4.8,
-   "reviewCount": 70,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ]
-  },
-  {
    "asin": "B0HFJ7NVPB",
    "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
    "url": "https://www.amazon.it/dp/B0HFJ7NVPB?th=1",
@@ -728,14 +728,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51vbNaqQxmL._AC_SX450_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 266.55,
+   "referencePrice": 265.06,
    "referenceSource": "avg90",
-   "saving": 67.55,
+   "saving": 66.06,
    "discountPct": 25,
    "publishedAt": "2026-12-11T11:22:39.332Z",
-   "checkedAt": "2026-12-11T20:34:35.792Z",
+   "checkedAt": "2026-12-12T19:22:07.616Z",
    "rating": 4.4,
-   "reviewCount": 1010,
+   "reviewCount": 1013,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2533,7 +2533,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-11T20:33:36.527Z",
+   "checkedAt": "2026-12-12T19:21:16.780Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
