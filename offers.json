@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:26:00+00:00",
+ "generatedAt": "2026-12-12T00:16:12+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -1248,12 +1248,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71juEkzPy-L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 399,
-   "referencePrice": 491.43,
+   "referencePrice": 489.49,
    "referenceSource": "avg90",
-   "saving": 92.43,
-   "discountPct": 19,
+   "saving": 90.49,
+   "discountPct": 18,
    "publishedAt": "2026-12-09T14:14:40.243Z",
-   "checkedAt": "2026-12-11T03:17:16.422Z",
+   "checkedAt": "2026-12-12T00:15:35.196Z",
    "rating": 4.4,
    "reviewCount": 83,
    "categoryPath": [
