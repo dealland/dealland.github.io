@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T00:20:35+00:00",
+ "generatedAt": "2026-12-12T00:24:46+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -884,7 +884,7 @@
   {
    "asin": "B0GCML9P2R",
    "title": "TARION Zaino Fotografico Grande per Fotocamera: Borsa Fotografica per Obiettivi Treppiede Laptop 17,3\" Zaino Fotocamera Reflex Grande Capacità Viaggio Trekking Camping Pro PB02",
-   "url": "https://www.amazon.it/dp/B0GCML9P2R",
+   "url": "https://www.amazon.it/dp/B0GCML9P2R?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71NWKG2Q7kL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 120.82,
@@ -893,9 +893,9 @@
    "saving": 13.5,
    "discountPct": 10,
    "publishedAt": "2026-12-10T08:32:27.343Z",
-   "checkedAt": "2026-12-11T04:17:15.832Z",
+   "checkedAt": "2026-12-12T00:22:09.479Z",
    "rating": 4.6,
-   "reviewCount": 5654,
+   "reviewCount": 5655,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1188,14 +1188,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61HY+V2taqL._AC_SX522_.jpg",
    "category": "Videogiochi",
    "price": 47.99,
-   "referencePrice": 54.49,
+   "referencePrice": 54.41,
    "referenceSource": "avg90",
-   "saving": 6.5,
+   "saving": 6.42,
    "discountPct": 12,
    "publishedAt": "2026-12-09T14:32:42.083Z",
-   "checkedAt": "2026-12-11T04:16:22.264Z",
+   "checkedAt": "2026-12-12T00:21:22.506Z",
    "rating": 4.6,
-   "reviewCount": 2559,
+   "reviewCount": 2572,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
