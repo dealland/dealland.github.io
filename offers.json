@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:17:56+00:00",
+ "generatedAt": "2026-12-12T06:22:01+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -664,7 +664,7 @@
   {
    "asin": "B0GXLJSQXW",
    "title": "Meta Glasses, AI glasses Adventurer Large, Tartarugato, Lenti marroni",
-   "url": "https://www.amazon.it/dp/B0GXLJSQXW?th=1",
+   "url": "https://www.amazon.it/dp/B0GXLJSQXW",
    "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 262,
@@ -673,7 +673,7 @@
    "saving": 47,
    "discountPct": 15,
    "publishedAt": "2026-12-10T14:00:24.467Z",
-   "checkedAt": "2026-12-11T09:22:24.617Z",
+   "checkedAt": "2026-12-12T06:20:15.875Z",
    "rating": 4.3,
    "reviewCount": 142,
    "categoryPath": [
@@ -1013,7 +1013,7 @@
    "saving": 13.86,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-11T09:20:41.508Z",
+   "checkedAt": "2026-12-12T06:19:30.970Z",
    "rating": 4.3,
    "reviewCount": 7196,
    "categoryPath": [
@@ -2648,12 +2648,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 99.8,
+   "referencePrice": 99.45,
    "referenceSource": "avg90",
-   "saving": 19.81,
+   "saving": 19.46,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-11T09:19:43.775Z",
+   "checkedAt": "2026-12-12T06:18:41.884Z",
    "rating": 4.5,
    "reviewCount": 676,
    "categoryPath": [
@@ -3384,18 +3384,18 @@
   {
    "asin": "B07RYKZ6NK",
    "title": "Kensington Supporto per monitor scrivania ergonomico fino a 32\" e 20 kg",
-   "url": "https://www.amazon.it/dp/B07RYKZ6NK?th=1",
+   "url": "https://www.amazon.it/dp/B07RYKZ6NK",
    "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 21.99,
-   "referencePrice": 30.02,
+   "referencePrice": 29.92,
    "referenceSource": "avg90",
-   "saving": 8.03,
+   "saving": 7.93,
    "discountPct": 27,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-11T09:37:39.276Z",
+   "checkedAt": "2026-12-12T06:21:19.525Z",
    "rating": 4.7,
-   "reviewCount": 844,
+   "reviewCount": 845,
    "categoryPath": [
     "Informatica",
     "Accessori"
