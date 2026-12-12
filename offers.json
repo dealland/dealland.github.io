@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T20:43:44+00:00",
+ "generatedAt": "2026-12-12T21:16:51+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -3308,14 +3308,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71tNshp+F5L._SX342_.jpg",
    "category": "Informatica",
    "price": 49.52,
-   "referencePrice": 61.27,
+   "referencePrice": 61.13,
    "referenceSource": "avg90",
-   "saving": 11.75,
+   "saving": 11.61,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:32:41.109Z",
-   "checkedAt": "2026-12-11T21:17:18.919Z",
-   "rating": 4.5,
-   "reviewCount": 32,
+   "checkedAt": "2026-12-12T21:15:28.432Z",
+   "rating": 4.6,
+   "reviewCount": 34,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3425,17 +3425,17 @@
    "asin": "B0HGG8KX8B",
    "title": "POCO C95 Pro, Smartphone 8+256GB, Verde, Batteria7500mAh,Ricarica Turbo 45W",
    "url": "https://www.amazon.it/dp/B0HGG8KX8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/710X4R9oggL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/710X4R9oggL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 234.99,
+   "referencePrice": 234.48,
    "referenceSource": "avg90",
-   "saving": 35.99,
+   "saving": 35.48,
    "discountPct": 15,
    "publishedAt": "2026-12-07T08:24:16.630Z",
-   "checkedAt": "2026-12-11T21:18:16.554Z",
+   "checkedAt": "2026-12-12T21:16:32.094Z",
    "rating": 3.8,
-   "reviewCount": 126,
+   "reviewCount": 132,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
