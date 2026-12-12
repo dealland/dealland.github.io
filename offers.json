@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:19:51+00:00",
+ "generatedAt": "2026-12-12T11:24:01+00:00",
  "offers": [
   {
    "asin": "B0H7J27HPD",
@@ -1608,14 +1608,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX522_.jpg",
    "category": "Informatica",
    "price": 19.99,
-   "referencePrice": 33.09,
+   "referencePrice": 32.9,
    "referenceSource": "avg90",
-   "saving": 13.1,
-   "discountPct": 40,
+   "saving": 12.91,
+   "discountPct": 39,
    "publishedAt": "2026-12-09T08:38:12.182Z",
-   "checkedAt": "2026-12-11T15:17:10.530Z",
+   "checkedAt": "2026-12-12T11:23:46.064Z",
    "rating": 4.4,
-   "reviewCount": 2338,
+   "reviewCount": 2340,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1624,7 +1624,7 @@
   {
    "asin": "B0GGJ3HCWV",
    "title": "HUAWEI Band 11 Pro Smart Watch, Tracker di Fitness, 5ATM, Blu",
-   "url": "https://www.amazon.it/dp/B0GGJ3HCWV",
+   "url": "https://www.amazon.it/dp/B0GGJ3HCWV?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61BH7Q0lehL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 59.9,
@@ -1633,9 +1633,9 @@
    "saving": 6.45,
    "discountPct": 10,
    "publishedAt": "2026-12-09T08:27:18.592Z",
-   "checkedAt": "2026-12-11T15:16:17.481Z",
+   "checkedAt": "2026-12-12T11:23:00.920Z",
    "rating": 4.3,
-   "reviewCount": 723,
+   "reviewCount": 727,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2453,7 +2453,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-11T15:15:15.671Z",
+   "checkedAt": "2026-12-12T11:21:56.553Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2525,17 +2525,17 @@
    "asin": "B0CL929HFX",
    "title": "Amazon Basics Batterie con caricabatterie a 4 alloggiamenti, spina UE, 4 AAA 800mAh + 4 AA 2000mAh, Nero, 8 unità",
    "url": "https://www.amazon.it/dp/B0CL929HFX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
-   "price": 21,
-   "referencePrice": 30.27,
+   "price": 20.99,
+   "referencePrice": 30.17,
    "referenceSource": "avg90",
-   "saving": 9.27,
-   "discountPct": 31,
+   "saving": 9.18,
+   "discountPct": 30,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-11T15:00:45.881Z",
-   "rating": 4.4,
-   "reviewCount": 1028,
+   "checkedAt": "2026-12-12T11:19:55.397Z",
+   "rating": 4.3,
+   "reviewCount": 1031,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
