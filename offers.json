@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T12:21:28+00:00",
+ "generatedAt": "2026-12-12T12:25:34+00:00",
  "offers": [
+  {
+   "asin": "B0HBRCX8L8",
+   "title": "Sony WH-CH730N Cuffie Wireless con Cancellazione Rumore - Bianco esclusivo",
+   "url": "https://www.amazon.it/dp/B0HBRCX8L8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61cTfTeulML._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 89,
+   "referencePrice": 104.18,
+   "referenceSource": "avg90",
+   "saving": 15.18,
+   "discountPct": 15,
+   "publishedAt": "2026-12-12T12:24:12.485Z",
+   "checkedAt": "2026-12-12T12:24:12.485Z",
+   "rating": 4.3,
+   "reviewCount": 310,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0FV3VX75R",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Beige",
@@ -2525,7 +2545,7 @@
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
    "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 51.38,
    "referencePrice": 61.37,
@@ -2533,7 +2553,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-11T16:14:11.789Z",
+   "checkedAt": "2026-12-12T12:22:17.196Z",
    "rating": 3.9,
    "reviewCount": 77,
    "categoryPath": [
