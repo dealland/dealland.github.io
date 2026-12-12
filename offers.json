@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:21:44+00:00",
+ "generatedAt": "2026-12-12T08:26:01+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -1324,16 +1324,16 @@
   {
    "asin": "B0HBZ4DSLC",
    "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
-   "url": "https://www.amazon.it/dp/B0HBZ4DSLC?th=1",
+   "url": "https://www.amazon.it/dp/B0HBZ4DSLC",
    "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 132.91,
+   "referencePrice": 132.44,
    "referenceSource": "avg90",
-   "saving": 42.92,
+   "saving": 42.45,
    "discountPct": 32,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-11T12:15:15.036Z",
+   "checkedAt": "2026-12-12T08:22:19.558Z",
    "rating": 4.5,
    "reviewCount": 2,
    "categoryPath": [
