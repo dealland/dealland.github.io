@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-12T08:59:31+00:00",
+ "generatedAt": "2026-12-12T09:12:00+00:00",
  "offers": [
+  {
+   "asin": "B07TJB41BY",
+   "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
+   "url": "https://www.amazon.it/dp/B07TJB41BY?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qyC7c27BL._AC_SY879_.jpg",
+   "category": "Informatica",
+   "price": 19.99,
+   "referencePrice": 25.4,
+   "referenceSource": "min30",
+   "saving": 5.41,
+   "discountPct": 21,
+   "publishedAt": "2026-12-12T09:09:57.074Z",
+   "checkedAt": "2026-12-12T09:09:57.074Z",
+   "rating": 4.5,
+   "reviewCount": 11123,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
+  {
+   "asin": "B0HDSL3QSL",
+   "title": "Acer MSC100 Scheda di memoria Micro SDXC da 256 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 50 MB/s in scrittura, per giochi NS/GoPro/Dash Cam/Action Camera",
+   "url": "https://www.amazon.it/dp/B0HDSL3QSL",
+   "imageUrl": "https://m.media-amazon.com/images/I/51XVAcXAfvL._AC_SX466_.jpg",
+   "category": "Informatica",
+   "price": 42.99,
+   "referencePrice": 56.99,
+   "referenceSource": "min30",
+   "saving": 14,
+   "discountPct": 25,
+   "publishedAt": "2026-12-12T09:08:12.532Z",
+   "checkedAt": "2026-12-12T09:08:12.532Z",
+   "rating": 4.5,
+   "reviewCount": 116,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B08KG289Q4",
    "title": "Reolink 4K Telecamera PoE Esterno, Visione Notturna IR 30 metri, RLC-820A",
