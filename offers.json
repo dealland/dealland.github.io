@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T13:19:26+00:00",
+ "generatedAt": "2026-12-12T13:23:31+00:00",
  "offers": [
+  {
+   "asin": "B00PS0LSM6",
+   "title": "D-Link AQUILA PRO AI BE9500 Wi-Fi 7 Router (R95), Router Tri-Banda Mesh AI con porte 2.5GbE, connettività ultra-veloce, sicurezza avanzata, controllo genitori, compatibile con Alexa & Google Assistant",
+   "url": "https://www.amazon.it/dp/B00PS0LSM6",
+   "imageUrl": "https://m.media-amazon.com/images/I/51QQIT83iYL._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 120.44,
+   "referencePrice": 198.49,
+   "referenceSource": "avg90",
+   "saving": 78.05,
+   "discountPct": 39,
+   "publishedAt": "2026-12-12T13:20:54.575Z",
+   "checkedAt": "2026-12-12T13:20:54.575Z",
+   "rating": 5,
+   "reviewCount": 1,
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ]
+  },
   {
    "asin": "B0H44H5QPH",
    "title": "Xiaomi TV F 65 2026,165 cm (65 pollici), 4K UHD Smart TV,Fire TV",
@@ -882,26 +902,6 @@
    ]
   },
   {
-   "asin": "B00PS0LSM6",
-   "title": "D-Link AQUILA PRO AI BE9500 Wi-Fi 7 Router (R95), Router Tri-Banda Mesh AI con porte 2.5GbE, connettività ultra-veloce, sicurezza avanzata, controllo genitori, compatibile con Alexa & Google Assistant",
-   "url": "https://www.amazon.it/dp/B00PS0LSM6",
-   "imageUrl": "https://m.media-amazon.com/images/I/51QQIT83iYL._AC_SX450_.jpg",
-   "category": "Informatica",
-   "price": 133.82,
-   "referencePrice": 199.13,
-   "referenceSource": "avg90",
-   "saving": 65.31,
-   "discountPct": 33,
-   "publishedAt": "2026-12-10T13:55:24.023Z",
-   "checkedAt": "2026-12-11T16:21:51.904Z",
-   "rating": 5,
-   "reviewCount": 1,
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ]
-  },
-  {
    "asin": "B0H498C4FS",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Nero",
    "url": "https://www.amazon.it/dp/B0H498C4FS",
@@ -1033,7 +1033,7 @@
    "saving": 68.44,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-11T16:20:51.660Z",
+   "checkedAt": "2026-12-12T13:19:55.617Z",
    "rating": 4.5,
    "reviewCount": 186,
    "categoryPath": [
@@ -1148,12 +1148,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/41yCaYtkNjL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 60.4,
-   "referencePrice": 82.36,
+   "referencePrice": 82.29,
    "referenceSource": "avg90",
-   "saving": 21.96,
+   "saving": 21.89,
    "discountPct": 27,
    "publishedAt": "2026-12-10T02:48:34.797Z",
-   "checkedAt": "2026-12-11T16:22:43.714Z",
+   "checkedAt": "2026-12-12T13:21:54.260Z",
    "rating": 4.7,
    "reviewCount": 232,
    "categoryPath": [
