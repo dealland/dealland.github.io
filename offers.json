@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T16:09:01+00:00",
+ "generatedAt": "2026-12-12T16:17:12+00:00",
  "offers": [
   {
    "asin": "B0FV3QWBJN",
@@ -3728,12 +3728,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61TnVG4YTML._SX342_.jpg",
    "category": "Informatica",
    "price": 33.52,
-   "referencePrice": 41.53,
+   "referencePrice": 41.44,
    "referenceSource": "avg90",
-   "saving": 8.01,
+   "saving": 7.92,
    "discountPct": 19,
    "publishedAt": "2026-12-07T00:08:31.346Z",
-   "checkedAt": "2026-12-11T18:16:06.946Z",
+   "checkedAt": "2026-12-12T16:15:28.918Z",
    "rating": 4.7,
    "reviewCount": 100,
    "categoryPath": [
