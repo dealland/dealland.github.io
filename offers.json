@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T15:15:30+00:00",
+ "generatedAt": "2026-12-12T15:19:38+00:00",
  "offers": [
   {
    "asin": "B0GF446459",
@@ -404,18 +404,18 @@
   {
    "asin": "B0HFJ7NVPB",
    "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
-   "url": "https://www.amazon.it/dp/B0HFJ7NVPB",
+   "url": "https://www.amazon.it/dp/B0HFJ7NVPB?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 152.98,
-   "referencePrice": 171.23,
+   "referencePrice": 171.03,
    "referenceSource": "avg90",
-   "saving": 18.25,
+   "saving": 18.05,
    "discountPct": 11,
    "publishedAt": "2026-12-11T17:53:16.173Z",
-   "checkedAt": "2026-12-11T17:53:16.173Z",
+   "checkedAt": "2026-12-12T15:19:01.523Z",
    "rating": 4.6,
-   "reviewCount": 1037,
+   "reviewCount": 1057,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -428,12 +428,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81-Jb5cdVaL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 399,
-   "referencePrice": 472.26,
+   "referencePrice": 471.18,
    "referenceSource": "avg90",
-   "saving": 73.26,
-   "discountPct": 16,
+   "saving": 72.18,
+   "discountPct": 15,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-11T17:36:46.575Z",
+   "checkedAt": "2026-12-12T15:18:10.544Z",
    "rating": 2.6,
    "reviewCount": 17,
    "categoryPath": [
@@ -3405,7 +3405,7 @@
    "asin": "B07Q7S7247",
    "title": "Sennheiser HD 599 SE Refurbished",
    "url": "https://www.amazon.it/dp/B07Q7S7247",
-   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 74.99,
    "referencePrice": 91.91,
@@ -3413,9 +3413,9 @@
    "saving": 16.92,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-11T17:22:26.825Z",
+   "checkedAt": "2026-12-12T15:16:23.504Z",
    "rating": 4.5,
-   "reviewCount": 10092,
+   "reviewCount": 10095,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
