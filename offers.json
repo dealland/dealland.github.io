@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:15:30+00:00",
+ "generatedAt": "2026-12-12T05:19:45+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -2104,7 +2104,7 @@
   {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7JKGF",
+   "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 49.17,
@@ -2113,9 +2113,9 @@
    "saving": 20.83,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-11T09:05:33.161Z",
+   "checkedAt": "2026-12-12T05:19:00.266Z",
    "rating": 4.7,
-   "reviewCount": 2207,
+   "reviewCount": 2206,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2124,16 +2124,16 @@
   {
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
-   "url": "https://www.amazon.it/dp/B0DF2QL2GK",
+   "url": "https://www.amazon.it/dp/B0DF2QL2GK?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 149.99,
-   "referencePrice": 182.33,
+   "referencePrice": 182.15,
    "referenceSource": "avg90",
-   "saving": 32.34,
+   "saving": 32.16,
    "discountPct": 18,
    "publishedAt": "2026-12-08T05:12:22.733Z",
-   "checkedAt": "2026-12-11T21:15:14.657Z",
+   "checkedAt": "2026-12-12T05:17:20.913Z",
    "rating": 4.7,
    "reviewCount": 836,
    "categoryPath": [
@@ -2884,16 +2884,16 @@
   {
    "asin": "B09BFQDN61",
    "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61",
+   "url": "https://www.amazon.it/dp/B09BFQDN61?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 164.99,
-   "referencePrice": 204.71,
+   "referencePrice": 204.14,
    "referenceSource": "avg90",
-   "saving": 39.72,
+   "saving": 39.15,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-11T09:03:44.586Z",
+   "checkedAt": "2026-12-12T05:18:08.853Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -2944,18 +2944,18 @@
   {
    "asin": "B0DP5FBV4P",
    "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
-   "url": "https://www.amazon.it/dp/B0DP5FBV4P?th=1",
+   "url": "https://www.amazon.it/dp/B0DP5FBV4P",
    "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 209.99,
-   "referencePrice": 256.08,
+   "referencePrice": 255.54,
    "referenceSource": "avg90",
-   "saving": 46.09,
+   "saving": 45.55,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:43:12.338Z",
-   "checkedAt": "2026-12-11T08:54:55.540Z",
+   "checkedAt": "2026-12-12T05:16:18.721Z",
    "rating": 4.7,
-   "reviewCount": 336,
+   "reviewCount": 335,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
