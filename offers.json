@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T16:21:21+00:00",
+ "generatedAt": "2026-12-12T16:25:40+00:00",
  "offers": [
+  {
+   "asin": "B0G29LWB4H",
+   "title": "PSU SAMA B650 650W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
+   "url": "https://www.amazon.it/dp/B0G29LWB4H?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ktQo8kPVL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 39.9,
+   "referencePrice": 62.55,
+   "referenceSource": "avg90",
+   "saving": 22.65,
+   "discountPct": 36,
+   "publishedAt": "2026-12-12T16:22:08.353Z",
+   "checkedAt": "2026-12-12T16:22:08.353Z",
+   "rating": 4.3,
+   "reviewCount": 4,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0FV3QWBJN",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Bianco",
@@ -1724,7 +1744,7 @@
   {
    "asin": "B0C7Z279CP",
    "title": "Lexar UDIMM RAM DDR4 16GB 3200 MHz, U-DIMM PC Memoria, DRAM 288-Pin RAM, Memoria Desktop, Memoria per Computer ad alte Prestazioni, Aggiornamento del Modulo RAM",
-   "url": "https://www.amazon.it/dp/B0C7Z279CP?th=1",
+   "url": "https://www.amazon.it/dp/B0C7Z279CP",
    "imageUrl": "https://m.media-amazon.com/images/I/61n-gmo9AuL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 109.99,
@@ -1733,32 +1753,12 @@
    "saving": 26.62,
    "discountPct": 19,
    "publishedAt": "2026-12-09T11:00:43.236Z",
-   "checkedAt": "2026-12-11T19:16:19.142Z",
+   "checkedAt": "2026-12-12T16:23:47.710Z",
    "rating": 4.6,
-   "reviewCount": 582,
+   "reviewCount": 583,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0GQ43D3G8",
-   "title": "MAJORITY Orwell Pro DAB/DAB+ Radio Portatile con Bluetooth e 40 Preset",
-   "url": "https://www.amazon.it/dp/B0GQ43D3G8",
-   "imageUrl": "https://m.media-amazon.com/images/I/71CVvd4QPjL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 21.2,
-   "referencePrice": 33.95,
-   "referenceSource": "min30",
-   "saving": 12.75,
-   "discountPct": 38,
-   "publishedAt": "2026-12-09T10:56:13.600Z",
-   "checkedAt": "2026-12-11T19:15:15.047Z",
-   "rating": 4.4,
-   "reviewCount": 80,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
    ]
   },
   {
