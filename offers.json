@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T14:17:51+00:00",
+ "generatedAt": "2026-12-12T14:21:52+00:00",
  "offers": [
   {
    "asin": "B0D3LGQ841",
@@ -793,7 +793,7 @@
    "saving": 98,
    "discountPct": 16,
    "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-11T17:18:44.652Z",
+   "checkedAt": "2026-12-12T14:21:21.251Z",
    "rating": 4,
    "reviewCount": 8,
    "categoryPath": [
@@ -824,8 +824,8 @@
   {
    "asin": "B0HNZP7MFP",
    "title": "fanxiang SSD 120GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
-   "url": "https://www.amazon.it/dp/B0HNZP7MFP",
-   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HNZP7MFP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 29.99,
@@ -833,9 +833,9 @@
    "saving": 10,
    "discountPct": 33,
    "publishedAt": "2026-12-10T17:24:42.126Z",
-   "checkedAt": "2026-12-11T17:16:06.263Z",
+   "checkedAt": "2026-12-12T14:19:23.401Z",
    "rating": 4.6,
-   "reviewCount": 5734,
+   "reviewCount": 5745,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -888,12 +888,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71yARcdyTeL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 478.6,
-   "referencePrice": 574.17,
+   "referencePrice": 573.09,
    "referenceSource": "avg90",
-   "saving": 95.57,
-   "discountPct": 17,
+   "saving": 94.49,
+   "discountPct": 16,
    "publishedAt": "2026-12-10T15:17:10.153Z",
-   "checkedAt": "2026-12-11T17:16:59.938Z",
+   "checkedAt": "2026-12-12T14:20:23.375Z",
    "rating": 4.4,
    "reviewCount": 196,
    "categoryPath": [
@@ -3705,7 +3705,7 @@
    "asin": "B0H5X7KKVH",
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71g8q3zM57L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 799,
    "referencePrice": 1249,
@@ -3713,7 +3713,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-11T16:40:44.260Z",
+   "checkedAt": "2026-12-12T14:18:29.828Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
