@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T17:28:15+00:00",
+ "generatedAt": "2026-12-12T17:57:12+00:00",
  "offers": [
+  {
+   "asin": "B0HJWTP1JK",
+   "title": "POCO X8, Smartphone 6+128GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
+   "url": "https://www.amazon.it/dp/B0HJWTP1JK?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ESEeX38IL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 279.9,
+   "referencePrice": 369.9,
+   "referenceSource": "min30",
+   "saving": 90,
+   "discountPct": 24,
+   "publishedAt": "2026-12-12T17:54:59.357Z",
+   "checkedAt": "2026-12-12T17:54:59.357Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0HBKJQGZL",
    "title": "NBA 2K27",
