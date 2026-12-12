@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T15:19:38+00:00",
+ "generatedAt": "2026-12-12T15:23:41+00:00",
  "offers": [
   {
    "asin": "B0GF446459",
@@ -2325,7 +2325,7 @@
    "asin": "B0GVRB5HS2",
    "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
    "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SX466_.jpg",
    "category": "Informatica",
    "price": 24.99,
    "referencePrice": 32.99,
@@ -2333,9 +2333,9 @@
    "saving": 8,
    "discountPct": 24,
    "publishedAt": "2026-12-08T06:15:21.799Z",
-   "checkedAt": "2026-12-11T17:58:14.816Z",
+   "checkedAt": "2026-12-12T15:19:49.168Z",
    "rating": 4.5,
-   "reviewCount": 114,
+   "reviewCount": 116,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2564,7 +2564,7 @@
   {
    "asin": "B0C9PS1F87",
    "title": "Manfrotto Pro Light Cineloader Borsa a Spalla",
-   "url": "https://www.amazon.it/dp/B0C9PS1F87?th=1&psc=1",
+   "url": "https://www.amazon.it/dp/B0C9PS1F87",
    "imageUrl": "https://m.media-amazon.com/images/I/61AEX5funRL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 133,
@@ -2573,7 +2573,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-11T18:09:45.959Z",
+   "checkedAt": "2026-12-12T15:20:43.033Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
@@ -3387,13 +3387,13 @@
    "url": "https://www.amazon.it/dp/B006KAP4EG",
    "imageUrl": "https://m.media-amazon.com/images/I/51oDp7-UruL._AC_SY450_.jpg",
    "category": "Informatica",
-   "price": 32.87,
-   "referencePrice": 47.9,
+   "price": 39.16,
+   "referencePrice": 47.7,
    "referenceSource": "avg90",
-   "saving": 15.03,
-   "discountPct": 31,
+   "saving": 8.54,
+   "discountPct": 18,
    "publishedAt": "2026-12-07T08:18:15.368Z",
-   "checkedAt": "2026-12-11T18:15:14.295Z",
+   "checkedAt": "2026-12-12T15:22:43.625Z",
    "rating": 4.6,
    "reviewCount": 120,
    "categoryPath": [
@@ -3944,7 +3944,7 @@
   {
    "asin": "B0CWS5461M",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5461M",
+   "url": "https://www.amazon.it/dp/B0CWS5461M?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -3953,7 +3953,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-11T18:10:47.626Z",
+   "checkedAt": "2026-12-12T15:21:48.455Z",
    "rating": 4.5,
    "reviewCount": 2188,
    "categoryPath": [
