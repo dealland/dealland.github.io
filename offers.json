@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:48:44+00:00",
+ "generatedAt": "2026-12-12T14:17:51+00:00",
  "offers": [
   {
    "asin": "B0D3LGQ841",
@@ -405,7 +405,7 @@
    "asin": "B0HBRCHBG7",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
    "url": "https://www.amazon.it/dp/B0HBRCHBG7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -413,9 +413,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-11T16:36:58.700Z",
-   "checkedAt": "2026-12-11T16:36:58.700Z",
+   "checkedAt": "2026-12-12T14:17:41.584Z",
    "rating": 4.5,
-   "reviewCount": 320,
+   "reviewCount": 324,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -424,8 +424,8 @@
   {
    "asin": "B00009KH63",
    "title": "Kensington Mouse Trackball Expert con cavo, Ambidestro, Tracciamento Ottico",
-   "url": "https://www.amazon.it/dp/B00009KH63?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX450_.jpg",
+   "url": "https://www.amazon.it/dp/B00009KH63",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.57,
    "referencePrice": 93.61,
@@ -433,9 +433,9 @@
    "saving": 14.04,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-11T16:25:25.713Z",
+   "checkedAt": "2026-12-12T14:15:14.644Z",
    "rating": 4.2,
-   "reviewCount": 11175,
+   "reviewCount": 11176,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2605,17 +2605,17 @@
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
    "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 196.61,
+   "referencePrice": 196.45,
    "referenceSource": "avg90",
-   "saving": 23.61,
+   "saving": 23.45,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-11T16:29:45.494Z",
+   "checkedAt": "2026-12-12T14:16:01.141Z",
    "rating": 4.3,
-   "reviewCount": 1598,
+   "reviewCount": 1600,
    "categoryPath": [
     "Informatica",
     "Monitor"
