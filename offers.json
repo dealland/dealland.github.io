@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T20:35:01+00:00",
+ "generatedAt": "2026-12-12T20:39:11+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -24,7 +24,7 @@
   {
    "asin": "B0HJWTP1JK",
    "title": "POCO X8, Smartphone 6+128GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0HJWTP1JK?th=1",
+   "url": "https://www.amazon.it/dp/B0HJWTP1JK",
    "imageUrl": "https://m.media-amazon.com/images/I/71ESEeX38IL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 279.9,
@@ -33,7 +33,7 @@
    "saving": 90,
    "discountPct": 24,
    "publishedAt": "2026-12-12T17:54:59.357Z",
-   "checkedAt": "2026-12-12T17:54:59.357Z",
+   "checkedAt": "2026-12-12T20:36:51.656Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -64,16 +64,16 @@
   {
    "asin": "B0G29LWB4H",
    "title": "PSU SAMA B650 650W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
-   "url": "https://www.amazon.it/dp/B0G29LWB4H?th=1",
+   "url": "https://www.amazon.it/dp/B0G29LWB4H",
    "imageUrl": "https://m.media-amazon.com/images/I/71ktQo8kPVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 39.9,
-   "referencePrice": 62.55,
+   "referencePrice": 62.51,
    "referenceSource": "avg90",
-   "saving": 22.65,
+   "saving": 22.61,
    "discountPct": 36,
    "publishedAt": "2026-12-12T16:22:08.353Z",
-   "checkedAt": "2026-12-12T16:22:08.353Z",
+   "checkedAt": "2026-12-12T20:36:01.912Z",
    "rating": 4.3,
    "reviewCount": 4,
    "categoryPath": [
@@ -128,12 +128,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81WylZCREML._AC_SX425_.jpg",
    "category": "Videogiochi",
    "price": 15.65,
-   "referencePrice": 23.96,
+   "referencePrice": 23.93,
    "referenceSource": "avg90",
-   "saving": 8.31,
+   "saving": 8.28,
    "discountPct": 35,
    "publishedAt": "2026-12-12T15:43:28.100Z",
-   "checkedAt": "2026-12-12T15:43:28.100Z",
+   "checkedAt": "2026-12-12T20:38:54.645Z",
    "rating": 4.1,
    "reviewCount": 72,
    "categoryPath": [
@@ -225,7 +225,7 @@
    "asin": "B0H44H5QPH",
    "title": "Xiaomi TV F 65 2026,165 cm (65 pollici), 4K UHD Smart TV,Fire TV",
    "url": "https://www.amazon.it/dp/B0H44H5QPH",
-   "imageUrl": "https://m.media-amazon.com/images/I/61daJUoO0zL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61daJUoO0zL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 449,
    "referencePrice": 589,
@@ -233,7 +233,7 @@
    "saving": 140,
    "discountPct": 24,
    "publishedAt": "2026-12-12T13:06:19.141Z",
-   "checkedAt": "2026-12-12T13:06:19.141Z",
+   "checkedAt": "2026-12-12T20:35:01.250Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
