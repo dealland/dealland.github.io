@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T15:44:18+00:00",
+ "generatedAt": "2026-12-12T16:00:49+00:00",
  "offers": [
+  {
+   "asin": "B09WNFVB87",
+   "title": "Amazon Basics Supporto per Laptop Ergonomico Ventilato, Regolabile su 7 Livelli, Griglia di Raffreddamento, Per la Visualizzazione e la Digitazione Leggera, Laptop da 10” a 17,3”(25,4-43,9cm), Nero",
+   "url": "https://www.amazon.it/dp/B09WNFVB87?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81EK-Nq9nEL._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 16.07,
+   "referencePrice": 19.52,
+   "referenceSource": "min30",
+   "saving": 3.45,
+   "discountPct": 18,
+   "publishedAt": "2026-12-12T15:57:34.427Z",
+   "checkedAt": "2026-12-12T15:57:34.427Z",
+   "rating": 4.6,
+   "reviewCount": 3512,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B09WPQQS8V",
    "title": "Instant Sports All-Star Playstation 5",
