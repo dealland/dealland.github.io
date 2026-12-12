@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T14:30:00+00:00",
+ "generatedAt": "2026-12-12T14:46:34+00:00",
  "offers": [
   {
    "asin": "B0B7X7PK9S",
@@ -3113,9 +3113,9 @@
    "saving": 69.45,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-11T23:17:32.524Z",
+   "checkedAt": "2026-12-12T14:45:07.455Z",
    "rating": 4.6,
-   "reviewCount": 4403,
+   "reviewCount": 4407,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3424,18 +3424,18 @@
   {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
-   "url": "https://www.amazon.it/dp/B0F671CKSW?th=1",
+   "url": "https://www.amazon.it/dp/B0F671CKSW",
    "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 79,
-   "referencePrice": 99.26,
+   "referencePrice": 99.11,
    "referenceSource": "avg90",
-   "saving": 20.26,
+   "saving": 20.11,
    "discountPct": 20,
    "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-12T04:17:08.783Z",
+   "checkedAt": "2026-12-12T14:46:10.904Z",
    "rating": 4.4,
-   "reviewCount": 393,
+   "reviewCount": 394,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
