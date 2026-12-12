@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:15:31+00:00",
+ "generatedAt": "2026-12-12T17:19:41+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1933,7 +1933,7 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-11T19:19:52.368Z",
+   "checkedAt": "2026-12-12T17:19:40.197Z",
    "rating": 4.3,
    "reviewCount": 1740,
    "categoryPath": [
@@ -1953,7 +1953,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-11T19:19:00.928Z",
+   "checkedAt": "2026-12-12T17:18:42.261Z",
    "rating": 4.2,
    "reviewCount": 105,
    "categoryPath": [
@@ -3445,17 +3445,17 @@
    "asin": "B0FDKRX5G9",
    "title": "Bose QuietComfort Ultra (2ª Gen) cuffie wireless over-ear con Bluetooth, audio spaziale, cancellazione del rumore, microfono, durata della batteria fino a 30 ore, bianco fumo",
    "url": "https://www.amazon.it/dp/B0FDKRX5G9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 329,
-   "referencePrice": 380.12,
+   "referencePrice": 379.61,
    "referenceSource": "avg90",
-   "saving": 51.12,
+   "saving": 50.61,
    "discountPct": 13,
    "publishedAt": "2026-12-07T08:22:15.880Z",
-   "checkedAt": "2026-12-11T19:18:03.989Z",
+   "checkedAt": "2026-12-12T17:16:18.820Z",
    "rating": 4.2,
-   "reviewCount": 3302,
+   "reviewCount": 3310,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
