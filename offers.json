@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T08:26:01+00:00",
+ "generatedAt": "2026-12-12T08:59:31+00:00",
  "offers": [
+  {
+   "asin": "B08KG289Q4",
+   "title": "Reolink 4K Telecamera PoE Esterno, Visione Notturna IR 30 metri, RLC-820A",
+   "url": "https://www.amazon.it/dp/B08KG289Q4?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51ToQjmWiTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 75.99,
+   "referencePrice": 92.24,
+   "referenceSource": "avg90",
+   "saving": 16.25,
+   "discountPct": 18,
+   "publishedAt": "2026-12-12T08:56:45.698Z",
+   "checkedAt": "2026-12-12T08:56:45.698Z",
+   "rating": 4.4,
+   "reviewCount": 1039,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B07VNMTPBR",
    "title": "Amazon Basics, 250 batterie alcaline industriali AAA, 1,5 Volt, durata 5 anni",
