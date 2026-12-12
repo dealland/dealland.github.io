@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T12:17:23+00:00",
+ "generatedAt": "2026-12-12T12:21:28+00:00",
  "offers": [
+  {
+   "asin": "B0FV3VX75R",
+   "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Beige",
+   "url": "https://www.amazon.it/dp/B0FV3VX75R?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61wuPFetlIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 59.98,
+   "referencePrice": 74.41,
+   "referenceSource": "avg90",
+   "saving": 14.43,
+   "discountPct": 19,
+   "publishedAt": "2026-12-12T12:21:14.113Z",
+   "checkedAt": "2026-12-12T12:21:14.113Z",
+   "rating": 4.4,
+   "reviewCount": 405,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0GHNJGPC2",
    "title": "POCO X8 Pro, Smartphone 8+512GB, Bianco, Dimensity 8500-Ultra",
@@ -348,14 +368,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51CmNJwUSPL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 99.9,
-   "referencePrice": 118.39,
+   "referencePrice": 118.09,
    "referenceSource": "avg90",
-   "saving": 18.49,
-   "discountPct": 16,
+   "saving": 18.19,
+   "discountPct": 15,
    "publishedAt": "2026-12-11T16:03:01.344Z",
-   "checkedAt": "2026-12-11T16:03:01.344Z",
+   "checkedAt": "2026-12-12T12:20:15.403Z",
    "rating": 4.4,
-   "reviewCount": 19,
+   "reviewCount": 20,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1293,9 +1313,9 @@
    "saving": 35.79,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-11T15:28:11.823Z",
+   "checkedAt": "2026-12-12T12:17:42.868Z",
    "rating": 4.7,
-   "reviewCount": 10062,
+   "reviewCount": 10064,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1524,7 +1544,7 @@
   {
    "asin": "B0DCW7MST8",
    "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7MST8",
+   "url": "https://www.amazon.it/dp/B0DCW7MST8?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81ONJ9yRT0L._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 34.99,
@@ -1533,9 +1553,9 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-11T15:52:07.899Z",
+   "checkedAt": "2026-12-12T12:19:27.824Z",
    "rating": 4.7,
-   "reviewCount": 122529,
+   "reviewCount": 122585,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2604,7 +2624,7 @@
   {
    "asin": "B0FHK4PCHX",
    "title": "Baseus Eli Sport2 Open Ear Headphones Sport con S-Komfortkurve, 45H Playtime, SuperBass 2.0, IPX7, Bluetooth 6.0, 4-Mic KI Chiamate Chiare, Cuffie Sportive per Fitness Corsa",
-   "url": "https://www.amazon.it/dp/B0FHK4PCHX?th=1",
+   "url": "https://www.amazon.it/dp/B0FHK4PCHX",
    "imageUrl": "https://m.media-amazon.com/images/I/31OEcaLZk2L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 23.74,
@@ -2613,7 +2633,7 @@
    "saving": 6.25,
    "discountPct": 21,
    "publishedAt": "2026-12-07T14:07:37.822Z",
-   "checkedAt": "2026-12-11T15:31:36.052Z",
+   "checkedAt": "2026-12-12T12:18:40.931Z",
    "rating": 4.4,
    "reviewCount": 188,
    "categoryPath": [
