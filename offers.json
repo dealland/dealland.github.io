@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T14:25:56+00:00",
+ "generatedAt": "2026-12-12T14:30:00+00:00",
  "offers": [
+  {
+   "asin": "B0B7X7PK9S",
+   "title": "SteelSeries Arctis Nova 1 - Cuffie da gaming multisistema - Driver Hi-Fi - Audio spaziale a 360° - Cuscinetti auricolari in memory foam - Ultra leggere - PC, PS5, PS4, Switch, Xbox - Nero",
+   "url": "https://www.amazon.it/dp/B0B7X7PK9S?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71G7cTO3-TL._AC_SY450_.jpg",
+   "category": "Videogiochi",
+   "price": 39.99,
+   "referencePrice": 44.21,
+   "referenceSource": "avg90",
+   "saving": 4.22,
+   "discountPct": 10,
+   "publishedAt": "2026-12-12T14:29:36.650Z",
+   "checkedAt": "2026-12-12T14:29:36.650Z",
+   "rating": 4.3,
+   "reviewCount": 6456,
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ]
+  },
   {
    "asin": "B0D3LGQ841",
    "title": "Sennheiser ACCENTUM Special Edition - ACCENTUM Cuffie e BTD 600 Bluetooth Dongle - Durata della batteria di 50 ore, ibrida ANC e dongle con adattatore USB-A/USB-C - Nero/Rame",
