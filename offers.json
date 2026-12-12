@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:15:21+00:00",
+ "generatedAt": "2026-12-12T13:19:26+00:00",
  "offers": [
   {
    "asin": "B0H44H5QPH",
@@ -725,17 +725,17 @@
    "asin": "B07W6G822T",
    "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
    "url": "https://www.amazon.it/dp/B07W6G822T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 26.99,
-   "referencePrice": 32.33,
+   "referencePrice": 32.31,
    "referenceSource": "avg90",
-   "saving": 5.34,
-   "discountPct": 17,
+   "saving": 5.32,
+   "discountPct": 16,
    "publishedAt": "2026-12-10T20:22:42.726Z",
-   "checkedAt": "2026-12-11T16:19:11.494Z",
+   "checkedAt": "2026-12-12T13:17:59.488Z",
    "rating": 4.5,
-   "reviewCount": 13490,
+   "reviewCount": 13501,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1133,7 +1133,7 @@
    "saving": 240,
    "discountPct": 28,
    "publishedAt": "2026-12-10T06:05:20.736Z",
-   "checkedAt": "2026-12-11T16:19:56.855Z",
+   "checkedAt": "2026-12-12T13:19:02.092Z",
    "rating": 5,
    "reviewCount": 3,
    "categoryPath": [
@@ -2604,7 +2604,7 @@
   {
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
-   "url": "https://www.amazon.it/dp/B0HBRN7DTG",
+   "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
@@ -2613,9 +2613,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-11T16:18:12.736Z",
+   "checkedAt": "2026-12-12T13:17:08.505Z",
    "rating": 4.5,
-   "reviewCount": 320,
+   "reviewCount": 324,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -4025,17 +4025,17 @@
    "asin": "B0GLPX26C6",
    "title": "HP 302XL/304XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
    "url": "https://www.amazon.it/dp/B0GLPX26C6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 31,
-   "referencePrice": 38.14,
+   "referencePrice": 38.04,
    "referenceSource": "avg90",
-   "saving": 7.14,
+   "saving": 7.04,
    "discountPct": 19,
    "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-11T16:16:12.538Z",
+   "checkedAt": "2026-12-12T13:16:10.868Z",
    "rating": 4.6,
-   "reviewCount": 286,
+   "reviewCount": 289,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
