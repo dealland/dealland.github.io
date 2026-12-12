@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:19:01+00:00",
+ "generatedAt": "2026-12-12T22:23:11+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -2384,18 +2384,18 @@
   {
    "asin": "B0H83KCKKY",
    "title": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
-   "url": "https://www.amazon.it/dp/B0H83KCKKY",
+   "url": "https://www.amazon.it/dp/B0H83KCKKY?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 2950.99,
-   "referencePrice": 3363.8,
+   "referencePrice": 3358.89,
    "referenceSource": "avg90",
-   "saving": 412.81,
+   "saving": 407.9,
    "discountPct": 12,
    "publishedAt": "2026-12-08T08:25:50.769Z",
-   "checkedAt": "2026-12-11T23:18:17.940Z",
+   "checkedAt": "2026-12-12T22:21:35.304Z",
    "rating": 5,
-   "reviewCount": 1,
+   "reviewCount": 2,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2548,12 +2548,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 466.8,
-   "referencePrice": 524.4,
+   "referencePrice": 522.13,
    "referenceSource": "avg90",
-   "saving": 57.6,
+   "saving": 55.33,
    "discountPct": 11,
    "publishedAt": "2026-12-07T20:02:15.949Z",
-   "checkedAt": "2026-12-11T23:16:29.180Z",
+   "checkedAt": "2026-12-12T22:20:50.366Z",
    "rating": 4.3,
    "reviewCount": 33,
    "categoryPath": [
@@ -2624,7 +2624,7 @@
   {
    "asin": "B0HBR8YSKG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B0HBR8YSKG",
+   "url": "https://www.amazon.it/dp/B0HBR8YSKG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
@@ -2633,9 +2633,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-11T22:22:05.678Z",
+   "checkedAt": "2026-12-12T22:20:01.027Z",
    "rating": 4.5,
-   "reviewCount": 320,
+   "reviewCount": 324,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3893,9 +3893,9 @@
    "saving": 3,
    "discountPct": 21,
    "publishedAt": "2026-12-06T11:24:18.478Z",
-   "checkedAt": "2026-12-11T22:21:11.321Z",
+   "checkedAt": "2026-12-12T22:19:10.363Z",
    "rating": 4.6,
-   "reviewCount": 7340,
+   "reviewCount": 7346,
    "categoryPath": [
     "Informatica",
     "Accessori"
