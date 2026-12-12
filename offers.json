@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:57:12+00:00",
+ "generatedAt": "2026-12-12T18:17:54+00:00",
  "offers": [
   {
    "asin": "B0HJWTP1JK",
@@ -413,9 +413,9 @@
    "saving": 3.81,
    "discountPct": 11,
    "publishedAt": "2026-12-11T20:14:06.419Z",
-   "checkedAt": "2026-12-11T20:14:06.419Z",
+   "checkedAt": "2026-12-12T18:16:33.405Z",
    "rating": 4.6,
-   "reviewCount": 66190,
+   "reviewCount": 66227,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -3959,26 +3959,6 @@
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
-   ]
-  },
-  {
-   "asin": "B093CC7XJQ",
-   "title": "DURACELL AA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR06",
-   "url": "https://www.amazon.it/dp/B093CC7XJQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX355_.jpg",
-   "category": "Elettronica",
-   "price": 14.99,
-   "referencePrice": 19.4,
-   "referenceSource": "min30",
-   "saving": 4.41,
-   "discountPct": 23,
-   "publishedAt": "2026-12-05T16:57:49.055Z",
-   "checkedAt": "2026-12-11T20:13:17.467Z",
-   "rating": 4.7,
-   "reviewCount": 62752,
-   "categoryPath": [
-    "Elettronica",
-    "Pile e caricabatterie"
    ]
   },
   {
