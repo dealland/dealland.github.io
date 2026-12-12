@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:19:45+00:00",
+ "generatedAt": "2026-12-12T05:23:55+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -364,7 +364,7 @@
   {
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
-   "url": "https://www.amazon.it/dp/B07TNQXQ6N",
+   "url": "https://www.amazon.it/dp/B07TNQXQ6N?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 37.99,
@@ -373,7 +373,7 @@
    "saving": 7,
    "discountPct": 16,
    "publishedAt": "2026-12-11T09:07:26.271Z",
-   "checkedAt": "2026-12-11T09:07:26.271Z",
+   "checkedAt": "2026-12-12T05:20:49.144Z",
    "rating": 4.6,
    "reviewCount": 3154,
    "categoryPath": [
@@ -384,7 +384,7 @@
   {
    "asin": "B07RBMXVG2",
    "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
-   "url": "https://www.amazon.it/dp/B07RBMXVG2?th=1",
+   "url": "https://www.amazon.it/dp/B07RBMXVG2",
    "imageUrl": "https://m.media-amazon.com/images/I/71RZNwAPk1L._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 17.99,
@@ -393,9 +393,9 @@
    "saving": 5.91,
    "discountPct": 25,
    "publishedAt": "2026-12-11T09:06:31.472Z",
-   "checkedAt": "2026-12-11T09:06:31.472Z",
+   "checkedAt": "2026-12-12T05:20:00.651Z",
    "rating": 4.5,
-   "reviewCount": 8510,
+   "reviewCount": 8508,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2744,8 +2744,8 @@
   {
    "asin": "B0F9KDG3GG",
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
-   "url": "https://www.amazon.it/dp/B0F9KDG3GG",
-   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0F9KDG3GG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 49,
    "referencePrice": 55,
@@ -2753,9 +2753,9 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-11T09:16:08.714Z",
+   "checkedAt": "2026-12-12T05:22:39.612Z",
    "rating": 4.1,
-   "reviewCount": 355,
+   "reviewCount": 354,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3428,12 +3428,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/41B7ItL+zKL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 76,
-   "referencePrice": 107.28,
+   "referencePrice": 106.85,
    "referenceSource": "avg90",
-   "saving": 31.28,
+   "saving": 30.85,
    "discountPct": 29,
    "publishedAt": "2026-12-07T00:26:31.918Z",
-   "checkedAt": "2026-12-11T09:15:15.920Z",
+   "checkedAt": "2026-12-12T05:21:44.617Z",
    "rating": 4.7,
    "reviewCount": 289,
    "categoryPath": [
