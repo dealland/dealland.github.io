@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T15:07:11+00:00",
+ "generatedAt": "2026-12-12T15:11:22+00:00",
  "offers": [
+  {
+   "asin": "B0GF446459",
+   "title": "Garmin Venu X1, 51mm, Smartwatch GPS, French Grey",
+   "url": "https://www.amazon.it/dp/B0GF446459?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71-RiHQ4bUL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 418.46,
+   "referencePrice": 680.97,
+   "referenceSource": "avg90",
+   "saving": 262.51,
+   "discountPct": 39,
+   "publishedAt": "2026-12-12T15:10:59.673Z",
+   "checkedAt": "2026-12-12T15:10:59.673Z",
+   "rating": 4.2,
+   "reviewCount": 414,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0B7X7PK9S",
    "title": "SteelSeries Arctis Nova 1 - Cuffie da gaming multisistema - Driver Hi-Fi - Audio spaziale a 360° - Cuscinetti auricolari in memory foam - Ultra leggere - PC, PS5, PS4, Switch, Xbox - Nero",
@@ -2793,7 +2813,7 @@
    "saving": 850,
    "discountPct": 26,
    "publishedAt": "2026-12-07T12:18:03.894Z",
-   "checkedAt": "2026-12-12T00:18:16.691Z",
+   "checkedAt": "2026-12-12T15:07:52.616Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
