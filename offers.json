@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-12T11:24:01+00:00",
+ "generatedAt": "2026-12-12T11:28:16+00:00",
  "offers": [
+  {
+   "asin": "B0GHNJGPC2",
+   "title": "POCO X8 Pro, Smartphone 8+512GB, Bianco, Dimensity 8500-Ultra",
+   "url": "https://www.amazon.it/dp/B0GHNJGPC2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/614U8UeMenL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 399.9,
+   "referencePrice": 449.9,
+   "referenceSource": "min30",
+   "saving": 50,
+   "discountPct": 11,
+   "publishedAt": "2026-12-12T11:28:06.314Z",
+   "checkedAt": "2026-12-12T11:28:06.314Z",
+   "rating": 4.6,
+   "reviewCount": 360,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
+  {
+   "asin": "B0HFXMYKBX",
+   "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
+   "url": "https://www.amazon.it/dp/B0HFXMYKBX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/717e2mouhwL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 449.9,
+   "referencePrice": 737.7,
+   "referenceSource": "avg90",
+   "saving": 287.8,
+   "discountPct": 39,
+   "publishedAt": "2026-12-12T11:26:20.382Z",
+   "checkedAt": "2026-12-12T11:26:20.382Z",
+   "rating": 4.3,
+   "reviewCount": 5,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0H7J27HPD",
    "title": "HUAWEI WATCH GT 7 46mm Smartwatch, Fino a 21 giorni, EasyCross Strap,Giallo",
@@ -1585,7 +1625,7 @@
    "asin": "B0DBPF9LLS",
    "title": "Udreamer Giradischi con 2 altoparlanti stereo doppio, giradischi vintage Bluetooth 5.3 supporta 3 velocità, AUX-In, RCA Line, USB, riproduzione wireless, nero",
    "url": "https://www.amazon.it/dp/B0DBPF9LLS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UitqBq6kL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UitqBq6kL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 80.28,
    "referencePrice": 88.96,
@@ -1593,9 +1633,9 @@
    "saving": 8.68,
    "discountPct": 10,
    "publishedAt": "2026-12-09T08:56:30.084Z",
-   "checkedAt": "2026-12-11T15:18:55.460Z",
+   "checkedAt": "2026-12-12T11:24:31.538Z",
    "rating": 3.9,
-   "reviewCount": 1370,
+   "reviewCount": 1371,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
