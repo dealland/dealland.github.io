@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T16:25:40+00:00",
+ "generatedAt": "2026-12-12T16:46:26+00:00",
  "offers": [
+  {
+   "asin": "B0HBKJQGZL",
+   "title": "NBA 2K27",
+   "url": "https://www.amazon.it/dp/B0HBKJQGZL",
+   "imageUrl": "https://m.media-amazon.com/images/I/61FdgPrvq8L._AC_SX522_.jpg",
+   "category": "Videogiochi",
+   "price": 46.15,
+   "referencePrice": 63.12,
+   "referenceSource": "avg90",
+   "saving": 16.97,
+   "discountPct": 27,
+   "publishedAt": "2026-12-12T16:43:58.214Z",
+   "checkedAt": "2026-12-12T16:43:58.214Z",
+   "rating": 4.8,
+   "reviewCount": 7,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0G29LWB4H",
    "title": "PSU SAMA B650 650W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
