@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T12:38:01+00:00",
+ "generatedAt": "2026-12-12T13:07:03+00:00",
  "offers": [
+  {
+   "asin": "B0H44H5QPH",
+   "title": "Xiaomi TV F 65 2026,165 cm (65 pollici), 4K UHD Smart TV,Fire TV",
+   "url": "https://www.amazon.it/dp/B0H44H5QPH",
+   "imageUrl": "https://m.media-amazon.com/images/I/61daJUoO0zL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 449,
+   "referencePrice": 589,
+   "referenceSource": "min30",
+   "saving": 140,
+   "discountPct": 24,
+   "publishedAt": "2026-12-12T13:06:19.141Z",
+   "checkedAt": "2026-12-12T13:06:19.141Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0HBRCX8L8",
    "title": "Sony WH-CH730N Cuffie Wireless con Cancellazione Rumore - Bianco esclusivo",
