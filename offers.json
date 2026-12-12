@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:23:51+00:00",
+ "generatedAt": "2026-12-12T19:27:59+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -524,16 +524,16 @@
   {
    "asin": "B0HFJ7NVPB",
    "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
-   "url": "https://www.amazon.it/dp/B0HFJ7NVPB?th=1",
+   "url": "https://www.amazon.it/dp/B0HFJ7NVPB",
    "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 152.98,
-   "referencePrice": 171.03,
+   "referencePrice": 170.99,
    "referenceSource": "avg90",
-   "saving": 18.05,
+   "saving": 18.01,
    "discountPct": 11,
    "publishedAt": "2026-12-11T17:53:16.173Z",
-   "checkedAt": "2026-12-12T15:19:01.523Z",
+   "checkedAt": "2026-12-12T19:24:04.302Z",
    "rating": 4.6,
    "reviewCount": 1057,
    "categoryPath": [
