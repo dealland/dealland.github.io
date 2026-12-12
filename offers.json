@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:26:12+00:00",
+ "generatedAt": "2026-12-12T07:15:35+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -2584,8 +2584,8 @@
   {
    "asin": "B0CP7SD8SW",
    "title": "Amazon Basics Monitor da gaming, 24\", FHD 1080p, 165 Hz, compatibile con VESA, sincronizzazione adattiva, risposta in 1 ms, Nero",
-   "url": "https://www.amazon.it/dp/B0CP7SD8SW",
-   "imageUrl": "https://m.media-amazon.com/images/I/81lSJXDhgbL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CP7SD8SW?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81lSJXDhgbL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 102.34,
    "referencePrice": 124.27,
@@ -2593,7 +2593,7 @@
    "saving": 21.93,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-11T10:17:56.523Z",
+   "checkedAt": "2026-12-12T07:15:15.300Z",
    "rating": 4.2,
    "reviewCount": 200,
    "categoryPath": [
