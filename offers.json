@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:15:35+00:00",
+ "generatedAt": "2026-12-12T07:19:41+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -988,12 +988,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61tifgGHvhL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 849.9,
-   "referencePrice": 1069.18,
+   "referencePrice": 1066.28,
    "referenceSource": "avg90",
-   "saving": 219.28,
-   "discountPct": 21,
+   "saving": 216.38,
+   "discountPct": 20,
    "publishedAt": "2026-12-09T20:17:55.264Z",
-   "checkedAt": "2026-12-11T10:22:33.737Z",
+   "checkedAt": "2026-12-12T07:18:14.271Z",
    "rating": 5,
    "reviewCount": 3,
    "categoryPath": [
@@ -1808,12 +1808,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 286.18,
-   "referencePrice": 331.03,
+   "referencePrice": 330.42,
    "referenceSource": "avg90",
-   "saving": 44.85,
-   "discountPct": 14,
+   "saving": 44.24,
+   "discountPct": 13,
    "publishedAt": "2026-12-08T14:24:00.580Z",
-   "checkedAt": "2026-12-11T10:23:33.863Z",
+   "checkedAt": "2026-12-12T07:19:08.780Z",
    "rating": 4.5,
    "reviewCount": 12,
    "categoryPath": [
@@ -2539,26 +2539,6 @@
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0GS2S167B",
-   "title": "JBL Live Buds 4 Auricolari True Wireless con Cancellazione del Rumore, Blu",
-   "url": "https://www.amazon.it/dp/B0GS2S167B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71k1H107eTL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 135.42,
-   "referencePrice": 173.05,
-   "referenceSource": "avg90",
-   "saving": 37.63,
-   "discountPct": 22,
-   "publishedAt": "2026-12-07T13:24:08.509Z",
-   "checkedAt": "2026-12-11T10:18:56.586Z",
-   "rating": 4,
-   "reviewCount": 64,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
@@ -3348,12 +3328,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81tBF5NzWxL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 86.79,
-   "referencePrice": 98.02,
+   "referencePrice": 98.18,
    "referenceSource": "avg90",
-   "saving": 11.23,
-   "discountPct": 11,
+   "saving": 11.39,
+   "discountPct": 12,
    "publishedAt": "2026-12-07T07:43:15.348Z",
-   "checkedAt": "2026-12-11T10:21:47.209Z",
+   "checkedAt": "2026-12-12T07:17:09.968Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
