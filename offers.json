@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:18:56+00:00",
+ "generatedAt": "2026-12-12T01:23:01+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -1124,16 +1124,16 @@
   {
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B0F1YS1QFS",
+   "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 100.13,
+   "referencePrice": 100.04,
    "referenceSource": "avg90",
-   "saving": 10.14,
+   "saving": 10.05,
    "discountPct": 10,
    "publishedAt": "2026-12-09T16:09:13.203Z",
-   "checkedAt": "2026-12-11T05:17:28.497Z",
+   "checkedAt": "2026-12-12T01:19:19.488Z",
    "rating": 4.5,
    "reviewCount": 780,
    "categoryPath": [
@@ -2273,9 +2273,9 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-11T05:22:08.379Z",
+   "checkedAt": "2026-12-12T01:22:07.515Z",
    "rating": 4.7,
-   "reviewCount": 3568,
+   "reviewCount": 3571,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2905,7 +2905,7 @@
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
    "url": "https://www.amazon.it/dp/B0C2C8YG8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 259,
@@ -2913,7 +2913,7 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-11T05:20:13.887Z",
+   "checkedAt": "2026-12-12T01:20:08.157Z",
    "rating": 4.5,
    "reviewCount": 646,
    "categoryPath": [
@@ -3144,18 +3144,18 @@
   {
    "asin": "B07W6HSTNR",
    "title": "Logitech G G502 X Mouse Gaming Cablato",
-   "url": "https://www.amazon.it/dp/B07W6HSTNR",
-   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B07W6HSTNR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 47.39,
-   "referencePrice": 53.04,
+   "referencePrice": 52.93,
    "referenceSource": "avg90",
-   "saving": 5.65,
-   "discountPct": 11,
+   "saving": 5.54,
+   "discountPct": 10,
    "publishedAt": "2026-12-07T08:23:16.114Z",
-   "checkedAt": "2026-12-11T05:21:16.135Z",
+   "checkedAt": "2026-12-12T01:21:12.775Z",
    "rating": 4.3,
-   "reviewCount": 1716,
+   "reviewCount": 1719,
    "categoryPath": [
     "Videogiochi",
     "PC"
