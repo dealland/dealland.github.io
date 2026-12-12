@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:15:48+00:00",
+ "generatedAt": "2026-12-12T11:19:51+00:00",
  "offers": [
   {
    "asin": "B0H7J27HPD",
@@ -1853,7 +1853,7 @@
    "saving": 26.74,
    "discountPct": 25,
    "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-11T14:18:59.269Z",
+   "checkedAt": "2026-12-12T11:17:51.564Z",
    "rating": 4.4,
    "reviewCount": 170,
    "categoryPath": [
@@ -2353,9 +2353,9 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-12T01:22:07.515Z",
+   "checkedAt": "2026-12-12T11:16:08.898Z",
    "rating": 4.7,
-   "reviewCount": 3571,
+   "reviewCount": 3573,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2593,9 +2593,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-11T14:23:22.654Z",
+   "checkedAt": "2026-12-12T11:18:53.818Z",
    "rating": 4.6,
-   "reviewCount": 156270,
+   "reviewCount": 156312,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3693,9 +3693,9 @@
    "saving": 4.33,
    "discountPct": 15,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-11T14:17:59.596Z",
+   "checkedAt": "2026-12-12T11:16:59.812Z",
    "rating": 4.4,
-   "reviewCount": 12611,
+   "reviewCount": 12613,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
