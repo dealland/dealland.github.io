@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:26:01+00:00",
+ "generatedAt": "2026-12-12T19:15:41+00:00",
  "offers": [
   {
    "asin": "B0HJWTP1JK",
@@ -3405,15 +3405,15 @@
    "asin": "B0D8KTBGL7",
    "title": "Thermaltake Smart W3 500W | ATX 3.1 | 80Plus White",
    "url": "https://www.amazon.it/dp/B0D8KTBGL7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 44.8,
-   "referencePrice": 51.2,
+   "referencePrice": 51.18,
    "referenceSource": "avg90",
-   "saving": 6.4,
-   "discountPct": 13,
+   "saving": 6.38,
+   "discountPct": 12,
    "publishedAt": "2026-12-07T08:26:41.524Z",
-   "checkedAt": "2026-12-11T20:21:33.177Z",
+   "checkedAt": "2026-12-12T19:15:28.858Z",
    "rating": 4.8,
    "reviewCount": 23,
    "categoryPath": [
