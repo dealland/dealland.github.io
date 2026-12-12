@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T15:23:41+00:00",
+ "generatedAt": "2026-12-12T15:44:18+00:00",
  "offers": [
+  {
+   "asin": "B09WPQQS8V",
+   "title": "Instant Sports All-Star Playstation 5",
+   "url": "https://www.amazon.it/dp/B09WPQQS8V",
+   "imageUrl": "https://m.media-amazon.com/images/I/81WylZCREML._AC_SX425_.jpg",
+   "category": "Videogiochi",
+   "price": 15.65,
+   "referencePrice": 23.96,
+   "referenceSource": "avg90",
+   "saving": 8.31,
+   "discountPct": 35,
+   "publishedAt": "2026-12-12T15:43:28.100Z",
+   "checkedAt": "2026-12-12T15:43:28.100Z",
+   "rating": 4.1,
+   "reviewCount": 72,
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ]
+  },
   {
    "asin": "B0GF446459",
    "title": "Garmin Venu X1, 51mm, Smartwatch GPS, French Grey",
