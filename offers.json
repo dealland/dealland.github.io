@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-12T13:23:31+00:00",
+ "generatedAt": "2026-12-12T13:48:44+00:00",
  "offers": [
+  {
+   "asin": "B0D3LGQ841",
+   "title": "Sennheiser ACCENTUM Special Edition - ACCENTUM Cuffie e BTD 600 Bluetooth Dongle - Durata della batteria di 50 ore, ibrida ANC e dongle con adattatore USB-A/USB-C - Nero/Rame",
+   "url": "https://www.amazon.it/dp/B0D3LGQ841",
+   "imageUrl": "https://m.media-amazon.com/images/I/715xmAN3-qL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 99.99,
+   "referencePrice": 147.21,
+   "referenceSource": "min30",
+   "saving": 47.22,
+   "discountPct": 32,
+   "publishedAt": "2026-12-12T13:44:59.985Z",
+   "checkedAt": "2026-12-12T13:44:59.985Z",
+   "rating": 4.3,
+   "reviewCount": 823,
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ]
+  },
   {
    "asin": "B00PS0LSM6",
    "title": "D-Link AQUILA PRO AI BE9500 Wi-Fi 7 Router (R95), Router Tri-Banda Mesh AI con porte 2.5GbE, connettività ultra-veloce, sicurezza avanzata, controllo genitori, compatibile con Alexa & Google Assistant",
