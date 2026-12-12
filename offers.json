@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:25:01+00:00",
+ "generatedAt": "2026-12-12T22:19:01+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -1665,7 +1665,7 @@
    "asin": "B0H41HFWW5",
    "title": "Corsair HARPOON v2 WIRELESS Mouse da Gioco – Nero",
    "url": "https://www.amazon.it/dp/B0H41HFWW5",
-   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 49.99,
    "referencePrice": 69.99,
@@ -1673,9 +1673,9 @@
    "saving": 20,
    "discountPct": 29,
    "publishedAt": "2026-12-09T13:05:02.991Z",
-   "checkedAt": "2026-12-11T22:18:19.187Z",
+   "checkedAt": "2026-12-12T22:16:32.163Z",
    "rating": 4.4,
-   "reviewCount": 99,
+   "reviewCount": 100,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2484,8 +2484,8 @@
   {
    "asin": "B0GVQMQY3W",
    "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0GVQMQY3W",
-   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0GVQMQY3W?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SX466_.jpg",
    "category": "Informatica",
    "price": 14.99,
    "referencePrice": 24.99,
@@ -2493,9 +2493,9 @@
    "saving": 10,
    "discountPct": 40,
    "publishedAt": "2026-12-08T03:19:11.498Z",
-   "checkedAt": "2026-12-11T22:19:06.417Z",
+   "checkedAt": "2026-12-12T22:17:18.990Z",
    "rating": 4.5,
-   "reviewCount": 113,
+   "reviewCount": 116,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2964,7 +2964,7 @@
   {
    "asin": "B0DCWBT22Y",
    "title": "SanDisk 256GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCWBT22Y",
+   "url": "https://www.amazon.it/dp/B0DCWBT22Y?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81OEng-CTEL._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 70.3,
@@ -2973,9 +2973,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-11T22:17:15.884Z",
+   "checkedAt": "2026-12-12T22:15:29.878Z",
    "rating": 4.7,
-   "reviewCount": 122528,
+   "reviewCount": 122585,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3924,7 +3924,7 @@
   {
    "asin": "B0CR6JND4M",
    "title": "UGREEN 9 in 1 Docking Station e Supporto per Console Portatili da Gioco",
-   "url": "https://www.amazon.it/dp/B0CR6JND4M?th=1",
+   "url": "https://www.amazon.it/dp/B0CR6JND4M",
    "imageUrl": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 44.99,
@@ -3933,9 +3933,9 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-06T09:37:19.587Z",
-   "checkedAt": "2026-12-11T22:20:10.555Z",
-   "rating": 4.2,
-   "reviewCount": 4507,
+   "checkedAt": "2026-12-12T22:18:12.634Z",
+   "rating": 4.3,
+   "reviewCount": 4517,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
