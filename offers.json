@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:12:00+00:00",
+ "generatedAt": "2026-12-12T09:16:01+00:00",
  "offers": [
   {
    "asin": "B07TJB41BY",
@@ -1524,16 +1524,16 @@
   {
    "asin": "B0H7656PXT",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS Intel Core 7 350, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H7656PXT",
-   "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0H7656PXT?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 649,
-   "referencePrice": 834.2,
+   "referencePrice": 832.68,
    "referenceSource": "avg90",
-   "saving": 185.2,
+   "saving": 183.68,
    "discountPct": 22,
    "publishedAt": "2026-12-09T10:34:42.508Z",
-   "checkedAt": "2026-12-11T12:16:19.879Z",
+   "checkedAt": "2026-12-12T09:15:15.236Z",
    "rating": 4.1,
    "reviewCount": 13,
    "categoryPath": [
