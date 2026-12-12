@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:23:01+00:00",
+ "generatedAt": "2026-12-12T02:17:01+00:00",
  "offers": [
   {
    "asin": "B07VNMTPBR",
@@ -1093,7 +1093,7 @@
    "saving": 110.2,
    "discountPct": 13,
    "publishedAt": "2026-12-09T16:37:00.782Z",
-   "checkedAt": "2026-12-11T06:18:16.706Z",
+   "checkedAt": "2026-12-12T02:16:38.806Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -3828,14 +3828,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 57.1,
+   "referencePrice": 56.96,
    "referenceSource": "avg90",
-   "saving": 12.11,
+   "saving": 11.97,
    "discountPct": 21,
    "publishedAt": "2026-12-04T17:49:27.952Z",
-   "checkedAt": "2026-12-11T06:15:31.626Z",
+   "checkedAt": "2026-12-12T02:15:35.801Z",
    "rating": 4.7,
-   "reviewCount": 7756,
+   "reviewCount": 7760,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
