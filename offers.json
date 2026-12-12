@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:15:41+00:00",
+ "generatedAt": "2026-12-12T19:19:43+00:00",
  "offers": [
   {
    "asin": "B0HJWTP1JK",
@@ -645,17 +645,17 @@
    "asin": "B0HHDXF6DW",
    "title": "Haulvean Smartwatch Uomo Donna, 1,91\" Schermo Curvo HD Orologio",
    "url": "https://www.amazon.it/dp/B0HHDXF6DW",
-   "imageUrl": "https://m.media-amazon.com/images/I/713IF3oaKFL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713IF3oaKFL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 108.15,
+   "referencePrice": 106.09,
    "referenceSource": "min30+avg90",
-   "saving": 68.16,
-   "discountPct": 63,
+   "saving": 66.1,
+   "discountPct": 62,
    "publishedAt": "2026-12-11T14:20:52.427Z",
-   "checkedAt": "2026-12-11T20:30:14.836Z",
+   "checkedAt": "2026-12-12T19:17:37.781Z",
    "rating": 4.8,
-   "reviewCount": 67,
+   "reviewCount": 68,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -664,18 +664,18 @@
   {
    "asin": "B0HJZ8WQGN",
    "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Blu",
-   "url": "https://www.amazon.it/dp/B0HKS86B2Z?th=1",
+   "url": "https://www.amazon.it/dp/B0HJZ8WQGN",
    "imageUrl": "https://m.media-amazon.com/images/I/81rQ0ZED2vL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 99.99,
-   "referencePrice": 220.21,
+   "referencePrice": 222.11,
    "referenceSource": "min30+avg90",
-   "saving": 120.22,
+   "saving": 122.12,
    "discountPct": 55,
    "publishedAt": "2026-12-11T13:10:07.545Z",
-   "checkedAt": "2026-12-11T20:31:05.067Z",
+   "checkedAt": "2026-12-12T19:18:34.414Z",
    "rating": 4.5,
-   "reviewCount": 358,
+   "reviewCount": 359,
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -713,9 +713,9 @@
    "saving": 13.47,
    "discountPct": 52,
    "publishedAt": "2026-12-11T12:02:00.868Z",
-   "checkedAt": "2026-12-11T20:31:57.653Z",
+   "checkedAt": "2026-12-12T19:19:25.866Z",
    "rating": 4.3,
-   "reviewCount": 944,
+   "reviewCount": 945,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3864,7 +3864,7 @@
   {
    "asin": "B0FG2J9ZNM",
    "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
-   "url": "https://www.amazon.it/dp/B0FG2J9ZNM",
+   "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 14.99,
@@ -3873,9 +3873,9 @@
    "saving": 5.58,
    "discountPct": 27,
    "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-11T20:22:25.617Z",
+   "checkedAt": "2026-12-12T19:16:32.932Z",
    "rating": 4.7,
-   "reviewCount": 10560,
+   "reviewCount": 10577,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
