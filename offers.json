@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T13:26:39+00:00",
+ "generatedAt": "2026-12-13T13:52:00+00:00",
  "offers": [
+  {
+   "asin": "B096D9XCHC",
+   "title": "GLORIOUS GMMK 2 Compact 65% Tastiera (Bianco) - ES QWERTY",
+   "url": "https://www.amazon.it/dp/B096D9XCHC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/718eFB+cyIL._AC_SX450_.jpg",
+   "category": "Videogiochi",
+   "price": 99.82,
+   "referencePrice": 128.75,
+   "referenceSource": "avg90",
+   "saving": 28.93,
+   "discountPct": 22,
+   "publishedAt": "2026-12-13T13:50:03.358Z",
+   "checkedAt": "2026-12-13T13:50:03.358Z",
+   "rating": 4.4,
+   "reviewCount": 104,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0GWJW6R3W",
    "title": "Microsoft Surface Laptop, 13.8\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD",
