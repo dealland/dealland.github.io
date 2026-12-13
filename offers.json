@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:14:41+00:00",
+ "generatedAt": "2026-12-13T20:18:46+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -808,12 +808,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71kMiFWXOeL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 476.28,
-   "referencePrice": 596.14,
+   "referencePrice": 594.42,
    "referenceSource": "avg90",
-   "saving": 119.86,
+   "saving": 118.14,
    "discountPct": 20,
    "publishedAt": "2026-12-11T19:50:15.565Z",
-   "checkedAt": "2026-12-12T20:18:26.130Z",
+   "checkedAt": "2026-12-13T20:15:32.761Z",
    "rating": 4,
    "reviewCount": 2,
    "categoryPath": [
@@ -1164,16 +1164,16 @@
   {
    "asin": "B0GJD62M6N",
    "title": "Lenovo Yoga Pro 27UD‑10 Monitor 27 Pollici 4K QD‑OLED, 120Hz, USB4 con Power Delivery 140W, Webcam 4K, Dolby Atmos, Ideale per Lavoro Creativo e Home Office - Colori precalibrati",
-   "url": "https://www.amazon.it/dp/B0GJD62M6N",
-   "imageUrl": "https://m.media-amazon.com/images/I/71K3HyCsiIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0GJD62M6N?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71K3HyCsiIL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 868.14,
-   "referencePrice": 1058.62,
+   "referencePrice": 1055.88,
    "referenceSource": "avg90",
-   "saving": 190.48,
+   "saving": 187.74,
    "discountPct": 18,
    "publishedAt": "2026-12-11T08:36:46.789Z",
-   "checkedAt": "2026-12-12T20:19:27.089Z",
+   "checkedAt": "2026-12-13T20:17:19.678Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -3384,8 +3384,8 @@
   {
    "asin": "B079T5Q8D1",
    "title": "INTERPHONE LINK - Doppio - Interfono Bluetooth da Casco per Moto, Uso Pilota - Pilota, Distanza 300Mt, Autonomia Fino a 20 Ore, Mp3, GPS, Impermeabile, Universale.",
-   "url": "https://www.amazon.it/dp/B079T5Q8D1?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B079T5Q8D1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VzZVYTKJL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 99.9,
    "referencePrice": 120.52,
@@ -3393,9 +3393,9 @@
    "saving": 20.62,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-12T20:21:08.982Z",
+   "checkedAt": "2026-12-13T20:18:21.486Z",
    "rating": 4.2,
-   "reviewCount": 1206,
+   "reviewCount": 1207,
    "categoryPath": [
     "Elettronica",
     "Elettronica per veicoli"
