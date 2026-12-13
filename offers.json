@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:10:10+00:00",
+ "generatedAt": "2026-12-13T15:18:21+00:00",
  "offers": [
   {
    "asin": "B0D8QHDQ1N",
@@ -3093,7 +3093,7 @@
    "saving": 850,
    "discountPct": 26,
    "publishedAt": "2026-12-07T12:18:03.894Z",
-   "checkedAt": "2026-12-12T15:07:52.616Z",
+   "checkedAt": "2026-12-13T15:17:44.058Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -3404,18 +3404,18 @@
   {
    "asin": "B0B9H572LC",
    "title": "Insta360 X3 Pack Standard - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0B9H572LC",
-   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0B9H572LC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 229,
-   "referencePrice": 298.45,
+   "referencePrice": 297.48,
    "referenceSource": "avg90",
-   "saving": 69.45,
+   "saving": 68.48,
    "discountPct": 23,
    "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-12T14:45:07.455Z",
+   "checkedAt": "2026-12-13T15:15:07.619Z",
    "rating": 4.6,
-   "reviewCount": 4407,
+   "reviewCount": 4411,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3724,18 +3724,18 @@
   {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
-   "url": "https://www.amazon.it/dp/B0F671CKSW",
-   "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0F671CKSW?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 79,
-   "referencePrice": 99.11,
+   "referencePrice": 98.76,
    "referenceSource": "avg90",
-   "saving": 20.11,
+   "saving": 19.76,
    "discountPct": 20,
    "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-12T14:46:10.904Z",
+   "checkedAt": "2026-12-13T15:15:54.157Z",
    "rating": 4.4,
-   "reviewCount": 394,
+   "reviewCount": 395,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -4193,7 +4193,7 @@
    "saving": 850,
    "discountPct": 30,
    "publishedAt": "2026-12-05T08:14:18.240Z",
-   "checkedAt": "2026-12-12T15:06:54.692Z",
+   "checkedAt": "2026-12-13T15:16:57.447Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
