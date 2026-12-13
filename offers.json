@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T16:24:21+00:00",
+ "generatedAt": "2026-12-13T16:37:01+00:00",
  "offers": [
   {
    "asin": "B0CQQG17KM",
@@ -684,8 +684,8 @@
   {
    "asin": "B0HDSL3QSL",
    "title": "Acer MSC100 Scheda di memoria Micro SDXC da 256 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 50 MB/s in scrittura, per giochi NS/GoPro/Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0HDSL3QSL",
-   "imageUrl": "https://m.media-amazon.com/images/I/51XVAcXAfvL._AC_SX466_.jpg",
+   "url": "https://www.amazon.it/dp/B0HDSL3QSL?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51XVAcXAfvL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 42.99,
    "referencePrice": 56.99,
@@ -693,9 +693,9 @@
    "saving": 14,
    "discountPct": 25,
    "publishedAt": "2026-12-12T09:08:12.532Z",
-   "checkedAt": "2026-12-13T08:18:29.459Z",
+   "checkedAt": "2026-12-13T16:32:50.863Z",
    "rating": 4.5,
-   "reviewCount": 123,
+   "reviewCount": 122,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
