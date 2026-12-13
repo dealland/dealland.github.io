@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T11:59:35+00:00",
+ "generatedAt": "2026-12-13T12:07:51+00:00",
  "offers": [
+  {
+   "asin": "B0GX9JNFGJ",
+   "title": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S",
+   "url": "https://www.amazon.it/dp/B0GX9JNFGJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/811L1oK6iYL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 749,
+   "referencePrice": 929.73,
+   "referenceSource": "avg90",
+   "saving": 180.73,
+   "discountPct": 19,
+   "publishedAt": "2026-12-13T12:03:56.308Z",
+   "checkedAt": "2026-12-13T12:03:56.308Z",
+   "rating": 4.3,
+   "reviewCount": 27,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0HK83PB1T",
    "title": "Lexar Thor Pro SSD, M.2 2280 PCIe Gen4 NVMe SSD, 512 GB",
