@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T11:18:33+00:00",
+ "generatedAt": "2026-12-13T11:22:44+00:00",
  "offers": [
   {
    "asin": "B0HK83PB1T",
@@ -505,7 +505,7 @@
    "asin": "B0GHNJGPC2",
    "title": "POCO X8 Pro, Smartphone 8+512GB, Bianco, Dimensity 8500-Ultra",
    "url": "https://www.amazon.it/dp/B0GHNJGPC2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/614U8UeMenL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/614U8UeMenL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 399.9,
    "referencePrice": 449.9,
@@ -513,9 +513,9 @@
    "saving": 50,
    "discountPct": 11,
    "publishedAt": "2026-12-12T11:28:06.314Z",
-   "checkedAt": "2026-12-12T11:28:06.314Z",
+   "checkedAt": "2026-12-13T11:21:26.104Z",
    "rating": 4.6,
-   "reviewCount": 360,
+   "reviewCount": 361,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2025,7 +2025,7 @@
    "asin": "B0DBPF9LLS",
    "title": "Udreamer Giradischi con 2 altoparlanti stereo doppio, giradischi vintage Bluetooth 5.3 supporta 3 velocità, AUX-In, RCA Line, USB, riproduzione wireless, nero",
    "url": "https://www.amazon.it/dp/B0DBPF9LLS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UitqBq6kL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UitqBq6kL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 80.28,
    "referencePrice": 88.96,
@@ -2033,9 +2033,9 @@
    "saving": 8.68,
    "discountPct": 10,
    "publishedAt": "2026-12-09T08:56:30.084Z",
-   "checkedAt": "2026-12-12T11:24:31.538Z",
+   "checkedAt": "2026-12-13T11:20:26.888Z",
    "rating": 3.9,
-   "reviewCount": 1371,
+   "reviewCount": 1374,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -2045,17 +2045,17 @@
    "asin": "B0BWSRLXXC",
    "title": "HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox, Nero",
    "url": "https://www.amazon.it/dp/B0BWSRLXXC",
-   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX522_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 19.99,
-   "referencePrice": 32.9,
+   "referencePrice": 32.68,
    "referenceSource": "avg90",
-   "saving": 12.91,
+   "saving": 12.69,
    "discountPct": 39,
    "publishedAt": "2026-12-09T08:38:12.182Z",
-   "checkedAt": "2026-12-12T11:23:46.064Z",
+   "checkedAt": "2026-12-13T11:19:24.189Z",
    "rating": 4.4,
-   "reviewCount": 2340,
+   "reviewCount": 2344,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2228,14 +2228,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71QjiAUqcGL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.4,
-   "referencePrice": 101.19,
+   "referencePrice": 101,
    "referenceSource": "avg90",
-   "saving": 11.79,
-   "discountPct": 12,
+   "saving": 11.6,
+   "discountPct": 11,
    "publishedAt": "2026-12-08T17:32:24.393Z",
-   "checkedAt": "2026-12-12T12:15:16.098Z",
+   "checkedAt": "2026-12-13T11:22:20.454Z",
    "rating": 4.6,
-   "reviewCount": 37853,
+   "reviewCount": 37856,
    "categoryPath": [
     "Informatica",
     "Accessori"
