@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T12:16:01+00:00",
+ "generatedAt": "2026-12-13T12:20:06+00:00",
  "offers": [
   {
    "asin": "B0GX9JNFGJ",
@@ -505,17 +505,17 @@
    "asin": "B0FV3VX75R",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Beige",
    "url": "https://www.amazon.it/dp/B0FV3VX75R?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61wuPFetlIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61wuPFetlIL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 59.98,
-   "referencePrice": 74.41,
+   "referencePrice": 74.19,
    "referenceSource": "avg90",
-   "saving": 14.43,
+   "saving": 14.21,
    "discountPct": 19,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-12T12:21:14.113Z",
+   "checkedAt": "2026-12-13T12:20:03.805Z",
    "rating": 4.4,
-   "reviewCount": 405,
+   "reviewCount": 406,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -844,18 +844,18 @@
   {
    "asin": "B0H114RZZC",
    "title": "Fujifilm instax SQUARE 2 Brick Red, Fotocamera a Sviluppo Istantaneo",
-   "url": "https://www.amazon.it/dp/B0H114RZZC",
+   "url": "https://www.amazon.it/dp/B0H114RZZC?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51CmNJwUSPL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 99.9,
-   "referencePrice": 118.09,
+   "referencePrice": 117.74,
    "referenceSource": "avg90",
-   "saving": 18.19,
+   "saving": 17.84,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:03:01.344Z",
-   "checkedAt": "2026-12-12T12:20:15.403Z",
-   "rating": 4.4,
-   "reviewCount": 20,
+   "checkedAt": "2026-12-13T12:19:02.687Z",
+   "rating": 4.5,
+   "reviewCount": 22,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1724,8 +1724,8 @@
   {
    "asin": "B08S9BLC36",
    "title": "Corsair Corsair Vengeance RGB PRO 32GB (2 x 16GB) DDR4 Fino a 3200MHz (PC4-25600) CL16 Memoria Desktop - Bianco, 2 x 16GB",
-   "url": "https://www.amazon.it/dp/B08S9BLC36",
-   "imageUrl": "https://m.media-amazon.com/images/I/71C1X+25Q+L._AC_SX450_.jpg",
+   "url": "https://www.amazon.it/dp/B08S9BLC36?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71C1X+25Q+L._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 294.99,
    "referencePrice": 330.78,
@@ -1733,7 +1733,7 @@
    "saving": 35.79,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-12T12:17:42.868Z",
+   "checkedAt": "2026-12-13T12:17:13.024Z",
    "rating": 4.7,
    "reviewCount": 10064,
    "categoryPath": [
@@ -2213,9 +2213,9 @@
    "saving": 9.11,
    "discountPct": 19,
    "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-12T12:16:52.644Z",
+   "checkedAt": "2026-12-13T12:16:14.308Z",
    "rating": 4.2,
-   "reviewCount": 10223,
+   "reviewCount": 10238,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2964,7 +2964,7 @@
   {
    "asin": "B0FHK4PCHX",
    "title": "Baseus Eli Sport2 Open Ear Headphones Sport con S-Komfortkurve, 45H Playtime, SuperBass 2.0, IPX7, Bluetooth 6.0, 4-Mic KI Chiamate Chiare, Cuffie Sportive per Fitness Corsa",
-   "url": "https://www.amazon.it/dp/B0FHK4PCHX",
+   "url": "https://www.amazon.it/dp/B0FHK4PCHX?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/31OEcaLZk2L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 23.74,
@@ -2973,9 +2973,9 @@
    "saving": 6.25,
    "discountPct": 21,
    "publishedAt": "2026-12-07T14:07:37.822Z",
-   "checkedAt": "2026-12-12T12:18:40.931Z",
+   "checkedAt": "2026-12-13T12:18:06.423Z",
    "rating": 4.4,
-   "reviewCount": 188,
+   "reviewCount": 190,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
