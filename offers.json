@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T11:06:11+00:00",
+ "generatedAt": "2026-12-13T11:10:11+00:00",
  "offers": [
+  {
+   "asin": "B0HK83PB1T",
+   "title": "Lexar Thor Pro SSD, M.2 2280 PCIe Gen4 NVMe SSD, 512 GB",
+   "url": "https://www.amazon.it/dp/B0HK83PB1T?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61GcSSr6OML._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 89.99,
+   "referencePrice": 99.99,
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 10,
+   "publishedAt": "2026-12-13T11:07:50.026Z",
+   "checkedAt": "2026-12-13T11:07:50.026Z",
+   "rating": 5,
+   "reviewCount": 7,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0GWDXYN1K",
    "title": "Microsoft Surface Pro, 13\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD",
@@ -1164,8 +1184,8 @@
   {
    "asin": "B0HNZP7MFP",
    "title": "fanxiang SSD 120GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
-   "url": "https://www.amazon.it/dp/B0HNZP7MFP?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HNZP7MFP",
+   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 29.99,
@@ -1173,9 +1193,9 @@
    "saving": 10,
    "discountPct": 33,
    "publishedAt": "2026-12-10T17:24:42.126Z",
-   "checkedAt": "2026-12-12T14:19:23.401Z",
+   "checkedAt": "2026-12-13T11:07:01.667Z",
    "rating": 4.6,
-   "reviewCount": 5745,
+   "reviewCount": 5751,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
