@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T01:24:38+00:00",
+ "generatedAt": "2026-12-13T02:18:23+00:00",
  "offers": [
+  {
+   "asin": "B0F2212RJR",
+   "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
+   "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY355_.jpg",
+   "category": "Informatica",
+   "price": 75.46,
+   "referencePrice": 100.34,
+   "referenceSource": "avg90",
+   "saving": 24.88,
+   "discountPct": 25,
+   "publishedAt": "2026-12-13T02:16:28.552Z",
+   "checkedAt": "2026-12-13T02:16:28.552Z",
+   "rating": 4.4,
+   "reviewCount": 2552,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0H1RF5Q8Q",
    "title": "OPPO Reno16 F 5G Smartphone 8+256GB 6500mAh 120Hz 50MP, Pop White",
@@ -1925,15 +1945,15 @@
    "asin": "B0HM35C1RB",
    "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
    "url": "https://www.amazon.it/dp/B0HM35C1RB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 1486.41,
-   "referencePrice": 1684.6,
+   "referencePrice": 1681.31,
    "referenceSource": "avg90",
-   "saving": 198.19,
+   "saving": 194.9,
    "discountPct": 12,
    "publishedAt": "2026-12-09T08:05:13.242Z",
-   "checkedAt": "2026-12-12T03:16:06.572Z",
+   "checkedAt": "2026-12-13T02:18:07.577Z",
    "rating": 4.2,
    "reviewCount": 17,
    "categoryPath": [
@@ -2242,40 +2262,20 @@
    ]
   },
   {
-   "asin": "B0F2212RJR",
-   "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
-   "url": "https://www.amazon.it/dp/B0F2212RJR",
-   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY355_.jpg",
-   "category": "Informatica",
-   "price": 83.84,
-   "referencePrice": 100.36,
-   "referenceSource": "avg90",
-   "saving": 16.52,
-   "discountPct": 16,
-   "publishedAt": "2026-12-08T11:36:21.477Z",
-   "checkedAt": "2026-12-12T02:22:59.136Z",
-   "rating": 4.4,
-   "reviewCount": 2550,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B0CZY1LRT4",
    "title": "Kobo Clara Colour | eReader | Display antiriflesso a colori E Ink Kaleido™ 3 da 6” | Modalità Scura| I Audiolibri | Impermeabile (Nero)",
    "url": "https://www.amazon.it/dp/B0CZY1LRT4?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51WLnH7dBqL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 169,
-   "referencePrice": 187.17,
+   "referencePrice": 186.95,
    "referenceSource": "avg90",
-   "saving": 18.17,
+   "saving": 17.95,
    "discountPct": 10,
    "publishedAt": "2026-12-08T11:23:56.140Z",
-   "checkedAt": "2026-12-12T02:22:05.933Z",
+   "checkedAt": "2026-12-13T02:15:33.591Z",
    "rating": 4.6,
-   "reviewCount": 3020,
+   "reviewCount": 3024,
    "categoryPath": [
     "Elettronica",
     "eBook Reader e accessori"
@@ -3164,8 +3164,8 @@
   {
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -3173,7 +3173,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-12T03:15:14.754Z",
+   "checkedAt": "2026-12-13T02:17:19.488Z",
    "rating": 4.5,
    "reviewCount": 2188,
    "categoryPath": [
