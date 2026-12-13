@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T03:20:25+00:00",
+ "generatedAt": "2026-12-13T03:24:31+00:00",
  "offers": [
   {
    "asin": "B0F2212RJR",
@@ -1408,14 +1408,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61QlseD-GAL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 27.9,
-   "referencePrice": 32.55,
+   "referencePrice": 32.49,
    "referenceSource": "avg90",
-   "saving": 4.65,
+   "saving": 4.59,
    "discountPct": 14,
    "publishedAt": "2026-12-09T18:18:54.080Z",
-   "checkedAt": "2026-12-12T04:20:36.187Z",
+   "checkedAt": "2026-12-13T03:21:36.040Z",
    "rating": 4.3,
-   "reviewCount": 5351,
+   "reviewCount": 5354,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1899,26 +1899,6 @@
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B0F1W5FDW7",
-   "title": "Hisense 40E43QT Smart TV 40\" Direct LED Full HD (1080p) HDR10 - Borderless",
-   "url": "https://www.amazon.it/dp/B0F1W5FDW7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Il-1fGAJL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 209,
-   "referencePrice": 231.34,
-   "referenceSource": "avg90",
-   "saving": 22.34,
-   "discountPct": 10,
-   "publishedAt": "2026-12-09T08:18:53.250Z",
-   "checkedAt": "2026-12-12T04:21:35.672Z",
-   "rating": 4.3,
-   "reviewCount": 512,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
