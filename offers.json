@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T14:25:01+00:00",
+ "generatedAt": "2026-12-13T14:53:54+00:00",
  "offers": [
   {
    "asin": "B096D9XCHC",
@@ -884,16 +884,16 @@
   {
    "asin": "B0F98H331S",
    "title": "PSU SAMA P850 850W Platinum, ATX 3.1, PCIe 5.1, Modulare, Nero",
-   "url": "https://www.amazon.it/dp/B0F98H331S",
-   "imageUrl": "https://m.media-amazon.com/images/I/71H2luUV24L._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0F98H331S?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71H2luUV24L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 89.9,
-   "referencePrice": 120.49,
+   "referencePrice": 120.31,
    "referenceSource": "avg90",
-   "saving": 30.59,
+   "saving": 30.41,
    "discountPct": 25,
    "publishedAt": "2026-12-11T14:49:15.816Z",
-   "checkedAt": "2026-12-12T20:20:14.895Z",
+   "checkedAt": "2026-12-13T14:51:34.099Z",
    "rating": 5,
    "reviewCount": 16,
    "categoryPath": [
