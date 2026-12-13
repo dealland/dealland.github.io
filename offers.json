@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:35:41+00:00",
+ "generatedAt": "2026-12-13T20:39:46+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -88,12 +88,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/718eFB+cyIL._AC_SX450_.jpg",
    "category": "Videogiochi",
    "price": 99.82,
-   "referencePrice": 128.75,
+   "referencePrice": 128.64,
    "referenceSource": "avg90",
-   "saving": 28.93,
+   "saving": 28.82,
    "discountPct": 22,
    "publishedAt": "2026-12-13T13:50:03.358Z",
-   "checkedAt": "2026-12-13T13:50:03.358Z",
+   "checkedAt": "2026-12-13T20:38:32.750Z",
    "rating": 4.4,
    "reviewCount": 104,
    "categoryPath": [
@@ -162,26 +162,6 @@
    ]
   },
   {
-   "asin": "B0GWDXYN1K",
-   "title": "Microsoft Surface Pro, 13\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GWDXYN1K?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61PkzmMXDUL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 1699,
-   "referencePrice": 2009.71,
-   "referenceSource": "avg90",
-   "saving": 310.71,
-   "discountPct": 15,
-   "publishedAt": "2026-12-13T10:19:58.999Z",
-   "checkedAt": "2026-12-13T10:19:58.999Z",
-   "rating": 4.7,
-   "reviewCount": 10,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B0H6XXDCHW",
    "title": "POCO X8, Smartphone 12+256GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
    "url": "https://www.amazon.it/dp/B0H6XXDCHW",
@@ -208,12 +188,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71WbkzEKGvL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 29.26,
-   "referencePrice": 41.35,
+   "referencePrice": 41.25,
    "referenceSource": "avg90",
-   "saving": 12.09,
+   "saving": 11.99,
    "discountPct": 29,
    "publishedAt": "2026-12-13T09:40:55.894Z",
-   "checkedAt": "2026-12-13T09:40:55.894Z",
+   "checkedAt": "2026-12-13T20:39:18.205Z",
    "rating": 4.1,
    "reviewCount": 27,
    "categoryPath": [
@@ -345,17 +325,17 @@
    "asin": "B0F2212RJR",
    "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
    "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY355_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 75.46,
-   "referencePrice": 100.34,
+   "referencePrice": 100.26,
    "referenceSource": "avg90",
-   "saving": 24.88,
+   "saving": 24.8,
    "discountPct": 25,
    "publishedAt": "2026-12-13T02:16:28.552Z",
-   "checkedAt": "2026-12-13T02:16:28.552Z",
+   "checkedAt": "2026-12-13T20:37:29.491Z",
    "rating": 4.4,
-   "reviewCount": 2552,
+   "reviewCount": 2554,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
