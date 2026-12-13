@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T00:26:14+00:00",
+ "generatedAt": "2026-12-13T01:16:22+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -3448,14 +3448,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 47.39,
-   "referencePrice": 52.93,
+   "referencePrice": 52.79,
    "referenceSource": "avg90",
-   "saving": 5.54,
+   "saving": 5.4,
    "discountPct": 10,
    "publishedAt": "2026-12-07T08:23:16.114Z",
-   "checkedAt": "2026-12-12T01:21:12.775Z",
+   "checkedAt": "2026-12-13T01:15:33.140Z",
    "rating": 4.3,
-   "reviewCount": 1719,
+   "reviewCount": 1722,
    "categoryPath": [
     "Videogiochi",
     "PC"
