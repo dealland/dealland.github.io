@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T10:16:31+00:00",
+ "generatedAt": "2026-12-13T10:20:46+00:00",
  "offers": [
+  {
+   "asin": "B0GWDXYN1K",
+   "title": "Microsoft Surface Pro, 13\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD",
+   "url": "https://www.amazon.it/dp/B0GWDXYN1K?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61PkzmMXDUL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 1699,
+   "referencePrice": 2009.71,
+   "referenceSource": "avg90",
+   "saving": 310.71,
+   "discountPct": 15,
+   "publishedAt": "2026-12-13T10:19:58.999Z",
+   "checkedAt": "2026-12-13T10:19:58.999Z",
+   "rating": 4.7,
+   "reviewCount": 10,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0H6XXDCHW",
    "title": "POCO X8, Smartphone 12+256GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
@@ -2384,8 +2404,8 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 839,
    "referencePrice": 1169,
@@ -2393,7 +2413,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-12T11:15:15.457Z",
+   "checkedAt": "2026-12-13T10:18:55.731Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
@@ -2413,7 +2433,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-12T10:48:14.559Z",
+   "checkedAt": "2026-12-13T10:17:57.802Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -4073,9 +4093,9 @@
    "saving": 14.5,
    "discountPct": 31,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-12T10:23:34.670Z",
+   "checkedAt": "2026-12-13T10:17:12.021Z",
    "rating": 4.6,
-   "reviewCount": 100,
+   "reviewCount": 101,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
