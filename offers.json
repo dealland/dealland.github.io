@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:22:34+00:00",
+ "generatedAt": "2026-12-13T03:16:01+00:00",
  "offers": [
   {
    "asin": "B0F2212RJR",
@@ -2208,14 +2208,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51XzCZxCecL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 17.63,
-   "referencePrice": 21.67,
+   "referencePrice": 21.58,
    "referenceSource": "avg90",
-   "saving": 4.04,
-   "discountPct": 19,
+   "saving": 3.95,
+   "discountPct": 18,
    "publishedAt": "2026-12-08T11:57:07.111Z",
-   "checkedAt": "2026-12-12T03:21:22.507Z",
-   "rating": 4.5,
-   "reviewCount": 65,
+   "checkedAt": "2026-12-13T03:15:21.728Z",
+   "rating": 4.4,
+   "reviewCount": 67,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
