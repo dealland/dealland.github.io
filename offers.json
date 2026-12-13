@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:04:11+00:00",
+ "generatedAt": "2026-12-13T10:16:31+00:00",
  "offers": [
   {
    "asin": "B0H6XXDCHW",
@@ -3765,17 +3765,17 @@
    "asin": "B0GWMW2FLR",
    "title": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B",
    "url": "https://www.amazon.it/dp/B0GWMW2FLR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81oDj0fZ8tL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81oDj0fZ8tL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 599,
-   "referencePrice": 672.31,
+   "referencePrice": 670.98,
    "referenceSource": "avg90",
-   "saving": 73.31,
+   "saving": 71.98,
    "discountPct": 11,
    "publishedAt": "2026-12-07T07:40:16.758Z",
-   "checkedAt": "2026-12-12T10:22:34.167Z",
+   "checkedAt": "2026-12-13T10:16:14.606Z",
    "rating": 4.2,
-   "reviewCount": 26,
+   "reviewCount": 27,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -4084,16 +4084,16 @@
   {
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
-   "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
+   "url": "https://www.amazon.it/dp/B0GXLCJZWB",
    "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 261,
-   "referencePrice": 309,
-   "referenceSource": "min30",
-   "saving": 48,
-   "discountPct": 16,
+   "referencePrice": 296.51,
+   "referenceSource": "avg90",
+   "saving": 35.51,
+   "discountPct": 12,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-12T10:21:46.779Z",
+   "checkedAt": "2026-12-13T10:15:25.174Z",
    "rating": 4.2,
    "reviewCount": 531,
    "categoryPath": [
