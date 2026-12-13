@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:53:49+00:00",
+ "generatedAt": "2026-12-13T11:06:11+00:00",
  "offers": [
   {
    "asin": "B0GWDXYN1K",
@@ -3428,14 +3428,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71tNshp+F5L._SX342_.jpg",
    "category": "Informatica",
    "price": 49.52,
-   "referencePrice": 61.13,
+   "referencePrice": 61.05,
    "referenceSource": "avg90",
-   "saving": 11.61,
+   "saving": 11.53,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:32:41.109Z",
-   "checkedAt": "2026-12-12T21:15:28.432Z",
+   "checkedAt": "2026-12-13T11:06:03.700Z",
    "rating": 4.6,
-   "reviewCount": 34,
+   "reviewCount": 35,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3464,7 +3464,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -3473,7 +3473,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-13T06:25:36.949Z",
+   "checkedAt": "2026-12-13T11:03:24.449Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
