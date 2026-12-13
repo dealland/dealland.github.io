@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:19:01+00:00",
+ "generatedAt": "2026-12-13T17:23:12+00:00",
  "offers": [
   {
    "asin": "B0CQQG17KM",
@@ -2045,7 +2045,7 @@
    "asin": "B0C7Z279CP",
    "title": "Lexar UDIMM RAM DDR4 16GB 3200 MHz, U-DIMM PC Memoria, DRAM 288-Pin RAM, Memoria Desktop, Memoria per Computer ad alte Prestazioni, Aggiornamento del Modulo RAM",
    "url": "https://www.amazon.it/dp/B0C7Z279CP",
-   "imageUrl": "https://m.media-amazon.com/images/I/61n-gmo9AuL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61n-gmo9AuL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 109.99,
    "referencePrice": 136.61,
@@ -2053,7 +2053,7 @@
    "saving": 26.62,
    "discountPct": 19,
    "publishedAt": "2026-12-09T11:00:43.236Z",
-   "checkedAt": "2026-12-12T16:23:47.710Z",
+   "checkedAt": "2026-12-13T17:19:08.521Z",
    "rating": 4.6,
    "reviewCount": 583,
    "categoryPath": [
@@ -2173,7 +2173,7 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-12T17:19:40.197Z",
+   "checkedAt": "2026-12-13T17:22:49.466Z",
    "rating": 4.3,
    "reviewCount": 1740,
    "categoryPath": [
@@ -2193,7 +2193,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-12T17:18:42.261Z",
+   "checkedAt": "2026-12-13T17:22:02.836Z",
    "rating": 4.2,
    "reviewCount": 105,
    "categoryPath": [
@@ -2768,14 +2768,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 101,
-   "referencePrice": 121.38,
+   "referencePrice": 120.74,
    "referenceSource": "avg90",
-   "saving": 20.38,
-   "discountPct": 17,
+   "saving": 19.74,
+   "discountPct": 16,
    "publishedAt": "2026-12-07T18:15:17.078Z",
-   "checkedAt": "2026-12-12T17:15:29.837Z",
+   "checkedAt": "2026-12-13T17:20:06.991Z",
    "rating": 4.2,
-   "reviewCount": 2687,
+   "reviewCount": 2692,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3668,14 +3668,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 329,
-   "referencePrice": 379.61,
+   "referencePrice": 379.05,
    "referenceSource": "avg90",
-   "saving": 50.61,
+   "saving": 50.05,
    "discountPct": 13,
    "publishedAt": "2026-12-07T08:22:15.880Z",
-   "checkedAt": "2026-12-12T17:16:18.820Z",
+   "checkedAt": "2026-12-13T17:21:04.457Z",
    "rating": 4.2,
-   "reviewCount": 3310,
+   "reviewCount": 3322,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
