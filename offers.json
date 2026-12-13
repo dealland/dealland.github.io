@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T23:22:51+00:00",
+ "generatedAt": "2026-12-13T23:27:01+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -1584,16 +1584,16 @@
   {
    "asin": "B096Y3NQ57",
    "title": "MSI FORGE GM320 Mouse Gaming con sensore ottico da 12800 DPI",
-   "url": "https://www.amazon.it/dp/B096Y3NQ57",
-   "imageUrl": "https://m.media-amazon.com/images/I/51lzfpWBJ5L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B096Y3NQ57?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51lzfpWBJ5L._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 16.9,
-   "referencePrice": 24.81,
+   "referencePrice": 24.73,
    "referenceSource": "avg90",
-   "saving": 7.91,
+   "saving": 7.83,
    "discountPct": 32,
    "publishedAt": "2026-12-10T08:17:07.431Z",
-   "checkedAt": "2026-12-12T23:20:16.690Z",
+   "checkedAt": "2026-12-13T23:23:09.400Z",
    "rating": 4.2,
    "reviewCount": 32,
    "categoryPath": [
