@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:56:41+00:00",
+ "generatedAt": "2026-12-13T18:17:36+00:00",
  "offers": [
   {
    "asin": "B0FDQW9B8Z",
@@ -3544,18 +3544,18 @@
   {
    "asin": "B0H4H8T7ZK",
    "title": "REDMI Note 17 5G, Smartphone 6+256GB, Celestial Purple, Batteria da 7700mAh",
-   "url": "https://www.amazon.it/dp/B0H4H8T7ZK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71r+26mPBAL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0H4H8T7ZK",
+   "imageUrl": "https://m.media-amazon.com/images/I/71r+26mPBAL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 279.9,
-   "referencePrice": 311.8,
+   "referencePrice": 310.35,
    "referenceSource": "avg90",
-   "saving": 31.9,
+   "saving": 30.45,
    "discountPct": 10,
    "publishedAt": "2026-12-07T08:31:41.782Z",
-   "checkedAt": "2026-12-12T17:21:30.206Z",
+   "checkedAt": "2026-12-13T18:16:52.432Z",
    "rating": 4.1,
-   "reviewCount": 134,
+   "reviewCount": 140,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3585,15 +3585,15 @@
    "asin": "B0D93ZLGGY",
    "title": "Ventila di raffreddamento per CPU Thermalright Burst Assassin 120 SE, 6 tubi di calore, TL-C12C PWM, ventola silenziosa per CPU con velocità di 1550RPM, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
    "url": "https://www.amazon.it/dp/B0D93ZLGGY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61fZatotMxL._SX342_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/4149WQZHBhL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 20.72,
-   "referencePrice": 25.61,
+   "referencePrice": 25.55,
    "referenceSource": "avg90",
-   "saving": 4.89,
+   "saving": 4.83,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:29:11.375Z",
-   "checkedAt": "2026-12-12T17:20:39.016Z",
+   "checkedAt": "2026-12-13T18:15:55.899Z",
    "rating": 4.8,
    "reviewCount": 49,
    "categoryPath": [
