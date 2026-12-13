@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:16:01+00:00",
+ "generatedAt": "2026-12-13T19:20:15+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -373,7 +373,7 @@
    "saving": 45.01,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-12T19:23:11.795Z",
+   "checkedAt": "2026-12-13T19:20:05.532Z",
    "rating": 4.4,
    "reviewCount": 16,
    "categoryPath": [
@@ -1004,18 +1004,18 @@
   {
    "asin": "B0HJZ8WQGN",
    "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Blu",
-   "url": "https://www.amazon.it/dp/B0HJZ8WQGN",
+   "url": "https://www.amazon.it/dp/B0HKS86B2Z?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81rQ0ZED2vL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 99.99,
-   "referencePrice": 222.11,
+   "referencePrice": 215.46,
    "referenceSource": "min30+avg90",
-   "saving": 122.12,
-   "discountPct": 55,
+   "saving": 115.47,
+   "discountPct": 54,
    "publishedAt": "2026-12-11T13:10:07.545Z",
-   "checkedAt": "2026-12-12T19:18:34.414Z",
+   "checkedAt": "2026-12-13T19:16:34.213Z",
    "rating": 4.5,
-   "reviewCount": 359,
+   "reviewCount": 360,
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1053,7 +1053,7 @@
    "saving": 13.47,
    "discountPct": 52,
    "publishedAt": "2026-12-11T12:02:00.868Z",
-   "checkedAt": "2026-12-12T19:19:25.866Z",
+   "checkedAt": "2026-12-13T19:17:18.403Z",
    "rating": 4.3,
    "reviewCount": 945,
    "categoryPath": [
@@ -1064,18 +1064,18 @@
   {
    "asin": "B0D37R7X6Z",
    "title": "Sonos Ace - Cuffie Bluetooth Wireless con cancellazione attiva del rumore - Batteria con un’autonomia fino a 30 ore - Audio spaziale con rilevamento dinamico della posizione della testa - Bianco",
-   "url": "https://www.amazon.it/dp/B0D37R7X6Z?th=1",
+   "url": "https://www.amazon.it/dp/B0D37R7X6Z",
    "imageUrl": "https://m.media-amazon.com/images/I/51vbNaqQxmL._AC_SX450_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 265.06,
+   "referencePrice": 263.48,
    "referenceSource": "avg90",
-   "saving": 66.06,
-   "discountPct": 25,
+   "saving": 64.48,
+   "discountPct": 24,
    "publishedAt": "2026-12-11T11:22:39.332Z",
-   "checkedAt": "2026-12-12T19:22:07.616Z",
+   "checkedAt": "2026-12-13T19:19:17.934Z",
    "rating": 4.4,
-   "reviewCount": 1013,
+   "reviewCount": 1015,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2773,7 +2773,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-12T19:21:16.780Z",
+   "checkedAt": "2026-12-13T19:18:17.989Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
