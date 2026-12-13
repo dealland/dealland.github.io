@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T08:24:01+00:00",
+ "generatedAt": "2026-12-13T09:05:58+00:00",
  "offers": [
+  {
+   "asin": "B0DQTTN97K",
+   "title": "Microsoft Surface Pro (alimentatore non incluso) | Copilot+ PC | 13” OLED Touchscreen | Snapdragon® X Elite | 16GB RAM | 256GB SSD | Ultimo modello 11esima edizione | Nero | Esclusività Amazon",
+   "url": "https://www.amazon.it/dp/B0DQTTN97K?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61JpzaEa6iL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 1079,
+   "referencePrice": 1303.32,
+   "referenceSource": "avg90",
+   "saving": 224.32,
+   "discountPct": 17,
+   "publishedAt": "2026-12-13T09:02:56.553Z",
+   "checkedAt": "2026-12-13T09:02:56.553Z",
+   "rating": 4.4,
+   "reviewCount": 90,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0GC55M6QT",
    "title": "Smartphone Android TCL NXTPAPER 70 Pro 5G, Smartphone con display NXTPAPER 4.0 da 6,9\", fotocamera 50MP OIS, 256GB+8GB, chipset Dimensity 7300, colore oro nebuloso",
