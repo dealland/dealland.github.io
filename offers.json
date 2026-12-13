@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:18:23+00:00",
+ "generatedAt": "2026-12-13T02:22:34+00:00",
  "offers": [
   {
    "asin": "B0F2212RJR",
@@ -864,18 +864,18 @@
   {
    "asin": "B0D3WLV9Q1",
    "title": "Insta360 GO 3S Nero Notte 128GB - Cam 4K per vlog, action cam magnetica",
-   "url": "https://www.amazon.it/dp/B0D3WLV9Q1",
+   "url": "https://www.amazon.it/dp/B0D3WLV9Q1?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71LY8Or+yuL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 259,
-   "referencePrice": 307.11,
+   "referencePrice": 306.36,
    "referenceSource": "avg90",
-   "saving": 48.11,
-   "discountPct": 16,
+   "saving": 47.36,
+   "discountPct": 15,
    "publishedAt": "2026-12-11T07:50:17.556Z",
-   "checkedAt": "2026-12-12T03:20:24.081Z",
+   "checkedAt": "2026-12-13T02:21:49.935Z",
    "rating": 4.5,
-   "reviewCount": 1839,
+   "reviewCount": 1840,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -885,40 +885,20 @@
    "asin": "B0DSWGPHB4",
    "title": "GXTrust Forta Cuffie PS5 Cablate Licenza Ufficiale PlayStation 5, Rosa",
    "url": "https://www.amazon.it/dp/B0DSWGPHB4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71x3qKtxlHL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71x3qKtxlHL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 29.89,
-   "referencePrice": 35.95,
+   "referencePrice": 35.84,
    "referenceSource": "avg90",
-   "saving": 6.06,
+   "saving": 5.95,
    "discountPct": 17,
    "publishedAt": "2026-12-11T07:39:16.942Z",
-   "checkedAt": "2026-12-12T03:19:28.876Z",
+   "checkedAt": "2026-12-13T02:20:50.125Z",
    "rating": 4.4,
-   "reviewCount": 5368,
+   "reviewCount": 5376,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
-   ]
-  },
-  {
-   "asin": "B0GTR33L2Y",
-   "title": "XIAOMI Monitor Gaming Curvo 2K 34 Pollici,180Hz,1ms GTG,1500R, C34WQDA-RGGL",
-   "url": "https://www.amazon.it/dp/B0GTR33L2Y",
-   "imageUrl": "https://m.media-amazon.com/images/I/71NL2ats3XL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 229,
-   "referencePrice": 286.73,
-   "referenceSource": "avg90",
-   "saving": 57.73,
-   "discountPct": 20,
-   "publishedAt": "2026-12-11T07:34:15.927Z",
-   "checkedAt": "2026-12-12T03:18:39.754Z",
-   "rating": 4.8,
-   "reviewCount": 42,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
    ]
   },
   {
@@ -2248,14 +2228,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81I5CEl3ltL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 240.11,
-   "referencePrice": 274.46,
+   "referencePrice": 274.06,
    "referenceSource": "avg90",
-   "saving": 34.35,
-   "discountPct": 13,
+   "saving": 33.95,
+   "discountPct": 12,
    "publishedAt": "2026-12-08T11:56:22.520Z",
-   "checkedAt": "2026-12-12T03:17:45.063Z",
+   "checkedAt": "2026-12-13T02:19:01.887Z",
    "rating": 4.4,
-   "reviewCount": 714,
+   "reviewCount": 720,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
