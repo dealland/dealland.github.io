@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T17:44:07+00:00",
+ "generatedAt": "2026-12-13T17:56:41+00:00",
  "offers": [
+  {
+   "asin": "B0FDQW9B8Z",
+   "title": "LG UltraWide™ 40U990A-W.AEU - Schermo PC ultra largo da 40\" - Lastra IPS risoluzione WUHD (5120x2160), 5ms GtG 120Hz, DisplayHDR™600, DCI-P3 99% (CIE1976), FreeSync Premium",
+   "url": "https://www.amazon.it/dp/B0FDQW9B8Z",
+   "imageUrl": "https://m.media-amazon.com/images/I/516U0RkWDFL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 1099,
+   "referencePrice": 1411.61,
+   "referenceSource": "avg90",
+   "saving": 312.61,
+   "discountPct": 22,
+   "publishedAt": "2026-12-13T17:53:05.812Z",
+   "checkedAt": "2026-12-13T17:53:05.812Z",
+   "rating": 4,
+   "reviewCount": 43,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B0CQQG17KM",
    "title": "Thermalright Peerless Assassin 120 MINI White CPU, 6 heatpipes, 120 mm, ventola PWM TL-D12W, altezza 135 mm, raffreddamento a doppia torre, per AM4/AM5/Intel LGA 1851/1700/1150/1151/1200/2011",
