@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:14:02+00:00",
+ "generatedAt": "2026-12-13T09:18:32+00:00",
  "offers": [
   {
    "asin": "B0GWN4SNXP",
@@ -465,15 +465,15 @@
    "asin": "B0H7J27HPD",
    "title": "HUAWEI WATCH GT 7 46mm Smartwatch, Fino a 21 giorni, EasyCross Strap,Giallo",
    "url": "https://www.amazon.it/dp/B0H7J27HPD?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71h-SgYtLbL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71h-SgYtLbL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 218.69,
-   "referencePrice": 265.95,
+   "referencePrice": 265.62,
    "referenceSource": "avg90",
-   "saving": 47.26,
+   "saving": 46.93,
    "discountPct": 18,
    "publishedAt": "2026-12-12T09:23:50.054Z",
-   "checkedAt": "2026-12-12T09:23:50.054Z",
+   "checkedAt": "2026-12-13T09:17:06.186Z",
    "rating": 4.6,
    "reviewCount": 119,
    "categoryPath": [
@@ -833,9 +833,9 @@
    "saving": 11.95,
    "discountPct": 12,
    "publishedAt": "2026-12-11T12:47:16.616Z",
-   "checkedAt": "2026-12-12T09:19:50.348Z",
+   "checkedAt": "2026-12-13T09:15:26.679Z",
    "rating": 4.2,
-   "reviewCount": 2555,
+   "reviewCount": 2564,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1465,7 +1465,7 @@
    "asin": "B0DG9X4WHW",
    "title": "HyperX QuadCast 2 S, Microfono USB-C, 32 bit/192 kHz, 100+ LED aRGB, Nero",
    "url": "https://www.amazon.it/dp/B0DG9X4WHW?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 141.36,
    "referencePrice": 160.71,
@@ -1473,9 +1473,9 @@
    "saving": 19.35,
    "discountPct": 12,
    "publishedAt": "2026-12-09T21:02:14.755Z",
-   "checkedAt": "2026-12-12T09:20:53.624Z",
+   "checkedAt": "2026-12-13T09:16:16.050Z",
    "rating": 4.6,
-   "reviewCount": 37853,
+   "reviewCount": 37856,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3665,17 +3665,17 @@
    "asin": "B0FMGSJN6H",
    "title": "JBL Grip, Speaker Bluetooth Compatto, Mimetico",
    "url": "https://www.amazon.it/dp/B0FMGSJN6H?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71+eUZNnnkL._AC_SY879_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71+eUZNnnkL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 68.99,
-   "referencePrice": 81.65,
+   "referencePrice": 81.43,
    "referenceSource": "avg90",
-   "saving": 12.66,
-   "discountPct": 16,
+   "saving": 12.44,
+   "discountPct": 15,
    "publishedAt": "2026-12-07T07:46:46.328Z",
-   "checkedAt": "2026-12-12T10:15:16.725Z",
+   "checkedAt": "2026-12-13T09:18:01.193Z",
    "rating": 4.6,
-   "reviewCount": 1683,
+   "reviewCount": 1689,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
