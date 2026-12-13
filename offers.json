@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:24:31+00:00",
+ "generatedAt": "2026-12-13T20:14:41+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -788,12 +788,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51ipIZa-1TL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 109.9,
-   "referencePrice": 139.84,
+   "referencePrice": 139.83,
    "referenceSource": "avg90",
-   "saving": 29.94,
+   "saving": 29.93,
    "discountPct": 21,
    "publishedAt": "2026-12-11T20:06:46.115Z",
-   "checkedAt": "2026-12-13T18:17:51.357Z",
+   "checkedAt": "2026-12-13T20:10:33.062Z",
    "rating": 4.2,
    "reviewCount": 22,
    "categoryPath": [
