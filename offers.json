@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:18:29+00:00",
+ "generatedAt": "2026-12-13T13:22:35+00:00",
  "offers": [
   {
    "asin": "B0GWJW6R3W",
@@ -1164,18 +1164,18 @@
   {
    "asin": "B07W6G822T",
    "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
-   "url": "https://www.amazon.it/dp/B07W6G822T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B07W6G822T",
+   "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 26.99,
-   "referencePrice": 32.31,
+   "referencePrice": 32.28,
    "referenceSource": "avg90",
-   "saving": 5.32,
+   "saving": 5.29,
    "discountPct": 16,
    "publishedAt": "2026-12-10T20:22:42.726Z",
-   "checkedAt": "2026-12-12T13:17:59.488Z",
+   "checkedAt": "2026-12-13T13:19:58.820Z",
    "rating": 4.5,
-   "reviewCount": 13501,
+   "reviewCount": 13511,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1453,7 +1453,7 @@
    "saving": 68.44,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-12T13:19:55.617Z",
+   "checkedAt": "2026-12-13T13:21:42.368Z",
    "rating": 4.5,
    "reviewCount": 186,
    "categoryPath": [
@@ -1544,7 +1544,7 @@
   {
    "asin": "B0H2LFDTN3",
    "title": "GMKtec K15 AI Mini PC Oculink con processore Intel Core Ultra 5 125U, 16GB DDR5 RAM, 512GB SSD, Mini Computer AI Boost, 3X espansione memoria M.2 2280, Dual NIC 2,5 GbE, HDMI 2.1, USB4",
-   "url": "https://www.amazon.it/dp/B0H2LFDTN3",
+   "url": "https://www.amazon.it/dp/B0H2LFDTN3?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61gJRw6KfVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 608.96,
@@ -1553,7 +1553,7 @@
    "saving": 240,
    "discountPct": 28,
    "publishedAt": "2026-12-10T06:05:20.736Z",
-   "checkedAt": "2026-12-12T13:19:02.092Z",
+   "checkedAt": "2026-12-13T13:20:45.441Z",
    "rating": 5,
    "reviewCount": 3,
    "categoryPath": [
@@ -2924,7 +2924,7 @@
   {
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
-   "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
+   "url": "https://www.amazon.it/dp/B0HBRN7DTG",
    "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
@@ -2933,9 +2933,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-12T13:17:08.505Z",
+   "checkedAt": "2026-12-13T13:19:04.374Z",
    "rating": 4.5,
-   "reviewCount": 324,
+   "reviewCount": 343,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
