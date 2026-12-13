@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T06:19:42+00:00",
+ "generatedAt": "2026-12-13T06:23:43+00:00",
  "offers": [
+  {
+   "asin": "B0H296H2HV",
+   "title": "Note 56 Plus Smartphone Android 16, 48GB+256GB/TF 2TB Cellulari, 50MP+8MP, 6150mAh Telefono Cellulare, 6.56\" 90Hz Octa-Core Telefoni, Face ID/4G Dual SIM/Widevine L1/NFC - Nero",
+   "url": "https://www.amazon.it/dp/B0H296H2HV?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71NN1o5Z6GL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 169.99,
+   "referencePrice": 199.6,
+   "referenceSource": "avg90",
+   "saving": 29.61,
+   "discountPct": 15,
+   "publishedAt": "2026-12-13T06:23:30.700Z",
+   "checkedAt": "2026-12-13T06:23:30.700Z",
+   "rating": 4.2,
+   "reviewCount": 10,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0F2212RJR",
    "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
@@ -1364,16 +1384,16 @@
   {
    "asin": "B0H763RC81",
    "title": "Lenovo IdeaPad 5 2in1 Notebook Display 14\" Touch IPS, Intel Core Ultra 5 322, RAM 16GB, 512GB SSD, Digital Pen inclusa, Windows 11, Tastiera italiana QWERTY,Chassis in alluminio-Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H763RC81",
+   "url": "https://www.amazon.it/dp/B0H763RC81?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61tifgGHvhL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 849.9,
-   "referencePrice": 1066.28,
+   "referencePrice": 1063.1,
    "referenceSource": "avg90",
-   "saving": 216.38,
+   "saving": 213.2,
    "discountPct": 20,
    "publishedAt": "2026-12-09T20:17:55.264Z",
-   "checkedAt": "2026-12-12T07:18:14.271Z",
+   "checkedAt": "2026-12-13T06:19:50.635Z",
    "rating": 5,
    "reviewCount": 3,
    "categoryPath": [
@@ -2105,7 +2125,7 @@
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
    "url": "https://www.amazon.it/dp/B076B3Q8JR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 32.2,
    "referencePrice": 39.1,
@@ -2113,9 +2133,9 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-12T07:19:55.040Z",
+   "checkedAt": "2026-12-13T06:21:45.852Z",
    "rating": 4.5,
-   "reviewCount": 8846,
+   "reviewCount": 8847,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2128,12 +2148,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 286.18,
-   "referencePrice": 330.42,
+   "referencePrice": 329.75,
    "referenceSource": "avg90",
-   "saving": 44.24,
+   "saving": 43.57,
    "discountPct": 13,
    "publishedAt": "2026-12-08T14:24:00.580Z",
-   "checkedAt": "2026-12-12T07:19:08.780Z",
+   "checkedAt": "2026-12-13T06:20:48.732Z",
    "rating": 4.5,
    "reviewCount": 12,
    "categoryPath": [
@@ -2965,7 +2985,7 @@
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
    "url": "https://www.amazon.it/dp/B07XM8YMFJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
    "referencePrice": 57.25,
@@ -2973,7 +2993,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-12T07:20:45.470Z",
+   "checkedAt": "2026-12-13T06:22:37.827Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
