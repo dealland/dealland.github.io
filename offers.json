@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T06:52:59+00:00",
+ "generatedAt": "2026-12-13T07:13:59+00:00",
  "offers": [
+  {
+   "asin": "B0H349PF2F",
+   "title": "PHILIPS 55PQS8501/12 55 Inch Ambilight 4K QLED Smart TV",
+   "url": "https://www.amazon.it/dp/B0H349PF2F?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81KT0mQt-xL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 435.16,
+   "referencePrice": 485.02,
+   "referenceSource": "avg90",
+   "saving": 49.86,
+   "discountPct": 10,
+   "publishedAt": "2026-12-13T07:13:57.064Z",
+   "checkedAt": "2026-12-13T07:13:57.064Z",
+   "rating": 4.1,
+   "reviewCount": 76,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0H62LV77B",
    "title": "Google Pixel 11 - Smartphone Android sbloccato - Nero ossidiana, 256GB",
