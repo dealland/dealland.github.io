@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:15:48+00:00",
+ "generatedAt": "2026-12-13T22:20:00+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -1945,7 +1945,7 @@
    "asin": "B0H41HFWW5",
    "title": "Corsair HARPOON v2 WIRELESS Mouse da Gioco – Nero",
    "url": "https://www.amazon.it/dp/B0H41HFWW5",
-   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 49.99,
    "referencePrice": 69.99,
@@ -1953,7 +1953,7 @@
    "saving": 20,
    "discountPct": 29,
    "publishedAt": "2026-12-09T13:05:02.991Z",
-   "checkedAt": "2026-12-12T22:16:32.163Z",
+   "checkedAt": "2026-12-13T22:19:17.849Z",
    "rating": 4.4,
    "reviewCount": 100,
    "categoryPath": [
@@ -1984,18 +1984,18 @@
   {
    "asin": "B0DBLPBVVY",
    "title": "Sony WF-C510 Auricolari True Wireless",
-   "url": "https://www.amazon.it/dp/B0DBLPBVVY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0DBLPBVVY",
+   "imageUrl": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SY450_.jpg",
    "category": "Elettronica",
-   "price": 31.99,
-   "referencePrice": 38.08,
+   "price": 33.49,
+   "referencePrice": 37.94,
    "referenceSource": "avg90",
-   "saving": 6.09,
-   "discountPct": 16,
+   "saving": 4.45,
+   "discountPct": 12,
    "publishedAt": "2026-12-09T12:25:22.844Z",
-   "checkedAt": "2026-12-12T21:21:51.696Z",
+   "checkedAt": "2026-12-13T22:17:23.596Z",
    "rating": 4.3,
-   "reviewCount": 5207,
+   "reviewCount": 5218,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2268,12 +2268,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 138.51,
+   "referencePrice": 138.05,
    "referenceSource": "avg90",
-   "saving": 38.52,
+   "saving": 38.06,
    "discountPct": 28,
    "publishedAt": "2026-12-08T17:37:57.293Z",
-   "checkedAt": "2026-12-12T21:20:49.140Z",
+   "checkedAt": "2026-12-13T22:16:34.343Z",
    "rating": 4.1,
    "reviewCount": 684,
    "categoryPath": [
@@ -3193,9 +3193,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-12T22:15:29.878Z",
+   "checkedAt": "2026-12-13T22:18:19.051Z",
    "rating": 4.7,
-   "reviewCount": 122585,
+   "reviewCount": 122646,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
