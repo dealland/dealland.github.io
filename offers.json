@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T08:20:00+00:00",
+ "generatedAt": "2026-12-13T08:24:01+00:00",
  "offers": [
   {
    "asin": "B0GC55M6QT",
@@ -1104,18 +1104,18 @@
   {
    "asin": "B09Y9FJDG9",
    "title": "Fractal Design North Chalk White Tempered Glass Clear - Frontale in rovere - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
-   "url": "https://www.amazon.it/dp/B09Y9FJDG9?th=1",
+   "url": "https://www.amazon.it/dp/B09Y9FJDG9",
    "imageUrl": "https://m.media-amazon.com/images/I/71pH1e8YtBL._AC_SY450_.jpg",
    "category": "Informatica",
-   "price": 127,
-   "referencePrice": 150.88,
+   "price": 124.9,
+   "referencePrice": 150.69,
    "referenceSource": "avg90",
-   "saving": 23.88,
-   "discountPct": 16,
+   "saving": 25.79,
+   "discountPct": 17,
    "publishedAt": "2026-12-10T16:29:13.814Z",
-   "checkedAt": "2026-12-12T09:17:15.657Z",
+   "checkedAt": "2026-12-13T08:22:08.770Z",
    "rating": 4.8,
-   "reviewCount": 2607,
+   "reviewCount": 2611,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1562,26 +1562,6 @@
    ]
   },
   {
-   "asin": "B0GQHNLGB6",
-   "title": "ASUS ROG Zephyrus Duo (2026), doppio display 16\" OLED, NVIDIA GeForce RTX 5070 Ti, processore Intel® Core™ Ultra 9 386H, 32GB di RAM, 1TB di SSD, WIN11 Home, Layout ITA.",
-   "url": "https://www.amazon.it/dp/B0GQHNLGB6",
-   "imageUrl": "https://m.media-amazon.com/images/I/710DkzEC3-L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 3566.13,
-   "referencePrice": 3948.37,
-   "referenceSource": "avg90",
-   "saving": 382.24,
-   "discountPct": 10,
-   "publishedAt": "2026-12-09T16:23:00.094Z",
-   "checkedAt": "2026-12-12T09:18:04.296Z",
-   "rating": null,
-   "reviewCount": null,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
    "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
@@ -1664,16 +1644,16 @@
   {
    "asin": "B0F5HDQPRV",
    "title": "XGIMI MoGo 4 Proiettore Portatile con Supporto PowerBase, Autonomia 5h",
-   "url": "https://www.amazon.it/dp/B0F5HDQPRV?th=1",
+   "url": "https://www.amazon.it/dp/B0F5HDQPRV",
    "imageUrl": "https://m.media-amazon.com/images/I/71HX4tIj-9L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 439,
-   "referencePrice": 569.44,
+   "referencePrice": 566.95,
    "referenceSource": "avg90",
-   "saving": 130.44,
+   "saving": 127.95,
    "discountPct": 23,
    "publishedAt": "2026-12-09T14:22:55.331Z",
-   "checkedAt": "2026-12-12T09:16:17.833Z",
+   "checkedAt": "2026-12-13T08:21:17.584Z",
    "rating": 4.5,
    "reviewCount": 93,
    "categoryPath": [
@@ -1888,12 +1868,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 649,
-   "referencePrice": 832.68,
+   "referencePrice": 831.01,
    "referenceSource": "avg90",
-   "saving": 183.68,
+   "saving": 182.01,
    "discountPct": 22,
    "publishedAt": "2026-12-09T10:34:42.508Z",
-   "checkedAt": "2026-12-12T09:15:15.236Z",
+   "checkedAt": "2026-12-13T08:20:30.001Z",
    "rating": 4.1,
    "reviewCount": 13,
    "categoryPath": [
