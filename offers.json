@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T16:12:11+00:00",
+ "generatedAt": "2026-12-13T16:20:21+00:00",
  "offers": [
   {
    "asin": "B0D8QHDQ1N",
@@ -405,7 +405,7 @@
    "asin": "B09WNFVB87",
    "title": "Amazon Basics Supporto per Laptop Ergonomico Ventilato, Regolabile su 7 Livelli, Griglia di Raffreddamento, Per la Visualizzazione e la Digitazione Leggera, Laptop da 10” a 17,3”(25,4-43,9cm), Nero",
    "url": "https://www.amazon.it/dp/B09WNFVB87?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81EK-Nq9nEL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81EK-Nq9nEL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 16.07,
    "referencePrice": 19.52,
@@ -413,9 +413,9 @@
    "saving": 3.45,
    "discountPct": 18,
    "publishedAt": "2026-12-12T15:57:34.427Z",
-   "checkedAt": "2026-12-12T15:57:34.427Z",
+   "checkedAt": "2026-12-13T16:19:16.160Z",
    "rating": 4.6,
-   "reviewCount": 3512,
+   "reviewCount": 3513,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2853,7 +2853,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-12T15:20:43.033Z",
+   "checkedAt": "2026-12-13T16:16:16.158Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
@@ -3668,12 +3668,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51oDp7-UruL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 39.16,
-   "referencePrice": 47.7,
+   "referencePrice": 47.54,
    "referenceSource": "avg90",
-   "saving": 8.54,
+   "saving": 8.38,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:18:15.368Z",
-   "checkedAt": "2026-12-12T15:22:43.625Z",
+   "checkedAt": "2026-12-13T16:18:18.741Z",
    "rating": 4.6,
    "reviewCount": 120,
    "categoryPath": [
@@ -4205,7 +4205,7 @@
    "asin": "B0CWS5461M",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
    "url": "https://www.amazon.it/dp/B0CWS5461M?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 34.99,
@@ -4213,7 +4213,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-12T15:21:48.455Z",
+   "checkedAt": "2026-12-13T16:17:15.212Z",
    "rating": 4.5,
    "reviewCount": 2188,
    "categoryPath": [
