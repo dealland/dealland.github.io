@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T12:24:13+00:00",
+ "generatedAt": "2026-12-13T13:10:13+00:00",
  "offers": [
+  {
+   "asin": "B0GWJW6R3W",
+   "title": "Microsoft Surface Laptop, 13.8\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD",
+   "url": "https://www.amazon.it/dp/B0GWJW6R3W?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61zK6PrAlxL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 1629,
+   "referencePrice": 1953.94,
+   "referenceSource": "avg90",
+   "saving": 324.94,
+   "discountPct": 17,
+   "publishedAt": "2026-12-13T13:07:24.992Z",
+   "checkedAt": "2026-12-13T13:07:24.992Z",
+   "rating": 5,
+   "reviewCount": 2,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0GX9JNFGJ",
    "title": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S",
