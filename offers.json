@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:20:15+00:00",
+ "generatedAt": "2026-12-13T19:24:31+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -848,12 +848,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61mz1TjDaXL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 399.99,
-   "referencePrice": 508.57,
+   "referencePrice": 505.17,
    "referenceSource": "avg90",
-   "saving": 108.58,
+   "saving": 105.18,
    "discountPct": 21,
    "publishedAt": "2026-12-11T18:21:11.869Z",
-   "checkedAt": "2026-12-12T20:17:34.140Z",
+   "checkedAt": "2026-12-13T19:23:59.323Z",
    "rating": 4,
    "reviewCount": 20,
    "categoryPath": [
@@ -864,18 +864,18 @@
   {
    "asin": "B0HFJ7NVPB",
    "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
-   "url": "https://www.amazon.it/dp/B0HFJ7NVPB",
-   "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HFJ7NVPB?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 152.98,
-   "referencePrice": 170.99,
+   "referencePrice": 170.77,
    "referenceSource": "avg90",
-   "saving": 18.01,
-   "discountPct": 11,
+   "saving": 17.79,
+   "discountPct": 10,
    "publishedAt": "2026-12-11T17:53:16.173Z",
-   "checkedAt": "2026-12-12T19:24:04.302Z",
+   "checkedAt": "2026-12-13T19:21:02.029Z",
    "rating": 4.6,
-   "reviewCount": 1057,
+   "reviewCount": 1075,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
