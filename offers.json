@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:24:52+00:00",
+ "generatedAt": "2026-12-13T10:53:49+00:00",
  "offers": [
   {
    "asin": "B0GWDXYN1K",
@@ -3124,8 +3124,8 @@
   {
    "asin": "B07XM8YMFJ",
    "title": "msi Vigor GK30 Tastiera da Gaming, QWERTY, IT Layout - Mech-Membrane Switches, resistente all'acqua, RGB Mystic Light, Lighting & Media Hotkeys, base antiscivolo, USB 2.0 placcato in oro - Full-Sized",
-   "url": "https://www.amazon.it/dp/B07XM8YMFJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07XM8YMFJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71jCmNXUxKL._AC_SX450_.jpg",
    "category": "Videogiochi",
    "price": 49.9,
    "referencePrice": 57.25,
@@ -3133,7 +3133,7 @@
    "saving": 7.35,
    "discountPct": 13,
    "publishedAt": "2026-12-07T10:45:37.342Z",
-   "checkedAt": "2026-12-13T06:22:37.827Z",
+   "checkedAt": "2026-12-13T10:51:55.221Z",
    "rating": 4.4,
    "reviewCount": 255,
    "categoryPath": [
