@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:19:01+00:00",
+ "generatedAt": "2026-12-13T04:23:01+00:00",
  "offers": [
   {
    "asin": "B0F2212RJR",
@@ -784,7 +784,7 @@
   {
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
-   "url": "https://www.amazon.it/dp/B07TNQXQ6N?th=1",
+   "url": "https://www.amazon.it/dp/B07TNQXQ6N",
    "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 37.99,
@@ -793,9 +793,9 @@
    "saving": 7,
    "discountPct": 16,
    "publishedAt": "2026-12-11T09:07:26.271Z",
-   "checkedAt": "2026-12-12T05:20:49.144Z",
+   "checkedAt": "2026-12-13T04:20:46.282Z",
    "rating": 4.6,
-   "reviewCount": 3154,
+   "reviewCount": 3153,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -804,7 +804,7 @@
   {
    "asin": "B07RBMXVG2",
    "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
-   "url": "https://www.amazon.it/dp/B07RBMXVG2",
+   "url": "https://www.amazon.it/dp/B07RBMXVG2?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71RZNwAPk1L._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 17.99,
@@ -813,7 +813,7 @@
    "saving": 5.91,
    "discountPct": 25,
    "publishedAt": "2026-12-11T09:06:31.472Z",
-   "checkedAt": "2026-12-12T05:20:00.651Z",
+   "checkedAt": "2026-12-13T04:19:51.457Z",
    "rating": 4.5,
    "reviewCount": 8508,
    "categoryPath": [
@@ -3688,14 +3688,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/41B7ItL+zKL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 76,
-   "referencePrice": 106.85,
+   "referencePrice": 106.37,
    "referenceSource": "avg90",
-   "saving": 30.85,
+   "saving": 30.37,
    "discountPct": 29,
    "publishedAt": "2026-12-07T00:26:31.918Z",
-   "checkedAt": "2026-12-12T05:21:44.617Z",
+   "checkedAt": "2026-12-13T04:21:39.876Z",
    "rating": 4.7,
-   "reviewCount": 289,
+   "reviewCount": 290,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
