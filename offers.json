@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T18:17:36+00:00",
+ "generatedAt": "2026-12-13T18:21:43+00:00",
  "offers": [
   {
    "asin": "B0FDQW9B8Z",
@@ -753,9 +753,9 @@
    "saving": 3.81,
    "discountPct": 11,
    "publishedAt": "2026-12-11T20:14:06.419Z",
-   "checkedAt": "2026-12-12T18:16:33.405Z",
+   "checkedAt": "2026-12-13T18:19:57.132Z",
    "rating": 4.6,
-   "reviewCount": 66227,
+   "reviewCount": 66265,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -765,15 +765,15 @@
    "asin": "B0F992B8RS",
    "title": "PSU SAMA P1000 1000W Platinum, ATX 3.1, PCIe 5.1, Modulare, Nero",
    "url": "https://www.amazon.it/dp/B0F992B8RS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51ipIZa-1TL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51ipIZa-1TL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 109.9,
-   "referencePrice": 140.07,
+   "referencePrice": 139.84,
    "referenceSource": "avg90",
-   "saving": 30.17,
-   "discountPct": 22,
+   "saving": 29.94,
+   "discountPct": 21,
    "publishedAt": "2026-12-11T20:06:46.115Z",
-   "checkedAt": "2026-12-12T17:23:20.940Z",
+   "checkedAt": "2026-12-13T18:17:51.357Z",
    "rating": 4.2,
    "reviewCount": 22,
    "categoryPath": [
@@ -2025,17 +2025,17 @@
    "asin": "B0H62T8RPM",
    "title": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
    "url": "https://www.amazon.it/dp/B0H62T8RPM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 848.79,
-   "referencePrice": 989.89,
+   "referencePrice": 985.7,
    "referenceSource": "avg90",
-   "saving": 141.1,
+   "saving": 136.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:34:39.892Z",
-   "checkedAt": "2026-12-12T18:18:36.047Z",
+   "checkedAt": "2026-12-13T18:20:49.165Z",
    "rating": 4.5,
-   "reviewCount": 242,
+   "reviewCount": 247,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3622,26 +3622,6 @@
    ]
   },
   {
-   "asin": "B0D8KTBGL7",
-   "title": "Thermaltake Smart W3 500W | ATX 3.1 | 80Plus White",
-   "url": "https://www.amazon.it/dp/B0D8KTBGL7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wJxpTIOaL._AC_SX300_SY300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 44.8,
-   "referencePrice": 51.18,
-   "referenceSource": "avg90",
-   "saving": 6.38,
-   "discountPct": 12,
-   "publishedAt": "2026-12-07T08:26:41.524Z",
-   "checkedAt": "2026-12-12T19:15:28.858Z",
-   "rating": 4.8,
-   "reviewCount": 23,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
    "asin": "B0HGG8KX8B",
    "title": "POCO C95 Pro, Smartphone 8+256GB, Verde, Batteria7500mAh,Ricarica Turbo 45W",
    "url": "https://www.amazon.it/dp/B0HGG8KX8B",
@@ -3924,8 +3904,8 @@
   {
    "asin": "B07QHJ52X9",
    "title": "Amazon Basics Cavo da DisplayPort a HDMI, Unidirezionale, 4K 30Hz, 1920x1200, 1080p, Connettori Placcati in Oro, 3m, Confezione da 5, Nero",
-   "url": "https://www.amazon.it/dp/B07QHJ52X9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41ZTzVeUCbL._SX342_SY445_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07QHJ52X9",
+   "imageUrl": "https://m.media-amazon.com/images/I/61lO1eKwdxL._SX342_.jpg",
    "category": "Informatica",
    "price": 28.22,
    "referencePrice": 34.27,
@@ -3933,7 +3913,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-12T17:25:16.596Z",
+   "checkedAt": "2026-12-13T18:18:52.216Z",
    "rating": 4.5,
    "reviewCount": 247,
    "categoryPath": [
