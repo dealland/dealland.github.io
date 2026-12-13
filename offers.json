@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T09:30:51+00:00",
+ "generatedAt": "2026-12-13T09:43:56+00:00",
  "offers": [
+  {
+   "asin": "B0DF2HN3FM",
+   "title": "NOVOO Docking Station USB-C 10-in-1, Triplo Display 4K 60Hz, PD 100W, SD/TF",
+   "url": "https://www.amazon.it/dp/B0DF2HN3FM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71WbkzEKGvL._AC_SX425_.jpg",
+   "category": "Informatica",
+   "price": 29.26,
+   "referencePrice": 41.35,
+   "referenceSource": "avg90",
+   "saving": 12.09,
+   "discountPct": 29,
+   "publishedAt": "2026-12-13T09:40:55.894Z",
+   "checkedAt": "2026-12-13T09:40:55.894Z",
+   "rating": 4.1,
+   "reviewCount": 27,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0GWN4SNXP",
    "title": "LG OLED evo AI 77 Pollici, Serie G6 2026 Smart TV 4K - OLED77G64LW",
