@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:18:21+00:00",
+ "generatedAt": "2026-12-13T15:22:25+00:00",
  "offers": [
   {
    "asin": "B0D8QHDQ1N",
@@ -828,14 +828,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81-Jb5cdVaL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 399,
-   "referencePrice": 471.18,
+   "referencePrice": 470.02,
    "referenceSource": "avg90",
-   "saving": 72.18,
+   "saving": 71.02,
    "discountPct": 15,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-12T15:18:10.544Z",
+   "checkedAt": "2026-12-13T15:21:06.463Z",
    "rating": 2.6,
-   "reviewCount": 17,
+   "reviewCount": 18,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1165,15 +1165,15 @@
    "asin": "B0GKHGX2G7",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Verde Acqua (9198)",
    "url": "https://www.amazon.it/dp/B0GKHGX2G7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 117.98,
+   "referencePrice": 117.71,
    "referenceSource": "avg90",
-   "saving": 17.99,
+   "saving": 17.72,
    "discountPct": 15,
    "publishedAt": "2026-12-10T20:49:24.611Z",
-   "checkedAt": "2026-12-12T15:15:28.988Z",
+   "checkedAt": "2026-12-13T15:18:34.391Z",
    "rating": 4.3,
    "reviewCount": 38,
    "categoryPath": [
@@ -2613,9 +2613,9 @@
    "saving": 8,
    "discountPct": 24,
    "publishedAt": "2026-12-08T06:15:21.799Z",
-   "checkedAt": "2026-12-12T15:19:49.168Z",
+   "checkedAt": "2026-12-13T15:22:06.143Z",
    "rating": 4.5,
-   "reviewCount": 116,
+   "reviewCount": 122,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3288,14 +3288,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 197.72,
+   "referencePrice": 197.48,
    "referenceSource": "avg90",
-   "saving": 27.73,
+   "saving": 27.49,
    "discountPct": 14,
    "publishedAt": "2026-12-07T09:57:01.518Z",
-   "checkedAt": "2026-12-12T21:18:22.296Z",
+   "checkedAt": "2026-12-13T15:20:13.402Z",
    "rating": 4.4,
-   "reviewCount": 1950,
+   "reviewCount": 1953,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3685,7 +3685,7 @@
    "asin": "B07Q7S7247",
    "title": "Sennheiser HD 599 SE Refurbished",
    "url": "https://www.amazon.it/dp/B07Q7S7247",
-   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 74.99,
    "referencePrice": 91.91,
@@ -3693,9 +3693,9 @@
    "saving": 16.92,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-12T15:16:23.504Z",
+   "checkedAt": "2026-12-13T15:19:26.967Z",
    "rating": 4.5,
-   "reviewCount": 10095,
+   "reviewCount": 10097,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
