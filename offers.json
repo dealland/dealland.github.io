@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T07:51:30+00:00",
+ "generatedAt": "2026-12-13T08:20:00+00:00",
  "offers": [
   {
    "asin": "B0GC55M6QT",
@@ -464,7 +464,7 @@
   {
    "asin": "B07TJB41BY",
    "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
-   "url": "https://www.amazon.it/dp/B07TJB41BY?th=1",
+   "url": "https://www.amazon.it/dp/B07TJB41BY",
    "imageUrl": "https://m.media-amazon.com/images/I/71qyC7c27BL._AC_SY879_.jpg",
    "category": "Informatica",
    "price": 19.99,
@@ -473,7 +473,7 @@
    "saving": 5.41,
    "discountPct": 21,
    "publishedAt": "2026-12-12T09:09:57.074Z",
-   "checkedAt": "2026-12-12T09:09:57.074Z",
+   "checkedAt": "2026-12-13T08:19:25.384Z",
    "rating": 4.5,
    "reviewCount": 11123,
    "categoryPath": [
@@ -493,9 +493,9 @@
    "saving": 14,
    "discountPct": 25,
    "publishedAt": "2026-12-12T09:08:12.532Z",
-   "checkedAt": "2026-12-12T09:08:12.532Z",
+   "checkedAt": "2026-12-13T08:18:29.459Z",
    "rating": 4.5,
-   "reviewCount": 116,
+   "reviewCount": 123,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -505,15 +505,15 @@
    "asin": "B08KG289Q4",
    "title": "Reolink 4K Telecamera PoE Esterno, Visione Notturna IR 30 metri, RLC-820A",
    "url": "https://www.amazon.it/dp/B08KG289Q4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51ToQjmWiTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51ToQjmWiTL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 75.99,
-   "referencePrice": 92.24,
+   "referencePrice": 91.98,
    "referenceSource": "avg90",
-   "saving": 16.25,
-   "discountPct": 18,
+   "saving": 15.99,
+   "discountPct": 17,
    "publishedAt": "2026-12-12T08:56:45.698Z",
-   "checkedAt": "2026-12-12T08:56:45.698Z",
+   "checkedAt": "2026-12-13T08:17:43.486Z",
    "rating": 4.4,
    "reviewCount": 1039,
    "categoryPath": [
@@ -1764,16 +1764,16 @@
   {
    "asin": "B0HBZ4DSLC",
    "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
-   "url": "https://www.amazon.it/dp/B0HBZ4DSLC",
+   "url": "https://www.amazon.it/dp/B0HBZ4DSLC?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 132.44,
+   "referencePrice": 131.89,
    "referenceSource": "avg90",
-   "saving": 42.45,
+   "saving": 41.9,
    "discountPct": 32,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-12T08:22:19.558Z",
+   "checkedAt": "2026-12-13T08:16:44.563Z",
    "rating": 4.5,
    "reviewCount": 2,
    "categoryPath": [
