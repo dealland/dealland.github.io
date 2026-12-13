@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T16:37:01+00:00",
+ "generatedAt": "2026-12-13T17:14:56+00:00",
  "offers": [
   {
    "asin": "B0CQQG17KM",
@@ -3445,17 +3445,17 @@
    "asin": "B0DP5FBV4P",
    "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
    "url": "https://www.amazon.it/dp/B0DP5FBV4P?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 209.99,
-   "referencePrice": 254.97,
+   "price": 204.5,
+   "referencePrice": 254.64,
    "referenceSource": "avg90",
-   "saving": 44.98,
-   "discountPct": 18,
+   "saving": 50.14,
+   "discountPct": 20,
    "publishedAt": "2026-12-07T08:43:12.338Z",
-   "checkedAt": "2026-12-13T04:16:19.923Z",
+   "checkedAt": "2026-12-13T17:13:34.064Z",
    "rating": 4.7,
-   "reviewCount": 336,
+   "reviewCount": 337,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
