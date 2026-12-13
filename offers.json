@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:24:01+00:00",
+ "generatedAt": "2026-12-13T23:18:46+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -2608,12 +2608,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 2950.99,
-   "referencePrice": 3358.89,
+   "referencePrice": 3353.56,
    "referenceSource": "avg90",
-   "saving": 407.9,
+   "saving": 402.57,
    "discountPct": 12,
    "publishedAt": "2026-12-08T08:25:50.769Z",
-   "checkedAt": "2026-12-12T22:21:35.304Z",
+   "checkedAt": "2026-12-13T23:17:29.431Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
@@ -2768,12 +2768,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 466.8,
-   "referencePrice": 522.13,
+   "referencePrice": 519.67,
    "referenceSource": "avg90",
-   "saving": 55.33,
-   "discountPct": 11,
+   "saving": 52.87,
+   "discountPct": 10,
    "publishedAt": "2026-12-07T20:02:15.949Z",
-   "checkedAt": "2026-12-12T22:20:50.366Z",
+   "checkedAt": "2026-12-13T23:16:26.933Z",
    "rating": 4.3,
    "reviewCount": 33,
    "categoryPath": [
@@ -4085,7 +4085,7 @@
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
    "url": "https://www.amazon.it/dp/B0HJ5JXBS8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
    "referencePrice": 47.49,
@@ -4093,9 +4093,9 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-12T23:15:31.779Z",
-   "rating": 4.4,
-   "reviewCount": 81,
+   "checkedAt": "2026-12-13T23:18:28.472Z",
+   "rating": 4.2,
+   "reviewCount": 84,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
