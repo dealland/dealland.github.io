@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T09:05:58+00:00",
+ "generatedAt": "2026-12-13T09:14:02+00:00",
  "offers": [
+  {
+   "asin": "B0GWN4SNXP",
+   "title": "LG OLED evo AI 77 Pollici, Serie G6 2026 Smart TV 4K - OLED77G64LW",
+   "url": "https://www.amazon.it/dp/B0GWN4SNXP",
+   "imageUrl": "https://m.media-amazon.com/images/I/81SzZb7YgUL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 2899,
+   "referencePrice": 3671.71,
+   "referenceSource": "avg90",
+   "saving": 772.71,
+   "discountPct": 21,
+   "publishedAt": "2026-12-13T09:13:55.134Z",
+   "checkedAt": "2026-12-13T09:13:55.134Z",
+   "rating": 4.4,
+   "reviewCount": 44,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0DQTTN97K",
    "title": "Microsoft Surface Pro (alimentatore non incluso) | Copilot+ PC | 13” OLED Touchscreen | Snapdragon® X Elite | 16GB RAM | 256GB SSD | Ultimo modello 11esima edizione | Nero | Esclusività Amazon",
