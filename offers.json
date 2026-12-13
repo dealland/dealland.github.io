@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:23:01+00:00",
+ "generatedAt": "2026-12-13T05:17:31+00:00",
  "offers": [
   {
    "asin": "B0F2212RJR",
@@ -2993,9 +2993,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-12T06:16:03.194Z",
+   "checkedAt": "2026-12-13T05:17:14.487Z",
    "rating": 4.6,
-   "reviewCount": 1385,
+   "reviewCount": 1390,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -3013,9 +3013,9 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-12T05:22:39.612Z",
+   "checkedAt": "2026-12-13T05:15:23.607Z",
    "rating": 4.1,
-   "reviewCount": 354,
+   "reviewCount": 356,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -4028,12 +4028,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61chNFc4D6L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 539.96,
-   "referencePrice": 696.82,
+   "referencePrice": 695.8,
    "referenceSource": "avg90",
-   "saving": 156.86,
-   "discountPct": 23,
+   "saving": 155.84,
+   "discountPct": 22,
    "publishedAt": "2026-12-04T17:57:58.444Z",
-   "checkedAt": "2026-12-12T06:15:14.958Z",
+   "checkedAt": "2026-12-13T05:16:15.536Z",
    "rating": 4.8,
    "reviewCount": 32,
    "categoryPath": [
