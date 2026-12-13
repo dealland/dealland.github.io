@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T06:48:57+00:00",
+ "generatedAt": "2026-12-13T06:52:59+00:00",
  "offers": [
+  {
+   "asin": "B0H62LV77B",
+   "title": "Google Pixel 11 - Smartphone Android sbloccato - Nero ossidiana, 256GB",
+   "url": "https://www.amazon.it/dp/B0H62LV77B?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/7149gKC+a2L._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 600,
+   "referencePrice": 821.68,
+   "referenceSource": "avg90",
+   "saving": 221.68,
+   "discountPct": 27,
+   "publishedAt": "2026-12-13T06:50:53.609Z",
+   "checkedAt": "2026-12-13T06:50:53.609Z",
+   "rating": 4.6,
+   "reviewCount": 211,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0H296H2HV",
    "title": "Note 56 Plus Smartphone Android 16, 48GB+256GB/TF 2TB Cellulari, 50MP+8MP, 6150mAh Telefono Cellulare, 6.56\" 90Hz Octa-Core Telefoni, Face ID/4G Dual SIM/Widevine L1/NFC - Nero",
