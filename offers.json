@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:10:13+00:00",
+ "generatedAt": "2026-12-13T13:18:29+00:00",
  "offers": [
   {
    "asin": "B0GWJW6R3W",
@@ -1428,14 +1428,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61FFi6MlBXL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 54.41,
+   "referencePrice": 54.18,
    "referenceSource": "avg90",
-   "saving": 14.42,
-   "discountPct": 27,
+   "saving": 14.19,
+   "discountPct": 26,
    "publishedAt": "2026-12-10T10:58:55.635Z",
-   "checkedAt": "2026-12-12T12:37:44.926Z",
+   "checkedAt": "2026-12-13T13:15:25.950Z",
    "rating": 4.4,
-   "reviewCount": 499,
+   "reviewCount": 507,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2184,18 +2184,18 @@
   {
    "asin": "B0DHL7WWMQ",
    "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
-   "url": "https://www.amazon.it/dp/B0DHL7WWMQ?th=1",
+   "url": "https://www.amazon.it/dp/B0DHL7WWMQ",
    "imageUrl": "https://m.media-amazon.com/images/I/51B0BUm83zL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 49.99,
-   "referencePrice": 65.76,
+   "referencePrice": 65.45,
    "referenceSource": "avg90",
-   "saving": 15.77,
+   "saving": 15.46,
    "discountPct": 24,
    "publishedAt": "2026-12-08T18:10:23.060Z",
-   "checkedAt": "2026-12-12T13:15:15.544Z",
+   "checkedAt": "2026-12-13T13:17:08.268Z",
    "rating": 4.2,
-   "reviewCount": 2168,
+   "reviewCount": 2179,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -4308,14 +4308,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 31,
-   "referencePrice": 38.04,
+   "referencePrice": 37.92,
    "referenceSource": "avg90",
-   "saving": 7.04,
-   "discountPct": 19,
+   "saving": 6.92,
+   "discountPct": 18,
    "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-12T13:16:10.868Z",
+   "checkedAt": "2026-12-13T13:18:14.364Z",
    "rating": 4.6,
-   "reviewCount": 289,
+   "reviewCount": 294,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
