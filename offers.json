@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T16:20:21+00:00",
+ "generatedAt": "2026-12-13T16:24:21+00:00",
  "offers": [
+  {
+   "asin": "B0CQQG17KM",
+   "title": "Thermalright Peerless Assassin 120 MINI White CPU, 6 heatpipes, 120 mm, ventola PWM TL-D12W, altezza 135 mm, raffreddamento a doppia torre, per AM4/AM5/Intel LGA 1851/1700/1150/1151/1200/2011",
+   "url": "https://www.amazon.it/dp/B0CQQG17KM",
+   "imageUrl": "https://m.media-amazon.com/images/I/71vxOIPbVeL._SX342_.jpg",
+   "category": "Informatica",
+   "price": 31.49,
+   "referencePrice": 40.28,
+   "referenceSource": "avg90",
+   "saving": 8.79,
+   "discountPct": 22,
+   "publishedAt": "2026-12-13T16:21:10.832Z",
+   "checkedAt": "2026-12-13T16:21:10.832Z",
+   "rating": 4.7,
+   "reviewCount": 100,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0D8QHDQ1N",
    "title": "Fossil Orologio Carraway da uomo, Movimento al quarzo a tre lancette con cinturino in pelle o acciaio inossidabile",
@@ -385,17 +405,17 @@
    "asin": "B0FV3QWBJN",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Bianco",
    "url": "https://www.amazon.it/dp/B0FV3QWBJN?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51YJMm28oTL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51YJMm28oTL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 59.98,
-   "referencePrice": 74.04,
+   "referencePrice": 73.81,
    "referenceSource": "avg90",
-   "saving": 14.06,
+   "saving": 13.83,
    "discountPct": 19,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-12T16:05:00.285Z",
+   "checkedAt": "2026-12-13T16:20:21.987Z",
    "rating": 4.4,
-   "reviewCount": 405,
+   "reviewCount": 406,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2064,18 +2084,18 @@
   {
    "asin": "B08YFKP9FN",
    "title": "HP Renew, Zaino per Notebook Fino a 15.6”, Creato con Materiale Reciclato, Scomparto Computer o Tablet Dedicato, Tasche Interne ed Esterne Imbottite, Spallacci Regolabili, Impermeabile, Grigio",
-   "url": "https://www.amazon.it/dp/B08YFKP9FN?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/91R8sgsEiIL._AC_SY679_.jpg",
+   "url": "https://www.amazon.it/dp/B08YFKP9FN",
+   "imageUrl": "https://m.media-amazon.com/images/I/91R8sgsEiIL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 26.99,
-   "referencePrice": 32.21,
+   "referencePrice": 32.29,
    "referenceSource": "avg90",
-   "saving": 5.22,
+   "saving": 5.3,
    "discountPct": 16,
    "publishedAt": "2026-12-09T10:16:49.340Z",
-   "checkedAt": "2026-12-12T16:17:23.928Z",
+   "checkedAt": "2026-12-13T16:22:12.691Z",
    "rating": 4.7,
-   "reviewCount": 3484,
+   "reviewCount": 3487,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2828,14 +2848,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61vEDdif06L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 118.46,
+   "referencePrice": 118.14,
    "referenceSource": "avg90",
-   "saving": 18.47,
-   "discountPct": 16,
+   "saving": 18.15,
+   "discountPct": 15,
    "publishedAt": "2026-12-07T17:34:02.529Z",
-   "checkedAt": "2026-12-12T16:18:27.135Z",
+   "checkedAt": "2026-12-13T16:23:08.844Z",
    "rating": 4.4,
-   "reviewCount": 914,
+   "reviewCount": 915,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3936,26 +3956,6 @@
    "checkedAt": "2026-12-12T23:34:02.145Z",
    "rating": 4.6,
    "reviewCount": 36,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0CQQG17KM",
-   "title": "Ventola di raffreddamento per CPU Thermalright Peerless Assassin 120 MINI Nero, 6 Heatpipes, Ventola TL-D12B PWM da 120 mm, 135 mm di altezza, Dissipatore di calore a doppia torre",
-   "url": "https://www.amazon.it/dp/B0CQQG17KM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61TnVG4YTML._SX342_.jpg",
-   "category": "Informatica",
-   "price": 33.52,
-   "referencePrice": 41.44,
-   "referenceSource": "avg90",
-   "saving": 7.92,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T00:08:31.346Z",
-   "checkedAt": "2026-12-12T16:15:28.918Z",
-   "rating": 4.7,
-   "reviewCount": 100,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
