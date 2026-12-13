@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T11:14:21+00:00",
+ "generatedAt": "2026-12-13T11:18:33+00:00",
  "offers": [
   {
    "asin": "B0HK83PB1T",
@@ -2062,26 +2062,6 @@
    ]
   },
   {
-   "asin": "B0GGJ3HCWV",
-   "title": "HUAWEI Band 11 Pro Smart Watch, Tracker di Fitness, 5ATM, Blu",
-   "url": "https://www.amazon.it/dp/B0GGJ3HCWV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61BH7Q0lehL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 59.9,
-   "referencePrice": 66.35,
-   "referenceSource": "avg90",
-   "saving": 6.45,
-   "discountPct": 10,
-   "publishedAt": "2026-12-09T08:27:18.592Z",
-   "checkedAt": "2026-12-12T11:23:00.920Z",
-   "rating": 4.3,
-   "reviewCount": 727,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ]
-  },
-  {
    "asin": "B0HM35C1RB",
    "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
    "url": "https://www.amazon.it/dp/B0HM35C1RB?th=1",
@@ -2853,7 +2833,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-12T11:21:56.553Z",
+   "checkedAt": "2026-12-13T11:17:26.926Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -2925,17 +2905,17 @@
    "asin": "B0CL929HFX",
    "title": "Amazon Basics Batterie con caricabatterie a 4 alloggiamenti, spina UE, 4 AAA 800mAh + 4 AA 2000mAh, Nero, 8 unità",
    "url": "https://www.amazon.it/dp/B0CL929HFX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81MrWB9cK8L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 20.99,
-   "referencePrice": 30.17,
+   "referencePrice": 30.05,
    "referenceSource": "avg90",
-   "saving": 9.18,
+   "saving": 9.06,
    "discountPct": 30,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-12T11:19:55.397Z",
+   "checkedAt": "2026-12-13T11:16:37.781Z",
    "rating": 4.3,
-   "reviewCount": 1031,
+   "reviewCount": 1033,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -2985,7 +2965,7 @@
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
    "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
    "referencePrice": 24.99,
@@ -2993,9 +2973,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-12T11:18:53.818Z",
+   "checkedAt": "2026-12-13T11:15:50.425Z",
    "rating": 4.6,
-   "reviewCount": 156312,
+   "reviewCount": 156352,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
