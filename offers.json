@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T14:16:41+00:00",
+ "generatedAt": "2026-12-13T14:20:53+00:00",
  "offers": [
   {
    "asin": "B096D9XCHC",
@@ -845,7 +845,7 @@
    "asin": "B0HBRCHBG7",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
    "url": "https://www.amazon.it/dp/B0HBRCHBG7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -853,9 +853,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-11T16:36:58.700Z",
-   "checkedAt": "2026-12-12T14:17:41.584Z",
+   "checkedAt": "2026-12-13T14:17:21.607Z",
    "rating": 4.5,
-   "reviewCount": 324,
+   "reviewCount": 343,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1213,7 +1213,7 @@
    "saving": 98,
    "discountPct": 16,
    "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-12T14:21:21.251Z",
+   "checkedAt": "2026-12-13T14:20:05.925Z",
    "rating": 4,
    "reviewCount": 8,
    "categoryPath": [
@@ -1307,13 +1307,13 @@
    "url": "https://www.amazon.it/dp/B0GL1MX4N2?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71yARcdyTeL._AC_SY450_.jpg",
    "category": "Elettronica",
-   "price": 478.6,
-   "referencePrice": 573.09,
+   "price": 478.99,
+   "referencePrice": 571.87,
    "referenceSource": "avg90",
-   "saving": 94.49,
+   "saving": 92.88,
    "discountPct": 16,
    "publishedAt": "2026-12-10T15:17:10.153Z",
-   "checkedAt": "2026-12-12T14:20:23.375Z",
+   "checkedAt": "2026-12-13T14:19:10.193Z",
    "rating": 4.4,
    "reviewCount": 196,
    "categoryPath": [
@@ -4033,7 +4033,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-12T14:18:29.828Z",
+   "checkedAt": "2026-12-13T14:18:17.954Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
