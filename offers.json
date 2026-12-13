@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:20:26+00:00",
+ "generatedAt": "2026-12-13T01:24:38+00:00",
  "offers": [
   {
    "asin": "B0H1RF5Q8Q",
@@ -2925,17 +2925,17 @@
    "asin": "B07H3GFJJ2",
    "title": "HyperX Pulsefire Core, Mouse Gaming Cablato, Illuminazione RGB, 7 Tasti Personalizzabili, 6200 DPI, Resistenza fino a 20 Milioni di Clic, Design Simmetrico, Compatibile con Varie Piattaforme, Nero",
    "url": "https://www.amazon.it/dp/B07H3GFJJ2",
-   "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SX522_.jpg",
    "category": "Videogiochi",
    "price": 16.49,
-   "referencePrice": 22.68,
+   "referencePrice": 22.59,
    "referenceSource": "avg90",
-   "saving": 6.19,
+   "saving": 6.1,
    "discountPct": 27,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-12T02:20:17.224Z",
+   "checkedAt": "2026-12-13T01:20:46.124Z",
    "rating": 4.6,
-   "reviewCount": 8226,
+   "reviewCount": 8228,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -4124,18 +4124,18 @@
   {
    "asin": "B0CX94G62T",
    "title": "JBL Clip 5 Speaker Bluetooth Portatile, Altoparlante Wireless Compatto, Moschettone Integrato, Waterproof e Resistente alla Polvere IP67, fino a 12 h di Autonomia, App Portable, Nero",
-   "url": "https://www.amazon.it/dp/B0CX94G62T?th=1",
+   "url": "https://www.amazon.it/dp/B0CX94G62T",
    "imageUrl": "https://m.media-amazon.com/images/I/719vYMx4xWL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 50.86,
+   "referencePrice": 50.79,
    "referenceSource": "avg90",
-   "saving": 5.87,
-   "discountPct": 12,
+   "saving": 5.8,
+   "discountPct": 11,
    "publishedAt": "2026-12-04T17:47:59.725Z",
-   "checkedAt": "2026-12-12T02:21:12.040Z",
+   "checkedAt": "2026-12-13T01:21:41.772Z",
    "rating": 4.7,
-   "reviewCount": 7760,
+   "reviewCount": 7777,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
