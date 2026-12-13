@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:22:45+00:00",
+ "generatedAt": "2026-12-13T09:30:51+00:00",
  "offers": [
   {
    "asin": "B0GWN4SNXP",
@@ -1864,7 +1864,7 @@
   {
    "asin": "B0DCW7MST8",
    "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7MST8?th=1",
+   "url": "https://www.amazon.it/dp/B0DCW7MST8",
    "imageUrl": "https://m.media-amazon.com/images/I/81ONJ9yRT0L._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 34.99,
@@ -1873,9 +1873,9 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-12T12:19:27.824Z",
+   "checkedAt": "2026-12-13T09:29:54.716Z",
    "rating": 4.7,
-   "reviewCount": 122585,
+   "reviewCount": 122647,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
