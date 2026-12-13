@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:23:12+00:00",
+ "generatedAt": "2026-12-13T17:27:31+00:00",
  "offers": [
   {
    "asin": "B0CQQG17KM",
@@ -1065,7 +1065,7 @@
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
    "url": "https://www.amazon.it/dp/B07TNQXQ6N",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 37.99,
    "referencePrice": 44.99,
@@ -1073,9 +1073,9 @@
    "saving": 7,
    "discountPct": 16,
    "publishedAt": "2026-12-11T09:07:26.271Z",
-   "checkedAt": "2026-12-13T04:20:46.282Z",
+   "checkedAt": "2026-12-13T17:23:46.658Z",
    "rating": 4.6,
-   "reviewCount": 3153,
+   "reviewCount": 3154,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
