@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-13T14:53:54+00:00",
+ "generatedAt": "2026-12-13T15:10:10+00:00",
  "offers": [
+  {
+   "asin": "B0D8QHDQ1N",
+   "title": "Fossil Orologio Carraway da uomo, Movimento al quarzo a tre lancette con cinturino in pelle o acciaio inossidabile",
+   "url": "https://www.amazon.it/dp/B0D8QHDQ1N?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qN-KIogYL._AC_SX522_.jpg",
+   "category": "Elettronica",
+   "price": 118.35,
+   "referencePrice": 146.3,
+   "referenceSource": "avg90",
+   "saving": 27.95,
+   "discountPct": 19,
+   "publishedAt": "2026-12-13T15:08:33.213Z",
+   "checkedAt": "2026-12-13T15:08:33.213Z",
+   "rating": 4.6,
+   "reviewCount": 124,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B096D9XCHC",
    "title": "GLORIOUS GMMK 2 Compact 65% Tastiera (Bianco) - ES QWERTY",
