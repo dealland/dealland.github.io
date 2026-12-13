@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:56:01+00:00",
+ "generatedAt": "2026-12-13T14:16:41+00:00",
  "offers": [
   {
    "asin": "B096D9XCHC",
@@ -873,9 +873,9 @@
    "saving": 14.04,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-12T14:15:14.644Z",
+   "checkedAt": "2026-12-13T14:15:33.555Z",
    "rating": 4.2,
-   "reviewCount": 11176,
+   "reviewCount": 11179,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2925,15 +2925,15 @@
    "asin": "B0CM28TPBY",
    "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
    "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 173,
-   "referencePrice": 196.45,
+   "referencePrice": 196.27,
    "referenceSource": "avg90",
-   "saving": 23.45,
+   "saving": 23.27,
    "discountPct": 12,
    "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-12T14:16:01.141Z",
+   "checkedAt": "2026-12-13T14:16:21.847Z",
    "rating": 4.3,
    "reviewCount": 1600,
    "categoryPath": [
