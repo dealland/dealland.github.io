@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:39:46+00:00",
+ "generatedAt": "2026-12-13T20:44:01+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -3085,7 +3085,7 @@
    "asin": "B0DT1L6R8N",
    "title": "TP-Link Archer NX600 Router 5G con Sim WiFi 6 AX3600 Porta 2.5G Gigabit",
    "url": "https://www.amazon.it/dp/B0DT1L6R8N",
-   "imageUrl": "https://m.media-amazon.com/images/I/51unIt9drcL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51unIt9drcL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 269.99,
    "referencePrice": 299.99,
@@ -3093,7 +3093,7 @@
    "saving": 30,
    "discountPct": 10,
    "publishedAt": "2026-12-07T13:18:51.984Z",
-   "checkedAt": "2026-12-13T07:15:26.060Z",
+   "checkedAt": "2026-12-13T20:42:33.022Z",
    "rating": 4.4,
    "reviewCount": 502,
    "categoryPath": [
