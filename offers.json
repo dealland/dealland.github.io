@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T19:26:01+00:00",
+ "generatedAt": "2026-12-14T19:42:31+00:00",
  "offers": [
+  {
+   "asin": "B0F1YS1QFS",
+   "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
+   "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 71.03,
+   "referencePrice": 89.99,
+   "referenceSource": "min30",
+   "saving": 18.96,
+   "discountPct": 21,
+   "publishedAt": "2026-12-14T19:39:58.480Z",
+   "checkedAt": "2026-12-14T19:39:58.480Z",
+   "rating": 4.5,
+   "reviewCount": 793,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B07117LXZ1",
    "title": "STEINER Binocolo Safari UltraSharp 10x42 - qualità del marchio tedesco, 10 anni di garanzia, zoom 10x, binocolo di alta qualità per viaggi, osservazione della natura e degli animali",
@@ -2319,26 +2339,6 @@
    "categoryPath": [
     "Informatica",
     "Desktop"
-   ]
-  },
-  {
-   "asin": "B0F1YS1QFS",
-   "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 89.99,
-   "referencePrice": 99.82,
-   "referenceSource": "avg90",
-   "saving": 9.83,
-   "discountPct": 10,
-   "publishedAt": "2026-12-09T16:09:13.203Z",
-   "checkedAt": "2026-12-14T01:21:29.121Z",
-   "rating": 4.5,
-   "reviewCount": 790,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
