@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T20:20:01+00:00",
+ "generatedAt": "2026-12-14T20:24:21+00:00",
  "offers": [
   {
    "asin": "B0F1YS1QFS",
@@ -993,7 +993,7 @@
    "saving": 45.01,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-13T19:20:05.532Z",
+   "checkedAt": "2026-12-14T20:21:25.600Z",
    "rating": 4.4,
    "reviewCount": 16,
    "categoryPath": [
@@ -1465,17 +1465,17 @@
    "asin": "B0HFJ7NVPB",
    "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
    "url": "https://www.amazon.it/dp/B0HFJ7NVPB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 152.98,
-   "referencePrice": 170.77,
+   "referencePrice": 170.54,
    "referenceSource": "avg90",
-   "saving": 17.79,
+   "saving": 17.56,
    "discountPct": 10,
    "publishedAt": "2026-12-11T17:53:16.173Z",
-   "checkedAt": "2026-12-13T19:21:02.029Z",
+   "checkedAt": "2026-12-14T20:22:12.285Z",
    "rating": 4.6,
-   "reviewCount": 1075,
+   "reviewCount": 1089,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1659,26 +1659,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0D37R7X6Z",
-   "title": "Sonos Ace - Cuffie Bluetooth Wireless con cancellazione attiva del rumore - Batteria con un’autonomia fino a 30 ore - Audio spaziale con rilevamento dinamico della posizione della testa - Bianco",
-   "url": "https://www.amazon.it/dp/B0D37R7X6Z",
-   "imageUrl": "https://m.media-amazon.com/images/I/51vbNaqQxmL._AC_SX450_.jpg",
-   "category": "Elettronica",
-   "price": 199,
-   "referencePrice": 263.48,
-   "referenceSource": "avg90",
-   "saving": 64.48,
-   "discountPct": 24,
-   "publishedAt": "2026-12-11T11:22:39.332Z",
-   "checkedAt": "2026-12-13T19:19:17.934Z",
-   "rating": 4.4,
-   "reviewCount": 1015,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
