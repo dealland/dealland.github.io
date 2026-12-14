@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:22:44+00:00",
+ "generatedAt": "2026-12-14T10:27:01+00:00",
  "offers": [
   {
    "asin": "B0CFFD1SZ1",
@@ -2433,7 +2433,7 @@
    "saving": 26.74,
    "discountPct": 25,
    "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-13T10:23:42.614Z",
+   "checkedAt": "2026-12-14T10:25:31.908Z",
    "rating": 4.4,
    "reviewCount": 170,
    "categoryPath": [
@@ -4125,7 +4125,7 @@
    "asin": "B0CWS6WV23",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
    "url": "https://www.amazon.it/dp/B0CWS6WV23?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/6197fLTJXIL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
    "referencePrice": 29.32,
@@ -4133,9 +4133,9 @@
    "saving": 4.33,
    "discountPct": 15,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-13T10:22:43.582Z",
+   "checkedAt": "2026-12-14T10:24:30.433Z",
    "rating": 4.4,
-   "reviewCount": 12615,
+   "reviewCount": 12617,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
