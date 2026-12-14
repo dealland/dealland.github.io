@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T11:17:19+00:00",
+ "generatedAt": "2026-12-14T11:21:20+00:00",
  "offers": [
   {
    "asin": "B0DMWS8DX2",
@@ -373,9 +373,9 @@
    "saving": 10,
    "discountPct": 10,
    "publishedAt": "2026-12-13T11:07:50.026Z",
-   "checkedAt": "2026-12-13T11:07:50.026Z",
+   "checkedAt": "2026-12-14T11:21:00.813Z",
    "rating": 5,
-   "reviewCount": 7,
+   "reviewCount": 8,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1453,9 +1453,9 @@
    "saving": 10,
    "discountPct": 33,
    "publishedAt": "2026-12-10T17:24:42.126Z",
-   "checkedAt": "2026-12-13T11:07:01.667Z",
+   "checkedAt": "2026-12-14T11:20:04.280Z",
    "rating": 4.6,
-   "reviewCount": 5751,
+   "reviewCount": 5761,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2604,8 +2604,8 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 839,
    "referencePrice": 1169,
@@ -2613,7 +2613,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-14T10:20:52.496Z",
+   "checkedAt": "2026-12-14T11:18:24.223Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
@@ -2933,7 +2933,7 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-14T10:21:43.470Z",
+   "checkedAt": "2026-12-14T11:19:14.533Z",
    "rating": 4.7,
    "reviewCount": 3574,
    "categoryPath": [
@@ -3604,18 +3604,18 @@
   {
    "asin": "B0GCVS1PJ2",
    "title": "Thermalright Peerless Assassin 120 VISION MAX ARGB Black Raffreddatore CPU con 6 tubi di calore termici, schermo magnetico da 5\", risoluzione 480 x 854, per AM4/AM5 e Intel LGA1700/1851",
-   "url": "https://www.amazon.it/dp/B0GCVS1PJ2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71tNshp+F5L._SX342_.jpg",
+   "url": "https://www.amazon.it/dp/B0GCVS1PJ2",
+   "imageUrl": "https://m.media-amazon.com/images/I/510K-nSjL5L._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 49.52,
-   "referencePrice": 61.05,
+   "referencePrice": 60.92,
    "referenceSource": "avg90",
-   "saving": 11.53,
+   "saving": 11.4,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:32:41.109Z",
-   "checkedAt": "2026-12-13T11:06:03.700Z",
+   "checkedAt": "2026-12-14T11:17:32.545Z",
    "rating": 4.6,
-   "reviewCount": 35,
+   "reviewCount": 36,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
