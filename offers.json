@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T05:16:43+00:00",
+ "generatedAt": "2026-12-14T05:20:51+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1684,7 +1684,7 @@
   {
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
-   "url": "https://www.amazon.it/dp/B01936N73I",
+   "url": "https://www.amazon.it/dp/B01936N73I?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX450_.jpg",
    "category": "Informatica",
    "price": 78.57,
@@ -1693,9 +1693,9 @@
    "saving": 13.86,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-13T05:19:47.951Z",
+   "checkedAt": "2026-12-14T05:20:05.567Z",
    "rating": 4.3,
-   "reviewCount": 7197,
+   "reviewCount": 7200,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2664,16 +2664,16 @@
   {
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
-   "url": "https://www.amazon.it/dp/B0DF2QL2GK?th=1",
+   "url": "https://www.amazon.it/dp/B0DF2QL2GK",
    "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 149.99,
-   "referencePrice": 181.11,
+   "referencePrice": 181.09,
    "referenceSource": "avg90",
-   "saving": 31.12,
+   "saving": 31.1,
    "discountPct": 17,
    "publishedAt": "2026-12-08T05:12:22.733Z",
-   "checkedAt": "2026-12-14T04:18:11.217Z",
+   "checkedAt": "2026-12-14T05:19:03.495Z",
    "rating": 4.7,
    "reviewCount": 839,
    "categoryPath": [
@@ -3144,18 +3144,18 @@
   {
    "asin": "B0DNNHVJY6",
    "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
-   "url": "https://www.amazon.it/dp/B0DNNHVJY6",
+   "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 99.12,
+   "referencePrice": 99.01,
    "referenceSource": "avg90",
-   "saving": 19.13,
+   "saving": 19.02,
    "discountPct": 19,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-13T05:18:50.905Z",
+   "checkedAt": "2026-12-14T05:18:12.485Z",
    "rating": 4.5,
-   "reviewCount": 676,
+   "reviewCount": 677,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3193,9 +3193,9 @@
    "saving": 6.25,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-13T05:17:59.475Z",
+   "checkedAt": "2026-12-14T05:17:20.037Z",
    "rating": 4.7,
-   "reviewCount": 2293,
+   "reviewCount": 2295,
    "categoryPath": [
     "Videogiochi",
     "PC"
