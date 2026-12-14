@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:17:46+00:00",
+ "generatedAt": "2026-12-14T19:22:01+00:00",
  "offers": [
   {
    "asin": "B0FJXYJBYM",
@@ -1333,9 +1333,9 @@
    "saving": 3.81,
    "discountPct": 11,
    "publishedAt": "2026-12-11T20:14:06.419Z",
-   "checkedAt": "2026-12-13T18:19:57.132Z",
+   "checkedAt": "2026-12-14T19:19:14.079Z",
    "rating": 4.6,
-   "reviewCount": 66265,
+   "reviewCount": 66294,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -2544,18 +2544,18 @@
   {
    "asin": "B0H62T8RPM",
    "title": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
-   "url": "https://www.amazon.it/dp/B0H62T8RPM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0H62T8RPM",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 848.79,
-   "referencePrice": 985.7,
+   "referencePrice": 981.35,
    "referenceSource": "avg90",
-   "saving": 136.91,
+   "saving": 132.56,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:34:39.892Z",
-   "checkedAt": "2026-12-13T18:20:49.165Z",
+   "checkedAt": "2026-12-14T19:20:15.857Z",
    "rating": 4.5,
-   "reviewCount": 247,
+   "reviewCount": 249,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -4273,7 +4273,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-13T18:18:52.216Z",
+   "checkedAt": "2026-12-14T19:18:12.572Z",
    "rating": 4.5,
    "reviewCount": 247,
    "categoryPath": [
@@ -4405,7 +4405,7 @@
    "asin": "B0FG2J9ZNM",
    "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
    "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY355_.jpg",
    "category": "Elettronica",
    "price": 14.99,
    "referencePrice": 20.57,
@@ -4413,9 +4413,9 @@
    "saving": 5.58,
    "discountPct": 27,
    "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-13T18:22:27.509Z",
+   "checkedAt": "2026-12-14T19:21:15.569Z",
    "rating": 4.7,
-   "reviewCount": 10594,
+   "reviewCount": 10604,
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
