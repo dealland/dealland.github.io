@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:09:01+00:00",
+ "generatedAt": "2026-12-14T14:17:31+00:00",
  "offers": [
   {
    "asin": "B0DJM91FMC",
@@ -1544,18 +1544,18 @@
   {
    "asin": "B07W6G822T",
    "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
-   "url": "https://www.amazon.it/dp/B07W6G822T",
+   "url": "https://www.amazon.it/dp/B07W6G822T?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 26.99,
-   "referencePrice": 32.28,
+   "referencePrice": 32.24,
    "referenceSource": "avg90",
-   "saving": 5.29,
+   "saving": 5.25,
    "discountPct": 16,
    "publishedAt": "2026-12-10T20:22:42.726Z",
-   "checkedAt": "2026-12-13T13:19:58.820Z",
+   "checkedAt": "2026-12-14T14:16:33.888Z",
    "rating": 4.5,
-   "reviewCount": 13511,
+   "reviewCount": 13520,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1933,7 +1933,7 @@
    "saving": 240,
    "discountPct": 28,
    "publishedAt": "2026-12-10T06:05:20.736Z",
-   "checkedAt": "2026-12-13T13:20:45.441Z",
+   "checkedAt": "2026-12-14T14:17:23.133Z",
    "rating": 5,
    "reviewCount": 3,
    "categoryPath": [
@@ -3244,8 +3244,8 @@
   {
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
-   "url": "https://www.amazon.it/dp/B0HBRN7DTG",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -3253,9 +3253,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-13T13:19:04.374Z",
+   "checkedAt": "2026-12-14T14:15:29.668Z",
    "rating": 4.5,
-   "reviewCount": 343,
+   "reviewCount": 353,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
