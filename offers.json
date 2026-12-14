@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T07:22:35+00:00",
+ "generatedAt": "2026-12-14T07:26:41+00:00",
  "offers": [
+  {
+   "asin": "B0H7BBDZTR",
+   "title": "Xiaomi TV F Pro 65,65 pollici (165 cm),4K UHD QLED,Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2, HDR10+, Modalità Game Boost 120Hz, MEMC, Controllo Vocale Alexa, Compatibile con AirPlay",
+   "url": "https://www.amazon.it/dp/B0H7BBDZTR",
+   "imageUrl": "https://m.media-amazon.com/images/I/61nL5wKUI2L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 399.49,
+   "referencePrice": 598,
+   "referenceSource": "avg90",
+   "saving": 198.51,
+   "discountPct": 33,
+   "publishedAt": "2026-12-14T07:26:28.541Z",
+   "checkedAt": "2026-12-14T07:26:28.541Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0FT8TWR6Q",
    "title": "Thermaltake Toughpower PT 1000W | ATX 3.1 | PCIe 5.1 | 80Plus Platin | Modulares Netzteil | Black",
@@ -308,14 +328,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71IDCl91okL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 219,
-   "referencePrice": 245.57,
+   "referencePrice": 245.34,
    "referenceSource": "avg90",
-   "saving": 26.57,
+   "saving": 26.34,
    "discountPct": 11,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-13T07:24:26.115Z",
+   "checkedAt": "2026-12-14T07:22:47.550Z",
    "rating": 4.3,
-   "reviewCount": 275,
+   "reviewCount": 276,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
