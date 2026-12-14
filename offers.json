@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:23:01+00:00",
+ "generatedAt": "2026-12-14T22:17:21+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -925,17 +925,17 @@
    "asin": "B0H62LV77B",
    "title": "Google Pixel 11 - Smartphone Android sbloccato - Nero ossidiana, 256GB",
    "url": "https://www.amazon.it/dp/B0H62LV77B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/7149gKC+a2L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/7149gKC+a2L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 649,
-   "referencePrice": 820.17,
+   "referencePrice": 815.65,
    "referenceSource": "avg90",
-   "saving": 171.17,
-   "discountPct": 21,
+   "saving": 166.65,
+   "discountPct": 20,
    "publishedAt": "2026-12-13T06:50:53.609Z",
-   "checkedAt": "2026-12-13T20:30:33.242Z",
+   "checkedAt": "2026-12-14T22:17:01.557Z",
    "rating": 4.6,
-   "reviewCount": 212,
+   "reviewCount": 221,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1136,26 +1136,6 @@
    "checkedAt": "2026-12-13T21:15:32.936Z",
    "rating": 4.3,
    "reviewCount": 823,
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ]
-  },
-  {
-   "asin": "B00PS0LSM6",
-   "title": "D-Link AQUILA PRO AI BE9500 Wi-Fi 7 Router (R95), Router Tri-Banda Mesh AI con porte 2.5GbE, connettività ultra-veloce, sicurezza avanzata, controllo genitori, compatibile con Alexa & Google Assistant",
-   "url": "https://www.amazon.it/dp/B00PS0LSM6",
-   "imageUrl": "https://m.media-amazon.com/images/I/51QQIT83iYL._AC_SX450_.jpg",
-   "category": "Informatica",
-   "price": 120.44,
-   "referencePrice": 197.39,
-   "referenceSource": "avg90",
-   "saving": 76.95,
-   "discountPct": 39,
-   "publishedAt": "2026-12-12T13:20:54.575Z",
-   "checkedAt": "2026-12-13T20:21:55.272Z",
-   "rating": 5,
-   "reviewCount": 1,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
