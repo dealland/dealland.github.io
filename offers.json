@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T18:56:46+00:00",
+ "generatedAt": "2026-12-14T19:17:46+00:00",
  "offers": [
   {
    "asin": "B0FJXYJBYM",
@@ -3804,7 +3804,7 @@
   {
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
+   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
    "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -3813,9 +3813,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-13T17:41:33.039Z",
+   "checkedAt": "2026-12-14T19:15:27.576Z",
    "rating": 4.5,
-   "reviewCount": 2188,
+   "reviewCount": 2192,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -3962,26 +3962,6 @@
    ]
   },
   {
-   "asin": "B0H4H8T7ZK",
-   "title": "REDMI Note 17 5G, Smartphone 6+256GB, Celestial Purple, Batteria da 7700mAh",
-   "url": "https://www.amazon.it/dp/B0H4H8T7ZK",
-   "imageUrl": "https://m.media-amazon.com/images/I/71r+26mPBAL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 279.9,
-   "referencePrice": 310.35,
-   "referenceSource": "avg90",
-   "saving": 30.45,
-   "discountPct": 10,
-   "publishedAt": "2026-12-07T08:31:41.782Z",
-   "checkedAt": "2026-12-13T18:16:52.432Z",
-   "rating": 4.1,
-   "reviewCount": 140,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
    "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
@@ -4005,15 +3985,15 @@
    "asin": "B0D93ZLGGY",
    "title": "Ventila di raffreddamento per CPU Thermalright Burst Assassin 120 SE, 6 tubi di calore, TL-C12C PWM, ventola silenziosa per CPU con velocità di 1550RPM, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
    "url": "https://www.amazon.it/dp/B0D93ZLGGY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/4149WQZHBhL._SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61fZatotMxL._SX342_.jpg",
    "category": "Informatica",
    "price": 20.72,
-   "referencePrice": 25.55,
+   "referencePrice": 25.49,
    "referenceSource": "avg90",
-   "saving": 4.83,
+   "saving": 4.77,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:29:11.375Z",
-   "checkedAt": "2026-12-13T18:15:55.899Z",
+   "checkedAt": "2026-12-14T19:16:14.527Z",
    "rating": 4.8,
    "reviewCount": 49,
    "categoryPath": [
