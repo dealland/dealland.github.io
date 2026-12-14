@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T11:55:33+00:00",
+ "generatedAt": "2026-12-14T12:16:01+00:00",
  "offers": [
+  {
+   "asin": "B0HJX72N6B",
+   "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
+   "url": "https://www.amazon.it/dp/B0HJX72N6B?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71p4MEeMbAL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 279.9,
+   "referencePrice": 369.9,
+   "referenceSource": "min30",
+   "saving": 90,
+   "discountPct": 24,
+   "publishedAt": "2026-12-14T12:12:57.740Z",
+   "checkedAt": "2026-12-14T12:12:57.740Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0DMWS8DX2",
    "title": "Thermalright Assassin X 120R - Raffreddatore d'aria digitale per processore TL-P12 PWM Silent Fan Support AM4/AM5 Intel LGA1851/1700/1150/1151/1200, nero",
@@ -3025,7 +3045,7 @@
    "asin": "B0HRVT2HS8",
    "title": "Tapo C550WS 4K 8MP Telecamera Wi-Fi Esterno 360° PTZ Starlight IP66",
    "url": "https://www.amazon.it/dp/B0HRVT2HS8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vMaf24B7L._AC_SX466_.jpg",
    "category": "Elettronica",
    "price": 79.99,
    "referencePrice": 99.99,
@@ -3033,7 +3053,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-13T11:17:26.926Z",
+   "checkedAt": "2026-12-14T12:15:27.735Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
