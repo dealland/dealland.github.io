@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T06:53:01+00:00",
+ "generatedAt": "2026-12-14T07:01:40+00:00",
  "offers": [
   {
    "asin": "B0GKHGCPCJ",
@@ -888,12 +888,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81-Jb5cdVaL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 399,
-   "referencePrice": 470.02,
+   "referencePrice": 469.28,
    "referenceSource": "avg90",
-   "saving": 71.02,
+   "saving": 70.28,
    "discountPct": 15,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-13T15:21:06.463Z",
+   "checkedAt": "2026-12-14T06:58:28.090Z",
    "rating": 2.6,
    "reviewCount": 18,
    "categoryPath": [
