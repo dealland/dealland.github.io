@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T13:43:54+00:00",
+ "generatedAt": "2026-12-14T14:09:01+00:00",
  "offers": [
+  {
+   "asin": "B0DJM91FMC",
+   "title": "XIAOMI TV MAX 100 2025 Google TV 100 Inch QLED 144Hz Smart TV Dolby Vision",
+   "url": "https://www.amazon.it/dp/B0DJM91FMC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61nT13U+8nL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 1498.52,
+   "referencePrice": 1728.37,
+   "referenceSource": "avg90",
+   "saving": 229.85,
+   "discountPct": 13,
+   "publishedAt": "2026-12-14T14:05:08.822Z",
+   "checkedAt": "2026-12-14T14:05:08.822Z",
+   "rating": 4.4,
+   "reviewCount": 157,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0GT9BQ2MR",
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
