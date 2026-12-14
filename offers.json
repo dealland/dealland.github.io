@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T05:24:58+00:00",
+ "generatedAt": "2026-12-14T06:19:31+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1662,26 +1662,6 @@
    ]
   },
   {
-   "asin": "B0H763RC81",
-   "title": "Lenovo IdeaPad 5 2in1 Notebook Display 14\" Touch IPS, Intel Core Ultra 5 322, RAM 16GB, 512GB SSD, Digital Pen inclusa, Windows 11, Tastiera italiana QWERTY,Chassis in alluminio-Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H763RC81?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61tifgGHvhL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 849.9,
-   "referencePrice": 1063.1,
-   "referenceSource": "avg90",
-   "saving": 213.2,
-   "discountPct": 20,
-   "publishedAt": "2026-12-09T20:17:55.264Z",
-   "checkedAt": "2026-12-13T06:19:50.635Z",
-   "rating": 5,
-   "reviewCount": 3,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
    "url": "https://www.amazon.it/dp/B01936N73I?th=1",
@@ -2364,7 +2344,7 @@
   {
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
-   "url": "https://www.amazon.it/dp/B076B3Q8JR?th=1",
+   "url": "https://www.amazon.it/dp/B076B3Q8JR",
    "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 32.2,
@@ -2373,9 +2353,9 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-13T06:21:45.852Z",
+   "checkedAt": "2026-12-14T06:19:05.801Z",
    "rating": 4.5,
-   "reviewCount": 8847,
+   "reviewCount": 8849,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2388,12 +2368,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 286.18,
-   "referencePrice": 329.75,
+   "referencePrice": 329.06,
    "referenceSource": "avg90",
-   "saving": 43.57,
+   "saving": 42.88,
    "discountPct": 13,
    "publishedAt": "2026-12-08T14:24:00.580Z",
-   "checkedAt": "2026-12-13T06:20:48.732Z",
+   "checkedAt": "2026-12-14T06:18:11.744Z",
    "rating": 4.5,
    "reviewCount": 12,
    "categoryPath": [
@@ -3084,7 +3064,7 @@
   {
    "asin": "B0CP7SD8SW",
    "title": "Amazon Basics Monitor da gaming, 24\", FHD 1080p, 165 Hz, compatibile con VESA, sincronizzazione adattiva, risposta in 1 ms, Nero",
-   "url": "https://www.amazon.it/dp/B0CP7SD8SW",
+   "url": "https://www.amazon.it/dp/B0CP7SD8SW?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81lSJXDhgbL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 102.34,
@@ -3093,7 +3073,7 @@
    "saving": 21.93,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-13T06:16:18.864Z",
+   "checkedAt": "2026-12-14T06:15:28.236Z",
    "rating": 4.2,
    "reviewCount": 200,
    "categoryPath": [
@@ -3828,12 +3808,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81tBF5NzWxL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 86.79,
-   "referencePrice": 98.38,
+   "referencePrice": 98.59,
    "referenceSource": "avg90",
-   "saving": 11.59,
+   "saving": 11.8,
    "discountPct": 12,
    "publishedAt": "2026-12-07T07:43:15.348Z",
-   "checkedAt": "2026-12-13T06:18:50.928Z",
+   "checkedAt": "2026-12-14T06:16:16.622Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
