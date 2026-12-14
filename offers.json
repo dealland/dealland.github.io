@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T08:29:32+00:00",
+ "generatedAt": "2026-12-14T08:58:43+00:00",
  "offers": [
+  {
+   "asin": "B0DDQJLVJW",
+   "title": "SanDisk 64GB Phone Drive chiavetta USB per iPhone/iPad, PC e Mac (2-in-1 archiviazione iPhone, con connettori Lightning e USB-C Backup Automatico, Protezione Tramite Password) Metallic Sky",
+   "url": "https://www.amazon.it/dp/B0DDQJLVJW?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71VNTjC6JkL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 49.36,
+   "referencePrice": 58.26,
+   "referenceSource": "min30",
+   "saving": 8.9,
+   "discountPct": 15,
+   "publishedAt": "2026-12-14T08:56:27.667Z",
+   "checkedAt": "2026-12-14T08:56:27.667Z",
+   "rating": 4.5,
+   "reviewCount": 901,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B09BZBR45Y",
    "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
