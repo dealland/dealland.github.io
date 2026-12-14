@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T01:20:22+00:00",
+ "generatedAt": "2026-12-14T01:24:37+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1805,17 +1805,17 @@
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
    "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 99.93,
+   "referencePrice": 99.82,
    "referenceSource": "avg90",
-   "saving": 9.94,
+   "saving": 9.83,
    "discountPct": 10,
    "publishedAt": "2026-12-09T16:09:13.203Z",
-   "checkedAt": "2026-12-13T00:21:30.945Z",
+   "checkedAt": "2026-12-14T01:21:29.121Z",
    "rating": 4.5,
-   "reviewCount": 784,
+   "reviewCount": 790,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3444,7 +3444,7 @@
   {
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0C2C8YG8B?th=1",
+   "url": "https://www.amazon.it/dp/B0C2C8YG8B",
    "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 229,
@@ -3453,9 +3453,9 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-13T00:22:18.207Z",
+   "checkedAt": "2026-12-14T01:22:21.142Z",
    "rating": 4.5,
-   "reviewCount": 648,
+   "reviewCount": 649,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3748,14 +3748,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 989,
-   "referencePrice": 1259.22,
+   "referencePrice": 1253.76,
    "referenceSource": "avg90",
-   "saving": 270.22,
+   "saving": 264.76,
    "discountPct": 21,
    "publishedAt": "2026-12-07T07:59:46.203Z",
-   "checkedAt": "2026-12-13T00:20:46.834Z",
+   "checkedAt": "2026-12-14T01:20:32.273Z",
    "rating": 4.4,
-   "reviewCount": 44,
+   "reviewCount": 45,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
