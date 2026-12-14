@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T13:31:01+00:00",
+ "generatedAt": "2026-12-14T13:43:54+00:00",
  "offers": [
+  {
+   "asin": "B0GT9BQ2MR",
+   "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
+   "url": "https://www.amazon.it/dp/B0GT9BQ2MR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/714K3M6vMtL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 139,
+   "referencePrice": 159,
+   "referenceSource": "min30",
+   "saving": 20,
+   "discountPct": 13,
+   "publishedAt": "2026-12-14T13:42:13.619Z",
+   "checkedAt": "2026-12-14T13:42:13.619Z",
+   "rating": 4.7,
+   "reviewCount": 499,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0H292R8ZZ",
    "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
