@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T19:22:01+00:00",
+ "generatedAt": "2026-12-14T19:26:01+00:00",
  "offers": [
+  {
+   "asin": "B07117LXZ1",
+   "title": "STEINER Binocolo Safari UltraSharp 10x42 - qualità del marchio tedesco, 10 anni di garanzia, zoom 10x, binocolo di alta qualità per viaggi, osservazione della natura e degli animali",
+   "url": "https://www.amazon.it/dp/B07117LXZ1?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61A6-LouUJL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 154.79,
+   "referencePrice": 259.87,
+   "referenceSource": "min30",
+   "saving": 105.08,
+   "discountPct": 40,
+   "publishedAt": "2026-12-14T19:23:01.624Z",
+   "checkedAt": "2026-12-14T19:23:01.624Z",
+   "rating": 4.5,
+   "reviewCount": 339,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0FJXYJBYM",
    "title": "Samsung Galaxy Buds3 FE, Auricolari Wireless [Versione Italiana]",
@@ -633,7 +653,7 @@
    "saving": 58.49,
    "discountPct": 10,
    "publishedAt": "2026-12-13T18:36:33.140Z",
-   "checkedAt": "2026-12-13T18:36:33.140Z",
+   "checkedAt": "2026-12-14T19:22:12.489Z",
    "rating": 4.8,
    "reviewCount": 8,
    "categoryPath": [
