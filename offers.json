@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T10:56:22+00:00",
+ "generatedAt": "2026-12-14T11:00:33+00:00",
  "offers": [
+  {
+   "asin": "B0DMWS8DX2",
+   "title": "Thermalright Assassin X 120R - Raffreddatore d'aria digitale per processore TL-P12 PWM Silent Fan Support AM4/AM5 Intel LGA1851/1700/1150/1151/1200, nero",
+   "url": "https://www.amazon.it/dp/B0DMWS8DX2?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/41FHlD6PNHL._SX342_SY445_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 23.17,
+   "referencePrice": 30.37,
+   "referenceSource": "avg90",
+   "saving": 7.2,
+   "discountPct": 24,
+   "publishedAt": "2026-12-14T10:57:48.534Z",
+   "checkedAt": "2026-12-14T10:57:48.534Z",
+   "rating": 4.6,
+   "reviewCount": 95,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B07XZLN9KM",
    "title": "PNY CS900 500GB SSD interno SATA III 2.5\"",
