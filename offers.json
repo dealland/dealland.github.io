@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:17:31+00:00",
+ "generatedAt": "2026-12-14T14:21:49+00:00",
  "offers": [
   {
    "asin": "B0DJM91FMC",
@@ -1824,7 +1824,7 @@
   {
    "asin": "B0982YB4HZ",
    "title": "Lowepro PhotoSport BP 24L AW III, Zaino Fotografico da Hiking con Accesso Laterale, Inserto per Fotocamera Mirrorless Rimovibile, Sistema di Cinghie per Accessori, Blu e Nero, Compatibile con Sony α7",
-   "url": "https://www.amazon.it/dp/B0982YB4HZ?th=1",
+   "url": "https://www.amazon.it/dp/B0982YB4HZ",
    "imageUrl": "https://m.media-amazon.com/images/I/51aVNO7iK-L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 129,
@@ -1833,7 +1833,7 @@
    "saving": 68.44,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-13T13:21:42.368Z",
+   "checkedAt": "2026-12-14T14:18:12.535Z",
    "rating": 4.5,
    "reviewCount": 186,
    "categoryPath": [
@@ -1944,16 +1944,16 @@
   {
    "asin": "B0D72YCKCT",
    "title": "Thermalright Frozen Infinity 360 BLACK Dissipatore ad acqua per CPU, Raffreddatore CPU AIO 360, Triple ventole PWM TL-M12, Dissipatore CPU a specchio infinito, per AM4/AM5, Intel LGA1851/1700/115x",
-   "url": "https://www.amazon.it/dp/B0D72YCKCT",
+   "url": "https://www.amazon.it/dp/B0D72YCKCT?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/610sEITGP9L._SX342_.jpg",
    "category": "Informatica",
    "price": 60.4,
-   "referencePrice": 82.21,
+   "referencePrice": 82.03,
    "referenceSource": "avg90",
-   "saving": 21.81,
-   "discountPct": 27,
+   "saving": 21.63,
+   "discountPct": 26,
    "publishedAt": "2026-12-10T02:48:34.797Z",
-   "checkedAt": "2026-12-13T13:22:36.788Z",
+   "checkedAt": "2026-12-14T14:19:15.865Z",
    "rating": 4.7,
    "reviewCount": 232,
    "categoryPath": [
@@ -2308,12 +2308,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81E-BUcubdL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 658.99,
-   "referencePrice": 750.44,
+   "referencePrice": 749.06,
    "referenceSource": "avg90",
-   "saving": 91.45,
+   "saving": 90.07,
    "discountPct": 12,
    "publishedAt": "2026-12-09T11:56:43.277Z",
-   "checkedAt": "2026-12-13T13:55:34.034Z",
+   "checkedAt": "2026-12-14T14:21:01.477Z",
    "rating": 3.8,
    "reviewCount": 42,
    "categoryPath": [
