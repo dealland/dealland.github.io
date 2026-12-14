@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T20:24:21+00:00",
+ "generatedAt": "2026-12-14T20:28:45+00:00",
  "offers": [
+  {
+   "asin": "B0DCHM3WM7",
+   "title": "GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom - US QWERTY",
+   "url": "https://www.amazon.it/dp/B0DCHM3WM7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71nVpBPPbcL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Videogiochi",
+   "price": 125.98,
+   "referencePrice": 168.09,
+   "referenceSource": "avg90",
+   "saving": 42.11,
+   "discountPct": 25,
+   "publishedAt": "2026-12-14T20:24:28.557Z",
+   "checkedAt": "2026-12-14T20:24:28.557Z",
+   "rating": 4.8,
+   "reviewCount": 5,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
