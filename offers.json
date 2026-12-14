@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T16:13:01+00:00",
+ "generatedAt": "2026-12-14T16:17:16+00:00",
  "offers": [
   {
    "asin": "B07R59FHVG",
@@ -3462,26 +3462,6 @@
    ]
   },
   {
-   "asin": "B0H9MMYZM1",
-   "title": "ASUS ROG Strix G16 G615LR#B0H9MMYZM1 |Notebook con display 16\" IPS 300Hz | Intel® Core™ Ultra 9 290HX Plus | RAM 16GB | NVIDIA® GeForce RTX™ 5070 Ti | 1TB SSD | WIN11 HOME| GRAY",
-   "url": "https://www.amazon.it/dp/B0H9MMYZM1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81CKc8emhfL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 2449,
-   "referencePrice": 3299,
-   "referenceSource": "min30",
-   "saving": 850,
-   "discountPct": 26,
-   "publishedAt": "2026-12-07T12:18:03.894Z",
-   "checkedAt": "2026-12-13T15:17:44.058Z",
-   "rating": null,
-   "reviewCount": null,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B07H3GFJJ2",
    "title": "HyperX Pulsefire Core, Mouse Gaming Cablato, Illuminazione RGB, 7 Tasti Personalizzabili, 6200 DPI, Resistenza fino a 20 Milioni di Clic, Design Simmetrico, Compatibile con Varie Piattaforme, Nero",
    "url": "https://www.amazon.it/dp/B07H3GFJJ2",
@@ -4459,26 +4439,6 @@
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B0H37B3PFK",
-   "title": "ASUS ROG Strix G16 G615LP#B0H37B3PFK, Notebook con display 16\" IPS, Anti-glare, 300Hz, processore Intel® Core™ Ultra 7, NVIDIA® GeForce RTX™ 5070, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
-   "url": "https://www.amazon.it/dp/B0H37B3PFK",
-   "imageUrl": "https://m.media-amazon.com/images/I/71kMlJgH9RL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 1949,
-   "referencePrice": 2799,
-   "referenceSource": "min30",
-   "saving": 850,
-   "discountPct": 30,
-   "publishedAt": "2026-12-05T08:14:18.240Z",
-   "checkedAt": "2026-12-13T15:16:57.447Z",
-   "rating": null,
-   "reviewCount": null,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
    ]
   },
   {
