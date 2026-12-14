@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T03:24:55+00:00",
+ "generatedAt": "2026-12-14T04:18:27+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1424,8 +1424,8 @@
   {
    "asin": "B0H49GX54W",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
-   "url": "https://www.amazon.it/dp/B0H49GX54W?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0H49GX54W",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 299,
    "referencePrice": 349.9,
@@ -1433,9 +1433,9 @@
    "saving": 50.9,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-13T03:19:00.713Z",
+   "checkedAt": "2026-12-14T04:16:12.461Z",
    "rating": 4.3,
-   "reviewCount": 28,
+   "reviewCount": 29,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1448,14 +1448,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81cf6GQdPAL._AC_SY445_SX342_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 59.99,
-   "referencePrice": 68.26,
+   "referencePrice": 68.14,
    "referenceSource": "avg90",
-   "saving": 8.27,
+   "saving": 8.15,
    "discountPct": 12,
    "publishedAt": "2026-12-10T12:43:54.499Z",
-   "checkedAt": "2026-12-13T03:18:08.780Z",
+   "checkedAt": "2026-12-14T04:15:13.943Z",
    "rating": 4.9,
-   "reviewCount": 597,
+   "reviewCount": 598,
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch 2"
@@ -1724,18 +1724,18 @@
   {
    "asin": "B09TT3X7MF",
    "title": "Sony WI-C100 - Cuffie Wireless Bluetooth, Fino a 25 Ore di Autonomia, Microfono Integrato per Telefonate, Compatibile con Assistente Vocale (Crema)",
-   "url": "https://www.amazon.it/dp/B09TT3X7MF?th=1",
+   "url": "https://www.amazon.it/dp/B09TT3X7MF",
    "imageUrl": "https://m.media-amazon.com/images/I/61QlseD-GAL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 27.9,
-   "referencePrice": 32.49,
+   "referencePrice": 32.44,
    "referenceSource": "avg90",
-   "saving": 4.59,
+   "saving": 4.54,
    "discountPct": 14,
    "publishedAt": "2026-12-09T18:18:54.080Z",
-   "checkedAt": "2026-12-13T03:21:36.040Z",
+   "checkedAt": "2026-12-14T04:17:12.938Z",
    "rating": 4.3,
-   "reviewCount": 5354,
+   "reviewCount": 5361,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2685,17 +2685,17 @@
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 149.99,
-   "referencePrice": 181.64,
+   "referencePrice": 181.11,
    "referenceSource": "avg90",
-   "saving": 31.65,
+   "saving": 31.12,
    "discountPct": 17,
    "publishedAt": "2026-12-08T05:12:22.733Z",
-   "checkedAt": "2026-12-13T04:17:10.158Z",
+   "checkedAt": "2026-12-14T04:18:11.217Z",
    "rating": 4.7,
-   "reviewCount": 838,
+   "reviewCount": 839,
    "categoryPath": [
     "Videogiochi",
     "PC"
