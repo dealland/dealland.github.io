@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T07:26:41+00:00",
+ "generatedAt": "2026-12-14T07:39:01+00:00",
  "offers": [
+  {
+   "asin": "B0DKCZ1PZZ",
+   "title": "TR Grand Vision 360 ARGB Bianco CPU AIO Cooler, sistema di raffreddamento ad acqua PC 360, display LCD IPS con risoluzione 480x480 e 3,4 pollici, per AM4 / AM5 e Intel LGA1700 / 1851, pompa alta",
+   "url": "https://www.amazon.it/dp/B0DKCZ1PZZ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/31yrw9IonFL._SX342_SY445_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 77.37,
+   "referencePrice": 96.72,
+   "referenceSource": "min30",
+   "saving": 19.35,
+   "discountPct": 20,
+   "publishedAt": "2026-12-14T07:37:57.923Z",
+   "checkedAt": "2026-12-14T07:37:57.923Z",
+   "rating": 4.7,
+   "reviewCount": 9,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0H7BBDZTR",
    "title": "Xiaomi TV F Pro 65,65 pollici (165 cm),4K UHD QLED,Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2, HDR10+, Modalità Game Boost 120Hz, MEMC, Controllo Vocale Alexa, Compatibile con AirPlay",
