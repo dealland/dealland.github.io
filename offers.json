@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T02:23:01+00:00",
+ "generatedAt": "2026-12-14T03:16:40+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -2185,17 +2185,17 @@
    "asin": "B0HM35C1RB",
    "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
    "url": "https://www.amazon.it/dp/B0HM35C1RB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY450_.jpg",
    "category": "Elettronica",
-   "price": 1486.41,
-   "referencePrice": 1681.31,
+   "price": 1486,
+   "referencePrice": 1677.86,
    "referenceSource": "avg90",
-   "saving": 194.9,
-   "discountPct": 12,
+   "saving": 191.86,
+   "discountPct": 11,
    "publishedAt": "2026-12-09T08:05:13.242Z",
-   "checkedAt": "2026-12-13T02:18:07.577Z",
-   "rating": 4.2,
-   "reviewCount": 17,
+   "checkedAt": "2026-12-14T03:16:03.673Z",
+   "rating": 4.1,
+   "reviewCount": 9,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2499,26 +2499,6 @@
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
-   ]
-  },
-  {
-   "asin": "B0CZY1LRT4",
-   "title": "Kobo Clara Colour | eReader | Display antiriflesso a colori E Ink Kaleido™ 3 da 6” | Modalità Scura| I Audiolibri | Impermeabile (Nero)",
-   "url": "https://www.amazon.it/dp/B0CZY1LRT4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51WLnH7dBqL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 169,
-   "referencePrice": 186.95,
-   "referenceSource": "avg90",
-   "saving": 17.95,
-   "discountPct": 10,
-   "publishedAt": "2026-12-08T11:23:56.140Z",
-   "checkedAt": "2026-12-13T02:15:33.591Z",
-   "rating": 4.6,
-   "reviewCount": 3024,
-   "categoryPath": [
-    "Elettronica",
-    "eBook Reader e accessori"
    ]
   },
   {
