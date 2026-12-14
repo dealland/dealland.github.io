@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:19:48+00:00",
+ "generatedAt": "2026-12-14T09:24:01+00:00",
  "offers": [
   {
    "asin": "B0DDQJLVJW",
@@ -308,14 +308,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71ESEeX38IL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 329.9,
-   "referencePrice": 379.24,
+   "referencePrice": 378.58,
    "referenceSource": "avg90",
-   "saving": 49.34,
+   "saving": 48.68,
    "discountPct": 13,
    "publishedAt": "2026-12-13T10:03:48.735Z",
-   "checkedAt": "2026-12-13T10:03:48.735Z",
+   "checkedAt": "2026-12-14T09:21:46.591Z",
    "rating": 4.4,
-   "reviewCount": 47,
+   "reviewCount": 50,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1344,18 +1344,18 @@
   {
    "asin": "B0GQM1RCYY",
    "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
-   "url": "https://www.amazon.it/dp/B0GQM1RCYY?th=1",
+   "url": "https://www.amazon.it/dp/B0GQM1RCYY",
    "imageUrl": "https://m.media-amazon.com/images/I/51EZgmWSn7L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 53.14,
+   "referencePrice": 52.92,
    "referenceSource": "avg90",
-   "saving": 13.15,
-   "discountPct": 25,
+   "saving": 12.93,
+   "discountPct": 24,
    "publishedAt": "2026-12-10T17:31:55.357Z",
-   "checkedAt": "2026-12-13T09:20:43.545Z",
+   "checkedAt": "2026-12-14T09:19:52.960Z",
    "rating": 4.4,
-   "reviewCount": 506,
+   "reviewCount": 514,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2104,7 +2104,7 @@
   {
    "asin": "B0DCW7MST8",
    "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7MST8",
+   "url": "https://www.amazon.it/dp/B0DCW7MST8?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81ONJ9yRT0L._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 34.99,
@@ -2113,9 +2113,9 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-13T09:29:54.716Z",
+   "checkedAt": "2026-12-14T09:20:56.650Z",
    "rating": 4.7,
-   "reviewCount": 122647,
+   "reviewCount": 122697,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
