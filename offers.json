@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:25:01+00:00",
+ "generatedAt": "2026-12-14T08:29:32+00:00",
  "offers": [
   {
    "asin": "B09BZBR45Y",
@@ -1083,9 +1083,9 @@
   },
   {
    "asin": "B0DYV9NTG5",
-   "title": "CORSAIR VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
+   "title": "Corsair VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
    "url": "https://www.amazon.it/dp/B0DYV9NTG5?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71DK+cbVYHL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71DK+cbVYHL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 89.99,
    "referencePrice": 101.94,
@@ -1093,9 +1093,9 @@
    "saving": 11.95,
    "discountPct": 12,
    "publishedAt": "2026-12-11T12:47:16.616Z",
-   "checkedAt": "2026-12-13T09:15:26.679Z",
+   "checkedAt": "2026-12-14T08:27:52.458Z",
    "rating": 4.2,
-   "reviewCount": 2564,
+   "reviewCount": 2571,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1384,18 +1384,18 @@
   {
    "asin": "B09Y9FJDG9",
    "title": "Fractal Design North Chalk White Tempered Glass Clear - Frontale in rovere - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
-   "url": "https://www.amazon.it/dp/B09Y9FJDG9",
-   "imageUrl": "https://m.media-amazon.com/images/I/71pH1e8YtBL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B09Y9FJDG9?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71pH1e8YtBL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 124.9,
-   "referencePrice": 150.69,
+   "referencePrice": 150.46,
    "referenceSource": "avg90",
-   "saving": 25.79,
+   "saving": 25.56,
    "discountPct": 17,
    "publishedAt": "2026-12-10T16:29:13.814Z",
-   "checkedAt": "2026-12-13T08:22:08.770Z",
+   "checkedAt": "2026-12-14T08:27:00.854Z",
    "rating": 4.8,
-   "reviewCount": 2611,
+   "reviewCount": 2612,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1908,12 +1908,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71HX4tIj-9L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 439,
-   "referencePrice": 566.95,
+   "referencePrice": 565.43,
    "referenceSource": "avg90",
-   "saving": 127.95,
-   "discountPct": 23,
+   "saving": 126.43,
+   "discountPct": 22,
    "publishedAt": "2026-12-09T14:22:55.331Z",
-   "checkedAt": "2026-12-13T08:21:17.584Z",
+   "checkedAt": "2026-12-14T08:25:55.895Z",
    "rating": 4.5,
    "reviewCount": 93,
    "categoryPath": [
