@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:21:49+00:00",
+ "generatedAt": "2026-12-14T14:25:51+00:00",
  "offers": [
   {
    "asin": "B0DJM91FMC",
@@ -1245,7 +1245,7 @@
    "asin": "B00009KH63",
    "title": "Kensington Mouse Trackball Expert con cavo, Ambidestro, Tracciamento Ottico",
    "url": "https://www.amazon.it/dp/B00009KH63",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX450_.jpg",
    "category": "Informatica",
    "price": 79.57,
    "referencePrice": 93.61,
@@ -1253,7 +1253,7 @@
    "saving": 14.04,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-13T14:15:33.555Z",
+   "checkedAt": "2026-12-14T14:22:02.262Z",
    "rating": 4.2,
    "reviewCount": 11179,
    "categoryPath": [
@@ -3219,26 +3219,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0CM28TPBY",
-   "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, Eye Saver Mode",
-   "url": "https://www.amazon.it/dp/B0CM28TPBY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81K5frPl3nL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 173,
-   "referencePrice": 196.27,
-   "referenceSource": "avg90",
-   "saving": 23.27,
-   "discountPct": 12,
-   "publishedAt": "2026-12-07T15:29:38.555Z",
-   "checkedAt": "2026-12-13T14:16:21.847Z",
-   "rating": 4.3,
-   "reviewCount": 1600,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
    ]
   },
   {
