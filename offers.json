@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T16:21:27+00:00",
+ "generatedAt": "2026-12-14T16:25:57+00:00",
  "offers": [
   {
    "asin": "B07R59FHVG",
@@ -868,12 +868,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71ktQo8kPVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 39.9,
-   "referencePrice": 62.28,
+   "referencePrice": 62.11,
    "referenceSource": "avg90",
-   "saving": 22.38,
+   "saving": 22.21,
    "discountPct": 36,
    "publishedAt": "2026-12-12T16:22:08.353Z",
-   "checkedAt": "2026-12-13T21:17:24.292Z",
+   "checkedAt": "2026-12-14T16:21:49.140Z",
    "rating": 4.3,
    "reviewCount": 4,
    "categoryPath": [
@@ -3244,8 +3244,8 @@
   {
    "asin": "B0C9PS1F87",
    "title": "Manfrotto Pro Light Cineloader Borsa a Spalla",
-   "url": "https://www.amazon.it/dp/B0C9PS1F87",
-   "imageUrl": "https://m.media-amazon.com/images/I/61AEX5funRL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0C9PS1F87?th=1&psc=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AEX5funRL._AC_SX385_.jpg",
    "category": "Elettronica",
    "price": 133,
    "referencePrice": 193.26,
@@ -3253,7 +3253,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-13T16:16:16.158Z",
+   "checkedAt": "2026-12-14T16:22:49.719Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
@@ -4453,9 +4453,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-13T16:17:15.212Z",
+   "checkedAt": "2026-12-14T16:23:50.867Z",
    "rating": 4.5,
-   "reviewCount": 2188,
+   "reviewCount": 2192,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
