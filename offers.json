@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T07:39:01+00:00",
+ "generatedAt": "2026-12-14T08:08:31+00:00",
  "offers": [
+  {
+   "asin": "B09BZBR45Y",
+   "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
+   "url": "https://www.amazon.it/dp/B09BZBR45Y",
+   "imageUrl": "https://m.media-amazon.com/images/I/71OmCujjvTL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 599.99,
+   "referencePrice": 892.66,
+   "referenceSource": "min30",
+   "saving": 292.67,
+   "discountPct": 33,
+   "publishedAt": "2026-12-14T08:05:57.490Z",
+   "checkedAt": "2026-12-14T08:05:57.490Z",
+   "rating": null,
+   "reviewCount": null,
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ]
+  },
   {
    "asin": "B0DKCZ1PZZ",
    "title": "TR Grand Vision 360 ARGB Bianco CPU AIO Cooler, sistema di raffreddamento ad acqua PC 360, display LCD IPS con risoluzione 480x480 e 3,4 pollici, per AM4 / AM5 e Intel LGA1700 / 1851, pompa alta",
