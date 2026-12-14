@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T12:28:52+00:00",
+ "generatedAt": "2026-12-14T12:49:38+00:00",
  "offers": [
+  {
+   "asin": "B084CJJRBW",
+   "title": "SanDisk MAX ENDURANCE Video Monitoring for Dashcams & Home Monitoring 256 GB microSDXC Memory Card + SD Adaptor 120,000 Hours Endurance, White",
+   "url": "https://www.amazon.it/dp/B084CJJRBW?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/614EEjka3-L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 121.55,
+   "referencePrice": 143.09,
+   "referenceSource": "avg90",
+   "saving": 21.54,
+   "discountPct": 15,
+   "publishedAt": "2026-12-14T12:46:28.704Z",
+   "checkedAt": "2026-12-14T12:46:28.704Z",
+   "rating": 4.8,
+   "reviewCount": 5107,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0H2XLCVLC",
    "title": "Baseus Bass EP10 Ultra Cuffie Bluetooth In-Ear con ANC",
