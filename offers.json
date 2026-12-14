@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T16:09:01+00:00",
+ "generatedAt": "2026-12-14T16:13:01+00:00",
  "offers": [
+  {
+   "asin": "B07R59FHVG",
+   "title": "PNY Performance Plus microSDHC card 32GB Class 10",
+   "url": "https://www.amazon.it/dp/B07R59FHVG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51397sF3bBL._AC_SY355_.jpg",
+   "category": "Informatica",
+   "price": 5.99,
+   "referencePrice": 11,
+   "referenceSource": "min30+avg90",
+   "saving": 5.01,
+   "discountPct": 46,
+   "publishedAt": "2026-12-14T16:11:29.072Z",
+   "checkedAt": "2026-12-14T16:11:29.072Z",
+   "rating": 4.3,
+   "reviewCount": 1892,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0GQHNCZBK",
    "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos",
