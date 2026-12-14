@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T07:01:40+00:00",
+ "generatedAt": "2026-12-14T07:18:01+00:00",
  "offers": [
+  {
+   "asin": "B0FT8TWR6Q",
+   "title": "Thermaltake Toughpower PT 1000W | ATX 3.1 | PCIe 5.1 | 80Plus Platin | Modulares Netzteil | Black",
+   "url": "https://www.amazon.it/dp/B0FT8TWR6Q?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Bkjcqic7L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 126.27,
+   "referencePrice": 161.33,
+   "referenceSource": "avg90",
+   "saving": 35.06,
+   "discountPct": 22,
+   "publishedAt": "2026-12-14T07:15:28.499Z",
+   "checkedAt": "2026-12-14T07:15:28.499Z",
+   "rating": 4.9,
+   "reviewCount": 35,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0GKHGCPCJ",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
@@ -1305,7 +1325,7 @@
    "asin": "B0DD3WC9MB",
    "title": "Cudy 4G N300 Wi-Fi Router, USB-C, Slot Nano SIM, OpenWRT, LT300",
    "url": "https://www.amazon.it/dp/B0DD3WC9MB",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 36.46,
    "referencePrice": 42.9,
@@ -1313,9 +1333,9 @@
    "saving": 6.44,
    "discountPct": 15,
    "publishedAt": "2026-12-10T16:45:11.429Z",
-   "checkedAt": "2026-12-13T07:16:27.440Z",
+   "checkedAt": "2026-12-14T07:16:23.402Z",
    "rating": 4.2,
-   "reviewCount": 1566,
+   "reviewCount": 1570,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -3236,26 +3256,6 @@
    "checkedAt": "2026-12-14T04:22:02.102Z",
    "rating": 4.1,
    "reviewCount": 356,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0FJGBYK8B",
-   "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio Argento",
-   "url": "https://www.amazon.it/dp/B0FJGBYK8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61+Cksd1P1L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 169.99,
-   "referencePrice": 223.28,
-   "referenceSource": "avg90",
-   "saving": 53.29,
-   "discountPct": 24,
-   "publishedAt": "2026-12-07T09:59:00.720Z",
-   "checkedAt": "2026-12-13T07:17:21.211Z",
-   "rating": 4.4,
-   "reviewCount": 1953,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
