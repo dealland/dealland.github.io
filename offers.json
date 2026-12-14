@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T06:19:31+00:00",
+ "generatedAt": "2026-12-14T06:23:59+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -282,26 +282,6 @@
    ]
   },
   {
-   "asin": "B0H349PF2F",
-   "title": "PHILIPS 55PQS8501/12 55 Inch Ambilight 4K QLED Smart TV",
-   "url": "https://www.amazon.it/dp/B0H349PF2F?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81KT0mQt-xL._AC_SX300_SY300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 435.16,
-   "referencePrice": 485.02,
-   "referenceSource": "avg90",
-   "saving": 49.86,
-   "discountPct": 10,
-   "publishedAt": "2026-12-13T07:13:57.064Z",
-   "checkedAt": "2026-12-13T07:13:57.064Z",
-   "rating": 4.1,
-   "reviewCount": 76,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0H62LV77B",
    "title": "Google Pixel 11 - Smartphone Android sbloccato - Nero ossidiana, 256GB",
    "url": "https://www.amazon.it/dp/B0H62LV77B?th=1",
@@ -324,16 +304,16 @@
   {
    "asin": "B0H296H2HV",
    "title": "Note 56 Plus Smartphone Android 16, 48GB+256GB/TF 2TB Cellulari, 50MP+8MP, 6150mAh Telefono Cellulare, 6.56\" 90Hz Octa-Core Telefoni, Face ID/4G Dual SIM/Widevine L1/NFC - Nero",
-   "url": "https://www.amazon.it/dp/B0H296H2HV?th=1",
+   "url": "https://www.amazon.it/dp/B0H296H2HV",
    "imageUrl": "https://m.media-amazon.com/images/I/71NN1o5Z6GL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 199.6,
+   "referencePrice": 199.17,
    "referenceSource": "avg90",
-   "saving": 29.61,
+   "saving": 29.18,
    "discountPct": 15,
    "publishedAt": "2026-12-13T06:23:30.700Z",
-   "checkedAt": "2026-12-13T06:23:30.700Z",
+   "checkedAt": "2026-12-14T06:20:01.808Z",
    "rating": 4.2,
    "reviewCount": 10,
    "categoryPath": [
@@ -1128,14 +1108,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61d2doM6U8L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 99.99,
-   "referencePrice": 120.68,
+   "referencePrice": 120.37,
    "referenceSource": "avg90",
-   "saving": 20.69,
+   "saving": 20.38,
    "discountPct": 17,
    "publishedAt": "2026-12-11T08:54:02.694Z",
-   "checkedAt": "2026-12-13T06:45:53.941Z",
+   "checkedAt": "2026-12-14T06:21:03.140Z",
    "rating": 4.5,
-   "reviewCount": 1886,
+   "reviewCount": 1894,
    "categoryPath": [
     "Informatica",
     "Accessori"
