@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T20:32:47+00:00",
+ "generatedAt": "2026-12-14T20:37:01+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -285,15 +285,15 @@
    "asin": "B0DPG7RN5M",
    "title": "GravaStar Sirius Plus ANC TWS Auricolari, Nero",
    "url": "https://www.amazon.it/dp/B0DPG7RN5M?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wIkFHEiyL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71wIkFHEiyL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 67.97,
-   "referencePrice": 99.89,
+   "referencePrice": 99.81,
    "referenceSource": "avg90",
-   "saving": 31.92,
+   "saving": 31.84,
    "discountPct": 32,
    "publishedAt": "2026-12-14T14:43:35.934Z",
-   "checkedAt": "2026-12-14T14:43:35.934Z",
+   "checkedAt": "2026-12-14T20:35:53.696Z",
    "rating": 4.1,
    "reviewCount": 722,
    "categoryPath": [
@@ -344,16 +344,16 @@
   {
    "asin": "B0H292R8ZZ",
    "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
-   "url": "https://www.amazon.it/dp/B0H292R8ZZ?th=1",
+   "url": "https://www.amazon.it/dp/B0H292R8ZZ",
    "imageUrl": "https://m.media-amazon.com/images/I/416iFobcY7L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 70.18,
-   "referencePrice": 112.69,
+   "referencePrice": 112.44,
    "referenceSource": "avg90",
-   "saving": 42.51,
+   "saving": 42.26,
    "discountPct": 38,
    "publishedAt": "2026-12-14T13:28:26.501Z",
-   "checkedAt": "2026-12-14T13:28:26.501Z",
+   "checkedAt": "2026-12-14T20:33:58.736Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -444,7 +444,7 @@
   {
    "asin": "B0HJX72N6B",
    "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0HJX72N6B?th=1",
+   "url": "https://www.amazon.it/dp/B0HJX72N6B",
    "imageUrl": "https://m.media-amazon.com/images/I/71p4MEeMbAL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 279.9,
@@ -453,7 +453,7 @@
    "saving": 90,
    "discountPct": 24,
    "publishedAt": "2026-12-14T12:12:57.740Z",
-   "checkedAt": "2026-12-14T12:12:57.740Z",
+   "checkedAt": "2026-12-14T20:36:44.793Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -602,26 +602,6 @@
    ]
   },
   {
-   "asin": "B0H7BBDZTR",
-   "title": "Xiaomi TV F Pro 65,65 pollici (165 cm),4K UHD QLED,Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2, HDR10+, Modalità Game Boost 120Hz, MEMC, Controllo Vocale Alexa, Compatibile con AirPlay",
-   "url": "https://www.amazon.it/dp/B0H7BBDZTR",
-   "imageUrl": "https://m.media-amazon.com/images/I/61nL5wKUI2L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 399.49,
-   "referencePrice": 598,
-   "referenceSource": "avg90",
-   "saving": 198.51,
-   "discountPct": 33,
-   "publishedAt": "2026-12-14T07:26:28.541Z",
-   "checkedAt": "2026-12-14T07:26:28.541Z",
-   "rating": null,
-   "reviewCount": null,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0FT8TWR6Q",
    "title": "Thermaltake Toughpower PT 1000W | ATX 3.1 | PCIe 5.1 | 80Plus Platin | Modulares Netzteil | Black",
    "url": "https://www.amazon.it/dp/B0FT8TWR6Q?th=1",
@@ -668,14 +648,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61xpxjNb18L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 125,
-   "referencePrice": 178.54,
+   "referencePrice": 177.9,
    "referenceSource": "avg90",
-   "saving": 53.54,
+   "saving": 52.9,
    "discountPct": 30,
    "publishedAt": "2026-12-14T00:27:34.515Z",
-   "checkedAt": "2026-12-14T00:27:34.515Z",
+   "checkedAt": "2026-12-14T20:34:53.863Z",
    "rating": 4.2,
-   "reviewCount": 993,
+   "reviewCount": 995,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
