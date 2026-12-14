@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:16:47+00:00",
+ "generatedAt": "2026-12-14T08:25:01+00:00",
  "offers": [
   {
    "asin": "B09BZBR45Y",
@@ -784,7 +784,7 @@
   {
    "asin": "B07TJB41BY",
    "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
-   "url": "https://www.amazon.it/dp/B07TJB41BY",
+   "url": "https://www.amazon.it/dp/B07TJB41BY?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71qyC7c27BL._AC_SY879_.jpg",
    "category": "Informatica",
    "price": 19.99,
@@ -793,9 +793,9 @@
    "saving": 5.41,
    "discountPct": 21,
    "publishedAt": "2026-12-12T09:09:57.074Z",
-   "checkedAt": "2026-12-13T08:19:25.384Z",
+   "checkedAt": "2026-12-14T08:23:59.194Z",
    "rating": 4.5,
-   "reviewCount": 11123,
+   "reviewCount": 11125,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -819,26 +819,6 @@
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B08KG289Q4",
-   "title": "Reolink 4K Telecamera PoE Esterno, Visione Notturna IR 30 metri, RLC-820A",
-   "url": "https://www.amazon.it/dp/B08KG289Q4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51ToQjmWiTL._AC_SX425_.jpg",
-   "category": "Elettronica",
-   "price": 75.99,
-   "referencePrice": 91.98,
-   "referenceSource": "avg90",
-   "saving": 15.99,
-   "discountPct": 17,
-   "publishedAt": "2026-12-12T08:56:45.698Z",
-   "checkedAt": "2026-12-13T08:17:43.486Z",
-   "rating": 4.4,
-   "reviewCount": 1039,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
    ]
   },
   {
@@ -2139,26 +2119,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0H7656PXT",
-   "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS Intel Core 7 350, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H7656PXT?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61kqTTyQeEL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 649,
-   "referencePrice": 831.01,
-   "referenceSource": "avg90",
-   "saving": 182.01,
-   "discountPct": 22,
-   "publishedAt": "2026-12-09T10:34:42.508Z",
-   "checkedAt": "2026-12-13T08:20:30.001Z",
-   "rating": 4.1,
-   "reviewCount": 13,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
    ]
   },
   {
