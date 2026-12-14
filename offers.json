@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T23:27:01+00:00",
+ "generatedAt": "2026-12-14T00:17:43+00:00",
  "offers": [
   {
    "asin": "B0GT124KCW",
@@ -2564,18 +2564,18 @@
   {
    "asin": "B086PKMZ21",
    "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
-   "url": "https://www.amazon.it/dp/B086PKMZ21?th=1",
+   "url": "https://www.amazon.it/dp/B086PKMZ21",
    "imageUrl": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 39.9,
-   "referencePrice": 49.2,
+   "referencePrice": 49.04,
    "referenceSource": "avg90",
-   "saving": 9.3,
+   "saving": 9.14,
    "discountPct": 19,
    "publishedAt": "2026-12-08T09:19:47.877Z",
-   "checkedAt": "2026-12-12T23:21:06.123Z",
+   "checkedAt": "2026-12-14T00:15:33.107Z",
    "rating": 4.5,
-   "reviewCount": 23682,
+   "reviewCount": 23698,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -3033,7 +3033,7 @@
    "saving": 18.06,
    "discountPct": 56,
    "publishedAt": "2026-12-07T14:08:21.685Z",
-   "checkedAt": "2026-12-12T23:21:52.880Z",
+   "checkedAt": "2026-12-14T00:16:18.527Z",
    "rating": 4.7,
    "reviewCount": 7,
    "categoryPath": [
@@ -3944,16 +3944,16 @@
   {
    "asin": "B0DQ4VW5H9",
    "title": "THERMALRIGHT Peerless Assassin 120 Digital ARGB Nero Dissipatore per CPU, Raffreddamento a Doppia Torre e Doppia Ventola, Dissipatore d'aria per CPU, Schermo Digitale, per AM4/AM5, Intel LGA1851/1700",
-   "url": "https://www.amazon.it/dp/B0DQ4VW5H9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41ll68q+7oL._SX342_SY445_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0DQ4VW5H9",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mARDGfJDL._SX342_.jpg",
    "category": "Informatica",
    "price": 38.32,
-   "referencePrice": 47.3,
+   "referencePrice": 47.19,
    "referenceSource": "avg90",
-   "saving": 8.98,
+   "saving": 8.87,
    "discountPct": 19,
    "publishedAt": "2026-12-07T00:09:31.038Z",
-   "checkedAt": "2026-12-12T23:34:02.145Z",
+   "checkedAt": "2026-12-14T00:17:21.876Z",
    "rating": 4.6,
    "reviewCount": 36,
    "categoryPath": [
