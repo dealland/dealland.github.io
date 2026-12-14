@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T10:27:01+00:00",
+ "generatedAt": "2026-12-14T10:31:01+00:00",
  "offers": [
+  {
+   "asin": "B07XZLN9KM",
+   "title": "PNY CS900 500GB SSD interno SATA III 2.5\"",
+   "url": "https://www.amazon.it/dp/B07XZLN9KM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61cyHqB+KmL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 60.99,
+   "referencePrice": 79.08,
+   "referenceSource": "avg90",
+   "saving": 18.09,
+   "discountPct": 23,
+   "publishedAt": "2026-12-14T10:29:19.270Z",
+   "checkedAt": "2026-12-14T10:29:19.270Z",
+   "rating": 4.6,
+   "reviewCount": 30882,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0CFFD1SZ1",
    "title": "TP-Link Archer TX20U Adattatore USB Wi-Fi 6 AX1800Mbps High-Gain PC",
