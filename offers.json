@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:21:35+00:00",
+ "generatedAt": "2026-12-14T23:16:01+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -748,12 +748,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/718eFB+cyIL._AC_SX450_.jpg",
    "category": "Videogiochi",
    "price": 99.82,
-   "referencePrice": 128.64,
+   "referencePrice": 128.22,
    "referenceSource": "avg90",
-   "saving": 28.82,
+   "saving": 28.4,
    "discountPct": 22,
    "publishedAt": "2026-12-13T13:50:03.358Z",
-   "checkedAt": "2026-12-13T20:38:32.750Z",
+   "checkedAt": "2026-12-14T23:15:55.320Z",
    "rating": 4.4,
    "reviewCount": 104,
    "categoryPath": [
@@ -964,18 +964,18 @@
   {
    "asin": "B0F2212RJR",
    "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
-   "url": "https://www.amazon.it/dp/B0F2212RJR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0F2212RJR",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY355_.jpg",
    "category": "Informatica",
    "price": 75.46,
-   "referencePrice": 100.26,
+   "referencePrice": 100.08,
    "referenceSource": "avg90",
-   "saving": 24.8,
+   "saving": 24.62,
    "discountPct": 25,
    "publishedAt": "2026-12-13T02:16:28.552Z",
-   "checkedAt": "2026-12-13T20:37:29.491Z",
+   "checkedAt": "2026-12-14T23:15:04.769Z",
    "rating": 4.4,
-   "reviewCount": 2554,
+   "reviewCount": 2556,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
