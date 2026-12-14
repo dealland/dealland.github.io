@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T13:22:53+00:00",
+ "generatedAt": "2026-12-14T13:27:01+00:00",
  "offers": [
   {
    "asin": "B084CJJRBW",
@@ -4448,14 +4448,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 31,
-   "referencePrice": 37.92,
+   "referencePrice": 37.79,
    "referenceSource": "avg90",
-   "saving": 6.92,
+   "saving": 6.79,
    "discountPct": 18,
    "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-13T13:18:14.364Z",
+   "checkedAt": "2026-12-14T13:23:52.806Z",
    "rating": 4.6,
-   "reviewCount": 294,
+   "reviewCount": 297,
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
