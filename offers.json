@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T12:24:41+00:00",
+ "generatedAt": "2026-12-14T12:28:52+00:00",
  "offers": [
+  {
+   "asin": "B0H2XLCVLC",
+   "title": "Baseus Bass EP10 Ultra Cuffie Bluetooth In-Ear con ANC",
+   "url": "https://www.amazon.it/dp/B0H2XLCVLC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51FwNAS5b-L._AC_SX466_.jpg",
+   "category": "Elettronica",
+   "price": 28.49,
+   "referencePrice": 32.29,
+   "referenceSource": "min30",
+   "saving": 3.8,
+   "discountPct": 12,
+   "publishedAt": "2026-12-14T12:25:25.841Z",
+   "checkedAt": "2026-12-14T12:25:25.841Z",
+   "rating": 3.9,
+   "reviewCount": 84,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0H2XT6H2Z",
    "title": "Baseus Bass EP10 Ultra Cuffie Bluetooth In-Ear con ANC",
