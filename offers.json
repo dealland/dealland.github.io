@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:20:06+00:00",
+ "generatedAt": "2026-12-14T23:24:21+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -1013,7 +1013,7 @@
    "saving": 90,
    "discountPct": 24,
    "publishedAt": "2026-12-12T17:54:59.357Z",
-   "checkedAt": "2026-12-13T21:18:19.717Z",
+   "checkedAt": "2026-12-14T23:20:43.723Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -1108,12 +1108,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81WylZCREML._AC_SX425_.jpg",
    "category": "Videogiochi",
    "price": 15.65,
-   "referencePrice": 23.82,
+   "referencePrice": 23.7,
    "referenceSource": "avg90",
-   "saving": 8.17,
+   "saving": 8.05,
    "discountPct": 34,
    "publishedAt": "2026-12-12T15:43:28.100Z",
-   "checkedAt": "2026-12-13T21:19:08.986Z",
+   "checkedAt": "2026-12-14T23:21:37.288Z",
    "rating": 4.1,
    "reviewCount": 72,
    "categoryPath": [
