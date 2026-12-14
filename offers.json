@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T16:17:16+00:00",
+ "generatedAt": "2026-12-14T16:21:27+00:00",
  "offers": [
   {
    "asin": "B07R59FHVG",
@@ -1624,16 +1624,16 @@
   {
    "asin": "B0GKHGX2G7",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Verde Acqua (9198)",
-   "url": "https://www.amazon.it/dp/B0GKHGX2G7?th=1",
+   "url": "https://www.amazon.it/dp/B0GKHGX2G7",
    "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 117.71,
+   "referencePrice": 117.43,
    "referenceSource": "avg90",
-   "saving": 17.72,
+   "saving": 17.44,
    "discountPct": 15,
    "publishedAt": "2026-12-10T20:49:24.611Z",
-   "checkedAt": "2026-12-13T15:18:34.391Z",
+   "checkedAt": "2026-12-14T16:18:13.942Z",
    "rating": 4.3,
    "reviewCount": 38,
    "categoryPath": [
@@ -3305,7 +3305,7 @@
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
    "url": "https://www.amazon.it/dp/B0F29V7L14?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71ma-P5-aLL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 51.38,
    "referencePrice": 61.37,
@@ -3313,7 +3313,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-13T16:09:33.052Z",
+   "checkedAt": "2026-12-14T16:20:48.631Z",
    "rating": 3.9,
    "reviewCount": 77,
    "categoryPath": [
@@ -3627,15 +3627,15 @@
    "url": "https://www.amazon.it/dp/B0CKTYFCJV?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
-   "price": 169.99,
-   "referencePrice": 197.48,
+   "price": 177.79,
+   "referencePrice": 197.19,
    "referenceSource": "avg90",
-   "saving": 27.49,
-   "discountPct": 14,
+   "saving": 19.4,
+   "discountPct": 10,
    "publishedAt": "2026-12-07T09:57:01.518Z",
-   "checkedAt": "2026-12-13T15:20:13.402Z",
+   "checkedAt": "2026-12-14T16:20:04.815Z",
    "rating": 4.4,
-   "reviewCount": 1953,
+   "reviewCount": 1955,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -4013,9 +4013,9 @@
    "saving": 16.92,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-13T15:19:26.967Z",
+   "checkedAt": "2026-12-14T16:19:01.196Z",
    "rating": 4.5,
-   "reviewCount": 10097,
+   "reviewCount": 10098,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
