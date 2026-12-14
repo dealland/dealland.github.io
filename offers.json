@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T18:23:30+00:00",
+ "generatedAt": "2026-12-14T18:44:21+00:00",
  "offers": [
+  {
+   "asin": "B0DCJZ3SW2",
+   "title": "HP Everyday Odyssey Gray Laptop Briefcase Unisex-Adulto",
+   "url": "https://www.amazon.it/dp/B0DCJZ3SW2?th=1&psc=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/913ZRQV+rPL._AC_SY500_.jpg",
+   "category": "Informatica",
+   "price": 16.99,
+   "referencePrice": 26.72,
+   "referenceSource": "avg90",
+   "saving": 9.73,
+   "discountPct": 36,
+   "publishedAt": "2026-12-14T18:41:22.761Z",
+   "checkedAt": "2026-12-14T18:41:22.761Z",
+   "rating": 4.7,
+   "reviewCount": 1064,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
