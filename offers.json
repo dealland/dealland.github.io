@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:18:27+00:00",
+ "generatedAt": "2026-12-14T04:22:41+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1116,26 +1116,6 @@
    "checkedAt": "2026-12-13T17:23:46.658Z",
    "rating": 4.6,
    "reviewCount": 3154,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B07RBMXVG2",
-   "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
-   "url": "https://www.amazon.it/dp/B07RBMXVG2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71RZNwAPk1L._AC_SY355_.jpg",
-   "category": "Informatica",
-   "price": 17.99,
-   "referencePrice": 23.9,
-   "referenceSource": "min30",
-   "saving": 5.91,
-   "discountPct": 25,
-   "publishedAt": "2026-12-11T09:06:31.472Z",
-   "checkedAt": "2026-12-13T04:19:51.457Z",
-   "rating": 4.5,
-   "reviewCount": 8508,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3273,7 +3253,7 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-13T05:15:23.607Z",
+   "checkedAt": "2026-12-14T04:22:02.102Z",
    "rating": 4.1,
    "reviewCount": 356,
    "categoryPath": [
@@ -3404,16 +3384,16 @@
   {
    "asin": "B09BFQDN61",
    "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61",
+   "url": "https://www.amazon.it/dp/B09BFQDN61?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 164.99,
-   "referencePrice": 203.52,
+   "referencePrice": 202.91,
    "referenceSource": "avg90",
-   "saving": 38.53,
+   "saving": 37.92,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-13T04:17:56.766Z",
+   "checkedAt": "2026-12-14T04:19:12.967Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
@@ -3925,15 +3905,15 @@
    "asin": "B0CC5F5Q7G",
    "title": "MSI MAG CORELIQUID E360 AIO CPU Liquid Cooler",
    "url": "https://www.amazon.it/dp/B0CC5F5Q7G?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41B7ItL+zKL._SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61eO7NLjW0L._SX342_.jpg",
    "category": "Informatica",
    "price": 76,
-   "referencePrice": 106.37,
+   "referencePrice": 105.87,
    "referenceSource": "avg90",
-   "saving": 30.37,
-   "discountPct": 29,
+   "saving": 29.87,
+   "discountPct": 28,
    "publishedAt": "2026-12-07T00:26:31.918Z",
-   "checkedAt": "2026-12-13T04:21:39.876Z",
+   "checkedAt": "2026-12-14T04:21:09.036Z",
    "rating": 4.7,
    "reviewCount": 290,
    "categoryPath": [
