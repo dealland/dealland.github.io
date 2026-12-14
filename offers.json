@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T05:20:51+00:00",
+ "generatedAt": "2026-12-14T05:24:58+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1368,12 +1368,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 262,
-   "referencePrice": 296.87,
+   "referencePrice": 296.34,
    "referenceSource": "avg90",
-   "saving": 34.87,
+   "saving": 34.34,
    "discountPct": 12,
    "publishedAt": "2026-12-10T14:00:24.467Z",
-   "checkedAt": "2026-12-13T05:20:50.220Z",
+   "checkedAt": "2026-12-14T05:21:06.211Z",
    "rating": 4.3,
    "reviewCount": 142,
    "categoryPath": [
@@ -2404,16 +2404,16 @@
   {
    "asin": "B00UPW8KE6",
    "title": "Trackting SMART V3 Europa - Antifurto GPS localizzatore per Auto e Moto",
-   "url": "https://www.amazon.it/dp/B00UPW8KE6",
+   "url": "https://www.amazon.it/dp/B00UPW8KE6?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 211.65,
-   "referencePrice": 237.47,
+   "referencePrice": 237.08,
    "referenceSource": "avg90",
-   "saving": 25.82,
+   "saving": 25.43,
    "discountPct": 11,
    "publishedAt": "2026-12-08T14:14:49.378Z",
-   "checkedAt": "2026-12-13T06:15:22.869Z",
+   "checkedAt": "2026-12-14T05:22:48.493Z",
    "rating": 4.6,
    "reviewCount": 1201,
    "categoryPath": [
@@ -3864,18 +3864,18 @@
   {
    "asin": "B07RYKZ6NK",
    "title": "Kensington Supporto per monitor scrivania ergonomico fino a 32\" e 20 kg",
-   "url": "https://www.amazon.it/dp/B07RYKZ6NK",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07RYKZ6NK?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 21.99,
-   "referencePrice": 29.81,
+   "referencePrice": 29.7,
    "referenceSource": "avg90",
-   "saving": 7.82,
+   "saving": 7.71,
    "discountPct": 26,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-13T05:21:42.675Z",
+   "checkedAt": "2026-12-14T05:21:54.285Z",
    "rating": 4.7,
-   "reviewCount": 845,
+   "reviewCount": 847,
    "categoryPath": [
     "Informatica",
     "Accessori"
