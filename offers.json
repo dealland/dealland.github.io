@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-14T18:19:01+00:00",
+ "generatedAt": "2026-12-14T18:23:30+00:00",
  "offers": [
+  {
+   "asin": "B07TNQXQ6N",
+   "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
+   "url": "https://www.amazon.it/dp/B07TNQXQ6N?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 34.99,
+   "referencePrice": 44.99,
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 22,
+   "publishedAt": "2026-12-14T18:23:07.993Z",
+   "checkedAt": "2026-12-14T18:23:07.993Z",
+   "rating": 4.6,
+   "reviewCount": 3156,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
+  {
+   "asin": "B0DQTZ4CXR",
+   "title": "Samsung Memorie MB-MD512SA Sonic PRO Plus Scheda MicroSD per Console Gaming, Action Cam e Droni da 512GB, UHS-I U3, Fino a 180MB/s",
+   "url": "https://www.amazon.it/dp/B0DQTZ4CXR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71KfWIFm48L._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 99.99,
+   "referencePrice": 135.42,
+   "referenceSource": "avg90",
+   "saving": 35.43,
+   "discountPct": 26,
+   "publishedAt": "2026-12-14T18:19:13.765Z",
+   "checkedAt": "2026-12-14T18:19:13.765Z",
+   "rating": 4.7,
+   "reviewCount": 8903,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0GDWJV1TG",
    "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
@@ -1562,26 +1602,6 @@
    ]
   },
   {
-   "asin": "B07TNQXQ6N",
-   "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
-   "url": "https://www.amazon.it/dp/B07TNQXQ6N",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 37.99,
-   "referencePrice": 44.99,
-   "referenceSource": "min30",
-   "saving": 7,
-   "discountPct": 16,
-   "publishedAt": "2026-12-11T09:07:26.271Z",
-   "checkedAt": "2026-12-13T17:23:46.658Z",
-   "rating": 4.6,
-   "reviewCount": 3154,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B0FHHSZ8WM",
    "title": "Logitech MX Master 4, mouse wireless ergonomico",
    "url": "https://www.amazon.it/dp/B0FHHSZ8WM?th=1",
@@ -2613,9 +2633,9 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-13T17:22:49.466Z",
+   "checkedAt": "2026-12-14T18:22:06.420Z",
    "rating": 4.3,
-   "reviewCount": 1740,
+   "reviewCount": 1741,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2624,8 +2644,8 @@
   {
    "asin": "B0B82MS3S4",
    "title": "Lowepro Trekker Lite HP 100, Zaino per Macchina Fotografica Compatto con Tasca per Tablet, Borsa per Fotocamere Mirrorless con Sensore a Goccia, Sistema di Compressione UltraCinch, Nero",
-   "url": "https://www.amazon.it/dp/B0B82MS3S4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0B82MS3S4",
+   "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44,
    "referencePrice": 55,
@@ -2633,7 +2653,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-13T17:22:02.836Z",
+   "checkedAt": "2026-12-14T18:21:03.494Z",
    "rating": 4.2,
    "reviewCount": 105,
    "categoryPath": [
@@ -4008,14 +4028,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 329,
-   "referencePrice": 379.05,
+   "referencePrice": 378.46,
    "referenceSource": "avg90",
-   "saving": 50.05,
+   "saving": 49.46,
    "discountPct": 13,
    "publishedAt": "2026-12-07T08:22:15.880Z",
-   "checkedAt": "2026-12-13T17:21:04.457Z",
-   "rating": 4.2,
-   "reviewCount": 3322,
+   "checkedAt": "2026-12-14T18:20:11.539Z",
+   "rating": 4.3,
+   "reviewCount": 3331,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
