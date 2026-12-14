@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-14T15:27:41+00:00",
+ "generatedAt": "2026-12-14T15:31:56+00:00",
  "offers": [
+  {
+   "asin": "B0GQHGGWHX",
+   "title": "TCL 55V6D – Smart TV 4K HDR10+ da 55\" con Fire TV e Dolby Atmos",
+   "url": "https://www.amazon.it/dp/B0GQHGGWHX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71IkxLA7YgL._AC_SX450_.jpg",
+   "category": "Elettronica",
+   "price": 299.9,
+   "referencePrice": 332.25,
+   "referenceSource": "avg90",
+   "saving": 32.35,
+   "discountPct": 10,
+   "publishedAt": "2026-12-14T15:29:08.508Z",
+   "checkedAt": "2026-12-14T15:29:08.508Z",
+   "rating": 4.1,
+   "reviewCount": 192,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
+  {
+   "asin": "B0GQHFQC2X",
+   "title": "TCL 50V6D – Smart TV 4K HDR10+ da 50\" con Fire TV e Dolby Atmos",
+   "url": "https://www.amazon.it/dp/B0GQHFQC2X?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71-RAtjz3WL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 279.9,
+   "referencePrice": 326.88,
+   "referenceSource": "avg90",
+   "saving": 46.98,
+   "discountPct": 14,
+   "publishedAt": "2026-12-14T15:28:15.116Z",
+   "checkedAt": "2026-12-14T15:28:15.116Z",
+   "rating": 4.1,
+   "reviewCount": 192,
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ]
+  },
   {
    "asin": "B0DPG7RN5M",
    "title": "GravaStar Sirius Plus ANC TWS Auricolari, Nero",
