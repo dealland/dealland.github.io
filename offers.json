@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:08:31+00:00",
+ "generatedAt": "2026-12-14T08:16:47+00:00",
  "offers": [
   {
    "asin": "B09BZBR45Y",
@@ -2028,12 +2028,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 131.89,
+   "referencePrice": 131.34,
    "referenceSource": "avg90",
-   "saving": 41.9,
-   "discountPct": 32,
+   "saving": 41.35,
+   "discountPct": 31,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-13T08:16:44.563Z",
+   "checkedAt": "2026-12-14T08:16:13.723Z",
    "rating": 4.5,
    "reviewCount": 2,
    "categoryPath": [
@@ -2884,7 +2884,7 @@
   {
    "asin": "B0HBR8YSKG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B0HBR8YSKG",
+   "url": "https://www.amazon.it/dp/B0HBR8YSKG?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
@@ -2893,9 +2893,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-13T07:48:51.768Z",
+   "checkedAt": "2026-12-14T08:15:28.330Z",
    "rating": 4.5,
-   "reviewCount": 341,
+   "reviewCount": 353,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
