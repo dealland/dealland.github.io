@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T12:20:37+00:00",
+ "generatedAt": "2026-12-14T12:24:41+00:00",
  "offers": [
+  {
+   "asin": "B0H2XT6H2Z",
+   "title": "Baseus Bass EP10 Ultra Cuffie Bluetooth In-Ear con ANC",
+   "url": "https://www.amazon.it/dp/B0H2XT6H2Z?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/41eCwx8U28L._AC_SX466_.jpg",
+   "category": "Elettronica",
+   "price": 28.49,
+   "referencePrice": 32.29,
+   "referenceSource": "min30",
+   "saving": 3.8,
+   "discountPct": 12,
+   "publishedAt": "2026-12-14T12:24:27.514Z",
+   "checkedAt": "2026-12-14T12:24:27.514Z",
+   "rating": 3.9,
+   "reviewCount": 84,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0HJX72N6B",
    "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
@@ -1004,8 +1024,8 @@
   {
    "asin": "B0HJTYDRV3",
    "title": "Smartwatch Bambini 4G con Videochiamata e GPS, SOS, Impermeabile, Messaggi Vocali, Modalità Scuola, Controllo Genitori, Sveglia, Foto, Calcolatrice, Calendario – Regalo per Bambini 4-15 Anni",
-   "url": "https://www.amazon.it/dp/B0HJTYDRV3?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61i7zMhduRL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HJTYDRV3",
+   "imageUrl": "https://m.media-amazon.com/images/I/61i7zMhduRL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 49.99,
    "referencePrice": 58.18,
@@ -1013,9 +1033,9 @@
    "saving": 8.19,
    "discountPct": 14,
    "publishedAt": "2026-12-11T19:22:45.033Z",
-   "checkedAt": "2026-12-13T11:25:42.387Z",
+   "checkedAt": "2026-12-14T12:21:00.769Z",
    "rating": 4.3,
-   "reviewCount": 2759,
+   "reviewCount": 2761,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2445,7 +2465,7 @@
    "asin": "B0F8B3Y9TS",
    "title": "TP-Link WiFi 7 Deco BE25-Outdoor Sistema Mesh BE3600Mbps, PoE, IP65, 1pz",
    "url": "https://www.amazon.it/dp/B0F8B3Y9TS",
-   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 129.99,
    "referencePrice": 149.99,
@@ -2453,9 +2473,9 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-08T17:33:17.113Z",
-   "checkedAt": "2026-12-13T12:15:25.155Z",
+   "checkedAt": "2026-12-14T12:22:58.880Z",
    "rating": 4.5,
-   "reviewCount": 160,
+   "reviewCount": 161,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2784,8 +2804,8 @@
   {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0DCW7JKGF",
+   "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 49.17,
    "referencePrice": 70,
@@ -2793,9 +2813,9 @@
    "saving": 20.83,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-13T11:58:25.630Z",
+   "checkedAt": "2026-12-14T12:21:58.579Z",
    "rating": 4.7,
-   "reviewCount": 2218,
+   "reviewCount": 2227,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
