@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T14:25:51+00:00",
+ "generatedAt": "2026-12-14T14:46:31+00:00",
  "offers": [
+  {
+   "asin": "B0DPG7RN5M",
+   "title": "GravaStar Sirius Plus ANC TWS Auricolari, Nero",
+   "url": "https://www.amazon.it/dp/B0DPG7RN5M?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71wIkFHEiyL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 67.97,
+   "referencePrice": 99.89,
+   "referenceSource": "avg90",
+   "saving": 31.92,
+   "discountPct": 32,
+   "publishedAt": "2026-12-14T14:43:35.934Z",
+   "checkedAt": "2026-12-14T14:43:35.934Z",
+   "rating": 4.1,
+   "reviewCount": 722,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0DJM91FMC",
    "title": "XIAOMI TV MAX 100 2025 Google TV 100 Inch QLED 144Hz Smart TV Dolby Vision",
