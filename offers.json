@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T17:20:31+00:00",
+ "generatedAt": "2026-12-14T17:24:53+00:00",
  "offers": [
+  {
+   "asin": "B0GDWJV1TG",
+   "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
+   "url": "https://www.amazon.it/dp/B0GDWJV1TG",
+   "imageUrl": "https://m.media-amazon.com/images/I/71pC-hLIHdL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 89.99,
+   "referencePrice": 101.54,
+   "referenceSource": "avg90",
+   "saving": 11.55,
+   "discountPct": 11,
+   "publishedAt": "2026-12-14T17:24:42.387Z",
+   "checkedAt": "2026-12-14T17:24:42.387Z",
+   "rating": 4.5,
+   "reviewCount": 2166,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B0D8J8QC3Q",
    "title": "HP 480 Mouse Comfort, Connessione Bluetooth 5.3, Sensore Ottico da 4000 DPI, 6 Pulsanti Programmabili, Rotella Inclinabile, Durata Batteria fino a 10 Mesi, Windows 10, 11 e macOS, Nero",
@@ -1184,8 +1204,8 @@
   {
    "asin": "B0HDSL3QSL",
    "title": "Acer MSC100 Scheda di memoria Micro SDXC da 256 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 50 MB/s in scrittura, per giochi NS/GoPro/Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0HDSL3QSL?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51XVAcXAfvL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0HDSL3QSL",
+   "imageUrl": "https://m.media-amazon.com/images/I/51XVAcXAfvL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 42.99,
    "referencePrice": 56.99,
@@ -1193,9 +1213,9 @@
    "saving": 14,
    "discountPct": 25,
    "publishedAt": "2026-12-12T09:08:12.532Z",
-   "checkedAt": "2026-12-13T16:32:50.863Z",
+   "checkedAt": "2026-12-14T17:21:10.199Z",
    "rating": 4.5,
-   "reviewCount": 122,
+   "reviewCount": 127,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2628,14 +2648,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/515Qr+OxOCL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 99,
-   "referencePrice": 115.54,
+   "referencePrice": 115.45,
    "referenceSource": "avg90",
-   "saving": 16.54,
+   "saving": 16.45,
    "discountPct": 14,
    "publishedAt": "2026-12-08T18:36:52.677Z",
-   "checkedAt": "2026-12-13T17:16:09.142Z",
-   "rating": 4.5,
-   "reviewCount": 1343,
+   "checkedAt": "2026-12-14T17:22:54.094Z",
+   "rating": 4.6,
+   "reviewCount": 1344,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -3787,15 +3807,15 @@
    "url": "https://www.amazon.it/dp/B0DP5FBV4P?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 204.5,
-   "referencePrice": 254.64,
+   "price": 209.99,
+   "referencePrice": 254.12,
    "referenceSource": "avg90",
-   "saving": 50.14,
-   "discountPct": 20,
+   "saving": 44.13,
+   "discountPct": 17,
    "publishedAt": "2026-12-07T08:43:12.338Z",
-   "checkedAt": "2026-12-13T17:13:34.064Z",
+   "checkedAt": "2026-12-14T17:22:01.161Z",
    "rating": 4.7,
-   "reviewCount": 337,
+   "reviewCount": 338,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
