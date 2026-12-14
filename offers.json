@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:16:01+00:00",
+ "generatedAt": "2026-12-14T23:20:06+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -845,15 +845,15 @@
    "asin": "B0DF2HN3FM",
    "title": "NOVOO Docking Station USB-C 10-in-1, Triplo Display 4K 60Hz, PD 100W, SD/TF",
    "url": "https://www.amazon.it/dp/B0DF2HN3FM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71WbkzEKGvL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71WbkzEKGvL._AC_SX466_.jpg",
    "category": "Informatica",
    "price": 29.26,
-   "referencePrice": 41.25,
+   "referencePrice": 41.02,
    "referenceSource": "avg90",
-   "saving": 11.99,
+   "saving": 11.76,
    "discountPct": 29,
    "publishedAt": "2026-12-13T09:40:55.894Z",
-   "checkedAt": "2026-12-13T20:39:18.205Z",
+   "checkedAt": "2026-12-14T23:16:46.874Z",
    "rating": 4.1,
    "reviewCount": 27,
    "categoryPath": [
@@ -1133,7 +1133,7 @@
    "saving": 47.22,
    "discountPct": 32,
    "publishedAt": "2026-12-12T13:44:59.985Z",
-   "checkedAt": "2026-12-13T21:15:32.936Z",
+   "checkedAt": "2026-12-14T23:18:44.820Z",
    "rating": 4.3,
    "reviewCount": 823,
    "categoryPath": [
@@ -1145,7 +1145,7 @@
    "asin": "B0H44H5QPH",
    "title": "Xiaomi TV F 65 2026,165 cm (65 pollici), 4K UHD Smart TV,Fire TV",
    "url": "https://www.amazon.it/dp/B0H44H5QPH",
-   "imageUrl": "https://m.media-amazon.com/images/I/61daJUoO0zL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61daJUoO0zL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 449,
    "referencePrice": 589,
@@ -1153,7 +1153,7 @@
    "saving": 140,
    "discountPct": 24,
    "publishedAt": "2026-12-12T13:06:19.141Z",
-   "checkedAt": "2026-12-13T21:16:22.308Z",
+   "checkedAt": "2026-12-14T23:19:42.064Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -3465,7 +3465,7 @@
    "asin": "B0DT1L6R8N",
    "title": "TP-Link Archer NX600 Router 5G con Sim WiFi 6 AX3600 Porta 2.5G Gigabit",
    "url": "https://www.amazon.it/dp/B0DT1L6R8N",
-   "imageUrl": "https://m.media-amazon.com/images/I/51unIt9drcL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51unIt9drcL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 269.99,
    "referencePrice": 299.99,
@@ -3473,9 +3473,9 @@
    "saving": 30,
    "discountPct": 10,
    "publishedAt": "2026-12-07T13:18:51.984Z",
-   "checkedAt": "2026-12-13T20:42:33.022Z",
+   "checkedAt": "2026-12-14T23:17:47.432Z",
    "rating": 4.4,
-   "reviewCount": 502,
+   "reviewCount": 503,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
