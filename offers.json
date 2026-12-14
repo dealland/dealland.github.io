@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T03:20:41+00:00",
+ "generatedAt": "2026-12-14T03:24:55+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -1464,18 +1464,18 @@
   {
    "asin": "B0GY8F68S5",
    "title": "Insta360 Luna Pro - Videocamera per vlog 8K con obiettivo Leica, Nero notte",
-   "url": "https://www.amazon.it/dp/B0GY8F68S5",
+   "url": "https://www.amazon.it/dp/B0GY8F68S5?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/61cgomLeB3L._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 449,
-   "referencePrice": 513.5,
+   "referencePrice": 512.58,
    "referenceSource": "avg90",
-   "saving": 64.5,
-   "discountPct": 13,
+   "saving": 63.58,
+   "discountPct": 12,
    "publishedAt": "2026-12-10T12:27:14.364Z",
-   "checkedAt": "2026-12-13T03:17:20.672Z",
+   "checkedAt": "2026-12-14T03:21:50.619Z",
    "rating": 4.6,
-   "reviewCount": 262,
+   "reviewCount": 266,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -4245,17 +4245,17 @@
    "asin": "B0CX93RKQX",
    "title": "JBL Clip 5, Speaker Bluetooth Portatile, Blu",
    "url": "https://www.amazon.it/dp/B0CTNMJL8G?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81XHCKho2ML._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81XHCKho2ML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 70.31,
+   "referencePrice": 70,
    "referenceSource": "avg90",
-   "saving": 25.32,
+   "saving": 25.01,
    "discountPct": 36,
    "publishedAt": "2026-12-04T17:50:59.389Z",
-   "checkedAt": "2026-12-13T03:16:17.816Z",
+   "checkedAt": "2026-12-14T03:20:52.591Z",
    "rating": 4.7,
-   "reviewCount": 7777,
+   "reviewCount": 7787,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
