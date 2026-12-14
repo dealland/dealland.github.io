@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:58:43+00:00",
+ "generatedAt": "2026-12-14T09:15:41+00:00",
  "offers": [
   {
    "asin": "B0DDQJLVJW",
@@ -1724,18 +1724,18 @@
   {
    "asin": "B0DG9X4WHW",
    "title": "HyperX QuadCast 2 S, Microfono USB-C, 32 bit/192 kHz, 100+ LED aRGB, Nero",
-   "url": "https://www.amazon.it/dp/B0DG9X4WHW?th=1",
+   "url": "https://www.amazon.it/dp/B0DG9X4WHW",
    "imageUrl": "https://m.media-amazon.com/images/I/61Nkf82yQML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 141.36,
-   "referencePrice": 160.71,
+   "referencePrice": 160.49,
    "referenceSource": "avg90",
-   "saving": 19.35,
+   "saving": 19.13,
    "discountPct": 12,
    "publishedAt": "2026-12-09T21:02:14.755Z",
-   "checkedAt": "2026-12-13T09:16:16.050Z",
+   "checkedAt": "2026-12-14T09:15:27.926Z",
    "rating": 4.6,
-   "reviewCount": 37856,
+   "reviewCount": 37861,
    "categoryPath": [
     "Informatica",
     "Accessori"
