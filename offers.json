@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T05:12:41+00:00",
+ "generatedAt": "2026-12-14T05:16:43+00:00",
  "offers": [
   {
    "asin": "B0GK2F8137",
@@ -3233,9 +3233,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-13T05:17:14.487Z",
+   "checkedAt": "2026-12-14T05:16:22.846Z",
    "rating": 4.6,
-   "reviewCount": 1390,
+   "reviewCount": 1392,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -4204,16 +4204,16 @@
   {
    "asin": "B0FLK3WVPS",
    "title": "GMKtec AMD Ryzen 7 Mini PC W-11 Pro 7730U(Aggiornato 7430U/ 5825U) (8 C/16 T 4,50 GHz), M5 Ultra Dual LAN 2.5G Mini Computer, 16GB DDR4 RAM+1TB PCIe-SSD, WiFi 6, USB 3.2, USB-C, BT 5.2, DP, HDMI",
-   "url": "https://www.amazon.it/dp/B0FNM2KG6R?th=1",
+   "url": "https://www.amazon.it/dp/B0FLK3WVPS",
    "imageUrl": "https://m.media-amazon.com/images/I/61chNFc4D6L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 539.96,
-   "referencePrice": 695.8,
+   "referencePrice": 694.73,
    "referenceSource": "avg90",
-   "saving": 155.84,
+   "saving": 154.77,
    "discountPct": 22,
    "publishedAt": "2026-12-04T17:57:58.444Z",
-   "checkedAt": "2026-12-13T05:16:15.536Z",
+   "checkedAt": "2026-12-14T05:15:27.469Z",
    "rating": 4.8,
    "reviewCount": 32,
    "categoryPath": [
