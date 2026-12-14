@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-14T18:44:21+00:00",
+ "generatedAt": "2026-12-14T18:48:30+00:00",
  "offers": [
+  {
+   "asin": "B0DS4DPJNP",
+   "title": "Polaroid - Now Generazione 3 - Fotocamera istantanea - Bianco (9155)",
+   "url": "https://www.amazon.it/dp/B0DS4DPJNP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/617wROA2POL._AC_SX425_.jpg",
+   "category": "Elettronica",
+   "price": 99.49,
+   "referencePrice": 111.79,
+   "referenceSource": "avg90",
+   "saving": 12.3,
+   "discountPct": 11,
+   "publishedAt": "2026-12-14T18:46:58.066Z",
+   "checkedAt": "2026-12-14T18:46:58.066Z",
+   "rating": 4.4,
+   "reviewCount": 397,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0DCJZ3SW2",
    "title": "HP Everyday Odyssey Gray Laptop Briefcase Unisex-Adulto",
@@ -1704,16 +1724,16 @@
   {
    "asin": "B0GKHGX2G7",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Verde Acqua (9198)",
-   "url": "https://www.amazon.it/dp/B0GKHGX2G7",
-   "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0GKHGX2G7?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 117.43,
+   "referencePrice": 117.41,
    "referenceSource": "avg90",
-   "saving": 17.44,
+   "saving": 17.42,
    "discountPct": 15,
    "publishedAt": "2026-12-10T20:49:24.611Z",
-   "checkedAt": "2026-12-14T16:18:13.942Z",
+   "checkedAt": "2026-12-14T18:45:57.949Z",
    "rating": 4.3,
    "reviewCount": 38,
    "categoryPath": [
