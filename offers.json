@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T16:32:01+00:00",
+ "generatedAt": "2026-12-15T17:17:51+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -1182,26 +1182,6 @@
    ]
   },
   {
-   "asin": "B0D8QHDQ1N",
-   "title": "Fossil Orologio Carraway da uomo, Movimento al quarzo a tre lancette con cinturino in pelle o acciaio inossidabile",
-   "url": "https://www.amazon.it/dp/B0D8QHDQ1N?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qN-KIogYL._AC_SX522_.jpg",
-   "category": "Elettronica",
-   "price": 118.35,
-   "referencePrice": 145.86,
-   "referenceSource": "avg90",
-   "saving": 27.51,
-   "discountPct": 19,
-   "publishedAt": "2026-12-13T15:08:33.213Z",
-   "checkedAt": "2026-12-14T15:20:05.919Z",
-   "rating": 4.6,
-   "reviewCount": 124,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ]
-  },
-  {
    "asin": "B096D9XCHC",
    "title": "GLORIOUS GMMK 2 Compact 65% Tastiera (Bianco) - ES QWERTY",
    "url": "https://www.amazon.it/dp/B096D9XCHC?th=1",
@@ -2133,7 +2113,7 @@
    "saving": 98,
    "discountPct": 16,
    "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-14T15:17:22.105Z",
+   "checkedAt": "2026-12-15T17:15:28.574Z",
    "rating": 4,
    "reviewCount": 8,
    "categoryPath": [
@@ -2319,26 +2299,6 @@
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B07L953VTQ",
-   "title": "Sega Mega Drive Classics Nsw - Nintendo Switch",
-   "url": "https://www.amazon.it/dp/B07L953VTQ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Gnc54sOTL._AC_SY550_.jpg",
-   "category": "Videogiochi",
-   "price": 19.99,
-   "referencePrice": 28.53,
-   "referenceSource": "avg90",
-   "saving": 8.54,
-   "discountPct": 30,
-   "publishedAt": "2026-12-10T11:25:08.552Z",
-   "checkedAt": "2026-12-14T15:18:19.542Z",
-   "rating": 4.5,
-   "reviewCount": 1630,
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch"
    ]
   },
   {
