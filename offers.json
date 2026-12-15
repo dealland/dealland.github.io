@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:26:01+00:00",
+ "generatedAt": "2026-12-15T18:16:40+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -699,26 +699,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B07R59FHVG",
-   "title": "PNY Performance Plus microSDHC card 32GB Class 10",
-   "url": "https://www.amazon.it/dp/B07R59FHVG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51397sF3bBL._AC_SY355_.jpg",
-   "category": "Informatica",
-   "price": 5.99,
-   "referencePrice": 11,
-   "referenceSource": "min30+avg90",
-   "saving": 5.01,
-   "discountPct": 46,
-   "publishedAt": "2026-12-14T16:11:29.072Z",
-   "checkedAt": "2026-12-14T16:11:29.072Z",
-   "rating": 4.3,
-   "reviewCount": 1892,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
@@ -3999,26 +3979,6 @@
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
-   ]
-  },
-  {
-   "asin": "B0F671CKSW",
-   "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
-   "url": "https://www.amazon.it/dp/B0F671CKSW",
-   "imageUrl": "https://m.media-amazon.com/images/I/51DpRCzgUPL._AC_SX425_.jpg",
-   "category": "Elettronica",
-   "price": 79,
-   "referencePrice": 98.41,
-   "referenceSource": "avg90",
-   "saving": 19.41,
-   "discountPct": 20,
-   "publishedAt": "2026-12-07T07:57:45.246Z",
-   "checkedAt": "2026-12-14T16:07:19.232Z",
-   "rating": 4.4,
-   "reviewCount": 395,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
    ]
   },
   {
