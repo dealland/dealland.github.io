@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:15:31+00:00",
+ "generatedAt": "2026-12-15T14:19:41+00:00",
  "offers": [
   {
    "asin": "B0FJY461CJ",
@@ -833,7 +833,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:25:25.841Z",
-   "checkedAt": "2026-12-14T12:25:25.841Z",
+   "checkedAt": "2026-12-15T14:19:22.484Z",
    "rating": 3.9,
    "reviewCount": 84,
    "categoryPath": [
@@ -853,7 +853,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:24:27.514Z",
-   "checkedAt": "2026-12-14T12:24:27.514Z",
+   "checkedAt": "2026-12-15T14:17:26.853Z",
    "rating": 3.9,
    "reviewCount": 84,
    "categoryPath": [
@@ -3105,7 +3105,7 @@
    "asin": "B0F8B3Y9TS",
    "title": "TP-Link WiFi 7 Deco BE25-Outdoor Sistema Mesh BE3600Mbps, PoE, IP65, 1pz",
    "url": "https://www.amazon.it/dp/B0F8B3Y9TS",
-   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61rEBBthY1L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 129.99,
    "referencePrice": 149.99,
@@ -3113,9 +3113,9 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-08T17:33:17.113Z",
-   "checkedAt": "2026-12-14T12:22:58.880Z",
+   "checkedAt": "2026-12-15T14:16:24.940Z",
    "rating": 4.5,
-   "reviewCount": 161,
+   "reviewCount": 163,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
