@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:42:41+00:00",
+ "generatedAt": "2026-12-15T21:16:05+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -479,26 +479,6 @@
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0DCJZ3SW2",
-   "title": "HP Everyday Odyssey Gray Laptop Briefcase Unisex-Adulto",
-   "url": "https://www.amazon.it/dp/B0DCJZ3SW2?th=1&psc=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/913ZRQV+rPL._AC_SY500_.jpg",
-   "category": "Informatica",
-   "price": 16.99,
-   "referencePrice": 26.72,
-   "referenceSource": "avg90",
-   "saving": 9.73,
-   "discountPct": 36,
-   "publishedAt": "2026-12-14T18:41:22.761Z",
-   "checkedAt": "2026-12-14T18:41:22.761Z",
-   "rating": 4.7,
-   "reviewCount": 1064,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
