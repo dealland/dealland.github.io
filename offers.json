@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:15:49+00:00",
+ "generatedAt": "2026-12-15T09:19:51+00:00",
  "offers": [
   {
    "asin": "B0CVBD37D9",
@@ -693,7 +693,7 @@
    "saving": 19.35,
    "discountPct": 20,
    "publishedAt": "2026-12-14T07:37:57.923Z",
-   "checkedAt": "2026-12-14T07:37:57.923Z",
+   "checkedAt": "2026-12-15T09:18:09.441Z",
    "rating": 4.7,
    "reviewCount": 9,
    "categoryPath": [
@@ -1004,18 +1004,18 @@
   {
    "asin": "B0GC55M6QT",
    "title": "Smartphone Android TCL NXTPAPER 70 Pro 5G, Smartphone con display NXTPAPER 4.0 da 6,9\", fotocamera 50MP OIS, 256GB+8GB, chipset Dimensity 7300, colore oro nebuloso",
-   "url": "https://www.amazon.it/dp/B0GC55M6QT?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71IDCl91okL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0GC55M6QT",
+   "imageUrl": "https://m.media-amazon.com/images/I/71IDCl91okL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 219,
-   "referencePrice": 245.34,
+   "referencePrice": 245.1,
    "referenceSource": "avg90",
-   "saving": 26.34,
+   "saving": 26.1,
    "discountPct": 11,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-14T07:22:47.550Z",
-   "rating": 4.3,
-   "reviewCount": 276,
+   "checkedAt": "2026-12-15T09:17:09.888Z",
+   "rating": 4.2,
+   "reviewCount": 278,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3273,9 +3273,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-14T08:15:28.330Z",
+   "checkedAt": "2026-12-15T09:19:14.421Z",
    "rating": 4.5,
-   "reviewCount": 353,
+   "reviewCount": 365,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
