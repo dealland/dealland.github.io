@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:13:25+00:00",
+ "generatedAt": "2026-12-15T20:17:26+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -679,26 +679,6 @@
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B0GDWJV1TG",
-   "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
-   "url": "https://www.amazon.it/dp/B0GDWJV1TG",
-   "imageUrl": "https://m.media-amazon.com/images/I/71pC-hLIHdL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 89.99,
-   "referencePrice": 101.54,
-   "referenceSource": "avg90",
-   "saving": 11.55,
-   "discountPct": 11,
-   "publishedAt": "2026-12-14T17:24:42.387Z",
-   "checkedAt": "2026-12-14T17:24:42.387Z",
-   "rating": 4.5,
-   "reviewCount": 2166,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
    ]
   },
   {
@@ -3079,26 +3059,6 @@
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B07GS6ZS8J",
-   "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
-   "url": "https://www.amazon.it/dp/B07GS6ZS8J",
-   "imageUrl": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX300_SY300_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 34.99,
-   "referencePrice": 41.33,
-   "referenceSource": "avg90",
-   "saving": 6.34,
-   "discountPct": 15,
-   "publishedAt": "2026-12-07T18:05:17.254Z",
-   "checkedAt": "2026-12-14T18:15:29.646Z",
-   "rating": 4.7,
-   "reviewCount": 23513,
-   "categoryPath": [
-    "Videogiochi",
-    "Sistemi legacy"
    ]
   },
   {
