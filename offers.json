@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T11:08:53+00:00",
+ "generatedAt": "2026-12-15T11:13:01+00:00",
  "offers": [
+  {
+   "asin": "B09X7DMBVF",
+   "title": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità fino a 200 MB/s, RescuePRO Deluxe, UHS-I, Class 10, U3, V30, RescuePro Deluxe)",
+   "url": "https://www.amazon.it/dp/B09X7DMBVF?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/615YdkNEs1L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 59.9,
+   "referencePrice": 77.29,
+   "referenceSource": "min30",
+   "saving": 17.39,
+   "discountPct": 22,
+   "publishedAt": "2026-12-15T11:09:38.878Z",
+   "checkedAt": "2026-12-15T11:09:38.878Z",
+   "rating": 4.8,
+   "reviewCount": 67328,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B07W4DJF29",
    "title": "Logitech G G735 Cuffie Gaming Wireless - Bianco",
