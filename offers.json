@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:22:01+00:00",
+ "generatedAt": "2026-12-15T03:15:58+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -2045,17 +2045,17 @@
    "asin": "B0FLKJ7FH7",
    "title": "HyperX SoloCast 2, Microfono USB-C a Condensatore, Plug-and-Play, Nero",
    "url": "https://www.amazon.it/dp/B0FLKJ7FH7",
-   "imageUrl": "https://m.media-amazon.com/images/I/61B-VIQ5iNL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61B-VIQ5iNL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 32.9,
-   "referencePrice": 37.7,
+   "referencePrice": 37.6,
    "referenceSource": "avg90",
-   "saving": 4.8,
+   "saving": 4.7,
    "discountPct": 13,
    "publishedAt": "2026-12-10T09:20:44.424Z",
-   "checkedAt": "2026-12-14T01:17:54.413Z",
+   "checkedAt": "2026-12-15T03:15:09.869Z",
    "rating": 4.6,
-   "reviewCount": 1103,
+   "reviewCount": 1108,
    "categoryPath": [
     "Informatica",
     "Accessori"
