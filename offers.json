@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:07:30+00:00",
+ "generatedAt": "2026-12-15T09:15:49+00:00",
  "offers": [
   {
    "asin": "B0CVBD37D9",
@@ -2408,14 +2408,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61UYxyp8LLL._AC_SY606_.jpg",
    "category": "Elettronica",
    "price": 499,
-   "referencePrice": 650.48,
+   "referencePrice": 647.87,
    "referenceSource": "avg90",
-   "saving": 151.48,
+   "saving": 148.87,
    "discountPct": 23,
    "publishedAt": "2026-12-09T14:23:58.196Z",
-   "checkedAt": "2026-12-14T07:21:54.460Z",
+   "checkedAt": "2026-12-15T09:15:09.869Z",
    "rating": 4.4,
-   "reviewCount": 180,
+   "reviewCount": 181,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
