@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:15:25+00:00",
+ "generatedAt": "2026-12-15T12:19:37+00:00",
  "offers": [
   {
    "asin": "B0FQNTZPX1",
@@ -765,15 +765,15 @@
    "asin": "B0DMWS8DX2",
    "title": "Thermalright Assassin X 120R - Raffreddatore d'aria digitale per processore TL-P12 PWM Silent Fan Support AM4/AM5 Intel LGA1851/1700/1150/1151/1200, nero",
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41FHlD6PNHL._SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71hS78EbxoL._SX342_.jpg",
    "category": "Informatica",
    "price": 23.17,
-   "referencePrice": 30.37,
+   "referencePrice": 30.28,
    "referenceSource": "avg90",
-   "saving": 7.2,
-   "discountPct": 24,
+   "saving": 7.11,
+   "discountPct": 23,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-14T10:57:48.534Z",
+   "checkedAt": "2026-12-15T12:17:55.985Z",
    "rating": 4.6,
    "reviewCount": 95,
    "categoryPath": [
@@ -784,18 +784,18 @@
   {
    "asin": "B07XZLN9KM",
    "title": "PNY CS900 500GB SSD interno SATA III 2.5\"",
-   "url": "https://www.amazon.it/dp/B07XZLN9KM?th=1",
+   "url": "https://www.amazon.it/dp/B07XZLN9KM",
    "imageUrl": "https://m.media-amazon.com/images/I/61cyHqB+KmL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 60.99,
-   "referencePrice": 79.08,
+   "referencePrice": 78.8,
    "referenceSource": "avg90",
-   "saving": 18.09,
+   "saving": 17.81,
    "discountPct": 23,
    "publishedAt": "2026-12-14T10:29:19.270Z",
-   "checkedAt": "2026-12-14T10:29:19.270Z",
+   "checkedAt": "2026-12-15T12:16:02.502Z",
    "rating": 4.6,
-   "reviewCount": 30882,
+   "reviewCount": 30893,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3164,7 +3164,7 @@
   {
    "asin": "B0H762BFXJ",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H762BFXJ?th=1",
+   "url": "https://www.amazon.it/dp/B0H762BFXJ",
    "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 439,
@@ -3173,7 +3173,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-14T10:55:57.510Z",
+   "checkedAt": "2026-12-15T12:16:51.141Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -4036,26 +4036,6 @@
    "checkedAt": "2026-12-15T00:11:58.437Z",
    "rating": 4.7,
    "reviewCount": 519,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0GCVS1PJ2",
-   "title": "Thermalright Peerless Assassin 120 VISION MAX ARGB Black Raffreddatore CPU con 6 tubi di calore termici, schermo magnetico da 5\", risoluzione 480 x 854, per AM4/AM5 e Intel LGA1700/1851",
-   "url": "https://www.amazon.it/dp/B0GCVS1PJ2",
-   "imageUrl": "https://m.media-amazon.com/images/I/510K-nSjL5L._SX342_SY445_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 49.52,
-   "referencePrice": 60.92,
-   "referenceSource": "avg90",
-   "saving": 11.4,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T08:32:41.109Z",
-   "checkedAt": "2026-12-14T11:17:32.545Z",
-   "rating": 4.6,
-   "reviewCount": 36,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
