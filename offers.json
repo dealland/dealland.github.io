@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:48:52+00:00",
+ "generatedAt": "2026-12-15T00:09:37+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -4268,14 +4268,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/6102qkCf6qL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 15.77,
-   "referencePrice": 25.24,
+   "referencePrice": 25.11,
    "referenceSource": "avg90",
-   "saving": 9.47,
-   "discountPct": 38,
+   "saving": 9.34,
+   "discountPct": 37,
    "publishedAt": "2026-12-07T00:03:31.420Z",
-   "checkedAt": "2026-12-14T00:20:57.310Z",
+   "checkedAt": "2026-12-15T00:05:41.613Z",
    "rating": 4.6,
-   "reviewCount": 429,
+   "reviewCount": 430,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
