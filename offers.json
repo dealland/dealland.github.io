@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:18:50+00:00",
+ "generatedAt": "2026-12-15T22:22:51+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1482,46 +1482,6 @@
    ]
   },
   {
-   "asin": "B0HHDXF6DW",
-   "title": "Haulvean Smartwatch Uomo Donna, 1,91\" Schermo Curvo HD Orologio",
-   "url": "https://www.amazon.it/dp/B0HHDXF6DW",
-   "imageUrl": "https://m.media-amazon.com/images/I/713IF3oaKFL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 39.99,
-   "referencePrice": 102.06,
-   "referenceSource": "min30+avg90",
-   "saving": 62.07,
-   "discountPct": 61,
-   "publishedAt": "2026-12-11T14:20:52.427Z",
-   "checkedAt": "2026-12-14T20:16:27.328Z",
-   "rating": 4.8,
-   "reviewCount": 68,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B0HJZ8WQGN",
-   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Blu",
-   "url": "https://www.amazon.it/dp/B0HKS86B2Z?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81rQ0ZED2vL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 99.99,
-   "referencePrice": 213.07,
-   "referenceSource": "min30+avg90",
-   "saving": 113.08,
-   "discountPct": 53,
-   "publishedAt": "2026-12-11T13:10:07.545Z",
-   "checkedAt": "2026-12-14T20:17:23.101Z",
-   "rating": 4.5,
-   "reviewCount": 360,
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ]
-  },
-  {
    "asin": "B0DYV9NTG5",
    "title": "Corsair VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
    "url": "https://www.amazon.it/dp/B0DYV9NTG5?th=1",
@@ -1785,7 +1745,7 @@
    "asin": "B0H498C4FS",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Nero",
    "url": "https://www.amazon.it/dp/B0H498C4FS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/7157AoBi6iL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/7157AoBi6iL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 299,
    "referencePrice": 349.9,
@@ -1793,7 +1753,7 @@
    "saving": 50.9,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:50:16.038Z",
-   "checkedAt": "2026-12-14T20:15:28.895Z",
+   "checkedAt": "2026-12-15T22:20:20.246Z",
    "rating": 4.2,
    "reviewCount": 30,
    "categoryPath": [
@@ -3284,7 +3244,7 @@
   {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 749,
@@ -3293,7 +3253,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-14T19:56:57.867Z",
+   "checkedAt": "2026-12-15T22:19:23.407Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
