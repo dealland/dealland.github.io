@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:17:26+00:00",
+ "generatedAt": "2026-12-15T23:21:41+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -433,7 +433,7 @@
    "saving": 105.08,
    "discountPct": 40,
    "publishedAt": "2026-12-14T19:23:01.624Z",
-   "checkedAt": "2026-12-14T20:32:18.260Z",
+   "checkedAt": "2026-12-15T23:20:26.492Z",
    "rating": 4.5,
    "reviewCount": 339,
    "categoryPath": [
@@ -519,26 +519,6 @@
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B0H292R8ZZ",
-   "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
-   "url": "https://www.amazon.it/dp/B0H292R8ZZ",
-   "imageUrl": "https://m.media-amazon.com/images/I/416iFobcY7L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 70.18,
-   "referencePrice": 112.44,
-   "referenceSource": "avg90",
-   "saving": 42.26,
-   "discountPct": 38,
-   "publishedAt": "2026-12-14T13:28:26.501Z",
-   "checkedAt": "2026-12-14T20:33:58.736Z",
-   "rating": 5,
-   "reviewCount": 1,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
@@ -1093,9 +1073,9 @@
    "saving": 45.01,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-14T20:21:25.600Z",
+   "checkedAt": "2026-12-15T23:17:47.341Z",
    "rating": 4.4,
-   "reviewCount": 16,
+   "reviewCount": 17,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1399,26 +1379,6 @@
    "categoryPath": [
     "Informatica",
     "Portatili"
-   ]
-  },
-  {
-   "asin": "B0HFJ7NVPB",
-   "title": "Soundcore di Anker AeroClip 2 Auricolari open-ear con clip, chiamate nitide",
-   "url": "https://www.amazon.it/dp/B0HFJ7NVPB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61M3tBERqYL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 152.98,
-   "referencePrice": 170.54,
-   "referenceSource": "avg90",
-   "saving": 17.56,
-   "discountPct": 10,
-   "publishedAt": "2026-12-11T17:53:16.173Z",
-   "checkedAt": "2026-12-14T20:22:12.285Z",
-   "rating": 4.6,
-   "reviewCount": 1089,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
