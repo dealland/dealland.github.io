@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:25:01+00:00",
+ "generatedAt": "2026-12-15T19:15:41+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -3879,26 +3879,6 @@
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B006KAP4EG",
-   "title": "Tenda Interruttore Ethernet 10/100/1000 Mbps di Gigabit 16 porte TEG1016D",
-   "url": "https://www.amazon.it/dp/B006KAP4EG",
-   "imageUrl": "https://m.media-amazon.com/images/I/51oDp7-UruL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 39.16,
-   "referencePrice": 47.38,
-   "referenceSource": "avg90",
-   "saving": 8.22,
-   "discountPct": 17,
-   "publishedAt": "2026-12-07T08:18:15.368Z",
-   "checkedAt": "2026-12-14T17:15:27.560Z",
-   "rating": 4.6,
-   "reviewCount": 120,
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
    ]
   },
   {
