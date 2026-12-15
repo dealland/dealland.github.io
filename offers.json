@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:21:57+00:00",
+ "generatedAt": "2026-12-15T15:26:01+00:00",
  "offers": [
   {
    "asin": "B0FJY461CJ",
@@ -722,29 +722,9 @@
    ]
   },
   {
-   "asin": "B0DJM91FMC",
-   "title": "XIAOMI TV MAX 100 2025 Google TV 100 Inch QLED 144Hz Smart TV Dolby Vision",
-   "url": "https://www.amazon.it/dp/B0DJM91FMC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61nT13U+8nL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 1498.52,
-   "referencePrice": 1728.37,
-   "referenceSource": "avg90",
-   "saving": 229.85,
-   "discountPct": 13,
-   "publishedAt": "2026-12-14T14:05:08.822Z",
-   "checkedAt": "2026-12-14T14:05:08.822Z",
-   "rating": 4.4,
-   "reviewCount": 157,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0GT9BQ2MR",
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
-   "url": "https://www.amazon.it/dp/B0GT9BQ2MR?th=1",
+   "url": "https://www.amazon.it/dp/B0GT9BQ2MR",
    "imageUrl": "https://m.media-amazon.com/images/I/714K3M6vMtL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 139,
@@ -753,9 +733,9 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T13:42:13.619Z",
-   "checkedAt": "2026-12-14T13:42:13.619Z",
+   "checkedAt": "2026-12-15T15:22:19.066Z",
    "rating": 4.7,
-   "reviewCount": 499,
+   "reviewCount": 503,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3545,7 +3525,7 @@
    "asin": "B0HBRN7DTG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosa",
    "url": "https://www.amazon.it/dp/B0HBRN7DTG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61S817TVswL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -3553,9 +3533,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T15:19:27.228Z",
-   "checkedAt": "2026-12-14T14:15:29.668Z",
+   "checkedAt": "2026-12-15T15:23:59.148Z",
    "rating": 4.5,
-   "reviewCount": 353,
+   "reviewCount": 367,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
