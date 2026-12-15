@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:16:01+00:00",
+ "generatedAt": "2026-12-15T06:20:15+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -3445,17 +3445,17 @@
    "asin": "B0DNNHVJY6",
    "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
    "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.99,
-   "referencePrice": 99.01,
+   "referencePrice": 98.83,
    "referenceSource": "avg90",
-   "saving": 19.02,
+   "saving": 18.84,
    "discountPct": 19,
    "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-14T05:18:12.485Z",
+   "checkedAt": "2026-12-15T06:20:06.733Z",
    "rating": 4.5,
-   "reviewCount": 677,
+   "reviewCount": 678,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3488,12 +3488,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
    "price": 9.99,
-   "referencePrice": 16.24,
+   "referencePrice": 16.21,
    "referenceSource": "avg90",
-   "saving": 6.25,
+   "saving": 6.22,
    "discountPct": 38,
    "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-14T05:17:20.037Z",
+   "checkedAt": "2026-12-15T06:19:01.536Z",
    "rating": 4.7,
    "reviewCount": 2295,
    "categoryPath": [
@@ -3533,9 +3533,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-14T05:16:22.846Z",
+   "checkedAt": "2026-12-15T06:18:02.572Z",
    "rating": 4.6,
-   "reviewCount": 1392,
+   "reviewCount": 1395,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -4319,26 +4319,6 @@
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
-   ]
-  },
-  {
-   "asin": "B0FLK3WVPS",
-   "title": "GMKtec AMD Ryzen 7 Mini PC W-11 Pro 7730U(Aggiornato 7430U/ 5825U) (8 C/16 T 4,50 GHz), M5 Ultra Dual LAN 2.5G Mini Computer, 16GB DDR4 RAM+1TB PCIe-SSD, WiFi 6, USB 3.2, USB-C, BT 5.2, DP, HDMI",
-   "url": "https://www.amazon.it/dp/B0FLK3WVPS",
-   "imageUrl": "https://m.media-amazon.com/images/I/61chNFc4D6L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 539.96,
-   "referencePrice": 694.73,
-   "referenceSource": "avg90",
-   "saving": 154.77,
-   "discountPct": 22,
-   "publishedAt": "2026-12-04T17:57:58.444Z",
-   "checkedAt": "2026-12-14T05:15:27.469Z",
-   "rating": 4.8,
-   "reviewCount": 32,
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
    ]
   },
   {
