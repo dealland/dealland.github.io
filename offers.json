@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:13:01+00:00",
+ "generatedAt": "2026-12-15T11:17:22+00:00",
  "offers": [
   {
    "asin": "B09X7DMBVF",
@@ -744,7 +744,7 @@
   {
    "asin": "B0CFFD1SZ1",
    "title": "TP-Link Archer TX20U Adattatore USB Wi-Fi 6 AX1800Mbps High-Gain PC",
-   "url": "https://www.amazon.it/dp/B0CFFD1SZ1?th=1",
+   "url": "https://www.amazon.it/dp/B0CFFD1SZ1",
    "imageUrl": "https://m.media-amazon.com/images/I/71wQE+YEtKL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 19.99,
@@ -753,9 +753,9 @@
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-14T10:11:29.969Z",
-   "checkedAt": "2026-12-14T10:11:29.969Z",
+   "checkedAt": "2026-12-15T11:16:58.255Z",
    "rating": 4.4,
-   "reviewCount": 117046,
+   "reviewCount": 117057,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -765,7 +765,7 @@
    "asin": "B0GTQWMVJF",
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Verde",
    "url": "https://www.amazon.it/dp/B0GTQWMVJF?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/616ivKzxc7L._AC_SX679_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/616ivKzxc7L._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 139,
    "referencePrice": 159,
@@ -773,9 +773,9 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T10:05:59.161Z",
-   "checkedAt": "2026-12-14T10:05:59.161Z",
+   "checkedAt": "2026-12-15T11:16:10.696Z",
    "rating": 4.7,
-   "reviewCount": 499,
+   "reviewCount": 503,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
