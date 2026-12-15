@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T01:19:41+00:00",
+ "generatedAt": "2026-12-15T01:23:54+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -2365,17 +2365,17 @@
    "asin": "B0CYWD9PSM",
    "title": "Turtle Beach Stealth 600 Nero PlayStation Cuffie da Gioco Wireless con 80 ora Batteria, Altoparlanti da 50mm e Bluetooth per PS5, PS4, PC e Mobile",
    "url": "https://www.amazon.it/dp/B0CYWD9PSM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 79.99,
-   "referencePrice": 102.3,
+   "referencePrice": 101.95,
    "referenceSource": "avg90",
-   "saving": 22.31,
+   "saving": 21.96,
    "discountPct": 22,
    "publishedAt": "2026-12-09T14:13:42.700Z",
-   "checkedAt": "2026-12-13T23:20:28.295Z",
+   "checkedAt": "2026-12-15T01:21:30.078Z",
    "rating": 4.4,
-   "reviewCount": 3011,
+   "reviewCount": 3014,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2848,12 +2848,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX466_.jpg",
    "category": "Elettronica",
    "price": 39.99,
-   "referencePrice": 52.91,
+   "referencePrice": 52.74,
    "referenceSource": "avg90",
-   "saving": 12.92,
+   "saving": 12.75,
    "discountPct": 24,
    "publishedAt": "2026-12-08T12:01:51.351Z",
-   "checkedAt": "2026-12-13T23:19:26.907Z",
+   "checkedAt": "2026-12-15T01:20:32.717Z",
    "rating": 4.6,
    "reviewCount": 564,
    "categoryPath": [
@@ -4284,7 +4284,7 @@
   {
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5JXBS8?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ5JXBS8",
    "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 29.99,
@@ -4293,9 +4293,9 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-13T23:18:28.472Z",
-   "rating": 4.2,
-   "reviewCount": 84,
+   "checkedAt": "2026-12-15T01:19:42.547Z",
+   "rating": 4.3,
+   "reviewCount": 430,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
