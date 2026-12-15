@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T04:23:01+00:00",
+ "generatedAt": "2026-12-15T05:17:14+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -1948,14 +1948,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61cgomLeB3L._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 449,
-   "referencePrice": 512.58,
+   "referencePrice": 511.58,
    "referenceSource": "avg90",
-   "saving": 63.58,
+   "saving": 62.58,
    "discountPct": 12,
    "publishedAt": "2026-12-10T12:27:14.364Z",
-   "checkedAt": "2026-12-14T03:21:50.619Z",
+   "checkedAt": "2026-12-15T05:17:09.823Z",
    "rating": 4.6,
-   "reviewCount": 266,
+   "reviewCount": 270,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2848,12 +2848,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/51XzCZxCecL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 17.63,
-   "referencePrice": 21.49,
+   "referencePrice": 21.39,
    "referenceSource": "avg90",
-   "saving": 3.86,
+   "saving": 3.76,
    "discountPct": 18,
    "publishedAt": "2026-12-08T11:57:07.111Z",
-   "checkedAt": "2026-12-14T03:19:46.148Z",
+   "checkedAt": "2026-12-15T05:15:09.013Z",
    "rating": 4.4,
    "reviewCount": 68,
    "categoryPath": [
@@ -4348,14 +4348,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81XHCKho2ML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44.99,
-   "referencePrice": 70,
+   "referencePrice": 69.66,
    "referenceSource": "avg90",
-   "saving": 25.01,
-   "discountPct": 36,
+   "saving": 24.67,
+   "discountPct": 35,
    "publishedAt": "2026-12-04T17:50:59.389Z",
-   "checkedAt": "2026-12-14T03:20:52.591Z",
+   "checkedAt": "2026-12-15T05:16:08.823Z",
    "rating": 4.7,
-   "reviewCount": 7787,
+   "reviewCount": 7805,
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
