@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T03:20:01+00:00",
+ "generatedAt": "2026-12-15T03:24:26+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -2204,18 +2204,18 @@
   {
    "asin": "B0HFWHQNNK",
    "title": "Samsung Monitor Gaming Odyssey G55H (LS32HG552EUXEN), Curvo, 32\"",
-   "url": "https://www.amazon.it/dp/B0HFWHQNNK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/814NercCxML._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HFWHQNNK",
+   "imageUrl": "https://m.media-amazon.com/images/I/814NercCxML._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 215.47,
-   "referencePrice": 246.43,
+   "price": 214.48,
+   "referencePrice": 245.83,
    "referenceSource": "avg90",
-   "saving": 30.96,
+   "saving": 31.35,
    "discountPct": 13,
    "publishedAt": "2026-12-09T16:57:14.076Z",
-   "checkedAt": "2026-12-14T02:18:07.397Z",
+   "checkedAt": "2026-12-15T03:21:41.562Z",
    "rating": 4.3,
-   "reviewCount": 1600,
+   "reviewCount": 1601,
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2244,8 +2244,8 @@
   {
    "asin": "B0GKCSW4X2",
    "title": "Dell All-in-One Desktop - Intel Core i5-1334U, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0GKCSW4X2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71fRMJrGtBL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0GKCSW4X2",
+   "imageUrl": "https://m.media-amazon.com/images/I/71fRMJrGtBL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 739,
    "referencePrice": 849.2,
@@ -2253,7 +2253,7 @@
    "saving": 110.2,
    "discountPct": 13,
    "publishedAt": "2026-12-09T16:37:00.782Z",
-   "checkedAt": "2026-12-14T02:17:03.987Z",
+   "checkedAt": "2026-12-15T03:20:52.648Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
