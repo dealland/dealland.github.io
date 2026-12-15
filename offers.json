@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T06:24:29+00:00",
+ "generatedAt": "2026-12-15T06:49:31+00:00",
  "offers": [
+  {
+   "asin": "B0BYMYZ1FP",
+   "title": "NZXT F120 RGB Core - Ventola PC RGB su Hub 120mm - Nero",
+   "url": "https://www.amazon.it/dp/B0BYMYZ1FP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VImxNPJVL._SX342_.jpg",
+   "category": "Informatica",
+   "price": 9.99,
+   "referencePrice": 20.45,
+   "referenceSource": "min30+avg90",
+   "saving": 10.46,
+   "discountPct": 51,
+   "publishedAt": "2026-12-15T06:47:39.127Z",
+   "checkedAt": "2026-12-15T06:47:39.127Z",
+   "rating": 4.6,
+   "reviewCount": 481,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0DCHM3WM7",
    "title": "GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom - US QWERTY",
