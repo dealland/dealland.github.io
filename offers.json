@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:24:36+00:00",
+ "generatedAt": "2026-12-15T22:18:50+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -405,7 +405,7 @@
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
    "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 71.03,
    "referencePrice": 89.99,
@@ -413,9 +413,9 @@
    "saving": 18.96,
    "discountPct": 21,
    "publishedAt": "2026-12-14T19:39:58.480Z",
-   "checkedAt": "2026-12-14T19:39:58.480Z",
+   "checkedAt": "2026-12-15T22:18:23.678Z",
    "rating": 4.5,
-   "reviewCount": 793,
+   "reviewCount": 795,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -833,7 +833,7 @@
    "saving": 58.49,
    "discountPct": 10,
    "publishedAt": "2026-12-13T18:36:33.140Z",
-   "checkedAt": "2026-12-14T19:22:12.489Z",
+   "checkedAt": "2026-12-15T22:17:26.323Z",
    "rating": 4.8,
    "reviewCount": 8,
    "categoryPath": [
@@ -2242,26 +2242,6 @@
    ]
   },
   {
-   "asin": "B0H62T8RPM",
-   "title": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
-   "url": "https://www.amazon.it/dp/B0H62T8RPM",
-   "imageUrl": "https://m.media-amazon.com/images/I/81DYYhy4l5L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 848.79,
-   "referencePrice": 981.35,
-   "referenceSource": "avg90",
-   "saving": 132.56,
-   "discountPct": 14,
-   "publishedAt": "2026-12-09T11:34:39.892Z",
-   "checkedAt": "2026-12-14T19:20:15.857Z",
-   "rating": 4.5,
-   "reviewCount": 249,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B0DCW7MST8",
    "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
    "url": "https://www.amazon.it/dp/B0DCW7MST8",
@@ -3619,26 +3599,6 @@
    "categoryPath": [
     "Informatica",
     "Desktop"
-   ]
-  },
-  {
-   "asin": "B0FG2J9ZNM",
-   "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
-   "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SY355_.jpg",
-   "category": "Elettronica",
-   "price": 14.99,
-   "referencePrice": 20.57,
-   "referenceSource": "min30",
-   "saving": 5.58,
-   "discountPct": 27,
-   "publishedAt": "2026-12-06T11:49:49.255Z",
-   "checkedAt": "2026-12-14T19:21:15.569Z",
-   "rating": 4.7,
-   "reviewCount": 10604,
-   "categoryPath": [
-    "Elettronica",
-    "Pile e caricabatterie"
    ]
   },
   {
