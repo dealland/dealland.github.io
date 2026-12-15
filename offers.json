@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:09:37+00:00",
+ "generatedAt": "2026-12-15T00:13:41+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -3848,12 +3848,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/41mnCc1c8EL._SX342_SY445_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 18.32,
-   "referencePrice": 22.54,
+   "referencePrice": 22.49,
    "referenceSource": "avg90",
-   "saving": 4.22,
+   "saving": 4.17,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:34:42.148Z",
-   "checkedAt": "2026-12-14T00:19:54.484Z",
+   "checkedAt": "2026-12-15T00:11:58.437Z",
    "rating": 4.7,
    "reviewCount": 519,
    "categoryPath": [
@@ -4285,17 +4285,17 @@
    "asin": "B0HGGDSN4T",
    "title": "POCO C95 Pro, Smartphone 8+256GB, Blu, Batteria 7500mAh, Ricarica Turbo 45W",
    "url": "https://www.amazon.it/dp/B0HGGDSN4T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61AyMJ5G17L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AyMJ5G17L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 251.91,
+   "referencePrice": 251.21,
    "referenceSource": "avg90",
-   "saving": 52.91,
+   "saving": 52.21,
    "discountPct": 21,
    "publishedAt": "2026-12-07T00:02:31.155Z",
-   "checkedAt": "2026-12-14T00:19:09.684Z",
-   "rating": 3.8,
-   "reviewCount": 136,
+   "checkedAt": "2026-12-15T00:11:04.602Z",
+   "rating": 3.9,
+   "reviewCount": 138,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
