@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:17:51+00:00",
+ "generatedAt": "2026-12-15T17:22:00+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -742,46 +742,6 @@
    ]
   },
   {
-   "asin": "B0GQHGGWHX",
-   "title": "TCL 55V6D – Smart TV 4K HDR10+ da 55\" con Fire TV e Dolby Atmos",
-   "url": "https://www.amazon.it/dp/B0GQHGGWHX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71IkxLA7YgL._AC_SX450_.jpg",
-   "category": "Elettronica",
-   "price": 299.9,
-   "referencePrice": 332.25,
-   "referenceSource": "avg90",
-   "saving": 32.35,
-   "discountPct": 10,
-   "publishedAt": "2026-12-14T15:29:08.508Z",
-   "checkedAt": "2026-12-14T15:29:08.508Z",
-   "rating": 4.1,
-   "reviewCount": 192,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
-   "asin": "B0GQHFQC2X",
-   "title": "TCL 50V6D – Smart TV 4K HDR10+ da 50\" con Fire TV e Dolby Atmos",
-   "url": "https://www.amazon.it/dp/B0GQHFQC2X?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71-RAtjz3WL._AC_SX300_SY300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 279.9,
-   "referencePrice": 326.88,
-   "referenceSource": "avg90",
-   "saving": 46.98,
-   "discountPct": 14,
-   "publishedAt": "2026-12-14T15:28:15.116Z",
-   "checkedAt": "2026-12-14T15:28:15.116Z",
-   "rating": 4.1,
-   "reviewCount": 192,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0DPG7RN5M",
    "title": "GravaStar Sirius Plus ANC TWS Auricolari, Nero",
    "url": "https://www.amazon.it/dp/B0DPG7RN5M?th=1",
@@ -1239,26 +1199,6 @@
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
-   ]
-  },
-  {
-   "asin": "B0HK83PB1T",
-   "title": "Lexar Thor Pro SSD, M.2 2280 PCIe Gen4 NVMe SSD, 512 GB",
-   "url": "https://www.amazon.it/dp/B0HK83PB1T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61GcSSr6OML._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 89.99,
-   "referencePrice": 99.99,
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 10,
-   "publishedAt": "2026-12-13T11:07:50.026Z",
-   "checkedAt": "2026-12-14T15:25:25.984Z",
-   "rating": 5,
-   "reviewCount": 8,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
@@ -3856,26 +3796,6 @@
    "checkedAt": "2026-12-15T03:17:59.218Z",
    "rating": 4.5,
    "reviewCount": 649,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0B9H572LC",
-   "title": "Insta360 X3 Pack Standard - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0B9H572LC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/618XiHUelJL._AC_SX425_.jpg",
-   "category": "Elettronica",
-   "price": 229,
-   "referencePrice": 296.03,
-   "referenceSource": "avg90",
-   "saving": 67.03,
-   "discountPct": 23,
-   "publishedAt": "2026-12-07T08:45:12.360Z",
-   "checkedAt": "2026-12-14T15:22:43.594Z",
-   "rating": 4.6,
-   "reviewCount": 4416,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
