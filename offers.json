@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:20:55+00:00",
+ "generatedAt": "2026-12-15T18:25:01+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -699,26 +699,6 @@
    "categoryPath": [
     "Informatica",
     "Monitor"
-   ]
-  },
-  {
-   "asin": "B0D8J8QC3Q",
-   "title": "HP 480 Mouse Comfort, Connessione Bluetooth 5.3, Sensore Ottico da 4000 DPI, 6 Pulsanti Programmabili, Rotella Inclinabile, Durata Batteria fino a 10 Mesi, Windows 10, 11 e macOS, Nero",
-   "url": "https://www.amazon.it/dp/B0D8J8QC3Q",
-   "imageUrl": "https://m.media-amazon.com/images/I/71bKbNA+7hL._AC_SX425_.jpg",
-   "category": "Informatica",
-   "price": 14.99,
-   "referencePrice": 19.99,
-   "referenceSource": "min30",
-   "saving": 5,
-   "discountPct": 25,
-   "publishedAt": "2026-12-14T17:08:34.669Z",
-   "checkedAt": "2026-12-14T17:08:34.669Z",
-   "rating": 4.5,
-   "reviewCount": 334,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
@@ -4293,9 +4273,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-14T16:23:50.867Z",
+   "checkedAt": "2026-12-15T18:21:42.138Z",
    "rating": 4.5,
-   "reviewCount": 2192,
+   "reviewCount": 2194,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
