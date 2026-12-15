@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:46:40+00:00",
+ "generatedAt": "2026-12-15T14:15:31+00:00",
  "offers": [
   {
    "asin": "B0FJY461CJ",
@@ -3404,7 +3404,7 @@
   {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7JKGF",
+   "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 49.17,
@@ -3413,9 +3413,9 @@
    "saving": 20.83,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-14T12:21:58.579Z",
+   "checkedAt": "2026-12-15T14:15:28.748Z",
    "rating": 4.7,
-   "reviewCount": 2227,
+   "reviewCount": 2232,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
