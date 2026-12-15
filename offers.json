@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:25:49+00:00",
+ "generatedAt": "2026-12-15T20:34:01+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -44,7 +44,7 @@
   {
    "asin": "B0HJ68BP16",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ68BP16?th=1",
+   "url": "https://www.amazon.it/dp/B0HJ68BP16",
    "imageUrl": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 629,
@@ -53,7 +53,7 @@
    "saving": 293.4,
    "discountPct": 32,
    "publishedAt": "2026-12-15T16:18:01.112Z",
-   "checkedAt": "2026-12-15T16:18:01.112Z",
+   "checkedAt": "2026-12-15T20:32:54.246Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -73,7 +73,7 @@
    "saving": 1400,
    "discountPct": 30,
    "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-15T16:17:03.594Z",
+   "checkedAt": "2026-12-15T20:31:49.526Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -362,26 +362,6 @@
    ]
   },
   {
-   "asin": "B082KBYJL7",
-   "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
-   "url": "https://www.amazon.it/dp/B082KBYJL7",
-   "imageUrl": "https://m.media-amazon.com/images/I/61MKxOfyBEL._AC_SX342_.jpg",
-   "category": "Elettronica",
-   "price": 219,
-   "referencePrice": 328,
-   "referenceSource": "min30",
-   "saving": 109,
-   "discountPct": 33,
-   "publishedAt": "2026-12-15T10:21:25.859Z",
-   "checkedAt": "2026-12-15T10:21:25.859Z",
-   "rating": 4.1,
-   "reviewCount": 255,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ]
-  },
-  {
    "asin": "B0FLYGD4XH",
    "title": "RAY-BAN Meta Skyler Gen 2 - Occhiali Smart Unisex - Nero lucido",
    "url": "https://www.amazon.it/dp/B0FLYGD4XH",
@@ -416,26 +396,6 @@
    "checkedAt": "2026-12-15T09:38:39.888Z",
    "rating": 4.5,
    "reviewCount": 7759,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B0CVBD37D9",
-   "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
-   "url": "https://www.amazon.it/dp/B0CVBD37D9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61NYzACVl7L._AC_SX355_.jpg",
-   "category": "Informatica",
-   "price": 79.99,
-   "referencePrice": 172,
-   "referenceSource": "min30+avg90",
-   "saving": 92.01,
-   "discountPct": 53,
-   "publishedAt": "2026-12-15T08:45:08.211Z",
-   "checkedAt": "2026-12-15T08:45:08.211Z",
-   "rating": 4.7,
-   "reviewCount": 5520,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
