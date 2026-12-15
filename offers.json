@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:16:05+00:00",
+ "generatedAt": "2026-12-15T21:20:25+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -436,46 +436,6 @@
    "checkedAt": "2026-12-14T20:32:18.260Z",
    "rating": 4.5,
    "reviewCount": 339,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0FJXYJBYM",
-   "title": "Samsung Galaxy Buds3 FE, Auricolari Wireless [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0FJXYJBYM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61Ljuzh+NpL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 69.9,
-   "referencePrice": 78.69,
-   "referenceSource": "avg90",
-   "saving": 8.79,
-   "discountPct": 11,
-   "publishedAt": "2026-12-14T18:55:59.562Z",
-   "checkedAt": "2026-12-14T18:55:59.562Z",
-   "rating": 4.5,
-   "reviewCount": 674,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0DS4DPJNP",
-   "title": "Polaroid - Now Generazione 3 - Fotocamera istantanea - Bianco (9155)",
-   "url": "https://www.amazon.it/dp/B0DS4DPJNP?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/617wROA2POL._AC_SX425_.jpg",
-   "category": "Elettronica",
-   "price": 99.49,
-   "referencePrice": 111.79,
-   "referenceSource": "avg90",
-   "saving": 12.3,
-   "discountPct": 11,
-   "publishedAt": "2026-12-14T18:46:58.066Z",
-   "checkedAt": "2026-12-14T18:46:58.066Z",
-   "rating": 4.4,
-   "reviewCount": 397,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1719,26 +1679,6 @@
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
-   ]
-  },
-  {
-   "asin": "B0GKHGX2G7",
-   "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Verde Acqua (9198)",
-   "url": "https://www.amazon.it/dp/B0GKHGX2G7?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71uyTpy2UKL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 99.99,
-   "referencePrice": 117.41,
-   "referenceSource": "avg90",
-   "saving": 17.42,
-   "discountPct": 15,
-   "publishedAt": "2026-12-10T20:49:24.611Z",
-   "checkedAt": "2026-12-14T18:45:57.949Z",
-   "rating": 4.3,
-   "reviewCount": 38,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
    ]
   },
   {
@@ -3284,7 +3224,7 @@
   {
    "asin": "B0CWS5Q6YJ",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ",
+   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 24.99,
@@ -3293,9 +3233,9 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-14T19:15:27.576Z",
+   "checkedAt": "2026-12-15T21:19:07.548Z",
    "rating": 4.5,
-   "reviewCount": 2192,
+   "reviewCount": 2194,
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -3399,26 +3339,6 @@
    "categoryPath": [
     "Informatica",
     "Portatili"
-   ]
-  },
-  {
-   "asin": "B0D93ZLGGY",
-   "title": "Ventila di raffreddamento per CPU Thermalright Burst Assassin 120 SE, 6 tubi di calore, TL-C12C PWM, ventola silenziosa per CPU con velocità di 1550RPM, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
-   "url": "https://www.amazon.it/dp/B0D93ZLGGY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61fZatotMxL._SX342_.jpg",
-   "category": "Informatica",
-   "price": 20.72,
-   "referencePrice": 25.49,
-   "referenceSource": "avg90",
-   "saving": 4.77,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T08:29:11.375Z",
-   "checkedAt": "2026-12-14T19:16:14.527Z",
-   "rating": 4.8,
-   "reviewCount": 49,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
