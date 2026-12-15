@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:17:17+00:00",
+ "generatedAt": "2026-12-15T08:21:21+00:00",
  "offers": [
   {
    "asin": "B0H7R8YC44",
@@ -665,15 +665,15 @@
    "asin": "B0FT8TWR6Q",
    "title": "Thermaltake Toughpower PT 1000W | ATX 3.1 | PCIe 5.1 | 80Plus Platin | Modulares Netzteil | Black",
    "url": "https://www.amazon.it/dp/B0FT8TWR6Q?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Bkjcqic7L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Bkjcqic7L._AC_SX450_.jpg",
    "category": "Informatica",
    "price": 126.27,
-   "referencePrice": 161.33,
+   "referencePrice": 160.85,
    "referenceSource": "avg90",
-   "saving": 35.06,
-   "discountPct": 22,
+   "saving": 34.58,
+   "discountPct": 21,
    "publishedAt": "2026-12-14T07:15:28.499Z",
-   "checkedAt": "2026-12-14T07:15:28.499Z",
+   "checkedAt": "2026-12-15T08:18:00.849Z",
    "rating": 4.9,
    "reviewCount": 35,
    "categoryPath": [
@@ -1865,7 +1865,7 @@
    "asin": "B0DD3WC9MB",
    "title": "Cudy 4G N300 Wi-Fi Router, USB-C, Slot Nano SIM, OpenWRT, LT300",
    "url": "https://www.amazon.it/dp/B0DD3WC9MB",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 36.46,
    "referencePrice": 42.9,
@@ -1873,9 +1873,9 @@
    "saving": 6.44,
    "discountPct": 15,
    "publishedAt": "2026-12-10T16:45:11.429Z",
-   "checkedAt": "2026-12-14T07:16:23.402Z",
+   "checkedAt": "2026-12-15T08:18:53.085Z",
    "rating": 4.2,
-   "reviewCount": 1570,
+   "reviewCount": 1574,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -3644,7 +3644,7 @@
   {
    "asin": "B0HBR9SZ58",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
-   "url": "https://www.amazon.it/dp/B0HBR9SZ58?th=1",
+   "url": "https://www.amazon.it/dp/B0HBR9SZ58",
    "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 39,
@@ -3653,9 +3653,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:11:52.741Z",
-   "checkedAt": "2026-12-14T07:18:24.482Z",
+   "checkedAt": "2026-12-15T08:19:56.925Z",
    "rating": 4.5,
-   "reviewCount": 353,
+   "reviewCount": 365,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -4048,12 +4048,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SX425_.jpg",
    "category": "Elettronica",
    "price": 379,
-   "referencePrice": 486.34,
+   "referencePrice": 484.73,
    "referenceSource": "avg90",
-   "saving": 107.34,
+   "saving": 105.73,
    "discountPct": 22,
    "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-14T07:19:10.849Z",
+   "checkedAt": "2026-12-15T08:21:01.027Z",
    "rating": 4.7,
    "reviewCount": 187,
    "categoryPath": [
