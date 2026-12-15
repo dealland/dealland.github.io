@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T18:16:40+00:00",
+ "generatedAt": "2026-12-15T18:20:55+00:00",
  "offers": [
+  {
+   "asin": "B073C6F89N",
+   "title": "Lowepro Flipside 200 AW II, Zaino per fotocamera. per tutte le condizioni atmosferiche, compatibile con fotocamere + ingranaggi, computer portatile, tablet, nero, LP37125-PWW",
+   "url": "https://www.amazon.it/dp/B073C6F89N?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/91v1CJFWbvL._AC_SY606_.jpg",
+   "category": "Elettronica",
+   "price": 78,
+   "referencePrice": 120.78,
+   "referenceSource": "min30",
+   "saving": 42.78,
+   "discountPct": 35,
+   "publishedAt": "2026-12-15T18:18:13.557Z",
+   "checkedAt": "2026-12-15T18:18:13.557Z",
+   "rating": 4.6,
+   "reviewCount": 453,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0H2LFDTN3",
    "title": "GMKtec K15 AI Mini PC OCuLink Intel Core Ultra 5 125U Barebone, senza RAM/SSD/OS, AI Boost, 3x M.2 2280 Storage Expansion, Dual 2.5GbE LAN, HDMI 2.1, USB4",
@@ -1379,26 +1399,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0G29LWB4H",
-   "title": "PSU SAMA B650 650W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
-   "url": "https://www.amazon.it/dp/B0G29LWB4H?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71ktQo8kPVL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 39.9,
-   "referencePrice": 62.11,
-   "referenceSource": "avg90",
-   "saving": 22.21,
-   "discountPct": 36,
-   "publishedAt": "2026-12-12T16:22:08.353Z",
-   "checkedAt": "2026-12-14T16:21:49.140Z",
-   "rating": 4.3,
-   "reviewCount": 4,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
@@ -3293,7 +3293,7 @@
    "saving": 60.26,
    "discountPct": 31,
    "publishedAt": "2026-12-07T17:33:15.731Z",
-   "checkedAt": "2026-12-14T16:22:49.719Z",
+   "checkedAt": "2026-12-15T18:20:47.050Z",
    "rating": 4.8,
    "reviewCount": 50,
    "categoryPath": [
@@ -3642,26 +3642,6 @@
    ]
   },
   {
-   "asin": "B0CKTYFCJV",
-   "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio creta",
-   "url": "https://www.amazon.it/dp/B0CKTYFCJV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61QwR5BIIzL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 177.79,
-   "referencePrice": 197.19,
-   "referenceSource": "avg90",
-   "saving": 19.4,
-   "discountPct": 10,
-   "publishedAt": "2026-12-07T09:57:01.518Z",
-   "checkedAt": "2026-12-14T16:20:04.815Z",
-   "rating": 4.4,
-   "reviewCount": 1955,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0HBR9SZ58",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
    "url": "https://www.amazon.it/dp/B0HBR9SZ58",
@@ -3939,26 +3919,6 @@
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
-   ]
-  },
-  {
-   "asin": "B07Q7S7247",
-   "title": "Sennheiser HD 599 SE Refurbished",
-   "url": "https://www.amazon.it/dp/B07Q7S7247",
-   "imageUrl": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 74.99,
-   "referencePrice": 91.91,
-   "referenceSource": "min30",
-   "saving": 16.92,
-   "discountPct": 18,
-   "publishedAt": "2026-12-07T08:16:46.206Z",
-   "checkedAt": "2026-12-14T16:19:01.196Z",
-   "rating": 4.5,
-   "reviewCount": 10098,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
