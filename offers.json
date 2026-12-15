@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-15T13:26:01+00:00",
+ "generatedAt": "2026-12-15T13:30:02+00:00",
  "offers": [
+  {
+   "asin": "B0FRB3XKGG",
+   "title": "ASUS A32 PLUS TG ARGB WHT, Case ATX Bianco, Pannello in Vetro Temperato",
+   "url": "https://www.amazon.it/dp/B0FRB3XKGG",
+   "imageUrl": "https://m.media-amazon.com/images/I/711kwXL7jHL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 99,
+   "referencePrice": 116.15,
+   "referenceSource": "avg90",
+   "saving": 17.15,
+   "discountPct": 15,
+   "publishedAt": "2026-12-15T13:29:17.436Z",
+   "checkedAt": "2026-12-15T13:29:17.436Z",
+   "rating": 4.6,
+   "reviewCount": 56,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
+  {
+   "asin": "B0C7Z4C6YJ",
+   "title": "Lexar RAM DDR4 U-DIMM 8GB 3200 MHz",
+   "url": "https://www.amazon.it/dp/B0C7Z4C6YJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61n-gmo9AuL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 65.99,
+   "referencePrice": 78.69,
+   "referenceSource": "min30",
+   "saving": 12.7,
+   "discountPct": 16,
+   "publishedAt": "2026-12-15T13:27:18.241Z",
+   "checkedAt": "2026-12-15T13:27:18.241Z",
+   "rating": 4.7,
+   "reviewCount": 515,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0B5CH6B2L",
    "title": "fanxiang S101 SSD SATA 500GB 2,5\" SATA III 6Gb/s Lettura fino a 540 MB/s",
