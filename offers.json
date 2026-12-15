@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:53:47+00:00",
+ "generatedAt": "2026-12-15T07:18:40+00:00",
  "offers": [
   {
    "asin": "B0BYMYZ1FP",
@@ -2828,12 +2828,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 211.65,
-   "referencePrice": 237.08,
+   "referencePrice": 236.63,
    "referenceSource": "avg90",
-   "saving": 25.43,
+   "saving": 24.98,
    "discountPct": 11,
    "publishedAt": "2026-12-08T14:14:49.378Z",
-   "checkedAt": "2026-12-14T05:22:48.493Z",
+   "checkedAt": "2026-12-15T07:17:01.881Z",
    "rating": 4.6,
    "reviewCount": 1201,
    "categoryPath": [
@@ -3424,8 +3424,8 @@
   {
    "asin": "B0CP7SD8SW",
    "title": "Amazon Basics Monitor da gaming, 24\", FHD 1080p, 165 Hz, compatibile con VESA, sincronizzazione adattiva, risposta in 1 ms, Nero",
-   "url": "https://www.amazon.it/dp/B0CP7SD8SW?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81lSJXDhgbL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0CP7SD8SW",
+   "imageUrl": "https://m.media-amazon.com/images/I/81lSJXDhgbL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 102.34,
    "referencePrice": 124.27,
@@ -3433,7 +3433,7 @@
    "saving": 21.93,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-14T06:15:28.236Z",
+   "checkedAt": "2026-12-15T07:17:49.632Z",
    "rating": 4.2,
    "reviewCount": 200,
    "categoryPath": [
@@ -4068,14 +4068,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 21.99,
-   "referencePrice": 29.7,
+   "referencePrice": 29.58,
    "referenceSource": "avg90",
-   "saving": 7.71,
+   "saving": 7.59,
    "discountPct": 26,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-14T05:21:54.285Z",
+   "checkedAt": "2026-12-15T07:15:09.083Z",
    "rating": 4.7,
-   "reviewCount": 847,
+   "reviewCount": 848,
    "categoryPath": [
     "Informatica",
     "Accessori"
