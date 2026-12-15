@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:21:41+00:00",
+ "generatedAt": "2026-12-15T23:25:52+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -482,26 +482,6 @@
    ]
   },
   {
-   "asin": "B0DPG7RN5M",
-   "title": "GravaStar Sirius Plus ANC TWS Auricolari, Nero",
-   "url": "https://www.amazon.it/dp/B0DPG7RN5M?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wIkFHEiyL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 67.97,
-   "referencePrice": 99.81,
-   "referenceSource": "avg90",
-   "saving": 31.84,
-   "discountPct": 32,
-   "publishedAt": "2026-12-14T14:43:35.934Z",
-   "checkedAt": "2026-12-14T20:35:53.696Z",
-   "rating": 4.1,
-   "reviewCount": 722,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0GT9BQ2MR",
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
    "url": "https://www.amazon.it/dp/B0GT9BQ2MR",
@@ -779,26 +759,6 @@
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0GK2F8137",
-   "title": "Amazfit Active 3 Premium Smartwatch GPS Running 45mm, Batteria 12gg, NFC",
-   "url": "https://www.amazon.it/dp/B0GK2F8137?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61xpxjNb18L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 125,
-   "referencePrice": 177.9,
-   "referenceSource": "avg90",
-   "saving": 52.9,
-   "discountPct": 30,
-   "publishedAt": "2026-12-14T00:27:34.515Z",
-   "checkedAt": "2026-12-14T20:34:53.863Z",
-   "rating": 4.2,
-   "reviewCount": 995,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
    ]
   },
   {
