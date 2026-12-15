@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:08:54+00:00",
+ "generatedAt": "2026-12-15T08:17:17+00:00",
  "offers": [
   {
    "asin": "B0H7R8YC44",
@@ -684,18 +684,18 @@
   {
    "asin": "B0GKHGCPCJ",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
-   "url": "https://www.amazon.it/dp/B0GKHGCPCJ",
+   "url": "https://www.amazon.it/dp/B0GKHGCPCJ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71qfuZtibiL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 121.75,
+   "referencePrice": 121.16,
    "referenceSource": "avg90",
-   "saving": 21.76,
-   "discountPct": 18,
+   "saving": 21.17,
+   "discountPct": 17,
    "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-14T06:52:27.438Z",
+   "checkedAt": "2026-12-15T08:15:08.877Z",
    "rating": 4.3,
-   "reviewCount": 38,
+   "reviewCount": 39,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1488,14 +1488,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81-Jb5cdVaL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 399,
-   "referencePrice": 469.28,
+   "referencePrice": 468.12,
    "referenceSource": "avg90",
-   "saving": 70.28,
+   "saving": 69.12,
    "discountPct": 15,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-14T06:58:28.090Z",
+   "checkedAt": "2026-12-15T08:16:06.034Z",
    "rating": 2.6,
-   "reviewCount": 18,
+   "reviewCount": 20,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
