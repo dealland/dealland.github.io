@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:17:52+00:00",
+ "generatedAt": "2026-12-15T00:22:01+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -2442,26 +2442,6 @@
    ]
   },
   {
-   "asin": "B0DBLPBVVY",
-   "title": "Sony WF-C510 Auricolari True Wireless",
-   "url": "https://www.amazon.it/dp/B0DBLPBVVY",
-   "imageUrl": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 33.49,
-   "referencePrice": 37.94,
-   "referenceSource": "avg90",
-   "saving": 4.45,
-   "discountPct": 12,
-   "publishedAt": "2026-12-09T12:25:22.844Z",
-   "checkedAt": "2026-12-13T22:17:23.596Z",
-   "rating": 4.3,
-   "reviewCount": 5218,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0GWN2MYKY",
    "title": "LG NANO AI UHD 75 Pollici, Serie NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
    "url": "https://www.amazon.it/dp/B0GWN2MYKY?th=1",
@@ -2708,12 +2688,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 138.05,
+   "referencePrice": 137.56,
    "referenceSource": "avg90",
-   "saving": 38.06,
-   "discountPct": 28,
+   "saving": 37.57,
+   "discountPct": 27,
    "publishedAt": "2026-12-08T17:37:57.293Z",
-   "checkedAt": "2026-12-13T22:16:34.343Z",
+   "checkedAt": "2026-12-15T00:18:52.104Z",
    "rating": 4.1,
    "reviewCount": 684,
    "categoryPath": [
@@ -2968,12 +2948,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SX425_.jpg",
    "category": "Informatica",
    "price": 399,
-   "referencePrice": 516.08,
+   "referencePrice": 514.27,
    "referenceSource": "avg90",
-   "saving": 117.08,
-   "discountPct": 23,
+   "saving": 115.27,
+   "discountPct": 22,
    "publishedAt": "2026-12-08T10:37:51.828Z",
-   "checkedAt": "2026-12-13T22:15:32.841Z",
+   "checkedAt": "2026-12-15T00:18:02.873Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -3553,9 +3533,9 @@
    "saving": 17.69,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-13T22:18:19.051Z",
+   "checkedAt": "2026-12-15T00:20:51.311Z",
    "rating": 4.7,
-   "reviewCount": 122646,
+   "reviewCount": 122695,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3928,14 +3908,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/710X4R9oggL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 199,
-   "referencePrice": 233.9,
+   "referencePrice": 233.44,
    "referenceSource": "avg90",
-   "saving": 34.9,
+   "saving": 34.44,
    "discountPct": 15,
    "publishedAt": "2026-12-07T08:24:16.630Z",
-   "checkedAt": "2026-12-14T01:18:42.679Z",
-   "rating": 3.8,
-   "reviewCount": 136,
+   "checkedAt": "2026-12-15T00:21:47.666Z",
+   "rating": 3.9,
+   "reviewCount": 138,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
