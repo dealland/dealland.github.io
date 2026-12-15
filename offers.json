@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:34:01+00:00",
+ "generatedAt": "2026-12-15T20:38:33+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -13,7 +13,7 @@
    "saving": 42.78,
    "discountPct": 35,
    "publishedAt": "2026-12-15T18:18:13.557Z",
-   "checkedAt": "2026-12-15T18:18:13.557Z",
+   "checkedAt": "2026-12-15T20:36:58.824Z",
    "rating": 4.6,
    "reviewCount": 453,
    "categoryPath": [
@@ -322,26 +322,6 @@
    ]
   },
   {
-   "asin": "B0FLYJ56H9",
-   "title": "Bose QuietComfort Earbuds Auricolari Wireless Bluetooth con Cancellazione del Rumore Attiva, Microfono, Durata della Batteria Fino a 8,5 Ore, Deep Bass, IPX4, Blu ghiaccio – Edizione limitata",
-   "url": "https://www.amazon.it/dp/B0FLYJ56H9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51gbOOfja4L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 109,
-   "referencePrice": 160.99,
-   "referenceSource": "avg90",
-   "saving": 51.99,
-   "discountPct": 32,
-   "publishedAt": "2026-12-15T10:23:16.088Z",
-   "checkedAt": "2026-12-15T10:23:16.088Z",
-   "rating": 4,
-   "reviewCount": 10185,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0GXLL6PLY",
    "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti marroni",
    "url": "https://www.amazon.it/dp/B0GXLL6PLY?th=1",
@@ -356,26 +336,6 @@
    "checkedAt": "2026-12-15T10:22:23.506Z",
    "rating": 3.9,
    "reviewCount": 133,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B0FLYGD4XH",
-   "title": "RAY-BAN Meta Skyler Gen 2 - Occhiali Smart Unisex - Nero lucido",
-   "url": "https://www.amazon.it/dp/B0FLYGD4XH",
-   "imageUrl": "https://m.media-amazon.com/images/I/51IA4Z42kGL._AC_SX342_.jpg",
-   "category": "Elettronica",
-   "price": 209,
-   "referencePrice": 313,
-   "referenceSource": "min30",
-   "saving": 104,
-   "discountPct": 33,
-   "publishedAt": "2026-12-15T10:05:38.325Z",
-   "checkedAt": "2026-12-15T10:05:38.325Z",
-   "rating": 4.3,
-   "reviewCount": 279,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
