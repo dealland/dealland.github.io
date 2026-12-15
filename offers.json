@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:15:41+00:00",
+ "generatedAt": "2026-12-15T19:19:47+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1082,26 +1082,6 @@
    ]
   },
   {
-   "asin": "B0CQQG17KM",
-   "title": "Thermalright Peerless Assassin 120 MINI White CPU, 6 heatpipes, 120 mm, ventola PWM TL-D12W, altezza 135 mm, raffreddamento a doppia torre, per AM4/AM5/Intel LGA 1851/1700/1150/1151/1200/2011",
-   "url": "https://www.amazon.it/dp/B0CQQG17KM",
-   "imageUrl": "https://m.media-amazon.com/images/I/415Cdebly-L._SX342_SY445_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 31.49,
-   "referencePrice": 40.18,
-   "referenceSource": "avg90",
-   "saving": 8.69,
-   "discountPct": 22,
-   "publishedAt": "2026-12-13T16:21:10.832Z",
-   "checkedAt": "2026-12-14T17:17:19.892Z",
-   "rating": 4.7,
-   "reviewCount": 100,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
    "asin": "B096D9XCHC",
    "title": "GLORIOUS GMMK 2 Compact 65% Tastiera (Bianco) - ES QWERTY",
    "url": "https://www.amazon.it/dp/B096D9XCHC?th=1",
@@ -1413,9 +1393,9 @@
    "saving": 3.45,
    "discountPct": 18,
    "publishedAt": "2026-12-12T15:57:34.427Z",
-   "checkedAt": "2026-12-14T17:16:30.689Z",
+   "checkedAt": "2026-12-15T19:16:32.839Z",
    "rating": 4.6,
-   "reviewCount": 3519,
+   "reviewCount": 3521,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2622,26 +2602,6 @@
    ]
   },
   {
-   "asin": "B08YFKP9FN",
-   "title": "HP Renew, Zaino per Notebook Fino a 15.6”, Creato con Materiale Reciclato, Scomparto Computer o Tablet Dedicato, Tasche Interne ed Esterne Imbottite, Spallacci Regolabili, Impermeabile, Grigio",
-   "url": "https://www.amazon.it/dp/B08YFKP9FN",
-   "imageUrl": "https://m.media-amazon.com/images/I/91R8sgsEiIL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 28.49,
-   "referencePrice": 32.28,
-   "referenceSource": "avg90",
-   "saving": 3.79,
-   "discountPct": 12,
-   "publishedAt": "2026-12-09T10:16:49.340Z",
-   "checkedAt": "2026-12-14T17:19:19.808Z",
-   "rating": 4.7,
-   "reviewCount": 3488,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ]
-  },
-  {
    "asin": "B0BWSRLXXC",
    "title": "HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox, Nero",
    "url": "https://www.amazon.it/dp/B0BWSRLXXC",
@@ -3236,26 +3196,6 @@
    "checkedAt": "2026-12-15T10:14:05.151Z",
    "rating": 4.5,
    "reviewCount": 365,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0G6KMGPL2",
-   "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio nebbia",
-   "url": "https://www.amazon.it/dp/B0G6KMGPL2",
-   "imageUrl": "https://m.media-amazon.com/images/I/61vEDdif06L._AC_SX679_.jpg",
-   "category": "Elettronica",
-   "price": 99.99,
-   "referencePrice": 117.8,
-   "referenceSource": "avg90",
-   "saving": 17.81,
-   "discountPct": 15,
-   "publishedAt": "2026-12-07T17:34:02.529Z",
-   "checkedAt": "2026-12-14T17:20:15.638Z",
-   "rating": 4.3,
-   "reviewCount": 917,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
