@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:13:41+00:00",
+ "generatedAt": "2026-12-15T00:17:52+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -1025,15 +1025,15 @@
    "asin": "B0HBKJQGZL",
    "title": "NBA 2K27",
    "url": "https://www.amazon.it/dp/B0HBKJQGZL",
-   "imageUrl": "https://m.media-amazon.com/images/I/61FdgPrvq8L._AC_SX522_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61FdgPrvq8L._AC_SX342_SY445_QL70_ML2_.jpg",
    "category": "Videogiochi",
-   "price": 46.75,
-   "referencePrice": 62.8,
+   "price": 48.11,
+   "referencePrice": 62.51,
    "referenceSource": "avg90",
-   "saving": 16.05,
-   "discountPct": 26,
+   "saving": 14.4,
+   "discountPct": 23,
    "publishedAt": "2026-12-12T16:43:58.214Z",
-   "checkedAt": "2026-12-13T21:20:12.254Z",
+   "checkedAt": "2026-12-15T00:15:10.480Z",
    "rating": 4.8,
    "reviewCount": 7,
    "categoryPath": [
@@ -3045,7 +3045,7 @@
    "asin": "B0GWN2QK2Q",
    "title": "LG NANO AI UHD 85 Pollici, Serie NU8E 2026 Smart TV 4K - 85NU8E0B3LA",
    "url": "https://www.amazon.it/dp/B0GWN2QK2Q?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81zzh6TiRyL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81zzh6TiRyL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 849,
    "referencePrice": 949,
@@ -3053,7 +3053,7 @@
    "saving": 100,
    "discountPct": 11,
    "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-13T21:21:18.640Z",
+   "checkedAt": "2026-12-15T00:16:17.267Z",
    "rating": 3.8,
    "reviewCount": 42,
    "categoryPath": [
@@ -3636,26 +3636,6 @@
    "checkedAt": "2026-12-14T04:22:02.102Z",
    "rating": 4.1,
    "reviewCount": 356,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
-   "asin": "B0CKTYX6RG",
-   "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Rosa peonia",
-   "url": "https://www.amazon.it/dp/B0CKTYX6RG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61Kn0llwKHL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 169,
-   "referencePrice": 199.3,
-   "referenceSource": "avg90",
-   "saving": 30.3,
-   "discountPct": 15,
-   "publishedAt": "2026-12-07T09:58:05.413Z",
-   "checkedAt": "2026-12-13T21:22:12.684Z",
-   "rating": 4.4,
-   "reviewCount": 1953,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
