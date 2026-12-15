@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:34:11+00:00",
+ "generatedAt": "2026-12-15T11:38:22+00:00",
  "offers": [
   {
    "asin": "B0FDM2LWTG",
@@ -2979,26 +2979,6 @@
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
-   ]
-  },
-  {
-   "asin": "B0D9MCK4R8",
-   "title": "HyperX QuadCast 2, Microfono Gaming USB a Condensatore, Nero/Rosso",
-   "url": "https://www.amazon.it/dp/B0D9MCK4R8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71QjiAUqcGL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 89.4,
-   "referencePrice": 100.8,
-   "referenceSource": "avg90",
-   "saving": 11.4,
-   "discountPct": 11,
-   "publishedAt": "2026-12-08T17:32:24.393Z",
-   "checkedAt": "2026-12-14T12:20:01.841Z",
-   "rating": 4.6,
-   "reviewCount": 37861,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
