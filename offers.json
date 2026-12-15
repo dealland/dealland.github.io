@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:21:38+00:00",
+ "generatedAt": "2026-12-15T20:25:49+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -893,7 +893,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T10:05:59.161Z",
-   "checkedAt": "2026-12-15T11:16:10.696Z",
+   "checkedAt": "2026-12-15T20:23:30.287Z",
    "rating": 4.7,
    "reviewCount": 503,
    "categoryPath": [
@@ -2573,9 +2573,9 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-14T18:22:06.420Z",
+   "checkedAt": "2026-12-15T20:22:00.040Z",
    "rating": 4.3,
-   "reviewCount": 1741,
+   "reviewCount": 1742,
    "categoryPath": [
     "Informatica",
     "Accessori"
