@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:19:47+00:00",
+ "generatedAt": "2026-12-15T19:23:51+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1562,26 +1562,6 @@
    ]
   },
   {
-   "asin": "B0HDSL3QSL",
-   "title": "Acer MSC100 Scheda di memoria Micro SDXC da 256 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 50 MB/s in scrittura, per giochi NS/GoPro/Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0HDSL3QSL",
-   "imageUrl": "https://m.media-amazon.com/images/I/51XVAcXAfvL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 42.99,
-   "referencePrice": 56.99,
-   "referenceSource": "min30",
-   "saving": 14,
-   "discountPct": 25,
-   "publishedAt": "2026-12-12T09:08:12.532Z",
-   "checkedAt": "2026-12-14T17:21:10.199Z",
-   "rating": 4.5,
-   "reviewCount": 127,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B07VNMTPBR",
    "title": "Amazon Basics, 250 batterie alcaline industriali AAA, 1,5 Volt, durata 5 anni",
    "url": "https://www.amazon.it/dp/B07VNMTPBR?th=1",
@@ -2682,26 +2662,6 @@
    ]
   },
   {
-   "asin": "B07W6JNYXV",
-   "title": "Logitech G PRO X SUPERLIGHT 2 - mouse gaming wireless",
-   "url": "https://www.amazon.it/dp/B07W6JNYXV",
-   "imageUrl": "https://m.media-amazon.com/images/I/515Qr+OxOCL._AC_SX342_SY445_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 99,
-   "referencePrice": 115.45,
-   "referenceSource": "avg90",
-   "saving": 16.45,
-   "discountPct": 14,
-   "publishedAt": "2026-12-08T18:36:52.677Z",
-   "checkedAt": "2026-12-14T17:22:54.094Z",
-   "rating": 4.6,
-   "reviewCount": 1344,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ]
-  },
-  {
    "asin": "B09J2HPMVY",
    "title": "iZEEKER 4K Doppia Dash Cam a Specchietto, GPS, Touch 12\", SD 64GB Inclusa",
    "url": "https://www.amazon.it/dp/B09J2HPMVY",
@@ -3659,26 +3619,6 @@
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0DP5FBV4P",
-   "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
-   "url": "https://www.amazon.it/dp/B0DP5FBV4P?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 209.99,
-   "referencePrice": 254.12,
-   "referenceSource": "avg90",
-   "saving": 44.13,
-   "discountPct": 17,
-   "publishedAt": "2026-12-07T08:43:12.338Z",
-   "checkedAt": "2026-12-14T17:22:01.161Z",
-   "rating": 4.7,
-   "reviewCount": 338,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
