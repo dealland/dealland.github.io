@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T09:28:21+00:00",
+ "generatedAt": "2026-12-15T09:40:59+00:00",
  "offers": [
+  {
+   "asin": "B08TJTCCV8",
+   "title": "Amazon Basics - Scheda di Memoria microSDXC con Adattatore Formato SD, A2, U3, Velocità di Lettura Fino a 100MB/s, 512GB, Colore Nero",
+   "url": "https://www.amazon.it/dp/B08TJTCCV8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61kwyhCbyUL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 113.38,
+   "referencePrice": 155.55,
+   "referenceSource": "avg90",
+   "saving": 42.17,
+   "discountPct": 27,
+   "publishedAt": "2026-12-15T09:38:39.888Z",
+   "checkedAt": "2026-12-15T09:38:39.888Z",
+   "rating": 4.5,
+   "reviewCount": 7759,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0CVBD37D9",
    "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
