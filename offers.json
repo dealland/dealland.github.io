@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T12:27:53+00:00",
+ "generatedAt": "2026-12-15T12:44:41+00:00",
  "offers": [
+  {
+   "asin": "B0BM42X58C",
+   "title": "Samsung Memorie MZ-V9P1T0C 990 PRO SSD Interno con Dissipatore di Calore da 1TB, compatibile con Playstation 5, PCIe Gen 4.0 x4 NVMe M.2",
+   "url": "https://www.amazon.it/dp/B0BM42X58C?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51P37HmwbIL._AC_SX450_.jpg",
+   "category": "Informatica",
+   "price": 229.99,
+   "referencePrice": 263.08,
+   "referenceSource": "avg90",
+   "saving": 33.09,
+   "discountPct": 13,
+   "publishedAt": "2026-12-15T12:43:55.285Z",
+   "checkedAt": "2026-12-15T12:43:55.285Z",
+   "rating": 4.8,
+   "reviewCount": 3618,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0GXLJ9N66",
    "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti trasparenti",
