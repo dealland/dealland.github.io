@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:17:51+00:00",
+ "generatedAt": "2026-12-15T15:21:57+00:00",
  "offers": [
   {
    "asin": "B0FJY461CJ",
@@ -2322,26 +2322,6 @@
    ]
   },
   {
-   "asin": "B0GQLWNHY9",
-   "title": "XIAOMI Redmi Headphones Neo, Wireless Over-Ear, Cancellazione rumore, Nero",
-   "url": "https://www.amazon.it/dp/B0GQLWNHY9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61FFi6MlBXL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 39.99,
-   "referencePrice": 53.96,
-   "referenceSource": "avg90",
-   "saving": 13.97,
-   "discountPct": 26,
-   "publishedAt": "2026-12-10T10:58:55.635Z",
-   "checkedAt": "2026-12-14T13:21:54.442Z",
-   "rating": 4.3,
-   "reviewCount": 515,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0982YB4HZ",
    "title": "Lowepro PhotoSport BP 24L AW III, Zaino Fotografico da Hiking con Accesso Laterale, Inserto per Fotocamera Mirrorless Rimovibile, Sistema di Cinghie per Accessori, Blu e Nero, Compatibile con Sony α7",
    "url": "https://www.amazon.it/dp/B0982YB4HZ",
@@ -2959,26 +2939,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0DHL7WWMQ",
-   "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
-   "url": "https://www.amazon.it/dp/B0DHL7WWMQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51B0BUm83zL._AC_SX425_.jpg",
-   "category": "Elettronica",
-   "price": 49.99,
-   "referencePrice": 65.14,
-   "referenceSource": "avg90",
-   "saving": 15.15,
-   "discountPct": 23,
-   "publishedAt": "2026-12-08T18:10:23.060Z",
-   "checkedAt": "2026-12-14T13:22:49.795Z",
-   "rating": 4.2,
-   "reviewCount": 2183,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
@@ -4679,26 +4639,6 @@
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
-   ]
-  },
-  {
-   "asin": "B0GLPX26C6",
-   "title": "HP 302XL/304XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
-   "url": "https://www.amazon.it/dp/B0GLPX26C6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 31,
-   "referencePrice": 37.79,
-   "referenceSource": "avg90",
-   "saving": 6.79,
-   "discountPct": 18,
-   "publishedAt": "2026-12-04T14:39:40.876Z",
-   "checkedAt": "2026-12-14T13:23:52.806Z",
-   "rating": 4.6,
-   "reviewCount": 297,
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
    ]
   }
  ]
