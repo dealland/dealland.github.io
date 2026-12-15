@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:20:15+00:00",
+ "generatedAt": "2026-12-15T06:24:29+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -1865,17 +1865,17 @@
    "asin": "B0GXLJSQXW",
    "title": "Meta Glasses, AI glasses Adventurer Large, Tartarugato, Lenti marroni",
    "url": "https://www.amazon.it/dp/B0GXLJSQXW?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 262,
-   "referencePrice": 296.34,
+   "referencePrice": 295.8,
    "referenceSource": "avg90",
-   "saving": 34.34,
-   "discountPct": 12,
+   "saving": 33.8,
+   "discountPct": 11,
    "publishedAt": "2026-12-10T14:00:24.467Z",
-   "checkedAt": "2026-12-14T05:21:06.211Z",
+   "checkedAt": "2026-12-15T06:23:14.958Z",
    "rating": 4.3,
-   "reviewCount": 142,
+   "reviewCount": 143,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2165,7 +2165,7 @@
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
    "url": "https://www.amazon.it/dp/B01936N73I?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 78.57,
    "referencePrice": 92.43,
@@ -2173,9 +2173,9 @@
    "saving": 13.86,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-14T05:20:05.567Z",
+   "checkedAt": "2026-12-15T06:22:10.688Z",
    "rating": 4.3,
-   "reviewCount": 7200,
+   "reviewCount": 7204,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3048,14 +3048,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 149.99,
-   "referencePrice": 181.09,
+   "referencePrice": 180.53,
    "referenceSource": "avg90",
-   "saving": 31.1,
+   "saving": 30.54,
    "discountPct": 17,
    "publishedAt": "2026-12-08T05:12:22.733Z",
-   "checkedAt": "2026-12-14T05:19:03.495Z",
+   "checkedAt": "2026-12-15T06:21:06.788Z",
    "rating": 4.7,
-   "reviewCount": 839,
+   "reviewCount": 842,
    "categoryPath": [
     "Videogiochi",
     "PC"
