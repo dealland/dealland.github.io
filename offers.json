@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T16:23:51+00:00",
+ "generatedAt": "2026-12-15T16:27:58+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -1884,7 +1884,7 @@
   {
    "asin": "B0HBRCHBG7",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
-   "url": "https://www.amazon.it/dp/B0HBRCHBG7",
+   "url": "https://www.amazon.it/dp/B0HBRCHBG7?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
@@ -1893,9 +1893,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-11T16:36:58.700Z",
-   "checkedAt": "2026-12-14T15:15:27.842Z",
+   "checkedAt": "2026-12-15T16:25:22.739Z",
    "rating": 4.5,
-   "reviewCount": 353,
+   "reviewCount": 367,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1905,7 +1905,7 @@
    "asin": "B00009KH63",
    "title": "Kensington Mouse Trackball Expert con cavo, Ambidestro, Tracciamento Ottico",
    "url": "https://www.amazon.it/dp/B00009KH63",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-OPm54iKL._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 79.57,
    "referencePrice": 93.61,
@@ -1913,7 +1913,7 @@
    "saving": 14.04,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-14T14:22:02.262Z",
+   "checkedAt": "2026-12-15T16:24:34.700Z",
    "rating": 4.2,
    "reviewCount": 11179,
    "categoryPath": [
@@ -2219,26 +2219,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0GL1MX4N2",
-   "title": "DJI Osmo 360 II Combo Standard, nuovissima fotocamera 8K 360°",
-   "url": "https://www.amazon.it/dp/B0GL1MX4N2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71yARcdyTeL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 478.99,
-   "referencePrice": 570.6,
-   "referenceSource": "avg90",
-   "saving": 91.61,
-   "discountPct": 16,
-   "publishedAt": "2026-12-10T15:17:10.153Z",
-   "checkedAt": "2026-12-14T15:16:27.958Z",
-   "rating": 4.4,
-   "reviewCount": 196,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
    ]
   },
   {
