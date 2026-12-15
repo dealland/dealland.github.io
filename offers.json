@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T12:23:41+00:00",
+ "generatedAt": "2026-12-15T12:27:53+00:00",
  "offers": [
+  {
+   "asin": "B0GXLJ9N66",
+   "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti trasparenti",
+   "url": "https://www.amazon.it/dp/B0GXLJ9N66?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/519MuZAycxL._AC_SY450_.jpg",
+   "category": "Elettronica",
+   "price": 261,
+   "referencePrice": 301.23,
+   "referenceSource": "avg90",
+   "saving": 40.23,
+   "discountPct": 13,
+   "publishedAt": "2026-12-15T12:24:33.196Z",
+   "checkedAt": "2026-12-15T12:24:33.196Z",
+   "rating": 4.1,
+   "reviewCount": 289,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0FQNTZPX1",
    "title": "Insta360 X4 Air Nero Grafite - Videocamera 8K 360, leggera 165g, 8K30fps",
