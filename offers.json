@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:19:37+00:00",
+ "generatedAt": "2026-12-15T12:23:41+00:00",
  "offers": [
   {
    "asin": "B0FQNTZPX1",
@@ -3144,7 +3144,7 @@
   {
    "asin": "B0GK8V4PDZ",
    "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ",
+   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71YeaGzGxiL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 839,
@@ -3153,7 +3153,7 @@
    "saving": 330,
    "discountPct": 28,
    "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-14T11:18:24.223Z",
+   "checkedAt": "2026-12-15T12:19:49.350Z",
    "rating": 5,
    "reviewCount": 2,
    "categoryPath": [
@@ -3424,7 +3424,7 @@
   {
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
-   "url": "https://www.amazon.it/dp/B07TKGGJ1T?th=1",
+   "url": "https://www.amazon.it/dp/B07TKGGJ1T",
    "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 29.99,
@@ -3433,9 +3433,9 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-14T11:19:14.533Z",
+   "checkedAt": "2026-12-15T12:20:51.498Z",
    "rating": 4.7,
-   "reviewCount": 3574,
+   "reviewCount": 3576,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3644,8 +3644,8 @@
   {
    "asin": "B0DFQG44Z6",
    "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
-   "url": "https://www.amazon.it/dp/B0DFQG44Z6",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0DFQG44Z6?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qlJpWouTL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 21.99,
    "referencePrice": 24.99,
@@ -3653,9 +3653,9 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-14T11:22:44.304Z",
+   "checkedAt": "2026-12-15T12:21:43.958Z",
    "rating": 4.6,
-   "reviewCount": 156394,
+   "reviewCount": 1925,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
