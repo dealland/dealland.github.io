@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T11:26:01+00:00",
+ "generatedAt": "2026-12-15T11:34:11+00:00",
  "offers": [
+  {
+   "asin": "B0FDM2LWTG",
+   "title": "JBL Bar 1000 MK2, Soundbar Bluetooth a 7.1.4 Canali per TV, Nero",
+   "url": "https://www.amazon.it/dp/B0FDM2LWTG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51hDxQFzlLL._AC_SX450_.jpg",
+   "category": "Elettronica",
+   "price": 948.99,
+   "referencePrice": 1052,
+   "referenceSource": "avg90",
+   "saving": 103.01,
+   "discountPct": 10,
+   "publishedAt": "2026-12-15T11:31:40.593Z",
+   "checkedAt": "2026-12-15T11:31:40.593Z",
+   "rating": 4.7,
+   "reviewCount": 49,
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ]
+  },
   {
    "asin": "B09X7DMBVF",
    "title": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità fino a 200 MB/s, RescuePRO Deluxe, UHS-I, Class 10, U3, V30, RescuePro Deluxe)",
