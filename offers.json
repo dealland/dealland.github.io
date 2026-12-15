@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T05:25:51+00:00",
+ "generatedAt": "2026-12-15T06:16:01+00:00",
  "offers": [
   {
    "asin": "B0DCHM3WM7",
@@ -3648,12 +3648,12 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
    "category": "Informatica",
    "price": 164.99,
-   "referencePrice": 202.89,
+   "referencePrice": 202.25,
    "referenceSource": "avg90",
-   "saving": 37.9,
-   "discountPct": 19,
+   "saving": 37.26,
+   "discountPct": 18,
    "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-14T05:08:58.771Z",
+   "checkedAt": "2026-12-15T06:15:08.934Z",
    "rating": 5,
    "reviewCount": 1,
    "categoryPath": [
