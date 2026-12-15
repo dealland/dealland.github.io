@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:49:31+00:00",
+ "generatedAt": "2026-12-15T06:53:47+00:00",
  "offers": [
   {
    "asin": "B0BYMYZ1FP",
@@ -3448,14 +3448,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/61rqBrI4PML._AC_SY450_.jpg",
    "category": "Videogiochi",
    "price": 16.49,
-   "referencePrice": 22.37,
+   "referencePrice": 22.36,
    "referenceSource": "avg90",
-   "saving": 5.88,
+   "saving": 5.87,
    "discountPct": 26,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-15T04:17:04.666Z",
+   "checkedAt": "2026-12-15T06:53:09.335Z",
    "rating": 4.6,
-   "reviewCount": 8230,
+   "reviewCount": 8232,
    "categoryPath": [
     "Videogiochi",
     "PC"
