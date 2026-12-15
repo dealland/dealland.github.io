@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:22:00+00:00",
+ "generatedAt": "2026-12-15T17:26:01+00:00",
  "offers": [
   {
    "asin": "B0H2LFDTN3",
@@ -719,26 +719,6 @@
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B0GQHNCZBK",
-   "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos",
-   "url": "https://www.amazon.it/dp/B0GQHNCZBK?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71PrEwTG91L._AC_SX300_SY300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 399.9,
-   "referencePrice": 456.44,
-   "referenceSource": "avg90",
-   "saving": 56.54,
-   "discountPct": 12,
-   "publishedAt": "2026-12-14T16:05:28.849Z",
-   "checkedAt": "2026-12-14T16:05:28.849Z",
-   "rating": 4.1,
-   "reviewCount": 192,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
