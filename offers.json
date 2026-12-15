@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T10:22:35+00:00",
+ "generatedAt": "2026-12-15T10:26:41+00:00",
  "offers": [
+  {
+   "asin": "B0FLYJ56H9",
+   "title": "Bose QuietComfort Earbuds Auricolari Wireless Bluetooth con Cancellazione del Rumore Attiva, Microfono, Durata della Batteria Fino a 8,5 Ore, Deep Bass, IPX4, Blu ghiaccio – Edizione limitata",
+   "url": "https://www.amazon.it/dp/B0FLYJ56H9?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51gbOOfja4L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 109,
+   "referencePrice": 160.99,
+   "referenceSource": "avg90",
+   "saving": 51.99,
+   "discountPct": 32,
+   "publishedAt": "2026-12-15T10:23:16.088Z",
+   "checkedAt": "2026-12-15T10:23:16.088Z",
+   "rating": 4,
+   "reviewCount": 10185,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0GXLL6PLY",
    "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti marroni",
@@ -1004,16 +1024,16 @@
   {
    "asin": "B0H6XXDCHW",
    "title": "POCO X8, Smartphone 12+256GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0H6XXDCHW",
+   "url": "https://www.amazon.it/dp/B0H6XXDCHW?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71ESEeX38IL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 329.9,
-   "referencePrice": 378.58,
+   "referencePrice": 377.89,
    "referenceSource": "avg90",
-   "saving": 48.68,
+   "saving": 47.99,
    "discountPct": 13,
    "publishedAt": "2026-12-13T10:03:48.735Z",
-   "checkedAt": "2026-12-14T09:21:46.591Z",
+   "checkedAt": "2026-12-15T10:24:18.532Z",
    "rating": 4.4,
    "reviewCount": 50,
    "categoryPath": [
@@ -3187,15 +3207,15 @@
    "url": "https://www.amazon.it/dp/B0GVRB5HS2?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
-   "price": 24.99,
-   "referencePrice": 32.99,
-   "referenceSource": "min30",
-   "saving": 8,
-   "discountPct": 24,
+   "price": 27.99,
+   "referencePrice": 31.44,
+   "referenceSource": "avg90",
+   "saving": 3.45,
+   "discountPct": 11,
    "publishedAt": "2026-12-08T06:15:21.799Z",
-   "checkedAt": "2026-12-14T09:39:27.364Z",
+   "checkedAt": "2026-12-15T10:25:18.764Z",
    "rating": 4.5,
-   "reviewCount": 127,
+   "reviewCount": 135,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
