@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T16:19:43+00:00",
+ "generatedAt": "2026-12-15T16:23:51+00:00",
  "offers": [
+  {
+   "asin": "B0H2LFDTN3",
+   "title": "GMKtec K15 AI Mini PC OCuLink Intel Core Ultra 5 125U Barebone, senza RAM/SSD/OS, AI Boost, 3x M.2 2280 Storage Expansion, Dual 2.5GbE LAN, HDMI 2.1, USB4",
+   "url": "https://www.amazon.it/dp/B0G8K1DY7Y?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61gJRw6KfVL._AC_SY450_.jpg",
+   "category": "Informatica",
+   "price": 389.96,
+   "referencePrice": 443.96,
+   "referenceSource": "min30",
+   "saving": 54,
+   "discountPct": 12,
+   "publishedAt": "2026-12-15T16:20:50.868Z",
+   "checkedAt": "2026-12-15T16:20:50.868Z",
+   "rating": 4.3,
+   "reviewCount": 3,
+   "categoryPath": [
+    "Informatica",
+    "Desktop"
+   ]
+  },
   {
    "asin": "B0HJ68BP16",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 16GB RAM, 512GB SSD",
@@ -2102,26 +2122,6 @@
    ]
   },
   {
-   "asin": "B07W6G822T",
-   "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
-   "url": "https://www.amazon.it/dp/B07W6G822T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 26.99,
-   "referencePrice": 32.24,
-   "referenceSource": "avg90",
-   "saving": 5.25,
-   "discountPct": 16,
-   "publishedAt": "2026-12-10T20:22:42.726Z",
-   "checkedAt": "2026-12-14T14:16:33.888Z",
-   "rating": 4.5,
-   "reviewCount": 13520,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ]
-  },
-  {
    "asin": "B0H75Y47N1",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Intel Core 5 320, RAM 8GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
    "url": "https://www.amazon.it/dp/B0H75Y47N1?th=1",
@@ -2364,7 +2364,7 @@
   {
    "asin": "B0982YB4HZ",
    "title": "Lowepro PhotoSport BP 24L AW III, Zaino Fotografico da Hiking con Accesso Laterale, Inserto per Fotocamera Mirrorless Rimovibile, Sistema di Cinghie per Accessori, Blu e Nero, Compatibile con Sony α7",
-   "url": "https://www.amazon.it/dp/B0982YB4HZ",
+   "url": "https://www.amazon.it/dp/B0982YB4HZ?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/51aVNO7iK-L._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 129,
@@ -2373,7 +2373,7 @@
    "saving": 68.44,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-14T14:18:12.535Z",
+   "checkedAt": "2026-12-15T16:21:49.662Z",
    "rating": 4.5,
    "reviewCount": 186,
    "categoryPath": [
@@ -2459,46 +2459,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0H2LFDTN3",
-   "title": "GMKtec K15 AI Mini PC Oculink con processore Intel Core Ultra 5 125U, 16GB DDR5 RAM, 512GB SSD, Mini Computer AI Boost, 3X espansione memoria M.2 2280, Dual NIC 2,5 GbE, HDMI 2.1, USB4",
-   "url": "https://www.amazon.it/dp/B0H2LFDTN3?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61gJRw6KfVL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 608.96,
-   "referencePrice": 848.96,
-   "referenceSource": "min30",
-   "saving": 240,
-   "discountPct": 28,
-   "publishedAt": "2026-12-10T06:05:20.736Z",
-   "checkedAt": "2026-12-14T14:17:23.133Z",
-   "rating": 5,
-   "reviewCount": 3,
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
-   ]
-  },
-  {
-   "asin": "B0D72YCKCT",
-   "title": "Thermalright Frozen Infinity 360 BLACK Dissipatore ad acqua per CPU, Raffreddatore CPU AIO 360, Triple ventole PWM TL-M12, Dissipatore CPU a specchio infinito, per AM4/AM5, Intel LGA1851/1700/115x",
-   "url": "https://www.amazon.it/dp/B0D72YCKCT?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/610sEITGP9L._SX342_.jpg",
-   "category": "Informatica",
-   "price": 60.4,
-   "referencePrice": 82.03,
-   "referenceSource": "avg90",
-   "saving": 21.63,
-   "discountPct": 26,
-   "publishedAt": "2026-12-10T02:48:34.797Z",
-   "checkedAt": "2026-12-14T14:19:15.865Z",
-   "rating": 4.7,
-   "reviewCount": 232,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
@@ -2779,26 +2739,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0GWN2MYKY",
-   "title": "LG NANO AI UHD 75 Pollici, Serie NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
-   "url": "https://www.amazon.it/dp/B0GWN2MYKY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81E-BUcubdL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 658.99,
-   "referencePrice": 749.06,
-   "referenceSource": "avg90",
-   "saving": 90.07,
-   "discountPct": 12,
-   "publishedAt": "2026-12-09T11:56:43.277Z",
-   "checkedAt": "2026-12-14T14:21:01.477Z",
-   "rating": 3.8,
-   "reviewCount": 42,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
