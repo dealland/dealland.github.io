@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:22:51+00:00",
+ "generatedAt": "2026-12-15T23:17:26+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1502,26 +1502,6 @@
    ]
   },
   {
-   "asin": "B0CHZ8ZXFB",
-   "title": "OtterBox Cover Slim MagSafe per iPhone 14 Plus, Electric Vibes",
-   "url": "https://www.amazon.it/dp/B0CHZ8ZXFB",
-   "imageUrl": "https://m.media-amazon.com/images/I/61h4wZBcA-L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 12.27,
-   "referencePrice": 25.74,
-   "referenceSource": "min30+avg90",
-   "saving": 13.47,
-   "discountPct": 52,
-   "publishedAt": "2026-12-11T12:02:00.868Z",
-   "checkedAt": "2026-12-14T20:18:19.820Z",
-   "rating": 4.3,
-   "reviewCount": 945,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B0G29GRPZ8",
    "title": "PSU SAMA B850 850W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
    "url": "https://www.amazon.it/dp/B0G29GRPZ8?th=1",
@@ -2693,7 +2673,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-14T20:19:15.596Z",
+   "checkedAt": "2026-12-15T23:16:53.978Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
