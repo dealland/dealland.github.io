@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T10:56:01+00:00",
+ "generatedAt": "2026-12-15T11:08:53+00:00",
  "offers": [
+  {
+   "asin": "B07W4DJF29",
+   "title": "Logitech G G735 Cuffie Gaming Wireless - Bianco",
+   "url": "https://www.amazon.it/dp/B07W4DJF29",
+   "imageUrl": "https://m.media-amazon.com/images/I/61gnGTGkPkL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Videogiochi",
+   "price": 79.99,
+   "referencePrice": 89.99,
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 11,
+   "publishedAt": "2026-12-15T11:05:04.452Z",
+   "checkedAt": "2026-12-15T11:05:04.452Z",
+   "rating": 4.1,
+   "reviewCount": 943,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
   {
    "asin": "B0FLYJ56H9",
    "title": "Bose QuietComfort Earbuds Auricolari Wireless Bluetooth con Cancellazione del Rumore Attiva, Microfono, Durata della Batteria Fino a 8,5 Ore, Deep Bass, IPX4, Blu ghiaccio – Edizione limitata",
