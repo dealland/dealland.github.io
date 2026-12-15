@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:56:57+00:00",
+ "generatedAt": "2026-12-15T15:17:51+00:00",
  "offers": [
   {
    "asin": "B0FJY461CJ",
@@ -1562,26 +1562,6 @@
    ]
   },
   {
-   "asin": "B0HBRCX8L8",
-   "title": "Sony WH-CH730N Cuffie Wireless con Cancellazione Rumore - Bianco esclusivo",
-   "url": "https://www.amazon.it/dp/B0HBRCX8L8?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61cTfTeulML._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 89,
-   "referencePrice": 103.47,
-   "referenceSource": "avg90",
-   "saving": 14.47,
-   "discountPct": 14,
-   "publishedAt": "2026-12-12T12:24:12.485Z",
-   "checkedAt": "2026-12-14T13:19:52.094Z",
-   "rating": 4.3,
-   "reviewCount": 322,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0FV3VX75R",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Beige",
    "url": "https://www.amazon.it/dp/B0FV3VX75R?th=1",
@@ -1879,26 +1859,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0H114RZZC",
-   "title": "Fujifilm instax SQUARE 2 Brick Red, Fotocamera a Sviluppo Istantaneo",
-   "url": "https://www.amazon.it/dp/B0H114RZZC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51CmNJwUSPL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 99.9,
-   "referencePrice": 117.39,
-   "referenceSource": "avg90",
-   "saving": 17.49,
-   "discountPct": 15,
-   "publishedAt": "2026-12-11T16:03:01.344Z",
-   "checkedAt": "2026-12-14T13:19:05.874Z",
-   "rating": 4.5,
-   "reviewCount": 23,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
    ]
   },
   {
