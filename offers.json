@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-15T11:38:22+00:00",
+ "generatedAt": "2026-12-15T11:58:57+00:00",
  "offers": [
+  {
+   "asin": "B0FQNTZPX1",
+   "title": "Insta360 X4 Air Nero Grafite - Videocamera 8K 360, leggera 165g, 8K30fps",
+   "url": "https://www.amazon.it/dp/B0FQNTZPX1?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61uNp2IQEDL._AC_SX425_.jpg",
+   "category": "Elettronica",
+   "price": 299,
+   "referencePrice": 362.55,
+   "referenceSource": "avg90",
+   "saving": 63.55,
+   "discountPct": 18,
+   "publishedAt": "2026-12-15T11:57:11.014Z",
+   "checkedAt": "2026-12-15T11:57:11.014Z",
+   "rating": 4.6,
+   "reviewCount": 1472,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
+  {
+   "asin": "B0GYPDQ8Y3",
+   "title": "TCL 65A400 – Smart TV QLED 4K HDR10+ da 65\", design piatto e sottile",
+   "url": "https://www.amazon.it/dp/B0GYPDQ8Y3?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71JuAjWX69L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 499.9,
+   "referencePrice": 603.89,
+   "referenceSource": "avg90",
+   "saving": 103.99,
+   "discountPct": 17,
+   "publishedAt": "2026-12-15T11:56:24.016Z",
+   "checkedAt": "2026-12-15T11:56:24.016Z",
+   "rating": 4,
+   "reviewCount": 28,
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ]
+  },
   {
    "asin": "B0FDM2LWTG",
    "title": "JBL Bar 1000 MK2, Soundbar Bluetooth a 7.1.4 Canali per TV, Nero",
