@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-15T12:44:41+00:00",
+ "generatedAt": "2026-12-15T12:57:01+00:00",
  "offers": [
+  {
+   "asin": "B0B5CH6B2L",
+   "title": "fanxiang S101 SSD SATA 500GB 2,5\" SATA III 6Gb/s Lettura fino a 540 MB/s",
+   "url": "https://www.amazon.it/dp/B0B5CH6B2L",
+   "imageUrl": "https://m.media-amazon.com/images/I/61gx6p1NDcL._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 67.99,
+   "referencePrice": 78.84,
+   "referenceSource": "min30",
+   "saving": 10.85,
+   "discountPct": 14,
+   "publishedAt": "2026-12-15T12:53:38.604Z",
+   "checkedAt": "2026-12-15T12:53:38.604Z",
+   "rating": 4.6,
+   "reviewCount": 23944,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0BM42X58C",
    "title": "Samsung Memorie MZ-V9P1T0C 990 PRO SSD Interno con Dissipatore di Calore da 1TB, compatibile con Playstation 5, PCIe Gen 4.0 x4 NVMe M.2",
