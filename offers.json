@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:17:26+00:00",
+ "generatedAt": "2026-12-15T20:21:38+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -2522,26 +2522,6 @@
    ]
   },
   {
-   "asin": "B0C7Z279CP",
-   "title": "Lexar UDIMM RAM DDR4 16GB 3200 MHz, U-DIMM PC Memoria, DRAM 288-Pin RAM, Memoria Desktop, Memoria per Computer ad alte Prestazioni, Aggiornamento del Modulo RAM",
-   "url": "https://www.amazon.it/dp/B0C7Z279CP?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61n-gmo9AuL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 109.99,
-   "referencePrice": 136.61,
-   "referenceSource": "min30",
-   "saving": 26.62,
-   "discountPct": 19,
-   "publishedAt": "2026-12-09T11:00:43.236Z",
-   "checkedAt": "2026-12-14T18:17:32.422Z",
-   "rating": 4.6,
-   "reviewCount": 583,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
    "asin": "B0BWSRLXXC",
    "title": "HyperX Clutch Gladiate, Controller Cablato USB-C con Licenza Xbox, Nero",
    "url": "https://www.amazon.it/dp/B0BWSRLXXC",
@@ -2604,7 +2584,7 @@
   {
    "asin": "B0B82MS3S4",
    "title": "Lowepro Trekker Lite HP 100, Zaino per Macchina Fotografica Compatto con Tasca per Tablet, Borsa per Fotocamere Mirrorless con Sensore a Goccia, Sistema di Compressione UltraCinch, Nero",
-   "url": "https://www.amazon.it/dp/B0B82MS3S4",
+   "url": "https://www.amazon.it/dp/B0B82MS3S4?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81TJC7RG8lL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 44,
@@ -2613,7 +2593,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-14T18:21:03.494Z",
+   "checkedAt": "2026-12-15T20:21:12.748Z",
    "rating": 4.2,
    "reviewCount": 105,
    "categoryPath": [
@@ -3042,26 +3022,6 @@
    ]
   },
   {
-   "asin": "B0DSPVK9QJ",
-   "title": "Amazfit Active 2 Smartwatch 44mm, Pagamento NFC, AI, Controllo Vocale, GPS",
-   "url": "https://www.amazon.it/dp/B0DSPVK9QJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71F7obP9hmL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 101,
-   "referencePrice": 120.13,
-   "referenceSource": "avg90",
-   "saving": 19.13,
-   "discountPct": 16,
-   "publishedAt": "2026-12-07T18:15:17.078Z",
-   "checkedAt": "2026-12-14T18:18:25.260Z",
-   "rating": 4.2,
-   "reviewCount": 2694,
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ]
-  },
-  {
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
    "url": "https://www.amazon.it/dp/B07TKGGJ1T",
@@ -3119,26 +3079,6 @@
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
-   ]
-  },
-  {
-   "asin": "B0GQB5KHWM",
-   "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
-   "url": "https://www.amazon.it/dp/B0GQB5KHWM",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SX425_.jpg",
-   "category": "Informatica",
-   "price": 14.9,
-   "referencePrice": 21.2,
-   "referenceSource": "avg90",
-   "saving": 6.3,
-   "discountPct": 30,
-   "publishedAt": "2026-12-07T17:17:10.702Z",
-   "checkedAt": "2026-12-14T18:16:27.179Z",
-   "rating": 4.6,
-   "reviewCount": 326,
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
    ]
   },
   {
@@ -3679,26 +3619,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0FDKRX5G9",
-   "title": "Bose QuietComfort Ultra (2ª Gen) cuffie wireless over-ear con Bluetooth, audio spaziale, cancellazione del rumore, microfono, durata della batteria fino a 30 ore, bianco fumo",
-   "url": "https://www.amazon.it/dp/B0FDKRX5G9?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51PidGKAJ6L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 329,
-   "referencePrice": 378.46,
-   "referenceSource": "avg90",
-   "saving": 49.46,
-   "discountPct": 13,
-   "publishedAt": "2026-12-07T08:22:15.880Z",
-   "checkedAt": "2026-12-14T18:20:11.539Z",
-   "rating": 4.3,
-   "reviewCount": 3331,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
    ]
   },
   {
