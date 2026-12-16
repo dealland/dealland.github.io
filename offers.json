@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T13:35:56+00:00",
+ "generatedAt": "2026-12-16T13:44:11+00:00",
  "offers": [
+  {
+   "asin": "B0HJH82P5X",
+   "title": "DMOAO Android 17 Tablet Bambini 10,1 Pollici, 30 GB RAM (TF 2 TB), Controllo Parentale, Gemini AI, Octa-Core, Bluetooth 5.1, Widevine L1, WiFi 6, Tablet con Custodia EVA + Anello Girevole 360°, Rosa",
+   "url": "https://www.amazon.it/dp/B0HJH82P5X?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81BQv5swSDL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 109.99,
+   "referencePrice": 225.08,
+   "referenceSource": "min30+avg90",
+   "saving": 115.09,
+   "discountPct": 51,
+   "publishedAt": "2026-12-16T13:41:34.537Z",
+   "checkedAt": "2026-12-16T13:41:34.537Z",
+   "rating": 4.7,
+   "reviewCount": 59,
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ]
+  },
   {
    "asin": "B0GQB5KHWM",
    "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
