@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:25:12+00:00",
+ "generatedAt": "2026-12-16T23:19:37+00:00",
  "offers": [
   {
    "asin": "B0CYGFQ5BJ",
@@ -1000,7 +1000,7 @@
    "saving": 19,
    "discountPct": 21,
    "publishedAt": "2026-12-14T19:39:58.480Z",
-   "checkedAt": "2026-12-16T09:10:06.778Z",
+   "checkedAt": "2026-12-16T23:15:59.725Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1342,7 +1342,7 @@
    "saving": 45,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-16T08:59:59.523Z",
+   "checkedAt": "2026-12-16T23:15:07.740Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2041,10 +2041,10 @@
    "url": "https://www.amazon.it/dp/B00UPW8KE6?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 25,
+   "saving": 24,
    "discountPct": 10,
    "publishedAt": "2026-12-08T14:14:49.378Z",
-   "checkedAt": "2026-12-16T09:16:55.870Z",
+   "checkedAt": "2026-12-16T23:18:29.518Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -2332,7 +2332,7 @@
    "saving": 22,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-16T09:17:43.250Z",
+   "checkedAt": "2026-12-16T23:19:18.760Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2347,10 +2347,10 @@
    "url": "https://www.amazon.it/dp/B07H3GFJJ2?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.76,
+   "saving": 5.71,
    "discountPct": 26,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-16T09:15:06.712Z",
+   "checkedAt": "2026-12-16T23:16:58.713Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2581,10 +2581,10 @@
    "url": "https://www.amazon.it/dp/B07RYKZ6NK?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7.47,
+   "saving": 7.4,
    "discountPct": 25,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-16T09:15:56.228Z",
+   "checkedAt": "2026-12-16T23:17:44.692Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
