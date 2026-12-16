@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T17:15:21+00:00",
+ "generatedAt": "2026-12-16T17:19:32+00:00",
  "offers": [
+  {
+   "asin": "B0F1Z5QHDL",
+   "title": "ASUS B850 MAX GAMING WIFI W, Scheda Madre AMD ATX, Slot DDR5, Bianca",
+   "url": "https://www.amazon.it/dp/B0F1Z5QHDL?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 32,
+   "discountPct": 15,
+   "publishedAt": "2026-12-16T17:17:06.879Z",
+   "checkedAt": "2026-12-16T17:17:06.879Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-16",
+   "image": "img/B0F1Z5QHDL.jpg"
+  },
   {
    "asin": "B0DSC8JF59",
    "title": "Garmin Instinct 3, 45mm Smartwatch GPS Ultra Resistente, Black",
@@ -658,7 +676,7 @@
    "saving": 3,
    "discountPct": 14,
    "publishedAt": "2026-12-15T13:45:06.679Z",
-   "checkedAt": "2026-12-15T13:45:06.679Z",
+   "checkedAt": "2026-12-16T17:16:08.373Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1828,7 +1846,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-08T17:33:17.113Z",
-   "checkedAt": "2026-12-15T14:16:24.940Z",
+   "checkedAt": "2026-12-16T17:18:57.127Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
