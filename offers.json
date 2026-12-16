@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:40:16+00:00",
+ "generatedAt": "2026-12-16T06:18:01+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1382,26 +1382,6 @@
    ]
   },
   {
-   "asin": "B0BX98STTD",
-   "title": "Lexar Scheda Micro SD 128 GB microSDXC UHS-I con Adattatore SD",
-   "url": "https://www.amazon.it/dp/B0BX98STTD?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61iNFIpAdgL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 30.99,
-   "referencePrice": 41.39,
-   "referenceSource": "avg90",
-   "saving": 10.4,
-   "discountPct": 25,
-   "publishedAt": "2026-12-10T09:32:42.572Z",
-   "checkedAt": "2026-12-15T03:15:58.895Z",
-   "rating": 4.6,
-   "reviewCount": 22722,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B0GCML9P2R",
    "title": "TARION Zaino Fotografico Grande per Fotocamera: Borsa Fotografica per Obiettivi Treppiede Laptop 17,3\" Zaino Fotocamera Reflex Grande Capacità Viaggio Trekking Camping Pro PB02",
    "url": "https://www.amazon.it/dp/B0GCML9P2R?th=1",
@@ -2444,8 +2424,8 @@
   {
    "asin": "B0C2C8YG8B",
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0C2C8YG8B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX425_.jpg",
+   "url": "https://www.amazon.it/dp/B0C2C8YG8B",
+   "imageUrl": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 229,
    "referencePrice": 259,
@@ -2453,9 +2433,9 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-15T03:17:59.218Z",
+   "checkedAt": "2026-12-16T06:17:34.449Z",
    "rating": 4.5,
-   "reviewCount": 649,
+   "reviewCount": 651,
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2499,26 +2479,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0GWN8FYTQ",
-   "title": "LG OLED evo AI 55 Pollici, Serie C6 2026 Smart TV 4K - OLED55C64LA",
-   "url": "https://www.amazon.it/dp/B0GWN8FYTQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 1049.49,
-   "referencePrice": 1249.41,
-   "referenceSource": "avg90",
-   "saving": 199.92,
-   "discountPct": 16,
-   "publishedAt": "2026-12-07T07:59:46.203Z",
-   "checkedAt": "2026-12-15T03:17:01.129Z",
-   "rating": 4.4,
-   "reviewCount": 49,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
