@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T20:36:01+00:00",
+ "generatedAt": "2026-12-16T20:40:11+00:00",
  "offers": [
   {
    "asin": "B0CYGFQ5BJ",
@@ -530,9 +530,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 58,
-   "discountPct": 23,
+   "discountPct": 22,
    "publishedAt": "2026-12-16T11:47:06.232Z",
-   "checkedAt": "2026-12-16T11:47:06.232Z",
+   "checkedAt": "2026-12-16T20:37:20.127Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -602,9 +602,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 18,
-   "discountPct": 32,
+   "discountPct": 31,
    "publishedAt": "2026-12-16T10:16:49.189Z",
-   "checkedAt": "2026-12-16T10:16:49.189Z",
+   "checkedAt": "2026-12-16T20:36:14.434Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -668,33 +668,15 @@
    "image": "img/B0GDQWP2HB.jpg"
   },
   {
-   "asin": "B0G6ZS71LX",
-   "title": "Samsung Galaxy S26+, 512GB, White [Versione italiana]",
-   "url": "https://www.amazon.it/dp/B0G6ZS71LX?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 197,
-   "discountPct": 15,
-   "publishedAt": "2026-12-16T09:01:01.280Z",
-   "checkedAt": "2026-12-16T09:01:01.280Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0G6ZS71LX.jpg"
-  },
-  {
    "asin": "B0GGC342WJ",
    "title": "Google Pixel 10a - 7 anni di nuovi aggiornamenti e funzionalità, oltre 30 ore di autonomia, Guida fotografica, Gemini Live, Sicurezza Pixel - Rosso lampone, 256GB",
    "url": "https://www.amazon.it/dp/B0GGC342WJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 104,
-   "discountPct": 19,
+   "saving": 103,
+   "discountPct": 18,
    "publishedAt": "2026-12-16T08:59:07.355Z",
-   "checkedAt": "2026-12-16T08:59:07.355Z",
+   "checkedAt": "2026-12-16T20:38:09.910Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
