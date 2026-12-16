@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:23:39+00:00",
+ "generatedAt": "2026-12-16T01:17:40+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -902,26 +902,6 @@
    ]
   },
   {
-   "asin": "B0H62LV77B",
-   "title": "Google Pixel 11 - Smartphone Android sbloccato - Nero ossidiana, 256GB",
-   "url": "https://www.amazon.it/dp/B0H62LV77B?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/7149gKC+a2L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 649,
-   "referencePrice": 815.65,
-   "referenceSource": "avg90",
-   "saving": 166.65,
-   "discountPct": 20,
-   "publishedAt": "2026-12-13T06:50:53.609Z",
-   "checkedAt": "2026-12-14T22:17:01.557Z",
-   "rating": 4.6,
-   "reviewCount": 221,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B0H296H2HV",
    "title": "Note 56 Plus Smartphone Android 16, 48GB+256GB/TF 2TB Cellulari, 50MP+8MP, 6150mAh Telefono Cellulare, 6.56\" 90Hz Octa-Core Telefoni, Face ID/4G Dual SIM/Widevine L1/NFC - Nero",
    "url": "https://www.amazon.it/dp/B0H296H2HV?th=1",
@@ -1159,26 +1139,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0HFXMYKBX",
-   "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
-   "url": "https://www.amazon.it/dp/B0HFXMYKBX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/717e2mouhwL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 449.99,
-   "referencePrice": 728.86,
-   "referenceSource": "avg90",
-   "saving": 278.87,
-   "discountPct": 38,
-   "publishedAt": "2026-12-12T11:26:20.382Z",
-   "checkedAt": "2026-12-14T21:21:06.090Z",
-   "rating": 4.3,
-   "reviewCount": 5,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
