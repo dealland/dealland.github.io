@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T18:39:01+00:00",
+ "generatedAt": "2026-12-16T18:47:19+00:00",
  "offers": [
+  {
+   "asin": "B0DM6CD8NG",
+   "title": "Acer Nitro XV272UW2bmiiprfx Monitor Gaming 27\" WQHD IPS 240 Hz",
+   "url": "https://www.amazon.it/dp/B0DM6CD8NG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 22,
+   "discountPct": 11,
+   "publishedAt": "2026-12-16T18:45:37.415Z",
+   "checkedAt": "2026-12-16T18:45:37.415Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-16",
+   "image": "img/B0DM6CD8NG.jpg"
+  },
   {
    "asin": "B0GSRBJYR4",
    "title": "Insta360 GO 3S Pack POV Moto 128GB - Cam 4K per vlog, action cam magnetica",
@@ -784,7 +802,7 @@
    "saving": 33,
    "discountPct": 12,
    "publishedAt": "2026-12-15T12:43:55.285Z",
-   "checkedAt": "2026-12-16T15:25:12.070Z",
+   "checkedAt": "2026-12-16T18:46:33.631Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
