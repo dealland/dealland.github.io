@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:18:01+00:00",
+ "generatedAt": "2026-12-16T06:22:17+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1462,26 +1462,6 @@
    ]
   },
   {
-   "asin": "B0HFWHQNNK",
-   "title": "Samsung Monitor Gaming Odyssey G55H (LS32HG552EUXEN), Curvo, 32\"",
-   "url": "https://www.amazon.it/dp/B0HFWHQNNK",
-   "imageUrl": "https://m.media-amazon.com/images/I/814NercCxML._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 214.48,
-   "referencePrice": 245.83,
-   "referenceSource": "avg90",
-   "saving": 31.35,
-   "discountPct": 13,
-   "publishedAt": "2026-12-09T16:57:14.076Z",
-   "checkedAt": "2026-12-15T03:21:41.562Z",
-   "rating": 4.3,
-   "reviewCount": 1601,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ]
-  },
-  {
    "asin": "B0DF7HZ6SJ",
    "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
    "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?th=1",
@@ -1499,26 +1479,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0GKCSW4X2",
-   "title": "Dell All-in-One Desktop - Intel Core i5-1334U, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0GKCSW4X2",
-   "imageUrl": "https://m.media-amazon.com/images/I/71fRMJrGtBL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 739,
-   "referencePrice": 849.2,
-   "referenceSource": "min30",
-   "saving": 110.2,
-   "discountPct": 13,
-   "publishedAt": "2026-12-09T16:37:00.782Z",
-   "checkedAt": "2026-12-15T03:20:52.648Z",
-   "rating": 5,
-   "reviewCount": 1,
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
    ]
   },
   {
@@ -2462,26 +2422,6 @@
    ]
   },
   {
-   "asin": "B07W6HSTNR",
-   "title": "Logitech G G502 X Mouse Gaming Cablato",
-   "url": "https://www.amazon.it/dp/B07W6HSTNR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61UPX-aUxQL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 47.39,
-   "referencePrice": 52.5,
-   "referenceSource": "avg90",
-   "saving": 5.11,
-   "discountPct": 10,
-   "publishedAt": "2026-12-07T08:23:16.114Z",
-   "checkedAt": "2026-12-15T03:18:59.253Z",
-   "rating": 4.4,
-   "reviewCount": 1729,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ]
-  },
-  {
    "asin": "B0FMGSJN6H",
    "title": "JBL Grip, Speaker Bluetooth Compatto, Mimetico",
    "url": "https://www.amazon.it/dp/B0FMGSJN6H?th=1",
@@ -2762,26 +2702,6 @@
    ]
   },
   {
-   "asin": "B0CX95S55W",
-   "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
-   "url": "https://www.amazon.it/dp/B0CX95S55W?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 44.99,
-   "referencePrice": 56.45,
-   "referenceSource": "avg90",
-   "saving": 11.46,
-   "discountPct": 20,
-   "publishedAt": "2026-12-04T17:49:27.952Z",
-   "checkedAt": "2026-12-15T03:19:57.044Z",
-   "rating": 4.7,
-   "reviewCount": 7805,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ]
-  },
-  {
    "asin": "B0CX94G62T",
    "title": "JBL Clip 5 Speaker Bluetooth Portatile, Altoparlante Wireless Compatto, Moschettone Integrato, Waterproof e Resistente alla Polvere IP67, fino a 12 h di Autonomia, App Portable, Nero",
    "url": "https://www.amazon.it/dp/B0CX94G62T?th=1",
@@ -2794,26 +2714,6 @@
    "discountPct": 11,
    "publishedAt": "2026-12-04T17:47:59.725Z",
    "checkedAt": "2026-12-15T04:17:57.608Z",
-   "rating": 4.7,
-   "reviewCount": 7805,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ]
-  },
-  {
-   "asin": "B0CTP1XHBX",
-   "title": "JBL Clip 5 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Integrated Carabiner, Up to 12 Hours of Play, Made i",
-   "url": "https://www.amazon.it/dp/B0CTP1XHBX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81MowyHkrJL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 44.99,
-   "referencePrice": 63.44,
-   "referenceSource": "avg90",
-   "saving": 18.45,
-   "discountPct": 29,
-   "publishedAt": "2026-12-04T17:45:59.057Z",
-   "checkedAt": "2026-12-15T04:16:12.380Z",
    "rating": 4.7,
    "reviewCount": 7805,
    "categoryPath": [
