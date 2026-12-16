@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:18:01+00:00",
+ "generatedAt": "2026-12-16T18:22:14+00:00",
  "offers": [
   {
    "asin": "B0B155Q95X",
@@ -618,11 +618,11 @@
    "title": "GMKtec K15 AI Mini PC OCuLink Intel Core Ultra 5 125U Barebone, senza RAM/SSD/OS, AI Boost, 3x M.2 2280 Storage Expansion, Dual 2.5GbE LAN, HDMI 2.1, USB4",
    "url": "https://www.amazon.it/dp/B0H2LFDTN3?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 54,
-   "discountPct": 12,
+   "referenceSource": "avg90",
+   "saving": 44,
+   "discountPct": 10,
    "publishedAt": "2026-12-15T16:20:50.868Z",
-   "checkedAt": "2026-12-15T16:20:50.868Z",
+   "checkedAt": "2026-12-16T18:18:40.515Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -1432,7 +1432,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-11T16:36:58.700Z",
-   "checkedAt": "2026-12-15T16:25:22.739Z",
+   "checkedAt": "2026-12-16T18:21:09.463Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1450,7 +1450,7 @@
    "saving": 14,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-15T16:24:34.700Z",
+   "checkedAt": "2026-12-16T18:20:15.559Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1612,7 +1612,7 @@
    "saving": 68,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-15T16:21:49.662Z",
+   "checkedAt": "2026-12-16T18:19:28.899Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
