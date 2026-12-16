@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T12:29:55+00:00",
+ "generatedAt": "2026-12-16T12:34:01+00:00",
  "offers": [
+  {
+   "asin": "B0C6TRPB66",
+   "title": "Alimentatore Mars Gaming MPIII650 ATX 650W, 80 Plus Bronze, Nero",
+   "url": "https://www.amazon.it/dp/B0C6TRPB66?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81pj8nOC2GL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 44.14,
+   "referencePrice": 50.6,
+   "referenceSource": "avg90",
+   "saving": 6.46,
+   "discountPct": 13,
+   "publishedAt": "2026-12-16T12:31:13.888Z",
+   "checkedAt": "2026-12-16T12:31:13.888Z",
+   "rating": 4.4,
+   "reviewCount": 871,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B09BHZWC2T",
    "title": "ASUS ROG STRIX X870E-E GAMING WIFI7 NEO, Scheda Madre AMD ATX, Slot DDR5",
