@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T11:19:41+00:00",
+ "generatedAt": "2026-12-16T11:23:53+00:00",
  "offers": [
   {
    "asin": "B0D6NKHNRP",
@@ -1144,8 +1144,8 @@
   {
    "asin": "B07TJB41BY",
    "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
-   "url": "https://www.amazon.it/dp/B07TJB41BY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qyC7c27BL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B07TJB41BY",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qyC7c27BL._AC_SY879_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 25.4,
@@ -1153,7 +1153,7 @@
    "saving": 5.41,
    "discountPct": 21,
    "publishedAt": "2026-12-12T09:09:57.074Z",
-   "checkedAt": "2026-12-15T09:21:13.556Z",
+   "checkedAt": "2026-12-16T11:20:47.405Z",
    "rating": 4.5,
    "reviewCount": 11127,
    "categoryPath": [
@@ -1542,26 +1542,6 @@
    ]
   },
   {
-   "asin": "B0F5HDQPRV",
-   "title": "XGIMI MoGo 4 Proiettore Portatile con Supporto PowerBase, Autonomia 5h",
-   "url": "https://www.amazon.it/dp/B0F5HDQPRV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71HX4tIj-9L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 439,
-   "referencePrice": 563.12,
-   "referenceSource": "avg90",
-   "saving": 124.12,
-   "discountPct": 22,
-   "publishedAt": "2026-12-09T14:22:55.331Z",
-   "checkedAt": "2026-12-15T09:22:06.955Z",
-   "rating": 4.5,
-   "reviewCount": 93,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0D4L8W1KY",
    "title": "SEHMUA Telecamera Wi-Fi Esterno Batteria Senza Fili",
    "url": "https://www.amazon.it/dp/B0D4L8W1KY?th=1",
@@ -1604,18 +1584,18 @@
   {
    "asin": "B0HBZ4DSLC",
    "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
-   "url": "https://www.amazon.it/dp/B0HBZ4DSLC",
-   "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBZ4DSLC?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61ocaaw5KRL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 89.99,
-   "referencePrice": 130.76,
+   "referencePrice": 130.15,
    "referenceSource": "avg90",
-   "saving": 40.77,
+   "saving": 40.16,
    "discountPct": 31,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-15T09:20:17.342Z",
-   "rating": 4.5,
-   "reviewCount": 2,
+   "checkedAt": "2026-12-16T11:19:51.016Z",
+   "rating": 3.3,
+   "reviewCount": 3,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1945,7 +1925,7 @@
    "asin": "B07TKGGJ1T",
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
    "url": "https://www.amazon.it/dp/B07TKGGJ1T",
-   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/91-FIuGIF0L._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 29.99,
    "referencePrice": 54.9,
@@ -1953,9 +1933,9 @@
    "saving": 24.91,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-15T12:20:51.498Z",
+   "checkedAt": "2026-12-16T11:22:26.792Z",
    "rating": 4.7,
-   "reviewCount": 3576,
+   "reviewCount": 3577,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
