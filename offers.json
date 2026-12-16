@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T16:21:00+00:00",
+ "generatedAt": "2026-12-16T16:25:01+00:00",
  "offers": [
+  {
+   "asin": "B0DSC8JF59",
+   "title": "Garmin Instinct 3, 45mm Smartwatch GPS Ultra Resistente, Black",
+   "url": "https://www.amazon.it/dp/B0DSC8JF59?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 59,
+   "discountPct": 19,
+   "publishedAt": "2026-12-16T16:21:19.798Z",
+   "checkedAt": "2026-12-16T16:21:19.798Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-16",
+   "image": "img/B0DSC8JF59.jpg"
+  },
   {
    "asin": "B0DP5FBV4P",
    "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
@@ -676,7 +694,7 @@
    "saving": 13,
    "discountPct": 16,
    "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-15T13:27:18.241Z",
+   "checkedAt": "2026-12-16T16:22:22.714Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
