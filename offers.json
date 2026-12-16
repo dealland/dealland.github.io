@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:23:45+00:00",
+ "generatedAt": "2026-12-16T05:40:16+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -2439,26 +2439,6 @@
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
-   ]
-  },
-  {
-   "asin": "B09BFQDN61",
-   "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71JVLyAffVL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 164.99,
-   "referencePrice": 202.25,
-   "referenceSource": "avg90",
-   "saving": 37.26,
-   "discountPct": 18,
-   "publishedAt": "2026-12-07T08:59:58.529Z",
-   "checkedAt": "2026-12-15T06:15:08.934Z",
-   "rating": 5,
-   "reviewCount": 1,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
