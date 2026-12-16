@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T14:24:21+00:00",
+ "generatedAt": "2026-12-16T14:32:32+00:00",
  "offers": [
+  {
+   "asin": "B0GZL6KZ7J",
+   "title": "Samsung Smart TV 50\" UE50U8090HUXZT Crystal UHD 4K, 2026",
+   "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 55,
+   "discountPct": 16,
+   "publishedAt": "2026-12-16T14:32:27.842Z",
+   "checkedAt": "2026-12-16T14:32:27.842Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-16",
+   "image": "img/B0GZL6KZ7J.jpg"
+  },
   {
    "asin": "B0GQLWNHY9",
    "title": "XIAOMI Redmi Headphones Neo, Wireless Over-Ear, Cancellazione rumore, Nero",
