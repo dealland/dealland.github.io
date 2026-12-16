@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T20:31:51+00:00",
+ "generatedAt": "2026-12-16T20:36:01+00:00",
  "offers": [
   {
    "asin": "B0CYGFQ5BJ",
@@ -10,7 +10,7 @@
    "saving": 40,
    "discountPct": 29,
    "publishedAt": "2026-12-16T20:26:58.417Z",
-   "checkedAt": "2026-12-16T20:26:58.417Z",
+   "checkedAt": "2026-12-16T20:34:05.641Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -262,7 +262,7 @@
    "saving": 19,
    "discountPct": 32,
    "publishedAt": "2026-12-16T14:44:08.484Z",
-   "checkedAt": "2026-12-16T14:44:08.484Z",
+   "checkedAt": "2026-12-16T20:35:09.673Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -331,10 +331,10 @@
    "url": "https://www.amazon.it/dp/B0H62MZ69L?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 190,
+   "saving": 189,
    "discountPct": 23,
    "publishedAt": "2026-12-16T14:04:29.603Z",
-   "checkedAt": "2026-12-16T14:04:29.603Z",
+   "checkedAt": "2026-12-16T20:32:59.896Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -720,24 +720,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B082KJCR7N.jpg"
-  },
-  {
-   "asin": "B0FLYG4TX7",
-   "title": "RAY-BAN Meta Headliner Gen 2 - Occhiali Smart Unisex - Nero opaco",
-   "url": "https://www.amazon.it/dp/B0FLYG4TX7?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 111,
-   "discountPct": 33,
-   "publishedAt": "2026-12-16T08:31:37.046Z",
-   "checkedAt": "2026-12-16T08:31:37.046Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FLYG4TX7.jpg"
   },
   {
    "asin": "B073C6F89N",
