@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T15:26:53+00:00",
+ "generatedAt": "2026-12-16T15:39:36+00:00",
  "offers": [
+  {
+   "asin": "B0DMWSJHBL",
+   "title": "Thermalright Assassin X 120R TL-P12-S PWM Ventilatore silenzioso per processore, supporto AM4/AM5, Intel LGA1851/1700/1150/1151/1200 Nero",
+   "url": "https://www.amazon.it/dp/B0DMWSJHBL?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 7.07,
+   "discountPct": 22,
+   "publishedAt": "2026-12-16T15:38:32.922Z",
+   "checkedAt": "2026-12-16T15:38:32.922Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-16",
+   "image": "img/B0DMWSJHBL.jpg"
+  },
   {
    "asin": "B0FS25DTXM",
    "title": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2",
