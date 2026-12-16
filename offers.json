@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T15:39:36+00:00",
+ "generatedAt": "2026-12-16T16:00:45+00:00",
  "offers": [
+  {
+   "asin": "B0H62MGMFV",
+   "title": "Google Pixel 11 Pro XL – Smartphone Android sbloccato – Rosa opaco, 512GB",
+   "url": "https://www.amazon.it/dp/B0H62MGMFV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 147,
+   "discountPct": 11,
+   "publishedAt": "2026-12-16T15:56:28.648Z",
+   "checkedAt": "2026-12-16T15:56:28.648Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-16",
+   "image": "img/B0H62MGMFV.jpg"
+  },
   {
    "asin": "B0DMWSJHBL",
    "title": "Thermalright Assassin X 120R TL-P12-S PWM Ventilatore silenzioso per processore, supporto AM4/AM5, Intel LGA1851/1700/1150/1151/1200 Nero",
