@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T08:28:20+00:00",
+ "generatedAt": "2026-12-16T08:32:21+00:00",
  "offers": [
+  {
+   "asin": "B0FLYG4TX7",
+   "title": "RAY-BAN Meta Headliner Gen 2 - Occhiali Smart Unisex - Nero opaco",
+   "url": "https://www.amazon.it/dp/B0FLYG4TX7",
+   "imageUrl": "https://m.media-amazon.com/images/I/51rUODifE3L._AC_SX342_SY445_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 224,
+   "referencePrice": 335,
+   "referenceSource": "min30",
+   "saving": 111,
+   "discountPct": 33,
+   "publishedAt": "2026-12-16T08:31:37.046Z",
+   "checkedAt": "2026-12-16T08:31:37.046Z",
+   "rating": 4.4,
+   "reviewCount": 123,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B073C6F89N",
    "title": "Lowepro Flipside 200 AW II, Zaino per fotocamera. per tutte le condizioni atmosferiche, compatibile con fotocamere + ingranaggi, computer portatile, tablet, nero, LP37125-PWW",
