@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T11:52:41+00:00",
+ "generatedAt": "2026-12-16T12:04:59+00:00",
  "offers": [
+  {
+   "asin": "B0HFK8R6RX",
+   "title": "OPPO Enco Buds3s Auricolari True Wireless, 54 ore batteria, Twilight Black",
+   "url": "https://www.amazon.it/dp/B0HFK8R6RX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61zFSqiHHBL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 41.15,
+   "referencePrice": 46.72,
+   "referenceSource": "avg90",
+   "saving": 5.57,
+   "discountPct": 12,
+   "publishedAt": "2026-12-16T12:04:16.607Z",
+   "checkedAt": "2026-12-16T12:04:16.607Z",
+   "rating": 4.5,
+   "reviewCount": 106,
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ]
+  },
   {
    "asin": "B0DJSV2W43",
    "title": "TP-Link WiFi 7 Archer GE550 Router Gaming BE9300Mbps, Tri-Band, USB 3.0",
