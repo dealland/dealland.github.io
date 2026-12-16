@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:20:04+00:00",
+ "generatedAt": "2026-12-16T08:24:07+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1345,7 +1345,7 @@
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
    "url": "https://www.amazon.it/dp/B01936N73I?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/81GsK-CUT1L._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 78.57,
    "referencePrice": 92.43,
@@ -1353,9 +1353,9 @@
    "saving": 13.86,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-15T06:22:10.688Z",
+   "checkedAt": "2026-12-16T08:23:30.434Z",
    "rating": 4.3,
-   "reviewCount": 7204,
+   "reviewCount": 7207,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2062,26 +2062,6 @@
    ]
   },
   {
-   "asin": "B0DNNHVJY6",
-   "title": "PNY PRO Elite V3 256GB Chiavetta USB USB-A 1000/800MB/s",
-   "url": "https://www.amazon.it/dp/B0DNNHVJY6?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51-0LOmjuXL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 79.99,
-   "referencePrice": 98.83,
-   "referenceSource": "avg90",
-   "saving": 18.84,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T11:03:44.388Z",
-   "checkedAt": "2026-12-15T06:20:06.733Z",
-   "rating": 4.5,
-   "reviewCount": 678,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B0DCWBT22Y",
    "title": "SanDisk 256GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
    "url": "https://www.amazon.it/dp/B0DCWBT22Y",
@@ -2099,26 +2079,6 @@
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
-   ]
-  },
-  {
-   "asin": "B07JYHV373",
-   "title": "Uncharted Collection - Classics - Playstation 4",
-   "url": "https://www.amazon.it/dp/B07JYHV373",
-   "imageUrl": "https://m.media-amazon.com/images/I/81We9J3UdrL._AC_SX342_SY445_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 9.99,
-   "referencePrice": 16.21,
-   "referenceSource": "avg90",
-   "saving": 6.22,
-   "discountPct": 38,
-   "publishedAt": "2026-12-07T10:51:07.144Z",
-   "checkedAt": "2026-12-15T06:19:01.536Z",
-   "rating": 4.7,
-   "reviewCount": 2295,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
    ]
   },
   {
@@ -2144,8 +2104,8 @@
   {
    "asin": "B0CVGZBYBQ",
    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B0CVGZBYBQ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 23.99,
    "referencePrice": 27.99,
@@ -2153,9 +2113,9 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-15T06:18:02.572Z",
+   "checkedAt": "2026-12-16T08:20:31.214Z",
    "rating": 4.6,
-   "reviewCount": 1395,
+   "reviewCount": 1398,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
