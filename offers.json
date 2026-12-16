@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:25:01+00:00",
+ "generatedAt": "2026-12-16T17:15:21+00:00",
  "offers": [
   {
    "asin": "B0DSC8JF59",
@@ -666,24 +666,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0FJY461CJ.jpg"
-  },
-  {
-   "asin": "B0FRB3XKGG",
-   "title": "ASUS A32 PLUS TG ARGB WHT, Case ATX Bianco, Pannello in Vetro Temperato",
-   "url": "https://www.amazon.it/dp/B0FRB3XKGG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 17,
-   "discountPct": 15,
-   "publishedAt": "2026-12-15T13:29:17.436Z",
-   "checkedAt": "2026-12-15T13:29:17.436Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FRB3XKGG.jpg"
   },
   {
    "asin": "B0C7Z4C6YJ",
