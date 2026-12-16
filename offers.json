@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T23:23:48+00:00",
+ "generatedAt": "2026-12-16T23:44:26+00:00",
  "offers": [
+  {
+   "asin": "B0DQ4VW5H9",
+   "title": "THERMALRIGHT Peerless Assassin 120 Digital ARGB Nero Dissipatore per CPU, Raffreddamento a Doppia Torre e Doppia Ventola, Dissipatore d'aria per CPU, Schermo Digitale, per AM4/AM5, Intel LGA1851/1700",
+   "url": "https://www.amazon.it/dp/B0DQ4VW5H9?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 8.55,
+   "discountPct": 18,
+   "publishedAt": "2026-12-16T23:42:06.939Z",
+   "checkedAt": "2026-12-16T23:42:06.939Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0DQ4VW5H9.jpg"
+  },
   {
    "asin": "B0CYGFQ5BJ",
    "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Comet Grey",
