@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T19:25:01+00:00",
+ "generatedAt": "2026-12-16T20:15:01+00:00",
  "offers": [
+  {
+   "asin": "B076GT6XJ9",
+   "title": "HyperX Cloud Alpha, Cuffie Gaming Cablate, Jack 3,5 mm, Nero/Rosso",
+   "url": "https://www.amazon.it/dp/B076GT6XJ9?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 20,
+   "publishedAt": "2026-12-16T20:13:07.733Z",
+   "checkedAt": "2026-12-16T20:13:07.733Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 4"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-16",
+   "image": "img/B076GT6XJ9.jpg"
+  },
   {
    "asin": "B0CWVLR5YV",
    "title": "Hisense AX5125H Soundbar 5.1.2, 500W, 2 altoparlanti posteriore 2 altoparlanti upfiring 1Subwoofer Esterno wireless, Dolby Atmos e DTS:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
