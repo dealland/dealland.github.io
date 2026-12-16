@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T09:23:01+00:00",
+ "generatedAt": "2026-12-16T09:40:20+00:00",
  "offers": [
+  {
+   "asin": "B0GDQWP2HB",
+   "title": "SANDISK Extreme PRO scheda microSD 64 GB, UHS-I + SD Adapter (velocità di lettura fino a 200 MB/s e velocità di scrittura fino a 90 MB/s, 5K, 3K, 4K UHD, C10, V30, U3, A2)",
+   "url": "https://www.amazon.it/dp/B0GDQWP2HB?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71AweAMH3eL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 28.72,
+   "referencePrice": 35.11,
+   "referenceSource": "avg90",
+   "saving": 6.39,
+   "discountPct": 18,
+   "publishedAt": "2026-12-16T09:38:15.152Z",
+   "checkedAt": "2026-12-16T09:38:15.152Z",
+   "rating": 4.7,
+   "reviewCount": 547,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0G6ZS71LX",
    "title": "Samsung Galaxy S26+, 512GB, White [Versione italiana]",
