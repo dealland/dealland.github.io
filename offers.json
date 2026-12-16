@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:24:07+00:00",
+ "generatedAt": "2026-12-16T08:28:20+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1222,26 +1222,6 @@
    ]
   },
   {
-   "asin": "B0GXLJSQXW",
-   "title": "Meta Glasses, AI glasses Adventurer Large, Tartarugato, Lenti marroni",
-   "url": "https://www.amazon.it/dp/B0GXLJSQXW?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51CsIyP1eFL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 262,
-   "referencePrice": 295.8,
-   "referenceSource": "avg90",
-   "saving": 33.8,
-   "discountPct": 11,
-   "publishedAt": "2026-12-10T14:00:24.467Z",
-   "checkedAt": "2026-12-15T06:23:14.958Z",
-   "rating": 4.3,
-   "reviewCount": 143,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0H498C4FS",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Nero",
    "url": "https://www.amazon.it/dp/B0H498C4FS?th=1",
@@ -1784,7 +1764,7 @@
   {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7JKGF?th=1",
+   "url": "https://www.amazon.it/dp/B0DCW7JKGF",
    "imageUrl": "https://m.media-amazon.com/images/I/81325TAzETL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 49.17,
@@ -1793,9 +1773,9 @@
    "saving": 20.83,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-15T14:15:28.748Z",
+   "checkedAt": "2026-12-16T08:25:09.556Z",
    "rating": 4.7,
-   "reviewCount": 2232,
+   "reviewCount": 2242,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
