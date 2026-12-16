@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:16:34+00:00",
+ "generatedAt": "2026-12-16T19:20:56+00:00",
  "offers": [
   {
    "asin": "B0FP4G8Y5M",
@@ -748,7 +748,7 @@
    "saving": 1400,
    "discountPct": 30,
    "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-15T20:31:49.526Z",
+   "checkedAt": "2026-12-16T19:20:15.883Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1162,7 +1162,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T10:05:59.161Z",
-   "checkedAt": "2026-12-15T20:23:30.287Z",
+   "checkedAt": "2026-12-16T19:19:26.474Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1378,7 +1378,7 @@
    "saving": 3.45,
    "discountPct": 18,
    "publishedAt": "2026-12-12T15:57:34.427Z",
-   "checkedAt": "2026-12-15T19:16:32.839Z",
+   "checkedAt": "2026-12-16T19:16:51.831Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1900,7 +1900,7 @@
    "saving": 7.13,
    "discountPct": 18,
    "publishedAt": "2026-12-08T20:00:40.495Z",
-   "checkedAt": "2026-12-15T20:22:00.040Z",
+   "checkedAt": "2026-12-16T19:18:36.375Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1918,7 +1918,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-08T19:32:22.797Z",
-   "checkedAt": "2026-12-15T20:21:12.748Z",
+   "checkedAt": "2026-12-16T19:17:46.429Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
