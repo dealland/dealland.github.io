@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T11:40:24+00:00",
+ "generatedAt": "2026-12-16T11:48:39+00:00",
  "offers": [
+  {
+   "asin": "B0DJSV2W43",
+   "title": "TP-Link WiFi 7 Archer GE550 Router Gaming BE9300Mbps, Tri-Band, USB 3.0",
+   "url": "https://www.amazon.it/dp/B0DJSV2W43?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81r4lrmqZ2L._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 199.99,
+   "referencePrice": 258.13,
+   "referenceSource": "avg90",
+   "saving": 58.14,
+   "discountPct": 23,
+   "publishedAt": "2026-12-16T11:47:06.232Z",
+   "checkedAt": "2026-12-16T11:47:06.232Z",
+   "rating": 4.4,
+   "reviewCount": 6073,
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ]
+  },
   {
    "asin": "B0D6NKHNRP",
    "title": "JBL Quantum 100M2, Cuffie Gaming Over Ear con Filo, Viola",
