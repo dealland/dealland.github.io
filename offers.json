@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:13:01+00:00",
+ "generatedAt": "2026-12-16T12:17:09+00:00",
  "offers": [
   {
    "asin": "B09CD51F28",
@@ -1384,8 +1384,8 @@
   {
    "asin": "B0HNZP7MFP",
    "title": "fanxiang SSD 120GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
-   "url": "https://www.amazon.it/dp/B0HNZP7MFP",
-   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HNZP7MFP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61GqnxaDqjL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 29.99,
@@ -1393,9 +1393,9 @@
    "saving": 10,
    "discountPct": 33,
    "publishedAt": "2026-12-10T17:24:42.126Z",
-   "checkedAt": "2026-12-15T09:26:52.618Z",
+   "checkedAt": "2026-12-16T12:15:55.474Z",
    "rating": 4.6,
-   "reviewCount": 5766,
+   "reviewCount": 5791,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1428,14 +1428,14 @@
    "imageUrl": "https://m.media-amazon.com/images/I/71pH1e8YtBL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 124.9,
-   "referencePrice": 150.23,
+   "referencePrice": 149.98,
    "referenceSource": "avg90",
-   "saving": 25.33,
+   "saving": 25.08,
    "discountPct": 17,
    "publishedAt": "2026-12-10T16:29:13.814Z",
-   "checkedAt": "2026-12-15T09:23:09.035Z",
+   "checkedAt": "2026-12-16T12:15:07.914Z",
    "rating": 4.8,
-   "reviewCount": 2616,
+   "reviewCount": 459,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2005,7 +2005,7 @@
    "asin": "B0HBR8YSKG",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Bianco",
    "url": "https://www.amazon.it/dp/B0HBR8YSKG?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61AOLGZ3efL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -2013,9 +2013,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-15T10:14:05.151Z",
+   "checkedAt": "2026-12-16T12:16:51.891Z",
    "rating": 4.5,
-   "reviewCount": 365,
+   "reviewCount": 369,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
