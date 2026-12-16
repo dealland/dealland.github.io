@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:21:51+00:00",
+ "generatedAt": "2026-12-16T01:25:55+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -819,26 +819,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0F2212RJR",
-   "title": "SANDISK Phone Drive Chiavetta USB-C, 512 GB, lettura fino a 150 MB/s",
-   "url": "https://www.amazon.it/dp/B0F2212RJR",
-   "imageUrl": "https://m.media-amazon.com/images/I/51qL8yCRXWL._AC_SY355_.jpg",
-   "category": "Informatica",
-   "price": 75.46,
-   "referencePrice": 100.08,
-   "referenceSource": "avg90",
-   "saving": 24.62,
-   "discountPct": 25,
-   "publishedAt": "2026-12-13T02:16:28.552Z",
-   "checkedAt": "2026-12-14T23:15:04.769Z",
-   "rating": 4.4,
-   "reviewCount": 2556,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
