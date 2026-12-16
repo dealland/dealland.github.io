@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T13:27:41+00:00",
+ "generatedAt": "2026-12-16T13:35:56+00:00",
  "offers": [
+  {
+   "asin": "B0GQB5KHWM",
+   "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
+   "url": "https://www.amazon.it/dp/B0GQB5KHWM",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Il6FotVQL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 14.9,
+   "referencePrice": 21.04,
+   "referenceSource": "avg90",
+   "saving": 6.14,
+   "discountPct": 29,
+   "publishedAt": "2026-12-16T13:35:37.263Z",
+   "checkedAt": "2026-12-16T13:35:37.263Z",
+   "rating": 4.6,
+   "reviewCount": 329,
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ]
+  },
   {
    "asin": "B0CX95S55W",
    "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
