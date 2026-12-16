@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T09:40:20+00:00",
+ "generatedAt": "2026-12-16T10:13:22+00:00",
  "offers": [
+  {
+   "asin": "B0F74W8T7X",
+   "title": "Insta360 Ace Pro 2 Pack Xplorer Grigio - Action cam 8K, doppia batteria",
+   "url": "https://www.amazon.it/dp/B0F74W8T7X?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61sra4ccI5L._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 375,
+   "referencePrice": 439.48,
+   "referenceSource": "avg90",
+   "saving": 64.48,
+   "discountPct": 15,
+   "publishedAt": "2026-12-16T10:12:25.573Z",
+   "checkedAt": "2026-12-16T10:12:25.573Z",
+   "rating": 4.7,
+   "reviewCount": 515,
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ]
+  },
   {
    "asin": "B0GDQWP2HB",
    "title": "SANDISK Extreme PRO scheda microSD 64 GB, UHS-I + SD Adapter (velocità di lettura fino a 200 MB/s e velocità di scrittura fino a 90 MB/s, 5K, 3K, 4K UHD, C10, V30, U3, A2)",
