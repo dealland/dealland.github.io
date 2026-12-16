@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T12:04:59+00:00",
+ "generatedAt": "2026-12-16T12:13:01+00:00",
  "offers": [
+  {
+   "asin": "B09CD51F28",
+   "title": "ASUS PRIME AP303 TG WHT, Case ATX Bianco, Pannello in Vetro Temperato",
+   "url": "https://www.amazon.it/dp/B09CD51F28",
+   "imageUrl": "https://m.media-amazon.com/images/I/81POjAQpxFL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 66.95,
+   "referencePrice": 85.9,
+   "referenceSource": "avg90",
+   "saving": 18.95,
+   "discountPct": 22,
+   "publishedAt": "2026-12-16T12:12:36.829Z",
+   "checkedAt": "2026-12-16T12:12:36.829Z",
+   "rating": 5,
+   "reviewCount": 11,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0HFK8R6RX",
    "title": "OPPO Enco Buds3s Auricolari True Wireless, 54 ore batteria, Twilight Black",
