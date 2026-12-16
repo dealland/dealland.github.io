@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:24:51+00:00",
+ "generatedAt": "2026-12-16T03:19:01+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -2782,26 +2782,6 @@
    ]
   },
   {
-   "asin": "B09YCC3ZPM",
-   "title": "Thermalright Assassin King 120 SE CPU Air Cooler, 5 tubi di calore,ventola TL-C12C PWM, per AM5/ AM4/Intel LGA115X/1200/1700/1851",
-   "url": "https://www.amazon.it/dp/B09YCC3ZPM",
-   "imageUrl": "https://m.media-amazon.com/images/I/41mnCc1c8EL._SX342_SY445_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 18.32,
-   "referencePrice": 22.49,
-   "referenceSource": "avg90",
-   "saving": 4.17,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T08:34:42.148Z",
-   "checkedAt": "2026-12-15T00:11:58.437Z",
-   "rating": 4.7,
-   "reviewCount": 519,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
    "asin": "B0HJ6CQ8N9",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
    "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
@@ -3019,66 +2999,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0CP95ZN78",
-   "title": "THERMALRIGHT Aqua Elite 240 ARGB-Raffreddatore per CPU liquido, 240mm Aio, 2 ventole PWM da 120mm, per AM4/AM5, Intel LGA1150/1151/1155/1156/1200/1851/1700",
-   "url": "https://www.amazon.it/dp/B0CP95ZN78?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/4175qTIrT3L._SX342_SY445_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 37.92,
-   "referencePrice": 48.88,
-   "referenceSource": "avg90",
-   "saving": 10.96,
-   "discountPct": 22,
-   "publishedAt": "2026-12-07T00:05:00.978Z",
-   "checkedAt": "2026-12-14T23:44:55.810Z",
-   "rating": 4.6,
-   "reviewCount": 122,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0B5L3K293",
-   "title": "Thermalright Assassin King 120 SE ARGB CPU-Luftkühler",
-   "url": "https://www.amazon.it/dp/B0B5L3K293?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/6102qkCf6qL._AC_SX425_.jpg",
-   "category": "Informatica",
-   "price": 15.77,
-   "referencePrice": 25.11,
-   "referenceSource": "avg90",
-   "saving": 9.34,
-   "discountPct": 37,
-   "publishedAt": "2026-12-07T00:03:31.420Z",
-   "checkedAt": "2026-12-15T00:05:41.613Z",
-   "rating": 4.6,
-   "reviewCount": 430,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0HGGDSN4T",
-   "title": "POCO C95 Pro, Smartphone 8+256GB, Blu, Batteria 7500mAh, Ricarica Turbo 45W",
-   "url": "https://www.amazon.it/dp/B0HGGDSN4T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61AyMJ5G17L._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 199,
-   "referencePrice": 251.21,
-   "referenceSource": "avg90",
-   "saving": 52.21,
-   "discountPct": 21,
-   "publishedAt": "2026-12-07T00:02:31.155Z",
-   "checkedAt": "2026-12-15T00:11:04.602Z",
-   "rating": 3.9,
-   "reviewCount": 138,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
    ]
   },
   {
