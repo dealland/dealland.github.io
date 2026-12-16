@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:25:52+00:00",
+ "generatedAt": "2026-12-16T00:19:31+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -382,26 +382,6 @@
    ]
   },
   {
-   "asin": "B0DCHM3WM7",
-   "title": "GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom - US QWERTY",
-   "url": "https://www.amazon.it/dp/B0DCHM3WM7",
-   "imageUrl": "https://m.media-amazon.com/images/I/71nVpBPPbcL._AC_SX450_.jpg",
-   "category": "Videogiochi",
-   "price": 125.98,
-   "referencePrice": 168.09,
-   "referenceSource": "avg90",
-   "saving": 42.11,
-   "discountPct": 25,
-   "publishedAt": "2026-12-14T20:24:28.557Z",
-   "checkedAt": "2026-12-14T20:37:45.355Z",
-   "rating": 4.8,
-   "reviewCount": 5,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ]
-  },
-  {
    "asin": "B0F1YS1QFS",
    "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
    "url": "https://www.amazon.it/dp/B0F1YS1QFS?th=1",
@@ -462,26 +442,6 @@
    ]
   },
   {
-   "asin": "B0DQTZ4CXR",
-   "title": "Samsung Memorie MB-MD512SA Sonic PRO Plus Scheda MicroSD per Console Gaming, Action Cam e Droni da 512GB, UHS-I U3, Fino a 180MB/s",
-   "url": "https://www.amazon.it/dp/B0DQTZ4CXR?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71KfWIFm48L._AC_SX300_SY300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 99.99,
-   "referencePrice": 135.34,
-   "referenceSource": "avg90",
-   "saving": 35.35,
-   "discountPct": 26,
-   "publishedAt": "2026-12-14T18:19:13.765Z",
-   "checkedAt": "2026-12-14T20:38:38.927Z",
-   "rating": 4.7,
-   "reviewCount": 8903,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ]
-  },
-  {
    "asin": "B0GT9BQ2MR",
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
    "url": "https://www.amazon.it/dp/B0GT9BQ2MR",
@@ -499,26 +459,6 @@
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
-   ]
-  },
-  {
-   "asin": "B07CG1ZHBX",
-   "title": "Cavo di rete, Cavo Ethernet LAN 305 m CAT6 PNI FTP Cat6 cavo Pni F06 305 m per internet 1 Gigabit/sistema di sorveglianza",
-   "url": "https://www.amazon.it/dp/B07CG1ZHBX?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61iEXvWeCIL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 67.14,
-   "referencePrice": 93.33,
-   "referenceSource": "avg90",
-   "saving": 26.19,
-   "discountPct": 28,
-   "publishedAt": "2026-12-14T13:27:25.800Z",
-   "checkedAt": "2026-12-14T20:39:37.870Z",
-   "rating": 4.1,
-   "reviewCount": 94,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
@@ -565,7 +505,7 @@
    "asin": "B0HJX72N6B",
    "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
    "url": "https://www.amazon.it/dp/B0HJX72N6B",
-   "imageUrl": "https://m.media-amazon.com/images/I/71p4MEeMbAL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71p4MEeMbAL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 279.9,
    "referencePrice": 369.9,
@@ -573,7 +513,7 @@
    "saving": 90,
    "discountPct": 24,
    "publishedAt": "2026-12-14T12:12:57.740Z",
-   "checkedAt": "2026-12-14T20:36:44.793Z",
+   "checkedAt": "2026-12-16T00:15:51.966Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
