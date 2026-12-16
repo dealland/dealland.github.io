@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-16T08:57:55+00:00",
+ "generatedAt": "2026-12-16T09:02:01+00:00",
  "offers": [
+  {
+   "asin": "B0G6ZS71LX",
+   "title": "Samsung Galaxy S26+, 512GB, White [Versione italiana]",
+   "url": "https://www.amazon.it/dp/B0G6ZS71LX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61-m8rbE2gL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 1151.25,
+   "referencePrice": 1347.82,
+   "referenceSource": "avg90",
+   "saving": 196.57,
+   "discountPct": 15,
+   "publishedAt": "2026-12-16T09:01:01.280Z",
+   "checkedAt": "2026-12-16T09:01:01.280Z",
+   "rating": 4.6,
+   "reviewCount": 83,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
+  {
+   "asin": "B0GGC342WJ",
+   "title": "Google Pixel 10a - 7 anni di nuovi aggiornamenti e funzionalità, oltre 30 ore di autonomia, Guida fotografica, Gemini Live, Sicurezza Pixel - Rosso lampone, 256GB",
+   "url": "https://www.amazon.it/dp/B0GGC342WJ",
+   "imageUrl": "https://m.media-amazon.com/images/I/61BXg8mkxsL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 455,
+   "referencePrice": 558.85,
+   "referenceSource": "avg90",
+   "saving": 103.85,
+   "discountPct": 19,
+   "publishedAt": "2026-12-16T08:59:07.355Z",
+   "checkedAt": "2026-12-16T08:59:07.355Z",
+   "rating": 4.5,
+   "reviewCount": 1461,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B082KJCR7N",
    "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
@@ -825,7 +865,7 @@
    "asin": "B0H1RF5Q8Q",
    "title": "OPPO Reno16 F 5G Smartphone 8+256GB 6500mAh 120Hz 50MP, Pop White",
    "url": "https://www.amazon.it/dp/B0H1RF5Q8Q?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/611Ro0cYW+L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/611Ro0cYW+L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 399.99,
    "referencePrice": 445,
@@ -833,7 +873,7 @@
    "saving": 45.01,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-15T23:17:47.341Z",
+   "checkedAt": "2026-12-16T08:59:59.523Z",
    "rating": 4.4,
    "reviewCount": 17,
    "categoryPath": [
