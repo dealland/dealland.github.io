@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:26:34+00:00",
+ "generatedAt": "2026-12-16T07:16:51+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1622,26 +1622,6 @@
    ]
   },
   {
-   "asin": "B0HM35C1RB",
-   "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
-   "url": "https://www.amazon.it/dp/B0HM35C1RB",
-   "imageUrl": "https://m.media-amazon.com/images/I/5106wUcwkKL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 1486,
-   "referencePrice": 1674.51,
-   "referenceSource": "avg90",
-   "saving": 188.51,
-   "discountPct": 11,
-   "publishedAt": "2026-12-09T08:05:13.242Z",
-   "checkedAt": "2026-12-15T04:18:49.460Z",
-   "rating": 4.1,
-   "reviewCount": 9,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ]
-  },
-  {
    "asin": "B076YRSWGW",
    "title": "Amazon Basics Hub USB-A 3.1 con alimentatore - 65 W (20 V/3,25 A), Hub a 10 porte, Nero",
    "url": "https://www.amazon.it/dp/B076YRSWGW",
@@ -2674,26 +2654,6 @@
    "discountPct": 35,
    "publishedAt": "2026-12-04T17:50:59.389Z",
    "checkedAt": "2026-12-15T05:16:08.823Z",
-   "rating": 4.7,
-   "reviewCount": 7805,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ]
-  },
-  {
-   "asin": "B0CX94G62T",
-   "title": "JBL Clip 5 Speaker Bluetooth Portatile, Altoparlante Wireless Compatto, Moschettone Integrato, Waterproof e Resistente alla Polvere IP67, fino a 12 h di Autonomia, App Portable, Nero",
-   "url": "https://www.amazon.it/dp/B0CX94G62T?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/719vYMx4xWL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 44.99,
-   "referencePrice": 50.63,
-   "referenceSource": "avg90",
-   "saving": 5.64,
-   "discountPct": 11,
-   "publishedAt": "2026-12-04T17:47:59.725Z",
-   "checkedAt": "2026-12-15T04:17:57.608Z",
    "rating": 4.7,
    "reviewCount": 7805,
    "categoryPath": [
