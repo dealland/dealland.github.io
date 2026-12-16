@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:17:40+00:00",
+ "generatedAt": "2026-12-16T01:21:51+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -722,26 +722,6 @@
    ]
   },
   {
-   "asin": "B0FDQW9B8Z",
-   "title": "LG UltraWide™ 40U990A-W.AEU - Schermo PC ultra largo da 40\" - Lastra IPS risoluzione WUHD (5120x2160), 5ms GtG 120Hz, DisplayHDR™600, DCI-P3 99% (CIE1976), FreeSync Premium",
-   "url": "https://www.amazon.it/dp/B0FDQW9B8Z",
-   "imageUrl": "https://m.media-amazon.com/images/I/516U0RkWDFL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 1099,
-   "referencePrice": 1407.74,
-   "referenceSource": "avg90",
-   "saving": 308.74,
-   "discountPct": 22,
-   "publishedAt": "2026-12-13T17:53:05.812Z",
-   "checkedAt": "2026-12-14T22:18:50.539Z",
-   "rating": 4,
-   "reviewCount": 43,
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ]
-  },
-  {
    "asin": "B096D9XCHC",
    "title": "GLORIOUS GMMK 2 Compact 65% Tastiera (Bianco) - ES QWERTY",
    "url": "https://www.amazon.it/dp/B096D9XCHC?th=1",
@@ -759,46 +739,6 @@
    "categoryPath": [
     "Videogiochi",
     "PC"
-   ]
-  },
-  {
-   "asin": "B0GWJW6R3W",
-   "title": "Microsoft Surface Laptop, 13.8\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GWJW6R3W?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61zK6PrAlxL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 1629,
-   "referencePrice": 1941.48,
-   "referenceSource": "avg90",
-   "saving": 312.48,
-   "discountPct": 16,
-   "publishedAt": "2026-12-13T13:07:24.992Z",
-   "checkedAt": "2026-12-14T22:20:33.030Z",
-   "rating": 5,
-   "reviewCount": 2,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
-   "asin": "B0GX9JNFGJ",
-   "title": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S",
-   "url": "https://www.amazon.it/dp/B0GX9JNFGJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/811L1oK6iYL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 749,
-   "referencePrice": 922.61,
-   "referenceSource": "avg90",
-   "saving": 173.61,
-   "discountPct": 19,
-   "publishedAt": "2026-12-13T12:03:56.308Z",
-   "checkedAt": "2026-12-14T22:19:41.745Z",
-   "rating": 4.3,
-   "reviewCount": 27,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
@@ -839,46 +779,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0GWN4SNXP",
-   "title": "LG OLED evo AI 77 Pollici, Serie G6 2026 Smart TV 4K - OLED77G64LW",
-   "url": "https://www.amazon.it/dp/B0GWN4SNXP",
-   "imageUrl": "https://m.media-amazon.com/images/I/81SzZb7YgUL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 2899,
-   "referencePrice": 3652.84,
-   "referenceSource": "avg90",
-   "saving": 753.84,
-   "discountPct": 21,
-   "publishedAt": "2026-12-13T09:13:55.134Z",
-   "checkedAt": "2026-12-14T22:17:56.412Z",
-   "rating": 4.3,
-   "reviewCount": 46,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
-   "asin": "B0DQTTN97K",
-   "title": "Microsoft Surface Pro (alimentatore non incluso) | Copilot+ PC | 13” OLED Touchscreen | Snapdragon® X Elite | 16GB RAM | 256GB SSD | Ultimo modello 11esima edizione | Nero | Esclusività Amazon",
-   "url": "https://www.amazon.it/dp/B0DQTTN97K",
-   "imageUrl": "https://m.media-amazon.com/images/I/61JpzaEa6iL._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 1079,
-   "referencePrice": 1300.3,
-   "referenceSource": "avg90",
-   "saving": 221.3,
-   "discountPct": 17,
-   "publishedAt": "2026-12-13T09:02:56.553Z",
-   "checkedAt": "2026-12-14T22:21:31.354Z",
-   "rating": 4.4,
-   "reviewCount": 90,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
    ]
   },
   {
