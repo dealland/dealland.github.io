@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:17:41+00:00",
+ "generatedAt": "2026-12-16T10:22:01+00:00",
  "offers": [
   {
    "asin": "B0FS26MCHL",
@@ -802,26 +802,6 @@
    ]
   },
   {
-   "asin": "B0FT8TWR6Q",
-   "title": "Thermaltake Toughpower PT 1000W | ATX 3.1 | PCIe 5.1 | 80Plus Platin | Modulares Netzteil | Black",
-   "url": "https://www.amazon.it/dp/B0FT8TWR6Q?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71Bkjcqic7L._AC_SX450_.jpg",
-   "category": "Informatica",
-   "price": 126.27,
-   "referencePrice": 160.85,
-   "referenceSource": "avg90",
-   "saving": 34.58,
-   "discountPct": 21,
-   "publishedAt": "2026-12-14T07:15:28.499Z",
-   "checkedAt": "2026-12-15T08:18:00.849Z",
-   "rating": 4.9,
-   "reviewCount": 35,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
    "asin": "B0GKHGCPCJ",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
    "url": "https://www.amazon.it/dp/B0GKHGCPCJ",
@@ -1143,19 +1123,19 @@
   },
   {
    "asin": "B0GWMY7FZF",
-   "title": "LG QNED AI MiniLED 55 Pollici, Serie QNED7EB 2026 Smart TV 4K - 55QNED7EB3C",
+   "title": "LG QNED AI MiniLED 55 Pollici, Serie QNED7EB 2026 Smart TV 4K - 55QNED7EB3C | AI Magic Remote, 100% Volume Colore, WebOS con Gemini, Design Linear Flow, Gaming VRR 60Hz",
    "url": "https://www.amazon.it/dp/B0GWMY7FZF?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/81-Jb5cdVaL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 399,
-   "referencePrice": 468.12,
-   "referenceSource": "avg90",
-   "saving": 69.12,
-   "discountPct": 15,
+   "referencePrice": 449,
+   "referenceSource": "min30",
+   "saving": 50,
+   "discountPct": 11,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-15T08:16:06.034Z",
-   "rating": 2.6,
-   "reviewCount": 20,
+   "checkedAt": "2026-12-16T10:18:33.790Z",
+   "rating": null,
+   "reviewCount": null,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2244,8 +2224,8 @@
   {
    "asin": "B0HBR9SZ58",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
-   "url": "https://www.amazon.it/dp/B0HBR9SZ58",
-   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HBR9SZ58?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 39,
    "referencePrice": 45,
@@ -2253,9 +2233,9 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:11:52.741Z",
-   "checkedAt": "2026-12-15T08:19:56.925Z",
+   "checkedAt": "2026-12-16T10:20:23.335Z",
    "rating": 4.5,
-   "reviewCount": 365,
+   "reviewCount": 369,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2365,15 +2345,15 @@
    "asin": "B08TP4QYT2",
    "title": "Fujifilm Fujinon XF27mm F2.8 R WR",
    "url": "https://www.amazon.it/dp/B08TP4QYT2",
-   "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SX425_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 379,
-   "referencePrice": 484.73,
+   "referencePrice": 483.06,
    "referenceSource": "avg90",
-   "saving": 105.73,
+   "saving": 104.06,
    "discountPct": 22,
    "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-15T08:21:01.027Z",
+   "checkedAt": "2026-12-16T10:21:24.818Z",
    "rating": 4.7,
    "reviewCount": 187,
    "categoryPath": [
