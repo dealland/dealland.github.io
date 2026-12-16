@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T12:34:01+00:00",
+ "generatedAt": "2026-12-16T13:02:56+00:00",
  "offers": [
+  {
+   "asin": "B0HHF8QNC5",
+   "title": "Smartwatch Donna con 7 Cinturini, 1,83'' Orologio Smartwatch con Chiamate Bluetooth, Notifiche, Contapassi, Sonno, Cardiofrequenzimetro, SpO2, Smart Watch per Android iOS, Regali Compleanno Donna",
+   "url": "https://www.amazon.it/dp/B0HHF8QNC5?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61MmhizZsVL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 35.99,
+   "referencePrice": 39.99,
+   "referenceSource": "min30",
+   "saving": 4,
+   "discountPct": 10,
+   "publishedAt": "2026-12-16T13:01:37.259Z",
+   "checkedAt": "2026-12-16T13:01:37.259Z",
+   "rating": 4.4,
+   "reviewCount": 159,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0C6TRPB66",
    "title": "Alimentatore Mars Gaming MPIII650 ATX 650W, 80 Plus Bronze, Nero",
