@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:25:55+00:00",
+ "generatedAt": "2026-12-16T02:16:11+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -719,26 +719,6 @@
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
-   ]
-  },
-  {
-   "asin": "B096D9XCHC",
-   "title": "GLORIOUS GMMK 2 Compact 65% Tastiera (Bianco) - ES QWERTY",
-   "url": "https://www.amazon.it/dp/B096D9XCHC?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/718eFB+cyIL._AC_SX450_.jpg",
-   "category": "Videogiochi",
-   "price": 99.82,
-   "referencePrice": 128.22,
-   "referenceSource": "avg90",
-   "saving": 28.4,
-   "discountPct": 22,
-   "publishedAt": "2026-12-13T13:50:03.358Z",
-   "checkedAt": "2026-12-14T23:15:55.320Z",
-   "rating": 4.4,
-   "reviewCount": 104,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
    ]
   },
   {
