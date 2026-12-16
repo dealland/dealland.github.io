@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T13:52:51+00:00",
+ "generatedAt": "2026-12-16T14:05:01+00:00",
  "offers": [
+  {
+   "asin": "B0H62MZ69L",
+   "title": "Google Pixel 11 - Smartphone Android sbloccato - Viola glicine, 256GB",
+   "url": "https://www.amazon.it/dp/B0H62MZ69L?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71JJ6Ykk4bL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 625,
+   "referencePrice": 815.31,
+   "referenceSource": "avg90",
+   "saving": 190.31,
+   "discountPct": 23,
+   "publishedAt": "2026-12-16T14:04:29.603Z",
+   "checkedAt": "2026-12-16T14:04:29.603Z",
+   "rating": 4.7,
+   "reviewCount": 233,
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ]
+  },
   {
    "asin": "B0F2FSTKM9",
    "title": "Thrustmaster T98 Ferrari 296 GTB - Volante da Corsa e Pedaliera - PS5 e PC",
