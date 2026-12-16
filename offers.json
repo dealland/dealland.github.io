@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-16T10:59:08+00:00",
+ "generatedAt": "2026-12-16T11:03:21+00:00",
  "offers": [
+  {
+   "asin": "B0D6NKHNRP",
+   "title": "JBL Quantum 100M2, Cuffie Gaming Over Ear con Filo, Viola",
+   "url": "https://www.amazon.it/dp/B0D6NKHNRP?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61WCNXLeDXL._AC_SX679_.jpg",
+   "category": "Videogiochi",
+   "price": 29.99,
+   "referencePrice": 33.89,
+   "referenceSource": "avg90",
+   "saving": 3.9,
+   "discountPct": 12,
+   "publishedAt": "2026-12-16T11:02:10.756Z",
+   "checkedAt": "2026-12-16T11:02:10.756Z",
+   "rating": 4.3,
+   "reviewCount": 7702,
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ]
+  },
+  {
+   "asin": "B0B5CXR2NN",
+   "title": "fanxiang S101 SSD SATA 250GB 2,5\" SATA III 6Gb/s Lettura fino a 520 MB/s",
+   "url": "https://www.amazon.it/dp/B0B5CXR2NN?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61gx6p1NDcL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 38.99,
+   "referencePrice": 47.49,
+   "referenceSource": "min30",
+   "saving": 8.5,
+   "discountPct": 18,
+   "publishedAt": "2026-12-16T10:59:18.348Z",
+   "checkedAt": "2026-12-16T10:59:18.348Z",
+   "rating": 4.6,
+   "reviewCount": 23946,
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ]
+  },
   {
    "asin": "B0CMQQPHMM",
    "title": "Thermalright ASSIN X 90 SE V2 - Radiatore ad aria CPU, 4 dissipatori di calore, TL-P9 PWM, tecnologia AGHP 4.0, per AMD AM4 AM5/Intel LGA 1150/1151/1155/1156/1200/1700 (AX90 SE V2)",
@@ -1824,8 +1864,8 @@
   {
    "asin": "B0H762BFXJ",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H762BFXJ",
-   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0H762BFXJ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 439,
    "referencePrice": 529,
@@ -1833,7 +1873,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-15T12:16:51.141Z",
+   "checkedAt": "2026-12-16T11:01:06.517Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
