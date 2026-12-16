@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:16:51+00:00",
+ "generatedAt": "2026-12-16T07:21:01+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1122,26 +1122,6 @@
    ]
   },
   {
-   "asin": "B0DSWGPHB4",
-   "title": "GXTrust Forta Cuffie PS5 Cablate Licenza Ufficiale PlayStation 5, Rosa",
-   "url": "https://www.amazon.it/dp/B0DSWGPHB4?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71x3qKtxlHL._AC_SY450_.jpg",
-   "category": "Videogiochi",
-   "price": 29.89,
-   "referencePrice": 35.61,
-   "referenceSource": "avg90",
-   "saving": 5.72,
-   "discountPct": 16,
-   "publishedAt": "2026-12-11T07:39:16.942Z",
-   "checkedAt": "2026-12-15T04:20:35.581Z",
-   "rating": 4.4,
-   "reviewCount": 5396,
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ]
-  },
-  {
    "asin": "B0H75Y47N1",
    "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Intel Core 5 320, RAM 8GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
    "url": "https://www.amazon.it/dp/B0H75Y47N1?th=1",
@@ -1319,26 +1299,6 @@
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch 2"
-   ]
-  },
-  {
-   "asin": "B0GY8F68S5",
-   "title": "Insta360 Luna Pro - Videocamera per vlog 8K con obiettivo Leica, Nero notte",
-   "url": "https://www.amazon.it/dp/B0GY8F68S5?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61cgomLeB3L._AC_SX425_.jpg",
-   "category": "Elettronica",
-   "price": 449,
-   "referencePrice": 511.58,
-   "referenceSource": "avg90",
-   "saving": 62.58,
-   "discountPct": 12,
-   "publishedAt": "2026-12-10T12:27:14.364Z",
-   "checkedAt": "2026-12-15T05:17:09.823Z",
-   "rating": 4.6,
-   "reviewCount": 270,
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
    ]
   },
   {
@@ -1779,26 +1739,6 @@
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
-   ]
-  },
-  {
-   "asin": "B0GFNNLKM5",
-   "title": "Lexar JumpDrive Chiavetta USB 64 GB, USB 3.0",
-   "url": "https://www.amazon.it/dp/B0GFNNLKM5?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51XzCZxCecL._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 17.63,
-   "referencePrice": 21.39,
-   "referenceSource": "avg90",
-   "saving": 3.76,
-   "discountPct": 18,
-   "publishedAt": "2026-12-08T11:57:07.111Z",
-   "checkedAt": "2026-12-15T05:15:09.013Z",
-   "rating": 4.4,
-   "reviewCount": 68,
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
    ]
   },
   {
@@ -2639,26 +2579,6 @@
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
-   ]
-  },
-  {
-   "asin": "B0CX93RKQX",
-   "title": "JBL Clip 5, Speaker Bluetooth Portatile, Blu",
-   "url": "https://www.amazon.it/dp/B0CTNMJL8G?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81XHCKho2ML._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 44.99,
-   "referencePrice": 69.66,
-   "referenceSource": "avg90",
-   "saving": 24.67,
-   "discountPct": 35,
-   "publishedAt": "2026-12-04T17:50:59.389Z",
-   "checkedAt": "2026-12-15T05:16:08.823Z",
-   "rating": 4.7,
-   "reviewCount": 7805,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
    ]
   }
  ]
