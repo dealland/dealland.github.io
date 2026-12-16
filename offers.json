@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T14:20:12+00:00",
+ "generatedAt": "2026-12-16T14:24:21+00:00",
  "offers": [
+  {
+   "asin": "B0GQLWNHY9",
+   "title": "XIAOMI Redmi Headphones Neo, Wireless Over-Ear, Cancellazione rumore, Nero",
+   "url": "https://www.amazon.it/dp/B0GQLWNHY9?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 25,
+   "publishedAt": "2026-12-16T14:22:36.470Z",
+   "checkedAt": "2026-12-16T14:22:36.470Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-16",
+   "image": "img/B0GQLWNHY9.jpg"
+  },
   {
    "asin": "B0DZ31B4HR",
    "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
@@ -655,10 +673,10 @@
    "url": "https://www.amazon.it/dp/B0GYPDQ8Y3?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 104,
+   "saving": 102,
    "discountPct": 17,
    "publishedAt": "2026-12-15T11:56:24.016Z",
-   "checkedAt": "2026-12-15T11:56:24.016Z",
+   "checkedAt": "2026-12-16T14:21:36.582Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -666,24 +684,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0GYPDQ8Y3.jpg"
-  },
-  {
-   "asin": "B0FDM2LWTG",
-   "title": "JBL Bar 1000 MK2, Soundbar Bluetooth a 7.1.4 Canali per TV, Nero",
-   "url": "https://www.amazon.it/dp/B0FDM2LWTG?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 103,
-   "discountPct": 10,
-   "publishedAt": "2026-12-15T11:31:40.593Z",
-   "checkedAt": "2026-12-15T11:31:40.593Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Audio e Hi-Fi"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FDM2LWTG.jpg"
   },
   {
    "asin": "B09X7DMBVF",
