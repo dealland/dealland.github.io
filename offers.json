@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T13:23:31+00:00",
+ "generatedAt": "2026-12-16T13:27:41+00:00",
  "offers": [
+  {
+   "asin": "B0CX95S55W",
+   "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
+   "url": "https://www.amazon.it/dp/B0CX95S55W?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 44.99,
+   "referencePrice": 56.21,
+   "referenceSource": "avg90",
+   "saving": 11.22,
+   "discountPct": 20,
+   "publishedAt": "2026-12-16T13:23:58.994Z",
+   "checkedAt": "2026-12-16T13:23:58.994Z",
+   "rating": 4.7,
+   "reviewCount": 7820,
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ]
+  },
   {
    "asin": "B0HHF8QNC5",
    "title": "Smartwatch Donna con 7 Cinturini, 1,83'' Orologio Smartwatch con Chiamate Bluetooth, Notifiche, Contapassi, Sonno, Cardiofrequenzimetro, SpO2, Smart Watch per Android iOS, Regali Compleanno Donna",
