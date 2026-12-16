@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T16:00:45+00:00",
+ "generatedAt": "2026-12-16T16:08:54+00:00",
  "offers": [
+  {
+   "asin": "B0DP5FBV4P",
+   "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
+   "url": "https://www.amazon.it/dp/B0DP5FBV4P?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 43,
+   "discountPct": 17,
+   "publishedAt": "2026-12-16T16:05:07.548Z",
+   "checkedAt": "2026-12-16T16:05:07.548Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-16",
+   "image": "img/B0DP5FBV4P.jpg"
+  },
   {
    "asin": "B0H62MGMFV",
    "title": "Google Pixel 11 Pro XL – Smartphone Android sbloccato – Rosa opaco, 512GB",
