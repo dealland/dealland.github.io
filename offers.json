@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:21:19+00:00",
+ "generatedAt": "2026-12-16T04:25:21+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1662,26 +1662,6 @@
    ]
   },
   {
-   "asin": "B0CYWD9PSM",
-   "title": "Turtle Beach Stealth 600 Nero PlayStation Cuffie da Gioco Wireless con 80 ora Batteria, Altoparlanti da 50mm e Bluetooth per PS5, PS4, PC e Mobile",
-   "url": "https://www.amazon.it/dp/B0CYWD9PSM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/611llngEBvL._AC_SY450_.jpg",
-   "category": "Videogiochi",
-   "price": 79.99,
-   "referencePrice": 101.95,
-   "referenceSource": "avg90",
-   "saving": 21.96,
-   "discountPct": 22,
-   "publishedAt": "2026-12-09T14:13:42.700Z",
-   "checkedAt": "2026-12-15T01:21:30.078Z",
-   "rating": 4.4,
-   "reviewCount": 3014,
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ]
-  },
-  {
    "asin": "B0D4L8W1KY",
    "title": "SEHMUA Telecamera Wi-Fi Esterno Batteria Senza Fili",
    "url": "https://www.amazon.it/dp/B0D4L8W1KY?th=1",
@@ -1959,26 +1939,6 @@
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
-   ]
-  },
-  {
-   "asin": "B0D1RJYP78",
-   "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
-   "url": "https://www.amazon.it/dp/B0D1RJYP78?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SX466_.jpg",
-   "category": "Elettronica",
-   "price": 39.99,
-   "referencePrice": 52.74,
-   "referenceSource": "avg90",
-   "saving": 12.75,
-   "discountPct": 24,
-   "publishedAt": "2026-12-08T12:01:51.351Z",
-   "checkedAt": "2026-12-15T01:20:32.717Z",
-   "rating": 4.6,
-   "reviewCount": 564,
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
    ]
   },
   {
