@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:21:01+00:00",
+ "generatedAt": "2026-12-16T07:25:14+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1264,8 +1264,8 @@
   {
    "asin": "B0H49GX54W",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
-   "url": "https://www.amazon.it/dp/B0H49GX54W",
-   "imageUrl": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0H49GX54W?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 299,
    "referencePrice": 349.9,
@@ -1273,32 +1273,12 @@
    "saving": 50.9,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-15T05:18:56.460Z",
+   "checkedAt": "2026-12-16T07:22:06.267Z",
    "rating": 4.2,
-   "reviewCount": 30,
+   "reviewCount": 31,
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
-   ]
-  },
-  {
-   "asin": "B0HJ8LFQY2",
-   "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
-   "url": "https://www.amazon.it/dp/B0HJ8LFQY2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81cf6GQdPAL._AC_SY500_.jpg",
-   "category": "Videogiochi",
-   "price": 59.99,
-   "referencePrice": 68.02,
-   "referenceSource": "avg90",
-   "saving": 8.03,
-   "discountPct": 12,
-   "publishedAt": "2026-12-10T12:43:54.499Z",
-   "checkedAt": "2026-12-15T05:17:58.373Z",
-   "rating": 4.9,
-   "reviewCount": 602,
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch 2"
    ]
   },
   {
