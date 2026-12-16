@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:22:01+00:00",
+ "generatedAt": "2026-12-16T10:26:07+00:00",
  "offers": [
   {
    "asin": "B0FS26MCHL",
@@ -1445,15 +1445,15 @@
    "asin": "B0DF7HZ6SJ",
    "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
    "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61CTfqXqLRL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61CTfqXqLRL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 12.89,
-   "referencePrice": 29.08,
+   "referencePrice": 28.8,
    "referenceSource": "min30+avg90",
-   "saving": 16.19,
-   "discountPct": 56,
+   "saving": 15.91,
+   "discountPct": 55,
    "publishedAt": "2026-12-09T16:42:17.182Z",
-   "checkedAt": "2026-12-15T08:22:01.300Z",
+   "checkedAt": "2026-12-16T10:22:11.450Z",
    "rating": 4.2,
    "reviewCount": 1276,
    "categoryPath": [
