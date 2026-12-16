@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T10:42:37+00:00",
+ "generatedAt": "2026-12-16T10:59:08+00:00",
  "offers": [
+  {
+   "asin": "B0CMQQPHMM",
+   "title": "Thermalright ASSIN X 90 SE V2 - Radiatore ad aria CPU, 4 dissipatori di calore, TL-P9 PWM, tecnologia AGHP 4.0, per AMD AM4 AM5/Intel LGA 1150/1151/1155/1156/1200/1700 (AX90 SE V2)",
+   "url": "https://www.amazon.it/dp/B0CMQQPHMM",
+   "imageUrl": "https://m.media-amazon.com/images/I/41LkNTO4wnL._SX342_SY445_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 20.43,
+   "referencePrice": 26.4,
+   "referenceSource": "avg90",
+   "saving": 5.97,
+   "discountPct": 23,
+   "publishedAt": "2026-12-16T10:56:22.746Z",
+   "checkedAt": "2026-12-16T10:56:22.746Z",
+   "rating": 4.4,
+   "reviewCount": 93,
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ]
+  },
   {
    "asin": "B0FS26MCHL",
    "title": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2",
