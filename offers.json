@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T18:34:54+00:00",
+ "generatedAt": "2026-12-16T18:39:01+00:00",
  "offers": [
+  {
+   "asin": "B0GSRBJYR4",
+   "title": "Insta360 GO 3S Pack POV Moto 128GB - Cam 4K per vlog, action cam magnetica",
+   "url": "https://www.amazon.it/dp/B0GSRBJYR4?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 47,
+   "discountPct": 15,
+   "publishedAt": "2026-12-16T18:35:27.848Z",
+   "checkedAt": "2026-12-16T18:35:27.848Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-16",
+   "image": "img/B0GSRBJYR4.jpg"
+  },
   {
    "asin": "B0FQNWDYMS",
    "title": "Insta360 X4 Air Pack Starter - Videocamera 8K 360, leggera 165g, 8K30fps",
