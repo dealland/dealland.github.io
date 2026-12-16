@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:18:41+00:00",
+ "generatedAt": "2026-12-16T15:22:52+00:00",
  "offers": [
   {
    "asin": "B0FS25DTXM",
@@ -925,10 +925,10 @@
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7.11,
+   "saving": 7.01,
    "discountPct": 23,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-15T12:17:55.985Z",
+   "checkedAt": "2026-12-16T15:21:34.550Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -944,9 +944,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 18,
-   "discountPct": 23,
+   "discountPct": 22,
    "publishedAt": "2026-12-14T10:29:19.270Z",
-   "checkedAt": "2026-12-15T12:16:02.502Z",
+   "checkedAt": "2026-12-16T15:20:43.116Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1854,24 +1854,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B00UPW8KE6.jpg"
-  },
-  {
-   "asin": "B0GK8V4PDZ",
-   "title": "Dell 16 Laptop - Intel Core 7 150U, 16GB RAM, 1TB SSD",
-   "url": "https://www.amazon.it/dp/B0GK8V4PDZ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 330,
-   "discountPct": 28,
-   "publishedAt": "2026-12-08T11:18:11.920Z",
-   "checkedAt": "2026-12-15T12:19:49.350Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GK8V4PDZ.jpg"
   },
   {
    "asin": "B0H762BFXJ",
