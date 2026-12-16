@@ -1,6 +1,26 @@
 {
- "generatedAt": "2026-12-16T08:32:21+00:00",
+ "generatedAt": "2026-12-16T08:36:35+00:00",
  "offers": [
+  {
+   "asin": "B082KJCR7N",
+   "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
+   "url": "https://www.amazon.it/dp/B082KJCR7N",
+   "imageUrl": "https://m.media-amazon.com/images/I/61DY8t5vk2L._AC_SX342_SY445_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 244.5,
+   "referencePrice": 362.32,
+   "referenceSource": "min30",
+   "saving": 117.82,
+   "discountPct": 33,
+   "publishedAt": "2026-12-16T08:32:39.011Z",
+   "checkedAt": "2026-12-16T08:32:39.011Z",
+   "rating": 4.5,
+   "reviewCount": 217,
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ]
+  },
   {
    "asin": "B0FLYG4TX7",
    "title": "RAY-BAN Meta Headliner Gen 2 - Occhiali Smart Unisex - Nero opaco",
