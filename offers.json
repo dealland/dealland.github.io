@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:20:29+00:00",
+ "generatedAt": "2026-12-16T02:24:51+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -804,7 +804,7 @@
   {
    "asin": "B0HJWTP1JK",
    "title": "POCO X8, Smartphone 6+128GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0HJWTP1JK",
+   "url": "https://www.amazon.it/dp/B0HJWTP1JK?th=1",
    "imageUrl": "https://m.media-amazon.com/images/I/71ESEeX38IL._AC_SY450_.jpg",
    "category": "Elettronica",
    "price": 279.9,
@@ -813,7 +813,7 @@
    "saving": 90,
    "discountPct": 24,
    "publishedAt": "2026-12-12T17:54:59.357Z",
-   "checkedAt": "2026-12-14T23:20:43.723Z",
+   "checkedAt": "2026-12-16T02:20:43.905Z",
    "rating": null,
    "reviewCount": null,
    "categoryPath": [
@@ -879,26 +879,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B09WPQQS8V",
-   "title": "Instant Sports All-Star Playstation 5",
-   "url": "https://www.amazon.it/dp/B09WPQQS8V",
-   "imageUrl": "https://m.media-amazon.com/images/I/81WylZCREML._AC_SX425_.jpg",
-   "category": "Videogiochi",
-   "price": 15.65,
-   "referencePrice": 23.7,
-   "referenceSource": "avg90",
-   "saving": 8.05,
-   "discountPct": 34,
-   "publishedAt": "2026-12-12T15:43:28.100Z",
-   "checkedAt": "2026-12-14T23:21:37.288Z",
-   "rating": 4.1,
-   "reviewCount": 72,
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
    ]
   },
   {
@@ -3036,26 +3016,6 @@
    "checkedAt": "2026-12-15T05:20:54.614Z",
    "rating": 4.7,
    "reviewCount": 290,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0DQ4VW5H9",
-   "title": "THERMALRIGHT Peerless Assassin 120 Digital ARGB Nero Dissipatore per CPU, Raffreddamento a Doppia Torre e Doppia Ventola, Dissipatore d'aria per CPU, Schermo Digitale, per AM4/AM5, Intel LGA1851/1700",
-   "url": "https://www.amazon.it/dp/B0DQ4VW5H9",
-   "imageUrl": "https://m.media-amazon.com/images/I/41ll68q+7oL._SX342_SY445_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 38.32,
-   "referencePrice": 47.08,
-   "referenceSource": "avg90",
-   "saving": 8.76,
-   "discountPct": 19,
-   "publishedAt": "2026-12-07T00:09:31.038Z",
-   "checkedAt": "2026-12-14T23:38:04.871Z",
-   "rating": 4.6,
-   "reviewCount": 37,
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
