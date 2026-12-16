@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-16T10:13:22+00:00",
+ "generatedAt": "2026-12-16T10:17:41+00:00",
  "offers": [
+  {
+   "asin": "B0FS26MCHL",
+   "title": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2",
+   "url": "https://www.amazon.it/dp/B0FS26MCHL",
+   "imageUrl": "https://m.media-amazon.com/images/I/71rca9mk5iL._AC_SX679_.jpg",
+   "category": "Videogiochi",
+   "price": 39.99,
+   "referencePrice": 58.41,
+   "referenceSource": "avg90",
+   "saving": 18.42,
+   "discountPct": 32,
+   "publishedAt": "2026-12-16T10:16:49.189Z",
+   "checkedAt": "2026-12-16T10:16:49.189Z",
+   "rating": 4.3,
+   "reviewCount": 139,
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ]
+  },
+  {
+   "asin": "B0FHHSZ8WM",
+   "title": "Logitech MX Master 4, mouse wireless ergonomico",
+   "url": "https://www.amazon.it/dp/B0FHHSZ8WM",
+   "imageUrl": "https://m.media-amazon.com/images/I/61d2doM6U8L._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 92.4,
+   "referencePrice": 119.78,
+   "referenceSource": "avg90",
+   "saving": 27.38,
+   "discountPct": 23,
+   "publishedAt": "2026-12-16T10:15:06.012Z",
+   "checkedAt": "2026-12-16T10:15:06.012Z",
+   "rating": 4.6,
+   "reviewCount": 1916,
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ]
+  },
   {
    "asin": "B0F74W8T7X",
    "title": "Insta360 Ace Pro 2 Pack Xplorer Grigio - Action cam 8K, doppia batteria",
@@ -473,9 +513,9 @@
    "saving": 8.98,
    "discountPct": 19,
    "publishedAt": "2026-12-15T08:06:11.514Z",
-   "checkedAt": "2026-12-15T08:06:11.514Z",
+   "checkedAt": "2026-12-16T10:16:00.144Z",
    "rating": 4.6,
-   "reviewCount": 315,
+   "reviewCount": 317,
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -784,16 +824,16 @@
   {
    "asin": "B0GKHGCPCJ",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
-   "url": "https://www.amazon.it/dp/B0GKHGCPCJ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71qfuZtibiL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "url": "https://www.amazon.it/dp/B0GKHGCPCJ",
+   "imageUrl": "https://m.media-amazon.com/images/I/71qfuZtibiL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 99.99,
-   "referencePrice": 121.16,
+   "referencePrice": 120.55,
    "referenceSource": "avg90",
-   "saving": 21.17,
+   "saving": 20.56,
    "discountPct": 17,
    "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-15T08:15:08.877Z",
+   "checkedAt": "2026-12-16T10:17:40.904Z",
    "rating": 4.3,
    "reviewCount": 39,
    "categoryPath": [
@@ -1199,26 +1239,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0FHHSZ8WM",
-   "title": "Logitech MX Master 4, mouse wireless ergonomico",
-   "url": "https://www.amazon.it/dp/B0FHHSZ8WM?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61d2doM6U8L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 99.99,
-   "referencePrice": 120.04,
-   "referenceSource": "avg90",
-   "saving": 20.05,
-   "discountPct": 17,
-   "publishedAt": "2026-12-11T08:54:02.694Z",
-   "checkedAt": "2026-12-15T07:23:05.180Z",
-   "rating": 4.6,
-   "reviewCount": 1906,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
    ]
   },
   {
