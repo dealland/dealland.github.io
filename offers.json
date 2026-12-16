@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:22:52+00:00",
+ "generatedAt": "2026-12-16T15:26:53+00:00",
  "offers": [
   {
    "asin": "B0FS25DTXM",
@@ -656,9 +656,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 33,
-   "discountPct": 13,
+   "discountPct": 12,
    "publishedAt": "2026-12-15T12:43:55.285Z",
-   "checkedAt": "2026-12-15T12:43:55.285Z",
+   "checkedAt": "2026-12-16T15:25:12.070Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -676,7 +676,7 @@
    "saving": 40,
    "discountPct": 13,
    "publishedAt": "2026-12-15T12:24:33.196Z",
-   "checkedAt": "2026-12-15T12:24:33.196Z",
+   "checkedAt": "2026-12-16T15:24:08.827Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2098,7 +2098,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-15T12:21:43.958Z",
+   "checkedAt": "2026-12-16T15:23:17.773Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
