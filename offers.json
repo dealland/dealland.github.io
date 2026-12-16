@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T17:19:32+00:00",
+ "generatedAt": "2026-12-16T17:23:41+00:00",
  "offers": [
+  {
+   "asin": "B0B155Q95X",
+   "title": "Fossil Orologio Raquel per donna, Movimento al quarzo a tre lancette con cinturino in acciaio inossidabile",
+   "url": "https://www.amazon.it/dp/B0B155Q95X?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 13,
+   "discountPct": 11,
+   "publishedAt": "2026-12-16T17:22:56.460Z",
+   "checkedAt": "2026-12-16T17:22:56.460Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-16",
+   "image": "img/B0B155Q95X.jpg"
+  },
   {
    "asin": "B0F1Z5QHDL",
    "title": "ASUS B850 MAX GAMING WIFI W, Scheda Madre AMD ATX, Slot DDR5, Bianca",
@@ -946,7 +964,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:25:25.841Z",
-   "checkedAt": "2026-12-15T14:19:22.484Z",
+   "checkedAt": "2026-12-16T17:20:53.723Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -964,7 +982,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:24:27.514Z",
-   "checkedAt": "2026-12-15T14:17:26.853Z",
+   "checkedAt": "2026-12-16T17:19:55.376Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1684,7 +1702,7 @@
    "saving": 36,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-15T14:21:54.262Z",
+   "checkedAt": "2026-12-16T17:21:53.243Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
