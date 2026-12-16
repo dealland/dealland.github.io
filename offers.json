@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:16:28+00:00",
+ "generatedAt": "2026-12-16T14:20:12+00:00",
  "offers": [
   {
    "asin": "B0DZ31B4HR",
@@ -1214,9 +1214,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 14,
-   "discountPct": 19,
+   "discountPct": 18,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-15T11:20:27.850Z",
+   "checkedAt": "2026-12-16T14:17:04.264Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1350,24 +1350,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0DYV9NTG5.jpg"
-  },
-  {
-   "asin": "B0G29GRPZ8",
-   "title": "PSU SAMA B850 850W Bronze, ATX 3.1, PCIe 5.1, 12V-2x6, Non Modulare",
-   "url": "https://www.amazon.it/dp/B0G29GRPZ8?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 24,
-   "discountPct": 32,
-   "publishedAt": "2026-12-11T11:11:15.717Z",
-   "checkedAt": "2026-12-15T11:21:12.666Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0G29GRPZ8.jpg"
   },
   {
    "asin": "B0H75Y47N1",
@@ -2454,11 +2436,11 @@
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
    "url": "https://www.amazon.it/dp/B0CWS6WV23?tag=dealland02-21",
    "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 4.33,
-   "discountPct": 15,
+   "referenceSource": "avg90",
+   "saving": 6.66,
+   "discountPct": 21,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-15T11:23:07.914Z",
+   "checkedAt": "2026-12-16T14:19:35.507Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -2472,11 +2454,11 @@
    "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
    "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 14,
-   "discountPct": 31,
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 33,
    "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-15T11:22:13.653Z",
+   "checkedAt": "2026-12-16T14:18:45.282Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
