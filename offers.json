@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T19:20:56+00:00",
+ "generatedAt": "2026-12-16T19:25:01+00:00",
  "offers": [
+  {
+   "asin": "B0CWVLR5YV",
+   "title": "Hisense AX5125H Soundbar 5.1.2, 500W, 2 altoparlanti posteriore 2 altoparlanti upfiring 1Subwoofer Esterno wireless, Dolby Atmos e DTS:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
+   "url": "https://www.amazon.it/dp/B0CWVLR5YV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 31,
+   "discountPct": 11,
+   "publishedAt": "2026-12-16T19:24:07.048Z",
+   "checkedAt": "2026-12-16T19:24:07.048Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-16",
+   "image": "img/B0CWVLR5YV.jpg"
+  },
   {
    "asin": "B0FP4G8Y5M",
    "title": "TELESIN Fun Shot Impugnatura (Nera) + C03 Luce Magnetica Selfie Set",
@@ -730,7 +748,7 @@
    "saving": 293,
    "discountPct": 32,
    "publishedAt": "2026-12-15T16:18:01.112Z",
-   "checkedAt": "2026-12-15T20:32:54.246Z",
+   "checkedAt": "2026-12-16T19:21:16.125Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
