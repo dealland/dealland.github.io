@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T20:23:41+00:00",
+ "generatedAt": "2026-12-16T20:27:41+00:00",
  "offers": [
+  {
+   "asin": "B0CYGFQ5BJ",
+   "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Comet Grey",
+   "url": "https://www.amazon.it/dp/B0CYGFQ5BJ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 40,
+   "discountPct": 29,
+   "publishedAt": "2026-12-16T20:26:58.417Z",
+   "checkedAt": "2026-12-16T20:26:58.417Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-16",
+   "image": "img/B0CYGFQ5BJ.jpg"
+  },
   {
    "asin": "B076GT6XJ9",
    "title": "HyperX Cloud Alpha, Cuffie Gaming Cablate, Jack 3,5 mm, Nero/Rosso",
