@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:19:26+00:00",
+ "generatedAt": "2026-12-16T13:23:31+00:00",
  "offers": [
   {
    "asin": "B0HHF8QNC5",
@@ -644,7 +644,7 @@
   {
    "asin": "B09X7DMBVF",
    "title": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità fino a 200 MB/s, RescuePRO Deluxe, UHS-I, Class 10, U3, V30, RescuePro Deluxe)",
-   "url": "https://www.amazon.it/dp/B09X7DMBVF?th=1",
+   "url": "https://www.amazon.it/dp/B09X7DMBVF",
    "imageUrl": "https://m.media-amazon.com/images/I/615YdkNEs1L._AC_SX300_SY300_QL70_ML2_.jpg",
    "category": "Informatica",
    "price": 59.9,
@@ -653,9 +653,9 @@
    "saving": 17.39,
    "discountPct": 22,
    "publishedAt": "2026-12-15T11:09:38.878Z",
-   "checkedAt": "2026-12-15T11:09:38.878Z",
+   "checkedAt": "2026-12-16T13:20:07.510Z",
    "rating": 4.8,
-   "reviewCount": 67328,
+   "reviewCount": 67347,
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -904,8 +904,8 @@
   {
    "asin": "B0CFFD1SZ1",
    "title": "TP-Link Archer TX20U Adattatore USB Wi-Fi 6 AX1800Mbps High-Gain PC",
-   "url": "https://www.amazon.it/dp/B0CFFD1SZ1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71wQE+YEtKL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0CFFD1SZ1?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71wQE+YEtKL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 19.99,
    "referencePrice": 22.99,
@@ -913,9 +913,9 @@
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-14T10:11:29.969Z",
-   "checkedAt": "2026-12-15T11:16:58.255Z",
+   "checkedAt": "2026-12-16T13:21:05.114Z",
    "rating": 4.4,
-   "reviewCount": 117057,
+   "reviewCount": 117071,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2645,17 +2645,17 @@
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51UYSv0q6NL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 261,
-   "referencePrice": 295.42,
+   "referencePrice": 294.84,
    "referenceSource": "avg90",
-   "saving": 34.42,
-   "discountPct": 12,
+   "saving": 33.84,
+   "discountPct": 11,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-15T11:17:52.536Z",
+   "checkedAt": "2026-12-16T13:22:07.278Z",
    "rating": 4.2,
-   "reviewCount": 533,
+   "reviewCount": 534,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
