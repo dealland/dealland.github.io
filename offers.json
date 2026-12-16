@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:17:08+00:00",
+ "generatedAt": "2026-12-16T04:21:19+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1705,7 +1705,7 @@
    "asin": "B0H41HFWW5",
    "title": "Corsair HARPOON v2 WIRELESS Mouse da Gioco – Nero",
    "url": "https://www.amazon.it/dp/B0H41HFWW5",
-   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/610QsDnutiL._AC_SX679_.jpg",
    "category": "Videogiochi",
    "price": 49.99,
    "referencePrice": 69.99,
@@ -1713,9 +1713,9 @@
    "saving": 20,
    "discountPct": 29,
    "publishedAt": "2026-12-09T13:05:02.991Z",
-   "checkedAt": "2026-12-15T00:22:43.212Z",
+   "checkedAt": "2026-12-16T04:17:35.060Z",
    "rating": 4.4,
-   "reviewCount": 100,
+   "reviewCount": 102,
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2082,26 +2082,6 @@
    ]
   },
   {
-   "asin": "B0H83KCKKY",
-   "title": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
-   "url": "https://www.amazon.it/dp/B0H83KCKKY?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 2950.99,
-   "referencePrice": 3348.01,
-   "referenceSource": "avg90",
-   "saving": 397.02,
-   "discountPct": 12,
-   "publishedAt": "2026-12-08T08:25:50.769Z",
-   "checkedAt": "2026-12-15T01:18:44.426Z",
-   "rating": 5,
-   "reviewCount": 2,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ]
-  },
-  {
    "asin": "B0GWN2QK2Q",
    "title": "LG NANO AI UHD 85 Pollici, Serie NU8E 2026 Smart TV 4K - 85NU8E0B3LA",
    "url": "https://www.amazon.it/dp/B0GWN2QK2Q?th=1",
@@ -2199,26 +2179,6 @@
    "categoryPath": [
     "Informatica",
     "Portatili"
-   ]
-  },
-  {
-   "asin": "B0H11GH8T2",
-   "title": "vivo V70 5G Smartphone 8GB RAM + 256GB, Fotocamera ZEISS 50MP con Super Teleobiettivo, Video 4K, Display OLED 6,59\" 1.5K, Batteria 5400mAh, Sblocco Impronta Digitale 3D, IP68/IP69, Android 16,NFC",
-   "url": "https://www.amazon.it/dp/B0H11GH8T2?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71gd3htYn+L._AC_SY300_SX300_QL70_ML2_.jpg",
-   "category": "Elettronica",
-   "price": 466.8,
-   "referencePrice": 517.12,
-   "referenceSource": "avg90",
-   "saving": 50.32,
-   "discountPct": 10,
-   "publishedAt": "2026-12-07T20:02:15.949Z",
-   "checkedAt": "2026-12-15T01:17:52.224Z",
-   "rating": 4.3,
-   "reviewCount": 34,
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
    ]
   },
   {
@@ -2944,8 +2904,8 @@
   {
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5JXBS8",
-   "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0HJ5JXBS8?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/91g02zReHNL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 29.99,
    "referencePrice": 47.49,
@@ -2953,9 +2913,9 @@
    "saving": 17.5,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-15T01:19:42.547Z",
-   "rating": 4.3,
-   "reviewCount": 430,
+   "checkedAt": "2026-12-16T04:20:38.718Z",
+   "rating": 4.2,
+   "reviewCount": 431,
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
