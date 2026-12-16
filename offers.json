@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:18:53+00:00",
+ "generatedAt": "2026-12-16T09:23:01+00:00",
  "offers": [
   {
    "asin": "B0G6ZS71LX",
@@ -422,26 +422,6 @@
    ]
   },
   {
-   "asin": "B0924GWYS1",
-   "title": "HP Prelude, Zaino per Laptop fino da 15,6\", con Cinghie Imbottite Antiscivolo e Cerniera Colorata, 1 Scomparto Principale e 6 Tasche Interne ed Esterne, Realizzato con Materiale Riciclato, Grigio",
-   "url": "https://www.amazon.it/dp/B0924GWYS1?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71PGWkfe12L._AC_SY450_.jpg",
-   "category": "Informatica",
-   "price": 10.99,
-   "referencePrice": 17.05,
-   "referenceSource": "avg90",
-   "saving": 6.06,
-   "discountPct": 36,
-   "publishedAt": "2026-12-15T08:44:08.371Z",
-   "checkedAt": "2026-12-15T08:44:08.371Z",
-   "rating": 4.7,
-   "reviewCount": 3490,
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ]
-  },
-  {
    "asin": "B0H7R8YC44",
    "title": "EA SPORTS FC 27 Edizione Standard PlayStation 5 | Disco | Videogiochi | Italiano",
    "url": "https://www.amazon.it/dp/B0H7R8YC44",
@@ -844,16 +824,16 @@
   {
    "asin": "B0H296H2HV",
    "title": "Note 56 Plus Smartphone Android 16, 48GB+256GB/TF 2TB Cellulari, 50MP+8MP, 6150mAh Telefono Cellulare, 6.56\" 90Hz Octa-Core Telefoni, Face ID/4G Dual SIM/Widevine L1/NFC - Nero",
-   "url": "https://www.amazon.it/dp/B0H296H2HV?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/71NN1o5Z6GL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0H296H2HV",
+   "imageUrl": "https://m.media-amazon.com/images/I/71NN1o5Z6GL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 169.99,
-   "referencePrice": 198.72,
+   "referencePrice": 198.25,
    "referenceSource": "avg90",
-   "saving": 28.73,
+   "saving": 28.26,
    "discountPct": 14,
    "publishedAt": "2026-12-13T06:23:30.700Z",
-   "checkedAt": "2026-12-15T07:22:14.973Z",
+   "checkedAt": "2026-12-16T09:22:16.400Z",
    "rating": 4.2,
    "reviewCount": 10,
    "categoryPath": [
@@ -1704,8 +1684,8 @@
   {
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
-   "url": "https://www.amazon.it/dp/B076B3Q8JR",
-   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B076B3Q8JR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/51eiEdUZrIL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 32.2,
    "referencePrice": 39.1,
@@ -1713,9 +1693,9 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-15T07:20:27.676Z",
+   "checkedAt": "2026-12-16T09:21:23.097Z",
    "rating": 4.5,
-   "reviewCount": 8850,
+   "reviewCount": 8852,
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1725,15 +1705,15 @@
    "asin": "B0DTKQRF27",
    "title": "Trackting SMART V3 Mondo - Antifurto GPS localizzatore per Auto e Moto",
    "url": "https://www.amazon.it/dp/B0DTKQRF27",
-   "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/71xqQS4Xb1L._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 286.18,
-   "referencePrice": 328.33,
+   "referencePrice": 327.57,
    "referenceSource": "avg90",
-   "saving": 42.15,
+   "saving": 41.39,
    "discountPct": 13,
    "publishedAt": "2026-12-08T14:24:00.580Z",
-   "checkedAt": "2026-12-15T07:19:31.647Z",
+   "checkedAt": "2026-12-16T09:19:36.546Z",
    "rating": 4.5,
    "reviewCount": 12,
    "categoryPath": [
