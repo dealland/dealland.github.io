@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:19:01+00:00",
+ "generatedAt": "2026-12-16T03:23:28+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -819,26 +819,6 @@
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
-   ]
-  },
-  {
-   "asin": "B0HBKJQGZL",
-   "title": "NBA 2K27",
-   "url": "https://www.amazon.it/dp/B0HBKJQGZL",
-   "imageUrl": "https://m.media-amazon.com/images/I/61FdgPrvq8L._AC_SX342_SY445_QL70_ML2_.jpg",
-   "category": "Videogiochi",
-   "price": 48.11,
-   "referencePrice": 62.51,
-   "referenceSource": "avg90",
-   "saving": 14.4,
-   "discountPct": 23,
-   "publishedAt": "2026-12-12T16:43:58.214Z",
-   "checkedAt": "2026-12-15T00:15:10.480Z",
-   "rating": 4.8,
-   "reviewCount": 7,
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
    ]
   },
   {
@@ -1862,26 +1842,6 @@
    ]
   },
   {
-   "asin": "B09J2HPMVY",
-   "title": "iZEEKER 4K Doppia Dash Cam a Specchietto, GPS, Touch 12\", SD 64GB Inclusa",
-   "url": "https://www.amazon.it/dp/B09J2HPMVY",
-   "imageUrl": "https://m.media-amazon.com/images/I/81Ltgy8k9SL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 99.99,
-   "referencePrice": 137.56,
-   "referenceSource": "avg90",
-   "saving": 37.57,
-   "discountPct": 27,
-   "publishedAt": "2026-12-08T17:37:57.293Z",
-   "checkedAt": "2026-12-15T00:18:52.104Z",
-   "rating": 4.1,
-   "reviewCount": 684,
-   "categoryPath": [
-    "Elettronica",
-    "Elettronica per veicoli"
-   ]
-  },
-  {
    "asin": "B0DZ72YXFY",
    "title": "MERCUSYS ME80X Ripetitore Wi-Fi 6 AX3000Mbps, Dual-Band, Porta Gigabit",
    "url": "https://www.amazon.it/dp/B0DZ72YXFY?th=1",
@@ -2082,26 +2042,6 @@
    ]
   },
   {
-   "asin": "B0H4QFCPZ6",
-   "title": "Acer Aspire Go 15 | PC Portatile | 15.6\" | Snapdragon® | 8GB | 128 GB",
-   "url": "https://www.amazon.it/dp/B0H4QFCPZ6",
-   "imageUrl": "https://m.media-amazon.com/images/I/61KiFJ1-taL._AC_SX425_.jpg",
-   "category": "Informatica",
-   "price": 399,
-   "referencePrice": 514.27,
-   "referenceSource": "avg90",
-   "saving": 115.27,
-   "discountPct": 22,
-   "publishedAt": "2026-12-08T10:37:51.828Z",
-   "checkedAt": "2026-12-15T00:18:02.873Z",
-   "rating": null,
-   "reviewCount": null,
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ]
-  },
-  {
    "asin": "B086PKMZ21",
    "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
    "url": "https://www.amazon.it/dp/B086PKMZ21?th=1",
@@ -2173,9 +2113,9 @@
    "saving": 100,
    "discountPct": 11,
    "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-15T00:16:17.267Z",
+   "checkedAt": "2026-12-16T03:20:21.222Z",
    "rating": 3.8,
-   "reviewCount": 42,
+   "reviewCount": 43,
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
