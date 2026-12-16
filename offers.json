@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T11:15:38+00:00",
+ "generatedAt": "2026-12-16T11:19:41+00:00",
  "offers": [
   {
    "asin": "B0D6NKHNRP",
@@ -845,7 +845,7 @@
    "asin": "B0DKCZ1PZZ",
    "title": "TR Grand Vision 360 ARGB Bianco CPU AIO Cooler, sistema di raffreddamento ad acqua PC 360, display LCD IPS con risoluzione 480x480 e 3,4 pollici, per AM4 / AM5 e Intel LGA1700 / 1851, pompa alta",
    "url": "https://www.amazon.it/dp/B0DKCZ1PZZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/31yrw9IonFL._SX342_SY445_QL70_ML2_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/61mDc9H2t9L._SX522_.jpg",
    "category": "Informatica",
    "price": 77.37,
    "referencePrice": 96.72,
@@ -853,7 +853,7 @@
    "saving": 19.35,
    "discountPct": 20,
    "publishedAt": "2026-12-14T07:37:57.923Z",
-   "checkedAt": "2026-12-15T09:18:09.441Z",
+   "checkedAt": "2026-12-16T11:19:04.330Z",
    "rating": 4.7,
    "reviewCount": 9,
    "categoryPath": [
@@ -924,18 +924,18 @@
   {
    "asin": "B0GC55M6QT",
    "title": "Smartphone Android TCL NXTPAPER 70 Pro 5G, Smartphone con display NXTPAPER 4.0 da 6,9\", fotocamera 50MP OIS, 256GB+8GB, chipset Dimensity 7300, colore oro nebuloso",
-   "url": "https://www.amazon.it/dp/B0GC55M6QT",
-   "imageUrl": "https://m.media-amazon.com/images/I/71IDCl91okL._AC_SX679_.jpg",
+   "url": "https://www.amazon.it/dp/B0GC55M6QT?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71IDCl91okL._AC_SY300_SX300_QL70_ML2_.jpg",
    "category": "Elettronica",
    "price": 219,
-   "referencePrice": 245.1,
+   "referencePrice": 244.85,
    "referenceSource": "avg90",
-   "saving": 26.1,
+   "saving": 25.85,
    "discountPct": 11,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-15T09:17:09.888Z",
+   "checkedAt": "2026-12-16T11:18:01.557Z",
    "rating": 4.2,
-   "reviewCount": 278,
+   "reviewCount": 279,
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1345,7 +1345,7 @@
    "asin": "B0DD3WC9MB",
    "title": "Cudy 4G N300 Wi-Fi Router, USB-C, Slot Nano SIM, OpenWRT, LT300",
    "url": "https://www.amazon.it/dp/B0DD3WC9MB",
-   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SY450_.jpg",
+   "imageUrl": "https://m.media-amazon.com/images/I/51VerYTOyWL._AC_SX679_.jpg",
    "category": "Informatica",
    "price": 36.46,
    "referencePrice": 42.9,
@@ -1353,9 +1353,9 @@
    "saving": 6.44,
    "discountPct": 15,
    "publishedAt": "2026-12-10T16:45:11.429Z",
-   "checkedAt": "2026-12-15T09:05:38.155Z",
+   "checkedAt": "2026-12-16T11:16:10.690Z",
    "rating": 4.2,
-   "reviewCount": 1574,
+   "reviewCount": 1576,
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1539,26 +1539,6 @@
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
-   ]
-  },
-  {
-   "asin": "B0F38FQ1SZ",
-   "title": "XGIMI MoGo 4 Laser Proiettore Portatile con 4 Filtri, 550 Lumen ISO",
-   "url": "https://www.amazon.it/dp/B0F38FQ1SZ?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/61UYxyp8LLL._AC_SY606_.jpg",
-   "category": "Elettronica",
-   "price": 499,
-   "referencePrice": 647.87,
-   "referenceSource": "avg90",
-   "saving": 148.87,
-   "discountPct": 23,
-   "publishedAt": "2026-12-09T14:23:58.196Z",
-   "checkedAt": "2026-12-15T09:15:09.869Z",
-   "rating": 4.4,
-   "reviewCount": 181,
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
    ]
   },
   {
