@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:25:14+00:00",
+ "generatedAt": "2026-12-16T08:20:04+00:00",
  "offers": [
   {
    "asin": "B073C6F89N",
@@ -1362,26 +1362,6 @@
    ]
   },
   {
-   "asin": "B09TT3X7MF",
-   "title": "Sony WI-C100 - Cuffie Wireless Bluetooth, Fino a 25 Ore di Autonomia, Microfono Integrato per Telefonate, Compatibile con Assistente Vocale (Crema)",
-   "url": "https://www.amazon.it/dp/B09TT3X7MF",
-   "imageUrl": "https://m.media-amazon.com/images/I/61QlseD-GAL._AC_SY450_.jpg",
-   "category": "Elettronica",
-   "price": 27.9,
-   "referencePrice": 32.38,
-   "referenceSource": "avg90",
-   "saving": 4.48,
-   "discountPct": 14,
-   "publishedAt": "2026-12-09T18:18:54.080Z",
-   "checkedAt": "2026-12-15T05:19:59.653Z",
-   "rating": 4.3,
-   "reviewCount": 5368,
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ]
-  },
-  {
    "asin": "B0DF7HZ6SJ",
    "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
    "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?th=1",
@@ -2184,8 +2164,8 @@
   {
    "asin": "B0F9KDG3GG",
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
-   "url": "https://www.amazon.it/dp/B0F9KDG3GG",
-   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SY450_.jpg",
+   "url": "https://www.amazon.it/dp/B0F9KDG3GG?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SX679_.jpg",
    "category": "Elettronica",
    "price": 49,
    "referencePrice": 55,
@@ -2193,9 +2173,9 @@
    "saving": 6,
    "discountPct": 11,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-15T05:21:48.578Z",
+   "checkedAt": "2026-12-16T08:19:42.694Z",
    "rating": 4.1,
-   "reviewCount": 358,
+   "reviewCount": 360,
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2419,26 +2399,6 @@
    "categoryPath": [
     "Informatica",
     "Accessori"
-   ]
-  },
-  {
-   "asin": "B0CC5F5Q7G",
-   "title": "MSI MAG CORELIQUID E360 AIO CPU Liquid Cooler",
-   "url": "https://www.amazon.it/dp/B0CC5F5Q7G?th=1",
-   "imageUrl": "https://m.media-amazon.com/images/I/41B7ItL+zKL._SX342_SY445_QL70_ML2_.jpg",
-   "category": "Informatica",
-   "price": 76,
-   "referencePrice": 105.35,
-   "referenceSource": "avg90",
-   "saving": 29.35,
-   "discountPct": 28,
-   "publishedAt": "2026-12-07T00:26:31.918Z",
-   "checkedAt": "2026-12-15T05:20:54.614Z",
-   "rating": 4.7,
-   "reviewCount": 290,
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
    ]
   },
   {
