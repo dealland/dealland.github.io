@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-17T15:27:31+00:00",
+ "generatedAt": "2026-12-17T15:56:57+00:00",
  "offers": [
+  {
+   "asin": "B0CPNY59RJ",
+   "title": "Skullcandy Crusher ANC 2 Cuffie Wireless Over-Ear con Bluetooth, Bassi Multisensoriali, Cancellazione Attiva del Rumore, 60 Ore di Autonomia - Bianco",
+   "url": "https://www.amazon.it/dp/B0CPNY59RJ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 56,
+   "discountPct": 32,
+   "publishedAt": "2026-12-17T15:54:30.381Z",
+   "checkedAt": "2026-12-17T15:54:30.381Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0CPNY59RJ.jpg"
+  },
+  {
+   "asin": "B0GHRK2RTC",
+   "title": "Samsung HW-Q800H/XC - Wireless Dolby Atmos, Sound, Q-Symphony, SpaceFit Sound Pro",
+   "url": "https://www.amazon.it/dp/B0GHRK2RTC?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 151,
+   "discountPct": 34,
+   "publishedAt": "2026-12-17T15:53:34.756Z",
+   "checkedAt": "2026-12-17T15:53:34.756Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GHRK2RTC.jpg"
+  },
   {
    "asin": "B0FBH27WGW",
    "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
@@ -1468,7 +1504,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T13:42:13.619Z",
-   "checkedAt": "2026-12-16T22:21:10.697Z",
+   "checkedAt": "2026-12-17T15:55:21.537Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
