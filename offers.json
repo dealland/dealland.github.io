@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T21:25:41+00:00",
+ "generatedAt": "2026-12-17T21:33:52+00:00",
  "offers": [
+  {
+   "asin": "B09NSBD1BG",
+   "title": "Thermalright Assassin X 120 SE CPU Air Cooler, AX120 SE, 4 Heatpipes, TL-C12C PWM Silent Fan CPU Cooler con cuscinetto S-FDB, per AMD AM4/Intel 1150/1151/1155/1156/1200/1700/17XX",
+   "url": "https://www.amazon.it/dp/B09NSBD1BG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 4.91,
+   "discountPct": 18,
+   "publishedAt": "2026-12-17T21:33:05.124Z",
+   "checkedAt": "2026-12-17T21:33:05.124Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B09NSBD1BG.jpg"
+  },
   {
    "asin": "B09M2R8JK5",
    "title": "Tenda CH9 Telecamera WiFi Esterno 3MP+3MP, PTZ Camera con 5 AI Rilevamento",
