@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:22:47+00:00",
+ "generatedAt": "2026-12-17T06:17:25+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 10,
+   "saving": 9.95,
    "discountPct": 27,
    "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-16T14:14:06.646Z",
+   "checkedAt": "2026-12-17T06:16:36.897Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -424,7 +424,7 @@
    "saving": 14,
    "discountPct": 14,
    "publishedAt": "2026-12-16T13:52:08.039Z",
-   "checkedAt": "2026-12-16T13:52:08.039Z",
+   "checkedAt": "2026-12-17T06:15:35.112Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
