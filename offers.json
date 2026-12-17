@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:16:05+00:00",
+ "generatedAt": "2026-12-17T07:20:21+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -367,10 +367,10 @@
    "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 55,
-   "discountPct": 16,
+   "saving": 54,
+   "discountPct": 15,
    "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-16T14:32:27.842Z",
+   "checkedAt": "2026-12-17T07:16:29.782Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -928,7 +928,7 @@
    "saving": 62,
    "discountPct": 17,
    "publishedAt": "2026-12-15T11:57:11.014Z",
-   "checkedAt": "2026-12-16T15:15:08.170Z",
+   "checkedAt": "2026-12-17T07:17:26.695Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1141,10 +1141,10 @@
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7.01,
+   "saving": 6.96,
    "discountPct": 23,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-16T15:21:34.550Z",
+   "checkedAt": "2026-12-17T07:19:33.167Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1972,7 +1972,7 @@
    "saving": 27,
    "discountPct": 25,
    "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-16T15:16:02.142Z",
+   "checkedAt": "2026-12-17T07:18:30.317Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
