@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:19:07+00:00",
+ "generatedAt": "2026-12-17T08:23:26+00:00",
  "offers": [
   {
    "asin": "B0DZPCGF7T",
@@ -1460,24 +1460,6 @@
    "image": "img/B0FV3VX75R.jpg"
   },
   {
-   "asin": "B0GHNJGPC2",
-   "title": "POCO X8 Pro, Smartphone 8+512GB, Bianco, Dimensity 8500-Ultra",
-   "url": "https://www.amazon.it/dp/B0GHNJGPC2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 50,
-   "discountPct": 11,
-   "publishedAt": "2026-12-12T11:28:06.314Z",
-   "checkedAt": "2026-12-16T16:19:41.341Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GHNJGPC2.jpg"
-  },
-  {
    "asin": "B07TJB41BY",
    "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
    "url": "https://www.amazon.it/dp/B07TJB41BY?tag=dealland02-21",
@@ -1882,7 +1864,7 @@
    "saving": 12,
    "discountPct": 37,
    "publishedAt": "2026-12-09T08:38:12.182Z",
-   "checkedAt": "2026-12-16T16:18:42.073Z",
+   "checkedAt": "2026-12-17T08:21:32.817Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2188,7 +2170,7 @@
    "saving": 20,
    "discountPct": 20,
    "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-16T16:17:55.054Z",
+   "checkedAt": "2026-12-17T08:20:29.836Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2602,7 +2584,7 @@
    "saving": 450,
    "discountPct": 36,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-16T16:17:05.731Z",
+   "checkedAt": "2026-12-17T08:19:26.809Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
