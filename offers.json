@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:44:31+00:00",
+ "generatedAt": "2026-12-17T21:17:31+00:00",
  "offers": [
   {
    "asin": "B09M2R8JK5",
@@ -1172,33 +1172,15 @@
    "image": "img/B0CH92B3S2.jpg"
   },
   {
-   "asin": "B09CD51F28",
-   "title": "ASUS PRIME AP303 TG WHT, Case ATX Bianco, Pannello in Vetro Temperato",
-   "url": "https://www.amazon.it/dp/B09CD51F28?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 19,
-   "discountPct": 22,
-   "publishedAt": "2026-12-16T12:12:36.829Z",
-   "checkedAt": "2026-12-17T03:17:43.856Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B09CD51F28.jpg"
-  },
-  {
    "asin": "B0HFK8R6RX",
    "title": "OPPO Enco Buds3s Auricolari True Wireless, 54 ore batteria, Twilight Black",
    "url": "https://www.amazon.it/dp/B0HFK8R6RX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.52,
-   "discountPct": 12,
+   "saving": 6.18,
+   "discountPct": 13,
    "publishedAt": "2026-12-16T12:04:16.607Z",
-   "checkedAt": "2026-12-17T03:16:40.293Z",
+   "checkedAt": "2026-12-17T21:16:33.262Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2476,7 +2458,7 @@
    "saving": 9.11,
    "discountPct": 19,
    "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-17T03:15:39.844Z",
+   "checkedAt": "2026-12-17T21:15:36.256Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
