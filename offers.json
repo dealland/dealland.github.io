@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:56:57+00:00",
+ "generatedAt": "2026-12-17T16:17:47+00:00",
  "offers": [
   {
    "asin": "B0CPNY59RJ",
@@ -1766,24 +1766,6 @@
    "image": "img/B0H1RF5Q8Q.jpg"
   },
   {
-   "asin": "B0HJWTP1JK",
-   "title": "POCO X8, Smartphone 6+128GB, Bianco, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0HJWTP1JK?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 90,
-   "discountPct": 24,
-   "publishedAt": "2026-12-12T17:54:59.357Z",
-   "checkedAt": "2026-12-16T21:18:52.575Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJWTP1JK.jpg"
-  },
-  {
    "asin": "B0FV3QWBJN",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Bianco",
    "url": "https://www.amazon.it/dp/B0FV3QWBJN?tag=dealland02-21",
@@ -2584,7 +2566,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-17T10:22:45.497Z",
+   "checkedAt": "2026-12-17T16:15:34.375Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
