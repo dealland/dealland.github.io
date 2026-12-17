@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:17:47+00:00",
+ "generatedAt": "2026-12-17T16:21:49+00:00",
  "offers": [
   {
    "asin": "B0CPNY59RJ",
@@ -1198,7 +1198,7 @@
    "saving": 293,
    "discountPct": 32,
    "publishedAt": "2026-12-15T16:18:01.112Z",
-   "checkedAt": "2026-12-17T13:16:58.974Z",
+   "checkedAt": "2026-12-17T16:20:53.735Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2180,24 +2180,6 @@
    "image": "img/B0D4L8W1KY.jpg"
   },
   {
-   "asin": "B0H41HFWW5",
-   "title": "Corsair HARPOON v2 WIRELESS Mouse da Gioco – Nero",
-   "url": "https://www.amazon.it/dp/B0H41HFWW5?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 20,
-   "discountPct": 29,
-   "publishedAt": "2026-12-09T13:05:02.991Z",
-   "checkedAt": "2026-12-16T21:21:34.727Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H41HFWW5.jpg"
-  },
-  {
    "asin": "B0HBZ4DSLC",
    "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
    "url": "https://www.amazon.it/dp/B0HBZ4DSLC?tag=dealland02-21",
@@ -2422,7 +2404,7 @@
    "saving": 100,
    "discountPct": 11,
    "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-16T21:19:55.511Z",
+   "checkedAt": "2026-12-17T16:18:27.400Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2980,7 +2962,7 @@
    "saving": 18,
    "discountPct": 37,
    "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-16T22:15:06.807Z",
+   "checkedAt": "2026-12-17T16:20:03.060Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
