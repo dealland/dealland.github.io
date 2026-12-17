@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-17T14:25:01+00:00",
+ "generatedAt": "2026-12-17T14:29:02+00:00",
  "offers": [
+  {
+   "asin": "B077115N5R",
+   "title": "Fujifilm instax WIDE Film 10 Pellicole Instantanee per Fotocamere Mono Chrome, Mono Cromato, 10 colpi",
+   "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 3.85,
+   "discountPct": 23,
+   "publishedAt": "2026-12-17T14:27:47.789Z",
+   "checkedAt": "2026-12-17T14:27:47.789Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B077115N5R.jpg"
+  },
+  {
+   "asin": "B0DSQ2VM6X",
+   "title": "HyperX Pulsefire Haste 2 S, Mouse Gaming Wireless, Blu",
+   "url": "https://www.amazon.it/dp/B0DSQ2VM6X?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 16,
+   "discountPct": 35,
+   "publishedAt": "2026-12-17T14:27:00.248Z",
+   "checkedAt": "2026-12-17T14:27:00.248Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0DSQ2VM6X.jpg"
+  },
   {
    "asin": "B09WPQQS8V",
    "title": "Instant Sports All-Star Playstation 5",
