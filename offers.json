@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T14:33:30+00:00",
+ "generatedAt": "2026-12-17T14:58:15+00:00",
  "offers": [
+  {
+   "asin": "B0GY8F68S5",
+   "title": "Insta360 Luna Pro - Videocamera per vlog 8K con obiettivo Leica, Nero notte",
+   "url": "https://www.amazon.it/dp/B0GY8F68S5?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 60,
+   "discountPct": 12,
+   "publishedAt": "2026-12-17T14:55:20.672Z",
+   "checkedAt": "2026-12-17T14:55:20.672Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GY8F68S5.jpg"
+  },
   {
    "asin": "B0D2BJTX1L",
    "title": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB, Nero",
