@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T19:46:21+00:00",
+ "generatedAt": "2026-12-17T19:54:51+00:00",
  "offers": [
+  {
+   "asin": "B0GWN2MYKY",
+   "title": "LG NANO AI UHD 75 Pollici, Serie NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
+   "url": "https://www.amazon.it/dp/B0GWN2MYKY?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 86,
+   "discountPct": 12,
+   "publishedAt": "2026-12-17T19:54:36.660Z",
+   "checkedAt": "2026-12-17T19:54:36.660Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GWN2MYKY.jpg"
+  },
   {
    "asin": "B0GH5QMCJG",
    "title": "UGREEN Nexode Air 65W Caricatore USB C Ricarica Rapida 2 Porte AVS",
