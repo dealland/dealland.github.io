@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T10:24:01+00:00",
+ "generatedAt": "2026-12-17T10:48:41+00:00",
  "offers": [
+  {
+   "asin": "B0HJ6G9G2V",
+   "title": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 8GB RAM, 512GB SSD",
+   "url": "https://www.amazon.it/dp/B0HJ6G9G2V?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 260,
+   "discountPct": 33,
+   "publishedAt": "2026-12-17T10:46:04.787Z",
+   "checkedAt": "2026-12-17T10:46:04.787Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0HJ6G9G2V.jpg"
+  },
   {
    "asin": "B0GLP4M3D3",
    "title": "JBL Live 780NC Cuffie Over‑Ear Wireless con Bluetooth, Arancione",
