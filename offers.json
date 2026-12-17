@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T14:58:15+00:00",
+ "generatedAt": "2026-12-17T15:10:57+00:00",
  "offers": [
+  {
+   "asin": "B0FBH27WGW",
+   "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0FBH27WGW?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 33,
+   "discountPct": 14,
+   "publishedAt": "2026-12-17T15:10:35.478Z",
+   "checkedAt": "2026-12-17T15:10:35.478Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0FBH27WGW.jpg"
+  },
   {
    "asin": "B0GY8F68S5",
    "title": "Insta360 Luna Pro - Videocamera per vlog 8K con obiettivo Leica, Nero notte",
