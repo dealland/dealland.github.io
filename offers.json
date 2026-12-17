@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T18:40:20+00:00",
+ "generatedAt": "2026-12-17T18:44:23+00:00",
  "offers": [
+  {
+   "asin": "B09BZBCKZ1",
+   "title": "ASUS Vivobook 15 M1502UA#B09BZBCKZ1 |Notebook con display 15.6\" FHD IPS 60Hz | AMD Ryzen™ 5 125 | RAM 16GB | 512GB SSD | WIN11 HOME| BLUE",
+   "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 320,
+   "discountPct": 36,
+   "publishedAt": "2026-12-17T18:44:05.899Z",
+   "checkedAt": "2026-12-17T18:44:05.899Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B09BZBCKZ1.jpg"
+  },
   {
    "asin": "B08P24Q1TD",
    "title": "TP-Link RE550 Mesh Ripetitore AC1900 (Dual WLAN AC + N, 1300 Mbit/s 5 GHz + 600 Mbit/s 2,4 GHz, Amplificatore WLAN, controllo app, massima copertura, compatibile con tutti i dispositivi WLAN",
