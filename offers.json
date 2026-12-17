@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:15:27+00:00",
+ "generatedAt": "2026-12-17T12:19:31+00:00",
  "offers": [
   {
    "asin": "B09CMFKQJ2",
@@ -424,7 +424,7 @@
    "saving": 9.52,
    "discountPct": 25,
    "publishedAt": "2026-12-16T19:07:36.377Z",
-   "checkedAt": "2026-12-16T19:07:36.377Z",
+   "checkedAt": "2026-12-17T12:19:07.354Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -432,24 +432,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0FP4G8Y5M.jpg"
-  },
-  {
-   "asin": "B0DBHVLXV9",
-   "title": "Intenso Basic Line 10 x 8 GB Chiavette USB 2.0 con pratiche etichette per etichettatura, giallo, verde, nero, blu e arancione, con staffa in metallo argentato",
-   "url": "https://www.amazon.it/dp/B0DBHVLXV9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 4.81,
-   "discountPct": 11,
-   "publishedAt": "2026-12-16T18:51:39.940Z",
-   "checkedAt": "2026-12-16T18:51:39.940Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DBHVLXV9.jpg"
   },
   {
    "asin": "B0DM6CD8NG",
@@ -1126,7 +1108,7 @@
    "saving": 33,
    "discountPct": 12,
    "publishedAt": "2026-12-15T12:43:55.285Z",
-   "checkedAt": "2026-12-16T18:46:33.631Z",
+   "checkedAt": "2026-12-17T12:15:35.762Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1702,7 +1684,7 @@
    "saving": 5.41,
    "discountPct": 21,
    "publishedAt": "2026-12-12T09:09:57.074Z",
-   "checkedAt": "2026-12-16T18:52:41.530Z",
+   "checkedAt": "2026-12-17T12:17:26.088Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
