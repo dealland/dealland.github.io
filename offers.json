@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T14:29:02+00:00",
+ "generatedAt": "2026-12-17T14:33:30+00:00",
  "offers": [
+  {
+   "asin": "B0D2BJTX1L",
+   "title": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB, Nero",
+   "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 7.1,
+   "discountPct": 19,
+   "publishedAt": "2026-12-17T14:32:05.312Z",
+   "checkedAt": "2026-12-17T14:32:05.312Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0D2BJTX1L.jpg"
+  },
   {
    "asin": "B077115N5R",
    "title": "Fujifilm instax WIDE Film 10 Pellicole Instantanee per Fotocamere Mono Chrome, Mono Cromato, 10 colpi",
