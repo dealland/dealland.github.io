@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T18:56:56+00:00",
+ "generatedAt": "2026-12-17T19:17:21+00:00",
  "offers": [
+  {
+   "asin": "B0CY5BRJFJ",
+   "title": "Reolink 4K Telecamera Esterno, Inseguimento Automatico, E1 Outdoor SE PoE",
+   "url": "https://www.amazon.it/dp/B0CY5BRJFJ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 24,
+   "discountPct": 20,
+   "publishedAt": "2026-12-17T19:16:48.245Z",
+   "checkedAt": "2026-12-17T19:16:48.245Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0CY5BRJFJ.jpg"
+  },
   {
    "asin": "B0GYG3VLMR",
    "title": "Alienware 27 Monitor Gaming - AW2726DM, QHD (2560x1440), 240Hz, QD OLED",
@@ -1592,9 +1610,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 18,
-   "discountPct": 28,
+   "discountPct": 27,
    "publishedAt": "2026-12-15T08:06:11.514Z",
-   "checkedAt": "2026-12-17T00:20:18.888Z",
+   "checkedAt": "2026-12-17T19:15:05.076Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1846,7 +1864,7 @@
    "saving": 20,
    "discountPct": 17,
    "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-17T00:21:11.193Z",
+   "checkedAt": "2026-12-17T19:15:54.534Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
