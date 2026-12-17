@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:24:01+00:00",
+ "generatedAt": "2026-12-17T02:18:48+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -612,24 +612,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0DJSV2W43.jpg"
-  },
-  {
-   "asin": "B0D6NKHNRP",
-   "title": "JBL Quantum 100M2, Cuffie Gaming Over Ear con Filo, Viola",
-   "url": "https://www.amazon.it/dp/B0D6NKHNRP?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 3.9,
-   "discountPct": 12,
-   "publishedAt": "2026-12-16T11:02:10.756Z",
-   "checkedAt": "2026-12-16T11:02:10.756Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0D6NKHNRP.jpg"
   },
   {
    "asin": "B0B5CXR2NN",
@@ -1288,7 +1270,7 @@
    "saving": 19,
    "discountPct": 20,
    "publishedAt": "2026-12-14T07:37:57.923Z",
-   "checkedAt": "2026-12-16T11:19:04.330Z",
+   "checkedAt": "2026-12-17T02:18:34.461Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1360,7 +1342,7 @@
    "saving": 26,
    "discountPct": 11,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-16T11:18:01.557Z",
+   "checkedAt": "2026-12-17T02:17:50.398Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1702,7 +1684,7 @@
    "saving": 6.44,
    "discountPct": 15,
    "publishedAt": "2026-12-10T16:45:11.429Z",
-   "checkedAt": "2026-12-16T11:16:10.690Z",
+   "checkedAt": "2026-12-17T02:16:53.497Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1879,10 +1861,10 @@
    "url": "https://www.amazon.it/dp/B0D4L8W1KY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 20,
-   "discountPct": 33,
+   "saving": 19,
+   "discountPct": 32,
    "publishedAt": "2026-12-09T14:05:24.715Z",
-   "checkedAt": "2026-12-16T11:15:07.635Z",
+   "checkedAt": "2026-12-17T02:16:01.279Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
