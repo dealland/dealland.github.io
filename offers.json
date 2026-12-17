@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T12:52:57+00:00",
+ "generatedAt": "2026-12-17T13:05:32+00:00",
  "offers": [
+  {
+   "asin": "B0GBZ2KF6N",
+   "title": "CORSAIR 3200D RS ARGB Case PC Mid Tower – Fumo",
+   "url": "https://www.amazon.it/dp/B0GBZ2KF6N?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 25,
+   "discountPct": 27,
+   "publishedAt": "2026-12-17T13:02:36.708Z",
+   "checkedAt": "2026-12-17T13:02:36.708Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GBZ2KF6N.jpg"
+  },
   {
    "asin": "B09CMFKQJ2",
    "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
