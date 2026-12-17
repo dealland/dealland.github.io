@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T00:09:42+00:00",
+ "generatedAt": "2026-12-17T00:17:51+00:00",
  "offers": [
+  {
+   "asin": "B09YCC3ZPM",
+   "title": "Thermalright Assassin King 120 SE CPU Air Cooler, 5 tubi di calore,ventola TL-C12C PWM, per AM5/ AM4/Intel LGA115X/1200/1700/1851",
+   "url": "https://www.amazon.it/dp/B09YCC3ZPM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 4.07,
+   "discountPct": 18,
+   "publishedAt": "2026-12-17T00:15:00.367Z",
+   "checkedAt": "2026-12-17T00:15:00.367Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B09YCC3ZPM.jpg"
+  },
   {
    "asin": "B0B5L3K293",
    "title": "Thermalright Assassin King 120 SE ARGB CPU-Luftkühler",
@@ -709,10 +727,10 @@
    "url": "https://www.amazon.it/dp/B0GDQWP2HB?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.39,
+   "saving": 6.27,
    "discountPct": 18,
    "publishedAt": "2026-12-16T09:38:15.152Z",
-   "checkedAt": "2026-12-16T09:38:15.152Z",
+   "checkedAt": "2026-12-17T00:17:32.774Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1378,7 +1396,7 @@
    "saving": 28,
    "discountPct": 14,
    "publishedAt": "2026-12-13T06:23:30.700Z",
-   "checkedAt": "2026-12-16T09:22:16.400Z",
+   "checkedAt": "2026-12-17T00:16:36.145Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2062,7 +2080,7 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-16T09:21:23.097Z",
+   "checkedAt": "2026-12-17T00:15:46.588Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
