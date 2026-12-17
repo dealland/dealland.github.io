@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:15:37+00:00",
+ "generatedAt": "2026-12-17T20:19:41+00:00",
  "offers": [
   {
    "asin": "B09M2R8JK5",
@@ -1900,7 +1900,7 @@
    "saving": 19,
    "discountPct": 20,
    "publishedAt": "2026-12-14T07:37:57.923Z",
-   "checkedAt": "2026-12-17T02:18:34.461Z",
+   "checkedAt": "2026-12-17T20:17:46.527Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1952,9 +1952,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 26,
-   "discountPct": 11,
+   "discountPct": 10,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-17T02:17:50.398Z",
+   "checkedAt": "2026-12-17T20:16:50.117Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2401,10 +2401,10 @@
    "url": "https://www.amazon.it/dp/B0D4L8W1KY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 19,
-   "discountPct": 32,
+   "saving": 18,
+   "discountPct": 31,
    "publishedAt": "2026-12-09T14:05:24.715Z",
-   "checkedAt": "2026-12-17T02:16:01.279Z",
+   "checkedAt": "2026-12-17T20:16:01.931Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2419,10 +2419,10 @@
    "url": "https://www.amazon.it/dp/B0HBZ4DSLC?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 40,
-   "discountPct": 31,
+   "saving": 39,
+   "discountPct": 30,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-17T02:19:28.076Z",
+   "checkedAt": "2026-12-17T20:18:52.148Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
