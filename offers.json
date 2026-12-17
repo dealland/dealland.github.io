@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-17T17:24:59+00:00",
+ "generatedAt": "2026-12-17T17:29:01+00:00",
  "offers": [
+  {
+   "asin": "B0DJ336HC8",
+   "title": "SanDisk Ultra Fit USB 3.2 1TB Small Form Fact - USB-Stick (SDCZ430-1T00-G46)",
+   "url": "https://www.amazon.it/dp/B0DJ336HC8?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 31,
+   "discountPct": 14,
+   "publishedAt": "2026-12-17T17:26:53.422Z",
+   "checkedAt": "2026-12-17T17:26:53.422Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0DJ336HC8.jpg"
+  },
+  {
+   "asin": "B0HRYC93X4",
+   "title": "fanxiang SSD 128GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
+   "url": "https://www.amazon.it/dp/B0HRYC93X4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 11,
+   "discountPct": 30,
+   "publishedAt": "2026-12-17T17:25:49.810Z",
+   "checkedAt": "2026-12-17T17:25:49.810Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0HRYC93X4.jpg"
+  },
   {
    "asin": "B0CVLH4T52",
    "title": "BenQ PD3225U 32\" 4K Monitor per Mac con IPS Black e Thunderbolt 3",
