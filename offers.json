@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:13:31+00:00",
+ "generatedAt": "2026-12-17T09:17:38+00:00",
  "offers": [
   {
    "asin": "B0F94B7PTB",
@@ -352,7 +352,7 @@
    "saving": 59,
    "discountPct": 19,
    "publishedAt": "2026-12-16T16:21:19.798Z",
-   "checkedAt": "2026-12-16T16:21:19.798Z",
+   "checkedAt": "2026-12-17T09:16:02.476Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -892,7 +892,7 @@
    "saving": 13,
    "discountPct": 16,
    "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-16T16:22:22.714Z",
+   "checkedAt": "2026-12-17T09:17:06.649Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1512,24 +1512,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B07TJB41BY.jpg"
-  },
-  {
-   "asin": "B0HJTYDRV3",
-   "title": "Smartwatch Bambini 4G con Videochiamata e GPS, SOS, Impermeabile, Messaggi Vocali, Modalità Scuola, Controllo Genitori, Sveglia, Foto, Calcolatrice, Calendario – Regalo per Bambini 4-15 Anni",
-   "url": "https://www.amazon.it/dp/B0HJTYDRV3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 8.19,
-   "discountPct": 14,
-   "publishedAt": "2026-12-11T19:22:45.033Z",
-   "checkedAt": "2026-12-16T16:20:27.878Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJTYDRV3.jpg"
   },
   {
    "asin": "B0GWMY7FZF",
