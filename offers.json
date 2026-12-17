@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T18:27:35+00:00",
+ "generatedAt": "2026-12-17T18:40:20+00:00",
  "offers": [
+  {
+   "asin": "B08P24Q1TD",
+   "title": "TP-Link RE550 Mesh Ripetitore AC1900 (Dual WLAN AC + N, 1300 Mbit/s 5 GHz + 600 Mbit/s 2,4 GHz, Amplificatore WLAN, controllo app, massima copertura, compatibile con tutti i dispositivi WLAN",
+   "url": "https://www.amazon.it/dp/B08P24Q1TD?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 7.16,
+   "discountPct": 13,
+   "publishedAt": "2026-12-17T18:39:29.626Z",
+   "checkedAt": "2026-12-17T18:39:29.626Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B08P24Q1TD.jpg"
+  },
   {
    "asin": "B0H3C3HWKD",
    "title": "Marvel's Wolverine PS5",
