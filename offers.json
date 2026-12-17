@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T08:10:51+00:00",
+ "generatedAt": "2026-12-17T08:19:07+00:00",
  "offers": [
+  {
+   "asin": "B0DZPCGF7T",
+   "title": "ASUS ROG STRIX 1000P GAMING, Alimentatore Modulare per PC, Bianco",
+   "url": "https://www.amazon.it/dp/B0DZPCGF7T?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 44,
+   "discountPct": 18,
+   "publishedAt": "2026-12-17T08:17:03.689Z",
+   "checkedAt": "2026-12-17T08:17:03.689Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0DZPCGF7T.jpg"
+  },
   {
    "asin": "B0FJFXT7TZ",
    "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con tracker per fitness e benessere, e assistente virtuale Gemini - Cassa in alluminio argento lucido - Cinturino sportivo grigio creta - LTE",
@@ -306,42 +324,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0DSC8JF59.jpg"
-  },
-  {
-   "asin": "B0DP5FBV4P",
-   "title": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Bianca",
-   "url": "https://www.amazon.it/dp/B0DP5FBV4P?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 43,
-   "discountPct": 17,
-   "publishedAt": "2026-12-16T16:05:07.548Z",
-   "checkedAt": "2026-12-16T16:05:07.548Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DP5FBV4P.jpg"
-  },
-  {
-   "asin": "B0H62MGMFV",
-   "title": "Google Pixel 11 Pro XL – Smartphone Android sbloccato – Rosa opaco, 512GB",
-   "url": "https://www.amazon.it/dp/B0H62MGMFV?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 147,
-   "discountPct": 11,
-   "publishedAt": "2026-12-16T15:56:28.648Z",
-   "checkedAt": "2026-12-16T15:56:28.648Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H62MGMFV.jpg"
   },
   {
    "asin": "B0DMWSJHBL",
@@ -892,7 +874,7 @@
    "saving": 11,
    "discountPct": 14,
    "publishedAt": "2026-12-15T12:53:38.604Z",
-   "checkedAt": "2026-12-16T16:15:07.484Z",
+   "checkedAt": "2026-12-17T08:17:49.008Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2257,10 +2239,10 @@
    "url": "https://www.amazon.it/dp/B0CL929HFX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.7,
-   "discountPct": 29,
+   "saving": 8.8,
+   "discountPct": 30,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-16T16:16:08.122Z",
+   "checkedAt": "2026-12-17T08:18:35.712Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
