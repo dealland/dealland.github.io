@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T17:16:37+00:00",
+ "generatedAt": "2026-12-17T17:20:49+00:00",
  "offers": [
+  {
+   "asin": "B0CVLH4T52",
+   "title": "BenQ PD3225U 32\" 4K Monitor per Mac con IPS Black e Thunderbolt 3",
+   "url": "https://www.amazon.it/dp/B0CVLH4T52?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 155,
+   "discountPct": 18,
+   "publishedAt": "2026-12-17T17:17:07.743Z",
+   "checkedAt": "2026-12-17T17:17:07.743Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0CVLH4T52.jpg"
+  },
   {
    "asin": "B0CPNY59RJ",
    "title": "Skullcandy Crusher ANC 2 Cuffie Wireless Over-Ear con Bluetooth, Bassi Multisensoriali, Cancellazione Attiva del Rumore, 60 Ore di Autonomia - Bianco",
@@ -1450,7 +1468,7 @@
    "saving": 19,
    "discountPct": 21,
    "publishedAt": "2026-12-14T19:39:58.480Z",
-   "checkedAt": "2026-12-16T23:15:59.725Z",
+   "checkedAt": "2026-12-17T17:18:11.657Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2368,7 +2386,7 @@
    "saving": 24,
    "discountPct": 10,
    "publishedAt": "2026-12-08T14:14:49.378Z",
-   "checkedAt": "2026-12-16T23:18:29.518Z",
+   "checkedAt": "2026-12-17T17:20:13.389Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -2905,10 +2923,10 @@
    "url": "https://www.amazon.it/dp/B07RYKZ6NK?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7.4,
+   "saving": 7.32,
    "discountPct": 25,
    "publishedAt": "2026-12-07T07:38:16.002Z",
-   "checkedAt": "2026-12-16T23:17:44.692Z",
+   "checkedAt": "2026-12-17T17:19:15.924Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
