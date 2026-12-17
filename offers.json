@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T09:25:41+00:00",
+ "generatedAt": "2026-12-17T10:19:55+00:00",
  "offers": [
+  {
+   "asin": "B0GLP4M3D3",
+   "title": "JBL Live 780NC Cuffie Over‑Ear Wireless con Bluetooth, Arancione",
+   "url": "https://www.amazon.it/dp/B0GLP4M3D3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 31,
+   "discountPct": 19,
+   "publishedAt": "2026-12-17T10:17:53.793Z",
+   "checkedAt": "2026-12-17T10:17:53.793Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GLP4M3D3.jpg"
+  },
   {
    "asin": "B0F1B3RHKW",
    "title": "DEATH STRANDING 2: ON THE BEACH",
@@ -334,7 +352,7 @@
    "saving": 13,
    "discountPct": 11,
    "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-16T17:22:56.460Z",
+   "checkedAt": "2026-12-17T10:17:02.053Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1810,7 +1828,7 @@
    "saving": 36,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-16T17:21:53.243Z",
+   "checkedAt": "2026-12-17T10:16:00.769Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2278,7 +2296,7 @@
    "saving": 6.25,
    "discountPct": 21,
    "publishedAt": "2026-12-07T14:07:37.822Z",
-   "checkedAt": "2026-12-16T17:23:50.672Z",
+   "checkedAt": "2026-12-17T10:18:55.625Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
