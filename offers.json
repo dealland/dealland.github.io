@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-17T10:48:41+00:00",
+ "generatedAt": "2026-12-17T11:05:21+00:00",
  "offers": [
+  {
+   "asin": "B0FFNGBBD4",
+   "title": "PremiumCord Cavo 8K DisplayPort 1.4 M/M 9m, Spina a Spina, 32,4 Gbps, Video UHD 8K@60Hz, 5K@60Hz, 4K@144Hz, HDCP 2.2, Connettori Placcati Oro, Treccia In Tessuto",
+   "url": "https://www.amazon.it/dp/B0FFNGBBD4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 9.42,
+   "discountPct": 26,
+   "publishedAt": "2026-12-17T11:03:57.472Z",
+   "checkedAt": "2026-12-17T11:03:57.472Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0FFNGBBD4.jpg"
+  },
+  {
+   "asin": "B0CC5DT54L",
+   "title": "MSI MAG CORELIQUID E240 AIO Dissipatore a Liquido",
+   "url": "https://www.amazon.it/dp/B0CC5DT54L?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 21,
+   "publishedAt": "2026-12-17T11:03:05.261Z",
+   "checkedAt": "2026-12-17T11:03:05.261Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B0CC5DT54L.jpg"
+  },
   {
    "asin": "B0HJ6G9G2V",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 8GB RAM, 512GB SSD",
