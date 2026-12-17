@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T09:21:41+00:00",
+ "generatedAt": "2026-12-17T09:25:41+00:00",
  "offers": [
+  {
+   "asin": "B0F1B3RHKW",
+   "title": "DEATH STRANDING 2: ON THE BEACH",
+   "url": "https://www.amazon.it/dp/B0F1B3RHKW?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 22,
+   "publishedAt": "2026-12-17T09:25:22.440Z",
+   "checkedAt": "2026-12-17T09:25:22.440Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0F1B3RHKW.jpg"
+  },
   {
    "asin": "B0F94B7PTB",
    "title": "FANATEC Gran Turismo DD Pro Sim Racing Bundle PS5/PS4/PC",
@@ -1144,7 +1162,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:25:25.841Z",
-   "checkedAt": "2026-12-16T17:20:53.723Z",
+   "checkedAt": "2026-12-17T09:21:42.395Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
