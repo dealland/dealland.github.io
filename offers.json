@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:18:21+00:00",
+ "generatedAt": "2026-12-17T13:22:32+00:00",
  "offers": [
   {
    "asin": "B0GBZ2KF6N",
@@ -404,9 +404,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 12,
-   "discountPct": 20,
+   "discountPct": 19,
    "publishedAt": "2026-12-16T20:13:07.733Z",
-   "checkedAt": "2026-12-16T20:13:07.733Z",
+   "checkedAt": "2026-12-17T13:19:41.838Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -982,7 +982,7 @@
    "saving": 43,
    "discountPct": 35,
    "publishedAt": "2026-12-15T18:18:13.557Z",
-   "checkedAt": "2026-12-16T20:15:07.012Z",
+   "checkedAt": "2026-12-17T13:20:45.950Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2782,7 +2782,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-16T20:17:03.791Z",
+   "checkedAt": "2026-12-17T13:21:40.892Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
