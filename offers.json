@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T12:03:01+00:00",
+ "generatedAt": "2026-12-17T12:15:27+00:00",
  "offers": [
+  {
+   "asin": "B09CMFKQJ2",
+   "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
+   "url": "https://www.amazon.it/dp/B09CMFKQJ2?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 97,
+   "discountPct": 40,
+   "publishedAt": "2026-12-17T12:13:05.757Z",
+   "checkedAt": "2026-12-17T12:13:05.757Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-17",
+   "image": "img/B09CMFKQJ2.jpg"
+  },
   {
    "asin": "B0D1RJYP78",
    "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
