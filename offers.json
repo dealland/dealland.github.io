@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T03:21:01+00:00",
+ "generatedAt": "2026-12-17T03:25:44+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -1136,24 +1136,6 @@
    "image": "img/B0H2XT6H2Z.jpg"
   },
   {
-   "asin": "B0HJX72N6B",
-   "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0HJX72N6B?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 90,
-   "discountPct": 24,
-   "publishedAt": "2026-12-14T12:12:57.740Z",
-   "checkedAt": "2026-12-16T12:17:51.066Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJX72N6B.jpg"
-  },
-  {
    "asin": "B0DMWS8DX2",
    "title": "Thermalright Assassin X 120R - Raffreddatore d'aria digitale per processore TL-P12 PWM Silent Fan Support AM4/AM5 Intel LGA1851/1700/1150/1151/1200, nero",
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
@@ -1608,11 +1590,11 @@
    "title": "Corsair VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
    "url": "https://www.amazon.it/dp/B0DYV9NTG5?tag=dealland02-21",
    "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 12,
-   "discountPct": 12,
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 15,
    "publishedAt": "2026-12-11T12:47:16.616Z",
-   "checkedAt": "2026-12-16T12:18:41.946Z",
+   "checkedAt": "2026-12-17T03:22:22.414Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
