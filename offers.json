@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T17:20:49+00:00",
+ "generatedAt": "2026-12-17T17:24:59+00:00",
  "offers": [
   {
    "asin": "B0CVLH4T52",
@@ -2365,10 +2365,10 @@
    "url": "https://www.amazon.it/dp/B0DTKQRF27?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 41,
-   "discountPct": 13,
+   "saving": 40,
+   "discountPct": 12,
    "publishedAt": "2026-12-08T14:24:00.580Z",
-   "checkedAt": "2026-12-16T23:21:17.522Z",
+   "checkedAt": "2026-12-17T17:23:50.621Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -2674,7 +2674,7 @@
    "saving": 22,
    "discountPct": 18,
    "publishedAt": "2026-12-07T13:09:23.699Z",
-   "checkedAt": "2026-12-16T23:19:18.760Z",
+   "checkedAt": "2026-12-17T17:21:02.075Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2888,9 +2888,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 12,
-   "discountPct": 12,
+   "discountPct": 13,
    "publishedAt": "2026-12-07T07:43:15.348Z",
-   "checkedAt": "2026-12-16T23:20:18.595Z",
+   "checkedAt": "2026-12-17T17:22:00.341Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
