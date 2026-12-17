@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-17T17:41:44+00:00",
+ "generatedAt": "2026-12-17T17:58:19+00:00",
  "offers": [
+  {
+   "asin": "B0GJTMMWRS",
+   "title": "Apple AirTag (2nd Generation) 4-Pack: Tracker for keys, wallet and more: Locator with sound, easy one-click setup via iPhone or iPad, key finder, accurate search",
+   "url": "https://www.amazon.it/dp/B0GJTMMWRS?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 18,
+   "publishedAt": "2026-12-17T17:56:25.501Z",
+   "checkedAt": "2026-12-17T17:56:25.501Z",
+   "categoryPath": [
+    "Elettronica",
+    "GPS, Trova oggetti e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GJTMMWRS.jpg"
+  },
+  {
+   "asin": "B0DYF37QSM",
+   "title": "Microsoft Tastiera Surface Pro 12'' | Compatibile con Surface Pro 12'' | Viola",
+   "url": "https://www.amazon.it/dp/B0DYF37QSM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 30,
+   "discountPct": 20,
+   "publishedAt": "2026-12-17T17:55:32.815Z",
+   "checkedAt": "2026-12-17T17:55:32.815Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0DYF37QSM.jpg"
+  },
   {
    "asin": "B0DJ336HC8",
    "title": "SanDisk Ultra Fit USB 3.2 1TB Small Form Fact - USB-Stick (SDCZ430-1T00-G46)",
