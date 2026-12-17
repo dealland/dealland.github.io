@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:32:07+00:00",
+ "generatedAt": "2026-12-17T20:36:21+00:00",
  "offers": [
   {
    "asin": "B09M2R8JK5",
@@ -259,10 +259,10 @@
    "url": "https://www.amazon.it/dp/B0GHRK2RTC?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 151,
-   "discountPct": 34,
+   "saving": 150,
+   "discountPct": 33,
    "publishedAt": "2026-12-17T15:53:34.756Z",
-   "checkedAt": "2026-12-17T15:53:34.756Z",
+   "checkedAt": "2026-12-17T20:35:23.171Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -438,11 +438,11 @@
    "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
    "url": "https://www.amazon.it/dp/B09CMFKQJ2?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 97,
-   "discountPct": 40,
+   "referenceSource": "min30",
+   "saving": 42,
+   "discountPct": 22,
    "publishedAt": "2026-12-17T12:13:05.757Z",
-   "checkedAt": "2026-12-17T12:13:05.757Z",
+   "checkedAt": "2026-12-17T20:32:39.616Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
