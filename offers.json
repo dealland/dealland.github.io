@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:17:40+00:00",
+ "generatedAt": "2026-12-17T11:21:41+00:00",
  "offers": [
   {
    "asin": "B0FFNGBBD4",
@@ -370,7 +370,7 @@
    "saving": 47,
    "discountPct": 15,
    "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-16T18:35:27.848Z",
+   "checkedAt": "2026-12-17T11:21:15.113Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0FQNWDYMS?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 66,
+   "saving": 65,
    "discountPct": 17,
    "publishedAt": "2026-12-16T18:34:38.407Z",
-   "checkedAt": "2026-12-16T18:34:38.407Z",
+   "checkedAt": "2026-12-17T11:19:13.962Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1267,10 +1267,10 @@
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.96,
+   "saving": 6.94,
    "discountPct": 23,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-17T07:19:33.167Z",
+   "checkedAt": "2026-12-17T11:20:11.141Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1630,7 +1630,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-11T16:36:58.700Z",
-   "checkedAt": "2026-12-16T18:21:09.463Z",
+   "checkedAt": "2026-12-17T11:18:24.568Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
