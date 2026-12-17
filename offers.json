@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T08:27:31+00:00",
+ "generatedAt": "2026-12-17T08:52:51+00:00",
  "offers": [
+  {
+   "asin": "B0HKS86B2Z",
+   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Blu",
+   "url": "https://www.amazon.it/dp/B0HKS86B2Z?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 108,
+   "discountPct": 52,
+   "publishedAt": "2026-12-17T08:51:01.589Z",
+   "checkedAt": "2026-12-17T08:51:01.589Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0HKS86B2Z.jpg"
+  },
   {
    "asin": "B0DZPCGF7T",
    "title": "ASUS ROG STRIX 1000P GAMING, Alimentatore Modulare per PC, Bianco",
