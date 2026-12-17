@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-16T23:48:55+00:00",
+ "generatedAt": "2026-12-17T00:09:42+00:00",
  "offers": [
+  {
+   "asin": "B0B5L3K293",
+   "title": "Thermalright Assassin King 120 SE ARGB CPU-Luftkühler",
+   "url": "https://www.amazon.it/dp/B0B5L3K293?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 9.07,
+   "discountPct": 37,
+   "publishedAt": "2026-12-17T00:09:06.961Z",
+   "checkedAt": "2026-12-17T00:09:06.961Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0B5L3K293.jpg"
+  },
   {
    "asin": "B0CP95ZN78",
    "title": "THERMALRIGHT Aqua Elite 240 ARGB-Raffreddatore per CPU liquido, 240mm Aio, 2 ventole PWM da 120mm, per AM4/AM5, Intel LGA1150/1151/1155/1156/1200/1851/1700",
