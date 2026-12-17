@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-17T11:30:01+00:00",
+ "generatedAt": "2026-12-17T11:38:21+00:00",
  "offers": [
+  {
+   "asin": "B0F671CKSW",
+   "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
+   "url": "https://www.amazon.it/dp/B0F671CKSW?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 18,
+   "discountPct": 19,
+   "publishedAt": "2026-12-17T11:37:33.098Z",
+   "checkedAt": "2026-12-17T11:37:33.098Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0F671CKSW.jpg"
+  },
+  {
+   "asin": "B0D3WLV9Q1",
+   "title": "Insta360 GO 3S Nero Notte 128GB - Cam 4K per vlog, action cam magnetica",
+   "url": "https://www.amazon.it/dp/B0D3WLV9Q1?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 44,
+   "discountPct": 15,
+   "publishedAt": "2026-12-17T11:36:35.918Z",
+   "checkedAt": "2026-12-17T11:36:35.918Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0D3WLV9Q1.jpg"
+  },
+  {
+   "asin": "B0F32BQ7L3",
+   "title": "Insta360 GO 3S Bianco Artico 64GB - Cam 4K per vlog, action cam magnetica",
+   "url": "https://www.amazon.it/dp/B0F32BQ7L3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 44,
+   "discountPct": 16,
+   "publishedAt": "2026-12-17T11:35:35.439Z",
+   "checkedAt": "2026-12-17T11:35:35.439Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0F32BQ7L3.jpg"
+  },
   {
    "asin": "B0HL96DTLD",
    "title": "Blackview Smartwatch Uomo Donna,Orologio Fitness Cardiofrequenzimetro 110+ Sportive/SpO2/Sonno/Contapassi, Notifiche Smart Watch Activity Tracker per iOS Android",
