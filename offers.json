@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:19:58+00:00",
+ "generatedAt": "2026-12-17T01:24:01+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -640,7 +640,7 @@
    "saving": 8.5,
    "discountPct": 18,
    "publishedAt": "2026-12-16T10:59:18.348Z",
-   "checkedAt": "2026-12-16T10:59:18.348Z",
+   "checkedAt": "2026-12-17T01:21:03.299Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -655,10 +655,10 @@
    "url": "https://www.amazon.it/dp/B0CMQQPHMM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.97,
-   "discountPct": 23,
+   "saving": 5.93,
+   "discountPct": 22,
    "publishedAt": "2026-12-16T10:56:22.746Z",
-   "checkedAt": "2026-12-16T10:56:22.746Z",
+   "checkedAt": "2026-12-17T01:20:11.933Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2116,7 +2116,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-16T11:01:06.517Z",
+   "checkedAt": "2026-12-17T01:21:58.887Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
