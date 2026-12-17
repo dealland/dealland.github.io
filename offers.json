@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T11:38:21+00:00",
+ "generatedAt": "2026-12-17T12:03:01+00:00",
  "offers": [
+  {
+   "asin": "B0D1RJYP78",
+   "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
+   "url": "https://www.amazon.it/dp/B0D1RJYP78?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 24,
+   "publishedAt": "2026-12-17T12:02:34.922Z",
+   "checkedAt": "2026-12-17T12:02:34.922Z",
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0D1RJYP78.jpg"
+  },
   {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
