@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T18:23:01+00:00",
+ "generatedAt": "2026-12-17T18:27:35+00:00",
  "offers": [
+  {
+   "asin": "B0H3C3HWKD",
+   "title": "Marvel's Wolverine PS5",
+   "url": "https://www.amazon.it/dp/B0H3C3HWKD?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 6.51,
+   "discountPct": 14,
+   "publishedAt": "2026-12-17T18:23:38.929Z",
+   "checkedAt": "2026-12-17T18:23:38.929Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0H3C3HWKD.jpg"
+  },
   {
    "asin": "B0GJTMMWRS",
    "title": "Apple AirTag (2nd Generation) 4-Pack: Tracker for keys, wallet and more: Locator with sound, easy one-click setup via iPhone or iPad, key finder, accurate search",
