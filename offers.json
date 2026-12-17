@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T13:55:59+00:00",
+ "generatedAt": "2026-12-17T14:08:38+00:00",
  "offers": [
+  {
+   "asin": "B09WPQQS8V",
+   "title": "Instant Sports All-Star Playstation 5",
+   "url": "https://www.amazon.it/dp/B09WPQQS8V?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 7.75,
+   "discountPct": 33,
+   "publishedAt": "2026-12-17T14:05:04.504Z",
+   "checkedAt": "2026-12-17T14:05:04.504Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B09WPQQS8V.jpg"
+  },
   {
    "asin": "B0HM35C1RB",
    "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
