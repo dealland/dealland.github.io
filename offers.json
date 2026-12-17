@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T03:13:00+00:00",
+ "generatedAt": "2026-12-17T03:17:01+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -583,10 +583,10 @@
    "url": "https://www.amazon.it/dp/B0HFK8R6RX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.57,
+   "saving": 5.52,
    "discountPct": 12,
    "publishedAt": "2026-12-16T12:04:16.607Z",
-   "checkedAt": "2026-12-16T12:04:16.607Z",
+   "checkedAt": "2026-12-17T03:16:40.293Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1990,7 +1990,7 @@
    "saving": 9.11,
    "discountPct": 19,
    "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-16T11:48:55.322Z",
+   "checkedAt": "2026-12-17T03:15:39.844Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
