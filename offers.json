@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:19:46+00:00",
+ "generatedAt": "2026-12-17T04:23:51+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -488,33 +488,15 @@
    "image": "img/B0CX95S55W.jpg"
   },
   {
-   "asin": "B0HHF8QNC5",
-   "title": "Smartwatch Donna con 7 Cinturini, 1,83'' Orologio Smartwatch con Chiamate Bluetooth, Notifiche, Contapassi, Sonno, Cardiofrequenzimetro, SpO2, Smart Watch per Android iOS, Regali Compleanno Donna",
-   "url": "https://www.amazon.it/dp/B0HHF8QNC5?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 4,
-   "discountPct": 10,
-   "publishedAt": "2026-12-16T13:01:37.259Z",
-   "checkedAt": "2026-12-16T13:01:37.259Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HHF8QNC5.jpg"
-  },
-  {
    "asin": "B0C6TRPB66",
    "title": "Alimentatore Mars Gaming MPIII650 ATX 650W, 80 Plus Bronze, Nero",
    "url": "https://www.amazon.it/dp/B0C6TRPB66?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.46,
+   "saving": 6.45,
    "discountPct": 13,
    "publishedAt": "2026-12-16T12:31:13.888Z",
-   "checkedAt": "2026-12-16T12:31:13.888Z",
+   "checkedAt": "2026-12-17T04:19:58.937Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1630,7 +1612,7 @@
    "saving": 12,
    "discountPct": 24,
    "publishedAt": "2026-12-10T17:31:55.357Z",
-   "checkedAt": "2026-12-16T13:15:21.608Z",
+   "checkedAt": "2026-12-17T04:21:46.426Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
