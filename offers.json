@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:18:19+00:00",
+ "generatedAt": "2026-12-17T23:22:26+00:00",
  "offers": [
   {
    "asin": "B09NSBD1BG",
@@ -1972,7 +1972,7 @@
    "saving": 13,
    "discountPct": 18,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-17T06:18:45.490Z",
+   "checkedAt": "2026-12-17T23:19:35.180Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2044,7 +2044,7 @@
    "saving": 13,
    "discountPct": 18,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-17T06:20:44.678Z",
+   "checkedAt": "2026-12-17T23:20:23.330Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3085,10 +3085,10 @@
    "url": "https://www.amazon.it/dp/B0GWMW2FLR?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 82,
+   "saving": 81,
    "discountPct": 12,
    "publishedAt": "2026-12-07T07:40:16.758Z",
-   "checkedAt": "2026-12-17T06:17:42.036Z",
+   "checkedAt": "2026-12-17T23:18:31.452Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -3175,10 +3175,10 @@
    "url": "https://www.amazon.it/dp/B0CWS6WV23?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.56,
+   "saving": 6.46,
    "discountPct": 21,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-17T06:22:34.525Z",
+   "checkedAt": "2026-12-17T23:21:59.779Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -3186,24 +3186,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0CWS6WV23.jpg"
-  },
-  {
-   "asin": "B0HJ4ZJ1YV",
-   "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
-   "url": "https://www.amazon.it/dp/B0HJ4ZJ1YV?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 33,
-   "publishedAt": "2026-12-05T14:34:49.352Z",
-   "checkedAt": "2026-12-17T06:21:39.742Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJ4ZJ1YV.jpg"
   },
   {
    "asin": "B0GXLCJZWB",
