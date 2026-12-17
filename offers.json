@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:15:41+00:00",
+ "generatedAt": "2026-12-17T04:19:46+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -532,7 +532,7 @@
    "saving": 57,
    "discountPct": 10,
    "publishedAt": "2026-12-16T12:29:36.837Z",
-   "checkedAt": "2026-12-16T12:29:36.837Z",
+   "checkedAt": "2026-12-17T04:18:58.703Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -550,7 +550,7 @@
    "saving": 14,
    "discountPct": 12,
    "publishedAt": "2026-12-16T12:28:36.827Z",
-   "checkedAt": "2026-12-16T12:28:36.827Z",
+   "checkedAt": "2026-12-17T04:18:04.152Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1766,24 +1766,6 @@
    "image": "img/B0GCML9P2R.jpg"
   },
   {
-   "asin": "B0DG9X4WHW",
-   "title": "HyperX QuadCast 2 S, Microfono USB-C, 32 bit/192 kHz, 100+ LED aRGB, Nero",
-   "url": "https://www.amazon.it/dp/B0DG9X4WHW?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 11,
-   "publishedAt": "2026-12-09T21:02:14.755Z",
-   "checkedAt": "2026-12-16T12:20:47.451Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DG9X4WHW.jpg"
-  },
-  {
    "asin": "B01936N73I",
    "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
    "url": "https://www.amazon.it/dp/B01936N73I?tag=dealland02-21",
@@ -2528,9 +2510,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 12,
-   "discountPct": 15,
+   "discountPct": 14,
    "publishedAt": "2026-12-07T07:46:46.328Z",
-   "checkedAt": "2026-12-16T12:22:46.482Z",
+   "checkedAt": "2026-12-17T04:17:15.813Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
