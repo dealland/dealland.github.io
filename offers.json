@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-17T19:25:34+00:00",
+ "generatedAt": "2026-12-17T19:29:47+00:00",
  "offers": [
+  {
+   "asin": "B0GH5QMCJG",
+   "title": "UGREEN Nexode Air 65W Caricatore USB C Ricarica Rapida 2 Porte AVS",
+   "url": "https://www.amazon.it/dp/B0GH5QMCJG?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 25,
+   "publishedAt": "2026-12-17T19:25:37.479Z",
+   "checkedAt": "2026-12-17T19:25:37.479Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-17",
+   "image": "img/B0GH5QMCJG.jpg"
+  },
   {
    "asin": "B0CY5BRJFJ",
    "title": "Reolink 4K Telecamera Esterno, Inseguimento Automatico, E1 Outdoor SE PoE",
