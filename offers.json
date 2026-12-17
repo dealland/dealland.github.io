@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:17:51+00:00",
+ "generatedAt": "2026-12-17T00:21:56+00:00",
  "offers": [
   {
    "asin": "B09YCC3ZPM",
@@ -686,24 +686,6 @@
    "image": "img/B0FS26MCHL.jpg"
   },
   {
-   "asin": "B0FHHSZ8WM",
-   "title": "Logitech MX Master 4, mouse wireless ergonomico",
-   "url": "https://www.amazon.it/dp/B0FHHSZ8WM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 27,
-   "discountPct": 23,
-   "publishedAt": "2026-12-16T10:15:06.012Z",
-   "checkedAt": "2026-12-16T10:15:06.012Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FHHSZ8WM.jpg"
-  },
-  {
    "asin": "B0F74W8T7X",
    "title": "Insta360 Ace Pro 2 Pack Xplorer Grigio - Action cam 8K, doppia batteria",
    "url": "https://www.amazon.it/dp/B0F74W8T7X?tag=dealland02-21",
@@ -712,7 +694,7 @@
    "saving": 64,
    "discountPct": 15,
    "publishedAt": "2026-12-16T10:12:25.573Z",
-   "checkedAt": "2026-12-16T10:12:25.573Z",
+   "checkedAt": "2026-12-17T00:18:28.673Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1050,11 +1032,11 @@
    "title": "EA SPORTS FC 27 Edizione Standard PlayStation 5 | Disco | Videogiochi | Italiano",
    "url": "https://www.amazon.it/dp/B0H7R8YC44?tag=dealland02-21",
    "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 8.98,
-   "discountPct": 19,
+   "referenceSource": "avg90",
+   "saving": 18,
+   "discountPct": 28,
    "publishedAt": "2026-12-15T08:06:11.514Z",
-   "checkedAt": "2026-12-16T10:16:00.144Z",
+   "checkedAt": "2026-12-17T00:20:18.888Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1321,10 +1303,10 @@
    "url": "https://www.amazon.it/dp/B0GKHGCPCJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 21,
+   "saving": 20,
    "discountPct": 17,
    "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-16T10:17:40.904Z",
+   "checkedAt": "2026-12-17T00:21:11.193Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
