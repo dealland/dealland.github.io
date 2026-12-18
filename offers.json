@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T09:25:01+00:00",
+ "generatedAt": "2026-12-18T09:29:24+00:00",
  "offers": [
+  {
+   "asin": "B0DPHFJNQB",
+   "title": "KOORUI Monitor Gaming 27 Pollici HDR400 IPS QHD 320Hz Schermo PC G2721E",
+   "url": "https://www.amazon.it/dp/B0DPHFJNQB?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 60,
+   "discountPct": 25,
+   "publishedAt": "2026-12-18T09:25:49.177Z",
+   "checkedAt": "2026-12-18T09:25:49.177Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0DPHFJNQB.jpg"
+  },
   {
    "asin": "B0FCG1WFPY",
    "title": "SANDISK Extreme PRO Chiavetta USB-A, 512 GB, lettura fino a 1000 MB/s",
