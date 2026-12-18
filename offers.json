@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:21:01+00:00",
+ "generatedAt": "2026-12-18T13:25:11+00:00",
  "offers": [
   {
    "asin": "B004X8R7HY",
@@ -452,24 +452,6 @@
    "image": "img/B0H3C3HWKD.jpg"
   },
   {
-   "asin": "B0GJTMMWRS",
-   "title": "Apple AirTag (2nd Generation) 4-Pack: Tracker for keys, wallet and more: Locator with sound, easy one-click setup via iPhone or iPad, key finder, accurate search",
-   "url": "https://www.amazon.it/dp/B0GJTMMWRS?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 19,
-   "discountPct": 18,
-   "publishedAt": "2026-12-17T17:56:25.501Z",
-   "checkedAt": "2026-12-17T17:56:25.501Z",
-   "categoryPath": [
-    "Elettronica",
-    "GPS, Trova oggetti e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0GJTMMWRS.jpg"
-  },
-  {
    "asin": "B0DYF37QSM",
    "title": "Microsoft Tastiera Surface Pro 12'' | Compatibile con Surface Pro 12'' | Viola",
    "url": "https://www.amazon.it/dp/B0DYF37QSM?tag=dealland02-21",
@@ -478,7 +460,7 @@
    "saving": 30,
    "discountPct": 20,
    "publishedAt": "2026-12-17T17:55:32.815Z",
-   "checkedAt": "2026-12-17T17:55:32.815Z",
+   "checkedAt": "2026-12-18T13:21:18.558Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2170,7 +2152,7 @@
    "saving": 45,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-18T07:19:46.936Z",
+   "checkedAt": "2026-12-18T13:23:59.029Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
