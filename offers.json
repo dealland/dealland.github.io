@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-18T14:23:54+00:00",
+ "generatedAt": "2026-12-18T14:36:15+00:00",
  "offers": [
+  {
+   "asin": "B0HN1XSZJW",
+   "title": "Blackview Smartwatch Donna, Effettua e Rispondi alle Chiamate, 1.26' HD Orologio Smartwatch Fitness con 120+ Sportive/SpO2/Monitoraggio del Sonno/Cardiofrequenzimetro per Android IOS",
+   "url": "https://www.amazon.it/dp/B0HN1XSZJW?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 20,
+   "discountPct": 33,
+   "publishedAt": "2026-12-18T14:33:43.822Z",
+   "checkedAt": "2026-12-18T14:33:43.822Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0HN1XSZJW.jpg"
+  },
+  {
+   "asin": "B0HMJ2RBRH",
+   "title": "Smartwatch Uomo Donna, 2026 Bluetooth Chiamate 1.91\"HD Orologio Smart Watch",
+   "url": "https://www.amazon.it/dp/B0HMJ2RBRH?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30+avg90",
+   "saving": 50,
+   "discountPct": 66,
+   "publishedAt": "2026-12-18T14:32:53.598Z",
+   "checkedAt": "2026-12-18T14:32:53.598Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0HMJ2RBRH.jpg"
+  },
   {
    "asin": "B0FBH25WV3",
    "title": "Samsung Galaxy Watch8 (Silver, BT, 40mm), Galaxy AI [Versione Italiana]",
