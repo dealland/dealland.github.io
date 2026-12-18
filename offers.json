@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T12:23:27+00:00",
+ "generatedAt": "2026-12-18T12:27:31+00:00",
  "offers": [
+  {
+   "asin": "B0CG6LMQHH",
+   "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Orchid",
+   "url": "https://www.amazon.it/dp/B0CG6LMQHH?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 10,
+   "publishedAt": "2026-12-18T12:25:20.483Z",
+   "checkedAt": "2026-12-18T12:25:20.483Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0CG6LMQHH.jpg"
+  },
   {
    "asin": "B0HJX72N6B",
    "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
