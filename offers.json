@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T02:17:57+00:00",
+ "generatedAt": "2026-12-18T02:22:01+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -943,10 +943,10 @@
    "url": "https://www.amazon.it/dp/B0DSC8JF59?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 59,
+   "saving": 58,
    "discountPct": 19,
    "publishedAt": "2026-12-16T16:21:19.798Z",
-   "checkedAt": "2026-12-17T09:16:02.476Z",
+   "checkedAt": "2026-12-18T02:19:38.916Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1447,10 +1447,10 @@
    "url": "https://www.amazon.it/dp/B0FJY461CJ?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.67,
-   "discountPct": 19,
+   "saving": 5.54,
+   "discountPct": 18,
    "publishedAt": "2026-12-15T13:45:06.679Z",
-   "checkedAt": "2026-12-17T09:18:04.217Z",
+   "checkedAt": "2026-12-18T02:21:40.689Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1468,7 +1468,7 @@
    "saving": 13,
    "discountPct": 16,
    "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-17T09:17:06.649Z",
+   "checkedAt": "2026-12-18T02:20:36.287Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2872,7 +2872,7 @@
    "saving": 18,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-17T09:09:26.834Z",
+   "checkedAt": "2026-12-18T02:18:49.564Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2962,7 +2962,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-17T09:06:34.515Z",
+   "checkedAt": "2026-12-18T02:17:58.785Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
