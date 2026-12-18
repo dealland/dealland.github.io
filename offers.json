@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T18:01:52+00:00",
+ "generatedAt": "2026-12-18T18:10:04+00:00",
  "offers": [
+  {
+   "asin": "B0GWM1FLFR",
+   "title": "Turtle Beach Rematch Controller wireless: Mario Kart, Nintendo Switch 2",
+   "url": "https://www.amazon.it/dp/B0GWM1FLFR?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 20,
+   "publishedAt": "2026-12-18T18:07:19.764Z",
+   "checkedAt": "2026-12-18T18:07:19.764Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0GWM1FLFR.jpg"
+  },
   {
    "asin": "B0H292R8ZZ",
    "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
