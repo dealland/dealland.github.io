@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-18T16:50:18+00:00",
+ "generatedAt": "2026-12-18T17:02:51+00:00",
  "offers": [
+  {
+   "asin": "B0DT1CNFQV",
+   "title": "Motorola Razr 50 Ultra (12/512 GB, AI, display esterno 4.0’’ pOLED, interno 6.9\" pOLED, 50+50MP, IPX8, Qualcomm Snapdragon 8s Gen 3, 4000mAh, 45W, wireless 15W, 5G, Dual SIM, Android 14), Peach Fuzz",
+   "url": "https://www.amazon.it/dp/B0DT1CNFQV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 99,
+   "discountPct": 11,
+   "publishedAt": "2026-12-18T17:01:43.918Z",
+   "checkedAt": "2026-12-18T17:01:43.918Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0DT1CNFQV.jpg"
+  },
+  {
+   "asin": "B0D362TD16",
+   "title": "Assassin's Creed Shadows Limited Edition (Esclusivo to Amazon.it) (PS5)",
+   "url": "https://www.amazon.it/dp/B0D362TD16?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 4.99,
+   "discountPct": 14,
+   "publishedAt": "2026-12-18T17:00:47.906Z",
+   "checkedAt": "2026-12-18T17:00:47.906Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0D362TD16.jpg"
+  },
   {
    "asin": "B0BQD58D96",
    "title": "ASUS TUF GAMING Z790-PLUS WIFI, Scheda Madre Intel ATX, Slot DDR5, Nera",
