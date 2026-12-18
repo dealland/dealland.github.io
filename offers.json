@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T17:57:50+00:00",
+ "generatedAt": "2026-12-18T18:01:52+00:00",
  "offers": [
+  {
+   "asin": "B0H292R8ZZ",
+   "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
+   "url": "https://www.amazon.it/dp/B0H292R8ZZ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 42,
+   "discountPct": 38,
+   "publishedAt": "2026-12-18T17:58:04.878Z",
+   "checkedAt": "2026-12-18T17:58:04.878Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0H292R8ZZ.jpg"
+  },
   {
    "asin": "B0DYR945FD",
    "title": "Jabra Evolve2 50 USB C-A UC Stereo",
@@ -874,7 +892,7 @@
    "saving": 33,
    "discountPct": 14,
    "publishedAt": "2026-12-17T15:10:35.478Z",
-   "checkedAt": "2026-12-18T10:17:04.277Z",
+   "checkedAt": "2026-12-18T18:01:18.793Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
