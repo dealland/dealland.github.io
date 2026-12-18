@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-18T15:56:11+00:00",
+ "generatedAt": "2026-12-18T16:00:17+00:00",
  "offers": [
+  {
+   "asin": "B0HK8CPTRS",
+   "title": "Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1",
+   "url": "https://www.amazon.it/dp/B0HK8CPTRS?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 3.47,
+   "discountPct": 15,
+   "publishedAt": "2026-12-18T15:59:56.380Z",
+   "checkedAt": "2026-12-18T15:59:56.380Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0HK8CPTRS.jpg"
+  },
+  {
+   "asin": "B0FRV2D8QG",
+   "title": "Turtle Beach Afterglow Wave Controller con cavo RGB, Nintendo Switch 2",
+   "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 6.46,
+   "discountPct": 21,
+   "publishedAt": "2026-12-18T15:59:08.580Z",
+   "checkedAt": "2026-12-18T15:59:08.580Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0FRV2D8QG.jpg"
+  },
   {
    "asin": "B00VIM9VQ8",
    "title": "Amazon Basics Borsa per laptop con ruote",
@@ -2422,7 +2458,7 @@
    "saving": 5.41,
    "discountPct": 21,
    "publishedAt": "2026-12-12T09:09:57.074Z",
-   "checkedAt": "2026-12-18T06:21:06.568Z",
+   "checkedAt": "2026-12-18T15:56:29.085Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
