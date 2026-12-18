@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T05:26:01+00:00",
+ "generatedAt": "2026-12-18T06:11:42+00:00",
  "offers": [
+  {
+   "asin": "B09C2613PX",
+   "title": "ASUS ROG FALCHION ACE 75 HE, Tastiera Gaming Cablata, RGB, Nera",
+   "url": "https://www.amazon.it/dp/B09C2613PX?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 60,
+   "discountPct": 25,
+   "publishedAt": "2026-12-18T06:08:41.692Z",
+   "checkedAt": "2026-12-18T06:08:41.692Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B09C2613PX.jpg"
+  },
   {
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
