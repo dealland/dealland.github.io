@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-18T17:41:01+00:00",
+ "generatedAt": "2026-12-18T17:57:50+00:00",
  "offers": [
+  {
+   "asin": "B0DYR945FD",
+   "title": "Jabra Evolve2 50 USB C-A UC Stereo",
+   "url": "https://www.amazon.it/dp/B0DYR945FD?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 28,
+   "discountPct": 22,
+   "publishedAt": "2026-12-18T17:57:09.630Z",
+   "checkedAt": "2026-12-18T17:57:09.630Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0DYR945FD.jpg"
+  },
+  {
+   "asin": "B0BJKS1RRK",
+   "title": "HP Laptop Backpack | for 15.6 Inch Laptops | Water Resistant | Unisex | Lockable Zippers | Reflective Material | RFID Compartment",
+   "url": "https://www.amazon.it/dp/B0BJKS1RRK?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 30,
+   "publishedAt": "2026-12-18T17:56:15.848Z",
+   "checkedAt": "2026-12-18T17:56:15.848Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0BJKS1RRK.jpg"
+  },
   {
    "asin": "B0H7K2HNQZ",
    "title": "The Crew Motorfest (Nintendo Switch 2 - Scheda di accesso)",
