@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:22:26+00:00",
+ "generatedAt": "2026-12-18T00:16:51+00:00",
  "offers": [
   {
    "asin": "B09NSBD1BG",
@@ -1555,10 +1555,10 @@
    "url": "https://www.amazon.it/dp/B0GYPDQ8Y3?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 101,
+   "saving": 100,
    "discountPct": 17,
    "publishedAt": "2026-12-15T11:56:24.016Z",
-   "checkedAt": "2026-12-17T06:23:32.452Z",
+   "checkedAt": "2026-12-18T00:15:36.907Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2869,10 +2869,10 @@
    "url": "https://www.amazon.it/dp/B07H3GFJJ2?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.68,
-   "discountPct": 26,
+   "saving": 5.61,
+   "discountPct": 25,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-17T06:58:35.919Z",
+   "checkedAt": "2026-12-18T00:16:38.836Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
