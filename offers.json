@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T19:58:32+00:00",
+ "generatedAt": "2026-12-18T20:06:42+00:00",
  "offers": [
+  {
+   "asin": "B0776YHCJM",
+   "title": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition per PC",
+   "url": "https://www.amazon.it/dp/B0776YHCJM?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 83,
+   "discountPct": 28,
+   "publishedAt": "2026-12-18T20:06:21.625Z",
+   "checkedAt": "2026-12-18T20:06:21.625Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0776YHCJM.jpg"
+  },
   {
    "asin": "B0F1Z5QHDL",
    "title": "ASUS B850 MAX GAMING WIFI W, Scheda Madre AMD ATX, Slot DDR5, Bianca",
