@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:17:21+00:00",
+ "generatedAt": "2026-12-18T21:21:23+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1645,10 +1645,10 @@
    "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 54,
+   "saving": 53,
    "discountPct": 15,
    "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-18T00:19:31.453Z",
+   "checkedAt": "2026-12-18T21:20:06.196Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1666,7 +1666,7 @@
    "saving": 13,
    "discountPct": 25,
    "publishedAt": "2026-12-16T14:22:36.470Z",
-   "checkedAt": "2026-12-18T00:18:35.399Z",
+   "checkedAt": "2026-12-18T21:19:10.827Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2167,10 +2167,10 @@
    "url": "https://www.amazon.it/dp/B0FQNTZPX1?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 61,
+   "saving": 60,
    "discountPct": 17,
    "publishedAt": "2026-12-15T11:57:11.014Z",
-   "checkedAt": "2026-12-18T00:20:28.861Z",
+   "checkedAt": "2026-12-18T21:20:56.947Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -3463,10 +3463,10 @@
    "url": "https://www.amazon.it/dp/B07H3GFJJ2?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.61,
+   "saving": 5.53,
    "discountPct": 25,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-18T00:16:38.836Z",
+   "checkedAt": "2026-12-18T21:18:09.076Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
