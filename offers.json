@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T04:23:11+00:00",
+ "generatedAt": "2026-12-18T05:17:43+00:00",
  "offers": [
+  {
+   "asin": "B0D72YCKCT",
+   "title": "Thermalright Frozen Infinity 360 BLACK Dissipatore ad acqua per CPU, Raffreddatore CPU AIO 360, Triple ventole PWM TL-M12, Dissipatore CPU a specchio infinito, per AM4/AM5, Intel LGA1851/1700/115x",
+   "url": "https://www.amazon.it/dp/B0D72YCKCT?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 21,
+   "discountPct": 26,
+   "publishedAt": "2026-12-18T05:13:41.494Z",
+   "checkedAt": "2026-12-18T05:13:41.494Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0D72YCKCT.jpg"
+  },
   {
    "asin": "B0DR8SJ1HN",
    "title": "TR FM 240 Bianco ARGB V2 Raffreddatore per CPU liquida, 240 file di raffreddamento con doppie ventole PWM ARGB da 120 mm, per AMD / AM4/AM5, Intel LGA1150/1151/1200/2011/1700/1851",
@@ -1352,24 +1370,6 @@
    "image": "img/B073C6F89N.jpg"
   },
   {
-   "asin": "B0H2LFDTN3",
-   "title": "GMKtec K15 AI Mini PC OCuLink Intel Core Ultra 5 125U Barebone, senza RAM/SSD/OS, AI Boost, 3x M.2 2280 Storage Expansion, Dual 2.5GbE LAN, HDMI 2.1, USB4",
-   "url": "https://www.amazon.it/dp/B0H2LFDTN3?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 44,
-   "discountPct": 10,
-   "publishedAt": "2026-12-15T16:20:50.868Z",
-   "checkedAt": "2026-12-17T11:15:35.849Z",
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H2LFDTN3.jpg"
-  },
-  {
    "asin": "B0HJ68BP16",
    "title": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 16GB RAM, 512GB SSD",
    "url": "https://www.amazon.it/dp/B0HJ68BP16?tag=dealland02-21",
@@ -2098,7 +2098,7 @@
    "saving": 14,
    "discountPct": 15,
    "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-17T11:17:25.225Z",
+   "checkedAt": "2026-12-18T05:17:06.977Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2260,7 +2260,7 @@
    "saving": 68,
    "discountPct": 35,
    "publishedAt": "2026-12-10T10:22:47.181Z",
-   "checkedAt": "2026-12-17T11:16:32.759Z",
+   "checkedAt": "2026-12-18T05:16:00.587Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
