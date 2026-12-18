@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T11:33:30+00:00",
+ "generatedAt": "2026-12-18T12:06:32+00:00",
  "offers": [
+  {
+   "asin": "B0DS4141DJ",
+   "title": "Polaroid - Now Generazione 3 - Fotocamera istantanea - Nero (9154)",
+   "url": "https://www.amazon.it/dp/B0DS4141DJ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 11,
+   "publishedAt": "2026-12-18T12:06:06.359Z",
+   "checkedAt": "2026-12-18T12:06:06.359Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0DS4141DJ.jpg"
+  },
   {
    "asin": "B0H62NRX69",
    "title": "Google Pixel 11 - Smartphone Android sbloccato - Verde pistacchio, 256GB",
