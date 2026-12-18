@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T05:17:43+00:00",
+ "generatedAt": "2026-12-18T05:21:45+00:00",
  "offers": [
+  {
+   "asin": "B0DF2QL2GK",
+   "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
+   "url": "https://www.amazon.it/dp/B0DF2QL2GK?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 29,
+   "discountPct": 16,
+   "publishedAt": "2026-12-18T05:19:44.356Z",
+   "checkedAt": "2026-12-18T05:19:44.356Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0DF2QL2GK.jpg"
+  },
   {
    "asin": "B0D72YCKCT",
    "title": "Thermalright Frozen Infinity 360 BLACK Dissipatore ad acqua per CPU, Raffreddatore CPU AIO 360, Triple ventole PWM TL-M12, Dissipatore CPU a specchio infinito, per AM4/AM5, Intel LGA1851/1700/115x",
@@ -889,10 +907,10 @@
    "url": "https://www.amazon.it/dp/B0GSRBJYR4?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 47,
-   "discountPct": 15,
+   "saving": 46,
+   "discountPct": 14,
    "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-17T11:21:15.113Z",
+   "checkedAt": "2026-12-18T05:21:34.386Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -907,10 +925,10 @@
    "url": "https://www.amazon.it/dp/B0FQNWDYMS?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 65,
+   "saving": 64,
    "discountPct": 17,
    "publishedAt": "2026-12-16T18:34:38.407Z",
-   "checkedAt": "2026-12-17T11:19:13.962Z",
+   "checkedAt": "2026-12-18T05:18:52.812Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1735,10 +1753,10 @@
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.94,
+   "saving": 6.88,
    "discountPct": 23,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-17T11:20:11.141Z",
+   "checkedAt": "2026-12-18T05:20:38.308Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2080,7 +2098,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-11T16:36:58.700Z",
-   "checkedAt": "2026-12-17T11:18:24.568Z",
+   "checkedAt": "2026-12-18T05:17:56.450Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
