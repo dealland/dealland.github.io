@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:39:41+00:00",
+ "generatedAt": "2026-12-18T21:17:21+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -2185,10 +2185,10 @@
    "url": "https://www.amazon.it/dp/B0GYPDQ8Y3?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 100,
-   "discountPct": 17,
+   "saving": 98,
+   "discountPct": 16,
    "publishedAt": "2026-12-15T11:56:24.016Z",
-   "checkedAt": "2026-12-18T00:15:36.907Z",
+   "checkedAt": "2026-12-18T21:17:17.850Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2674,7 +2674,7 @@
    "saving": 13,
    "discountPct": 18,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-17T23:20:23.330Z",
+   "checkedAt": "2026-12-18T21:15:20.861Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3751,10 +3751,10 @@
    "url": "https://www.amazon.it/dp/B0CWS6WV23?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.46,
-   "discountPct": 21,
+   "saving": 6.33,
+   "discountPct": 20,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-17T23:21:59.779Z",
+   "checkedAt": "2026-12-18T21:16:18.834Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
