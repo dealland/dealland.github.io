@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T08:25:37+00:00",
+ "generatedAt": "2026-12-18T08:59:34+00:00",
  "offers": [
+  {
+   "asin": "B0FCG1WFPY",
+   "title": "SANDISK Extreme PRO Chiavetta USB-A, 512 GB, lettura fino a 1000 MB/s",
+   "url": "https://www.amazon.it/dp/B0FCG1WFPY?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 15,
+   "publishedAt": "2026-12-18T08:58:19.746Z",
+   "checkedAt": "2026-12-18T08:58:19.746Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0FCG1WFPY.jpg"
+  },
   {
    "asin": "B0HHBN1JB8",
    "title": "Fitbit Edge di Google: cassa argento lucido/cinturino grigio nebbia",
