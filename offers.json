@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:19:01+00:00",
+ "generatedAt": "2026-12-18T07:23:17+00:00",
  "offers": [
   {
    "asin": "B0HFJ7NVPB",
@@ -529,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B0GBZ2KF6N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 25,
-   "discountPct": 27,
+   "saving": 19,
+   "discountPct": 21,
    "publishedAt": "2026-12-17T13:02:36.708Z",
-   "checkedAt": "2026-12-17T13:02:36.708Z",
+   "checkedAt": "2026-12-18T07:20:34.545Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1846,7 +1846,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T10:05:59.161Z",
-   "checkedAt": "2026-12-17T13:15:18.536Z",
+   "checkedAt": "2026-12-18T07:22:13.423Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1990,7 +1990,7 @@
    "saving": 45,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-17T12:51:04.906Z",
+   "checkedAt": "2026-12-18T07:19:46.936Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2188,7 +2188,7 @@
    "saving": 98,
    "discountPct": 16,
    "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-17T13:14:31.621Z",
+   "checkedAt": "2026-12-18T07:21:26.528Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
