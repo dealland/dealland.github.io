@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:05:01+00:00",
+ "generatedAt": "2026-12-18T08:17:22+00:00",
  "offers": [
   {
    "asin": "B0HHBN1JB8",
@@ -910,7 +910,7 @@
    "saving": 12,
    "discountPct": 19,
    "publishedAt": "2026-12-16T20:13:07.733Z",
-   "checkedAt": "2026-12-17T13:19:41.838Z",
+   "checkedAt": "2026-12-18T08:17:01.347Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -928,7 +928,7 @@
    "saving": 31,
    "discountPct": 11,
    "publishedAt": "2026-12-16T19:24:07.048Z",
-   "checkedAt": "2026-12-17T13:17:53.956Z",
+   "checkedAt": "2026-12-18T08:16:09.364Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1483,10 +1483,10 @@
    "url": "https://www.amazon.it/dp/B0H9MFBQ7M?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 1068,
+   "saving": 1052,
    "discountPct": 24,
    "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-17T13:16:01.701Z",
+   "checkedAt": "2026-12-18T08:15:11.743Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
