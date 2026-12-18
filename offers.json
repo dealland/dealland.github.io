@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T15:14:02+00:00",
+ "generatedAt": "2026-12-18T15:18:15+00:00",
  "offers": [
   {
    "asin": "B001NTFCS2",
@@ -547,10 +547,10 @@
    "url": "https://www.amazon.it/dp/B08P24Q1TD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7.16,
-   "discountPct": 13,
+   "saving": 7.05,
+   "discountPct": 12,
    "publishedAt": "2026-12-17T18:39:29.626Z",
-   "checkedAt": "2026-12-17T18:39:29.626Z",
+   "checkedAt": "2026-12-18T15:16:55.893Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -568,7 +568,7 @@
    "saving": 6.51,
    "discountPct": 14,
    "publishedAt": "2026-12-17T18:23:38.929Z",
-   "checkedAt": "2026-12-17T18:23:38.929Z",
+   "checkedAt": "2026-12-18T15:15:54.060Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1972,7 +1972,7 @@
    "saving": 19,
    "discountPct": 21,
    "publishedAt": "2026-12-14T19:39:58.480Z",
-   "checkedAt": "2026-12-17T18:50:00.445Z",
+   "checkedAt": "2026-12-18T15:17:59.634Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
