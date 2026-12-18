@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:16:30+00:00",
+ "generatedAt": "2026-12-18T03:20:48+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -638,9 +638,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 12,
-   "discountPct": 22,
+   "discountPct": 21,
    "publishedAt": "2026-12-17T09:25:22.440Z",
-   "checkedAt": "2026-12-17T09:25:22.440Z",
+   "checkedAt": "2026-12-18T03:18:47.520Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -910,7 +910,7 @@
    "saving": 13,
    "discountPct": 11,
    "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-17T10:17:02.053Z",
+   "checkedAt": "2026-12-18T03:20:28.679Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1702,7 +1702,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:25:25.841Z",
-   "checkedAt": "2026-12-17T09:21:42.395Z",
+   "checkedAt": "2026-12-18T03:17:53.568Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1720,7 +1720,7 @@
    "saving": 3.8,
    "discountPct": 12,
    "publishedAt": "2026-12-14T12:24:27.514Z",
-   "checkedAt": "2026-12-17T09:20:52.165Z",
+   "checkedAt": "2026-12-18T03:16:53.584Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2332,7 +2332,7 @@
    "saving": 36,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-17T10:16:00.769Z",
+   "checkedAt": "2026-12-18T03:19:34.098Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
