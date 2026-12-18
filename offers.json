@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T20:35:37+00:00",
+ "generatedAt": "2026-12-18T20:39:41+00:00",
  "offers": [
+  {
+   "asin": "B0HBKJQGZL",
+   "title": "NBA 2K27",
+   "url": "https://www.amazon.it/dp/B0HBKJQGZL?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 25,
+   "discountPct": 40,
+   "publishedAt": "2026-12-18T20:37:49.548Z",
+   "checkedAt": "2026-12-18T20:37:49.548Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B0HBKJQGZL.jpg"
+  },
   {
    "asin": "B0776YHCJM",
    "title": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition per PC",
@@ -236,24 +254,6 @@
    "image": "img/B0D362TD16.jpg"
   },
   {
-   "asin": "B0BQD58D96",
-   "title": "ASUS TUF GAMING Z790-PLUS WIFI, Scheda Madre Intel ATX, Slot DDR5, Nera",
-   "url": "https://www.amazon.it/dp/B0BQD58D96?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 61,
-   "discountPct": 30,
-   "publishedAt": "2026-12-18T16:49:09.783Z",
-   "checkedAt": "2026-12-18T16:49:09.783Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B0BQD58D96.jpg"
-  },
-  {
    "asin": "B0HK8CPTRS",
    "title": "Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1",
    "url": "https://www.amazon.it/dp/B0HK8CPTRS?tag=dealland02-21",
@@ -352,7 +352,7 @@
    "saving": 26,
    "discountPct": 34,
    "publishedAt": "2026-12-18T15:10:24.182Z",
-   "checkedAt": "2026-12-18T15:10:24.182Z",
+   "checkedAt": "2026-12-18T20:38:46.783Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -529,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 189,
+   "saving": 187,
    "discountPct": 23,
    "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-18T11:30:49.502Z",
+   "checkedAt": "2026-12-18T20:36:49.540Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -720,24 +720,6 @@
    "photo": "stock",
    "photoDay": "2026-12-18",
    "image": "img/B0DR8SJ1HN.jpg"
-  },
-  {
-   "asin": "B0HBKJQGZL",
-   "title": "NBA 2K27",
-   "url": "https://www.amazon.it/dp/B0HBKJQGZL?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 22,
-   "discountPct": 36,
-   "publishedAt": "2026-12-18T00:17:34.133Z",
-   "checkedAt": "2026-12-18T00:17:34.133Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0HBKJQGZL.jpg"
   },
   {
    "asin": "B09NSBD1BG",
