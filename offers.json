@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T13:25:11+00:00",
+ "generatedAt": "2026-12-18T13:50:01+00:00",
  "offers": [
+  {
+   "asin": "B0DB9Y81C1",
+   "title": "Turtle Beach Stealth 700 Cuffie wireless per PC e PS5",
+   "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 23,
+   "discountPct": 15,
+   "publishedAt": "2026-12-18T13:46:50.445Z",
+   "checkedAt": "2026-12-18T13:46:50.445Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0DB9Y81C1.jpg"
+  },
   {
    "asin": "B004X8R7HY",
    "title": "D-Link DWA-121 Adattatore USB, Wireless N 150 Micro, Nero/Antracite",
