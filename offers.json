@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T15:27:01+00:00",
+ "generatedAt": "2026-12-18T15:31:21+00:00",
  "offers": [
+  {
+   "asin": "B0FCDNWDGK",
+   "title": "ANNO 117 Pax Romana PS5",
+   "url": "https://www.amazon.it/dp/B0FCDNWDGK?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 3.91,
+   "discountPct": 15,
+   "publishedAt": "2026-12-18T15:30:49.139Z",
+   "checkedAt": "2026-12-18T15:30:49.139Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0FCDNWDGK.jpg"
+  },
   {
    "asin": "B001NTFCS2",
    "title": "APC APCRBC113, Batterie per Sistemi UPS, Nero",
