@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:16:55+00:00",
+ "generatedAt": "2026-12-18T23:21:01+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1586,24 +1586,6 @@
    "image": "img/B0B155Q95X.jpg"
   },
   {
-   "asin": "B0DSC8JF59",
-   "title": "Garmin Instinct 3, 45mm Smartwatch GPS Ultra Resistente, Black",
-   "url": "https://www.amazon.it/dp/B0DSC8JF59?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 58,
-   "discountPct": 19,
-   "publishedAt": "2026-12-16T16:21:19.798Z",
-   "checkedAt": "2026-12-18T02:19:38.916Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DSC8JF59.jpg"
-  },
-  {
    "asin": "B0DMWSJHBL",
    "title": "Thermalright Assassin X 120R TL-P12-S PWM Ventilatore silenzioso per processore, supporto AM4/AM5, Intel LGA1851/1700/1150/1151/1200 Nero",
    "url": "https://www.amazon.it/dp/B0DMWSJHBL?tag=dealland02-21",
@@ -2098,7 +2080,7 @@
    "saving": 13,
    "discountPct": 16,
    "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-18T02:20:36.287Z",
+   "checkedAt": "2026-12-18T23:20:22.950Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3031,10 +3013,10 @@
    "url": "https://www.amazon.it/dp/B0BWSRLXXC?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 12,
-   "discountPct": 37,
+   "saving": 11,
+   "discountPct": 36,
    "publishedAt": "2026-12-09T08:38:12.182Z",
-   "checkedAt": "2026-12-18T02:16:04.684Z",
+   "checkedAt": "2026-12-18T23:17:07.810Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3484,7 +3466,7 @@
    "saving": 18,
    "discountPct": 20,
    "publishedAt": "2026-12-07T11:02:07.413Z",
-   "checkedAt": "2026-12-18T02:18:49.564Z",
+   "checkedAt": "2026-12-18T23:18:45.705Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3574,7 +3556,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-18T02:17:58.785Z",
+   "checkedAt": "2026-12-18T23:17:57.672Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
