@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T13:50:01+00:00",
+ "generatedAt": "2026-12-18T14:02:52+00:00",
  "offers": [
+  {
+   "asin": "B0FBH25WV3",
+   "title": "Samsung Galaxy Watch8 (Silver, BT, 40mm), Galaxy AI [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0FBH25WV3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 64,
+   "discountPct": 24,
+   "publishedAt": "2026-12-18T14:02:49.241Z",
+   "checkedAt": "2026-12-18T14:02:49.241Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0FBH25WV3.jpg"
+  },
   {
    "asin": "B0DB9Y81C1",
    "title": "Turtle Beach Stealth 700 Cuffie wireless per PC e PS5",
