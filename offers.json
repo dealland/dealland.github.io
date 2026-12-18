@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T06:24:04+00:00",
+ "generatedAt": "2026-12-18T06:28:21+00:00",
  "offers": [
+  {
+   "asin": "B0HFJ7NVPB",
+   "title": "Soundcore Anker AeroClip 2, Auricolari open-ear con clip, chiamate nitide",
+   "url": "https://www.amazon.it/dp/B0HFJ7NVPB?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 10,
+   "publishedAt": "2026-12-18T06:24:42.719Z",
+   "checkedAt": "2026-12-18T06:24:42.719Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0HFJ7NVPB.jpg"
+  },
   {
    "asin": "B09C2613PX",
    "title": "ASUS ROG FALCHION ACE 75 HE, Tastiera Gaming Cablata, RGB, Nera",
