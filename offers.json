@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T12:27:31+00:00",
+ "generatedAt": "2026-12-18T12:31:43+00:00",
  "offers": [
+  {
+   "asin": "B004X8R7HY",
+   "title": "D-Link DWA-121 Adattatore USB, Wireless N 150 Micro, Nero/Antracite",
+   "url": "https://www.amazon.it/dp/B004X8R7HY?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 8.11,
+   "discountPct": 39,
+   "publishedAt": "2026-12-18T12:30:49.825Z",
+   "checkedAt": "2026-12-18T12:30:49.825Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B004X8R7HY.jpg"
+  },
   {
    "asin": "B0CG6LMQHH",
    "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Orchid",
