@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:31:31+00:00",
+ "generatedAt": "2026-12-18T20:35:37+00:00",
  "offers": [
   {
    "asin": "B0776YHCJM",
@@ -10,7 +10,7 @@
    "saving": 83,
    "discountPct": 28,
    "publishedAt": "2026-12-18T20:06:21.625Z",
-   "checkedAt": "2026-12-18T20:06:21.625Z",
+   "checkedAt": "2026-12-18T20:34:55.624Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -36,24 +36,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-18",
    "image": "img/B0F1Z5QHDL.jpg"
-  },
-  {
-   "asin": "B0FR5BWWBS",
-   "title": "SAMSUNG A176 GALAXY A17 5G (6.7'' - 8/256GB) BLACK",
-   "url": "https://www.amazon.it/dp/B0FR5BWWBS?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 114,
-   "discountPct": 39,
-   "publishedAt": "2026-12-18T19:01:50.886Z",
-   "checkedAt": "2026-12-18T19:01:50.886Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B0FR5BWWBS.jpg"
   },
   {
    "asin": "B0C285H79V",
@@ -154,7 +136,7 @@
    "saving": 42,
    "discountPct": 38,
    "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-18T17:58:04.878Z",
+   "checkedAt": "2026-12-18T20:34:03.582Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -568,7 +550,7 @@
    "saving": 63,
    "discountPct": 39,
    "publishedAt": "2026-12-18T10:20:53.176Z",
-   "checkedAt": "2026-12-18T10:20:53.176Z",
+   "checkedAt": "2026-12-18T20:33:17.907Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
