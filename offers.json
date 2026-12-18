@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T17:20:00+00:00",
+ "generatedAt": "2026-12-18T17:24:01+00:00",
  "offers": [
   {
    "asin": "B0DT1CNFQV",
@@ -658,7 +658,7 @@
    "saving": 320,
    "discountPct": 36,
    "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-17T20:30:55.403Z",
+   "checkedAt": "2026-12-18T17:21:49.641Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -964,7 +964,7 @@
    "saving": 42,
    "discountPct": 22,
    "publishedAt": "2026-12-17T12:13:05.757Z",
-   "checkedAt": "2026-12-17T20:32:39.616Z",
+   "checkedAt": "2026-12-18T17:23:28.878Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1108,7 +1108,7 @@
    "saving": 260,
    "discountPct": 33,
    "publishedAt": "2026-12-17T10:46:04.787Z",
-   "checkedAt": "2026-12-17T20:31:51.688Z",
+   "checkedAt": "2026-12-18T17:22:37.428Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1137,14 +1137,14 @@
   },
   {
    "asin": "B0HKS86B2Z",
-   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Blu",
+   "title": "Tablet Bambini 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Control Parental, Gemini AI, Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva EVA + Supporto Girevole a 360°, Nero",
    "url": "https://www.amazon.it/dp/B0HKS86B2Z?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 107,
-   "discountPct": 52,
+   "saving": 98,
+   "discountPct": 50,
    "publishedAt": "2026-12-17T08:51:01.589Z",
-   "checkedAt": "2026-12-17T20:30:06.293Z",
+   "checkedAt": "2026-12-18T17:20:49.333Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
