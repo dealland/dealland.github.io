@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T15:43:46+00:00",
+ "generatedAt": "2026-12-18T15:52:02+00:00",
  "offers": [
+  {
+   "asin": "B00VIM9VQ8",
+   "title": "Amazon Basics Borsa per laptop con ruote",
+   "url": "https://www.amazon.it/dp/B00VIM9VQ8?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 7.17,
+   "discountPct": 15,
+   "publishedAt": "2026-12-18T15:51:49.184Z",
+   "checkedAt": "2026-12-18T15:51:49.184Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B00VIM9VQ8.jpg"
+  },
   {
    "asin": "B0FCDNWDGK",
    "title": "ANNO 117 Pax Romana PS5",
