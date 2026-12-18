@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T17:24:01+00:00",
+ "generatedAt": "2026-12-18T17:41:01+00:00",
  "offers": [
+  {
+   "asin": "B0H7K2HNQZ",
+   "title": "The Crew Motorfest (Nintendo Switch 2 - Scheda di accesso)",
+   "url": "https://www.amazon.it/dp/B0H7K2HNQZ?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 25,
+   "publishedAt": "2026-12-18T17:39:03.524Z",
+   "checkedAt": "2026-12-18T17:39:03.524Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0H7K2HNQZ.jpg"
+  },
   {
    "asin": "B0DT1CNFQV",
    "title": "Motorola Razr 50 Ultra (12/512 GB, AI, display esterno 4.0’’ pOLED, interno 6.9\" pOLED, 50+50MP, IPX8, Qualcomm Snapdragon 8s Gen 3, 4000mAh, 45W, wireless 15W, 5G, Dual SIM, Android 14), Peach Fuzz",
