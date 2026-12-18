@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T16:25:02+00:00",
+ "generatedAt": "2026-12-18T16:50:18+00:00",
  "offers": [
+  {
+   "asin": "B0BQD58D96",
+   "title": "ASUS TUF GAMING Z790-PLUS WIFI, Scheda Madre Intel ATX, Slot DDR5, Nera",
+   "url": "https://www.amazon.it/dp/B0BQD58D96?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 61,
+   "discountPct": 30,
+   "publishedAt": "2026-12-18T16:49:09.783Z",
+   "checkedAt": "2026-12-18T16:49:09.783Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0BQD58D96.jpg"
+  },
   {
    "asin": "B0HK8CPTRS",
    "title": "Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1",
