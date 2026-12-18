@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T19:25:31+00:00",
+ "generatedAt": "2026-12-18T19:58:32+00:00",
  "offers": [
+  {
+   "asin": "B0F1Z5QHDL",
+   "title": "ASUS B850 MAX GAMING WIFI W, Scheda Madre AMD ATX, Slot DDR5, Bianca",
+   "url": "https://www.amazon.it/dp/B0F1Z5QHDL?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 31,
+   "discountPct": 15,
+   "publishedAt": "2026-12-18T19:55:49.826Z",
+   "checkedAt": "2026-12-18T19:55:49.826Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-18",
+   "image": "img/B0F1Z5QHDL.jpg"
+  },
   {
    "asin": "B0FR5BWWBS",
    "title": "SAMSUNG A176 GALAXY A17 5G (6.7'' - 8/256GB) BLACK",
