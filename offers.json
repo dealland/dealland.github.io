@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T07:48:01+00:00",
+ "generatedAt": "2026-12-18T08:05:01+00:00",
  "offers": [
+  {
+   "asin": "B0HHBN1JB8",
+   "title": "Fitbit Edge di Google: cassa argento lucido/cinturino grigio nebbia",
+   "url": "https://www.amazon.it/dp/B0HHBN1JB8?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 18,
+   "discountPct": 10,
+   "publishedAt": "2026-12-18T08:02:12.269Z",
+   "checkedAt": "2026-12-18T08:02:12.269Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0HHBN1JB8.jpg"
+  },
   {
    "asin": "B0FPCTBXWZ",
    "title": "Tablet 10 Pollici Android 15 con 30 GB RAM+2TB ROM Espansione, Widevine L1",
