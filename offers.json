@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T07:23:17+00:00",
+ "generatedAt": "2026-12-18T07:48:01+00:00",
  "offers": [
+  {
+   "asin": "B0FPCTBXWZ",
+   "title": "Tablet 10 Pollici Android 15 con 30 GB RAM+2TB ROM Espansione, Widevine L1",
+   "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 126,
+   "discountPct": 56,
+   "publishedAt": "2026-12-18T07:47:55.335Z",
+   "checkedAt": "2026-12-18T07:47:55.335Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0FPCTBXWZ.jpg"
+  },
   {
    "asin": "B0HFJ7NVPB",
    "title": "Soundcore Anker AeroClip 2, Auricolari open-ear con clip, chiamate nitide",
@@ -1141,10 +1159,10 @@
    "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 111,
+   "saving": 109,
    "discountPct": 50,
    "publishedAt": "2026-12-16T13:41:34.537Z",
-   "checkedAt": "2026-12-17T14:19:49.496Z",
+   "checkedAt": "2026-12-18T07:47:09.026Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
