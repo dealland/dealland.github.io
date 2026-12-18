@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-18T18:43:50+00:00",
+ "generatedAt": "2026-12-18T19:04:21+00:00",
  "offers": [
+  {
+   "asin": "B0FR5BWWBS",
+   "title": "SAMSUNG A176 GALAXY A17 5G (6.7'' - 8/256GB) BLACK",
+   "url": "https://www.amazon.it/dp/B0FR5BWWBS?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 114,
+   "discountPct": 39,
+   "publishedAt": "2026-12-18T19:01:50.886Z",
+   "checkedAt": "2026-12-18T19:01:50.886Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-18",
+   "image": "img/B0FR5BWWBS.jpg"
+  },
   {
    "asin": "B0C285H79V",
    "title": "Cooler Master MasterLiquid 240L Core ARGB Dissipatore a Liquido per CPU - Pompa Gen S a Doppia Camera, Radiatore Superiore e Ventole ARGB da 120 mm, Staffe LGA 1700 e AM5 - Bianco",
