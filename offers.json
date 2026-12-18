@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-18T18:22:49+00:00",
+ "generatedAt": "2026-12-18T18:27:01+00:00",
  "offers": [
+  {
+   "asin": "B0F2LCBKVN",
+   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Rosa floreale - Edizione limitata",
+   "url": "https://www.amazon.it/dp/B0F2LCBKVN?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 41,
+   "discountPct": 18,
+   "publishedAt": "2026-12-18T18:25:10.206Z",
+   "checkedAt": "2026-12-18T18:25:10.206Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0F2LCBKVN.jpg"
+  },
+  {
+   "asin": "B0CCZC9J1V",
+   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Bianco Fumo",
+   "url": "https://www.amazon.it/dp/B0CCZC9J1V?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 10,
+   "publishedAt": "2026-12-18T18:24:23.996Z",
+   "checkedAt": "2026-12-18T18:24:23.996Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0CCZC9J1V.jpg"
+  },
+  {
+   "asin": "B0CCZ26B5V",
+   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Nero",
+   "url": "https://www.amazon.it/dp/B0CCZ26B5V?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 22,
+   "discountPct": 10,
+   "publishedAt": "2026-12-18T18:23:31.640Z",
+   "checkedAt": "2026-12-18T18:23:31.640Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-18",
+   "image": "img/B0CCZ26B5V.jpg"
+  },
   {
    "asin": "B0GWM1FLFR",
    "title": "Turtle Beach Rematch Controller wireless: Mario Kart, Nintendo Switch 2",
