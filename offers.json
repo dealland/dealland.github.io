@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:19:01+00:00",
+ "generatedAt": "2026-12-18T22:23:21+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1339,10 +1339,10 @@
    "url": "https://www.amazon.it/dp/B0DZPCGF7T?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 44,
+   "saving": 43,
    "discountPct": 18,
    "publishedAt": "2026-12-17T08:17:03.689Z",
-   "checkedAt": "2026-12-18T01:18:52.356Z",
+   "checkedAt": "2026-12-18T22:20:07.346Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2116,7 +2116,7 @@
    "saving": 11,
    "discountPct": 14,
    "publishedAt": "2026-12-15T12:53:38.604Z",
-   "checkedAt": "2026-12-18T01:19:51.847Z",
+   "checkedAt": "2026-12-18T22:20:55.814Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2206,7 +2206,7 @@
    "saving": 17,
    "discountPct": 22,
    "publishedAt": "2026-12-15T11:09:38.878Z",
-   "checkedAt": "2026-12-18T01:17:54.665Z",
+   "checkedAt": "2026-12-18T22:19:08.412Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3391,10 +3391,10 @@
    "url": "https://www.amazon.it/dp/B0CL929HFX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.72,
-   "discountPct": 30,
+   "saving": 8.61,
+   "discountPct": 29,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-18T01:20:47.843Z",
+   "checkedAt": "2026-12-18T22:21:44.246Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
