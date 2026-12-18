@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:21:01+00:00",
+ "generatedAt": "2026-12-18T11:25:21+00:00",
  "offers": [
   {
    "asin": "B082QNL9ST",
@@ -2800,7 +2800,7 @@
    "saving": 25,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-17T20:19:44.783Z",
+   "checkedAt": "2026-12-18T11:25:18.721Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3258,24 +3258,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0H5X7KKVH.jpg"
-  },
-  {
-   "asin": "B0HJ5JXBS8",
-   "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
-   "url": "https://www.amazon.it/dp/B0HJ5JXBS8?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 18,
-   "discountPct": 37,
-   "publishedAt": "2026-12-06T11:07:18.464Z",
-   "checkedAt": "2026-12-17T16:20:03.060Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJ5JXBS8.jpg"
   },
   {
    "asin": "B0CWS6WV23",
