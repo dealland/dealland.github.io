@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T14:19:31+00:00",
+ "generatedAt": "2026-12-18T14:23:54+00:00",
  "offers": [
   {
    "asin": "B0FBH25WV3",
@@ -1537,10 +1537,10 @@
    "url": "https://www.amazon.it/dp/B0F74W8T7X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 63,
+   "saving": 62,
    "discountPct": 14,
    "publishedAt": "2026-12-16T10:12:25.573Z",
-   "checkedAt": "2026-12-17T18:21:56.745Z",
+   "checkedAt": "2026-12-18T14:22:20.315Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1555,10 +1555,10 @@
    "url": "https://www.amazon.it/dp/B0GDQWP2HB?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.13,
-   "discountPct": 18,
+   "saving": 5.97,
+   "discountPct": 17,
    "publishedAt": "2026-12-16T09:38:15.152Z",
-   "checkedAt": "2026-12-17T18:20:56.347Z",
+   "checkedAt": "2026-12-18T14:21:24.198Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2167,10 +2167,10 @@
    "url": "https://www.amazon.it/dp/B0H296H2HV?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 28,
+   "saving": 27,
    "discountPct": 14,
    "publishedAt": "2026-12-13T06:23:30.700Z",
-   "checkedAt": "2026-12-17T18:19:57.785Z",
+   "checkedAt": "2026-12-18T14:20:25.820Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2638,7 +2638,7 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-17T19:22:59.670Z",
+   "checkedAt": "2026-12-18T14:23:17.743Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2764,7 +2764,7 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-17T18:19:07.086Z",
+   "checkedAt": "2026-12-18T14:19:36.944Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
