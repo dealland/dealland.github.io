@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T01:19:28+00:00",
+ "generatedAt": "2026-12-18T01:23:31+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1486,7 +1486,7 @@
    "saving": 11,
    "discountPct": 14,
    "publishedAt": "2026-12-15T12:53:38.604Z",
-   "checkedAt": "2026-12-17T08:17:49.008Z",
+   "checkedAt": "2026-12-18T01:19:51.847Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2779,10 +2779,10 @@
    "url": "https://www.amazon.it/dp/B0CL929HFX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.8,
+   "saving": 8.72,
    "discountPct": 30,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-17T08:18:35.712Z",
+   "checkedAt": "2026-12-18T01:20:47.843Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -3138,11 +3138,11 @@
    "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
    "url": "https://www.amazon.it/dp/B0H5X7KKVH?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 450,
-   "discountPct": 36,
+   "referenceSource": "avg90",
+   "saving": 367,
+   "discountPct": 31,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-17T08:19:26.809Z",
+   "checkedAt": "2026-12-18T01:21:40.840Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
