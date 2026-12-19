@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:17:01+00:00",
+ "generatedAt": "2026-12-19T07:21:01+00:00",
  "offers": [
   {
    "asin": "B01N9EWE7M",
@@ -586,7 +586,7 @@
    "saving": 60,
    "discountPct": 25,
    "publishedAt": "2026-12-18T09:25:49.177Z",
-   "checkedAt": "2026-12-18T09:25:49.177Z",
+   "checkedAt": "2026-12-19T07:17:15.534Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1033,10 +1033,10 @@
    "url": "https://www.amazon.it/dp/B0GY8F68S5?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 60,
+   "saving": 59,
    "discountPct": 12,
    "publishedAt": "2026-12-17T14:55:20.672Z",
-   "checkedAt": "2026-12-18T10:16:19.525Z",
+   "checkedAt": "2026-12-19T07:18:59.193Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1051,10 +1051,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7,
+   "saving": 6.89,
    "discountPct": 19,
    "publishedAt": "2026-12-17T14:32:05.312Z",
-   "checkedAt": "2026-12-18T10:15:20.344Z",
+   "checkedAt": "2026-12-19T07:18:04.097Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1450,7 +1450,7 @@
    "saving": 40,
    "discountPct": 29,
    "publishedAt": "2026-12-16T20:26:58.417Z",
-   "checkedAt": "2026-12-18T10:18:02.587Z",
+   "checkedAt": "2026-12-19T07:19:57.933Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1609,10 +1609,10 @@
    "url": "https://www.amazon.it/dp/B0FS25DTXM?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 19,
+   "saving": 18,
    "discountPct": 32,
    "publishedAt": "2026-12-16T14:44:08.484Z",
-   "checkedAt": "2026-12-18T10:18:51.546Z",
+   "checkedAt": "2026-12-19T07:20:53.574Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
