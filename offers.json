@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:04:35+00:00",
+ "generatedAt": "2026-12-19T18:17:01+00:00",
  "offers": [
   {
    "asin": "B0FJGC5MYD",
@@ -2077,10 +2077,10 @@
    "url": "https://www.amazon.it/dp/B0HFK8R6RX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 6.12,
+   "saving": 6.05,
    "discountPct": 13,
    "publishedAt": "2026-12-16T12:04:16.607Z",
-   "checkedAt": "2026-12-18T18:19:47.907Z",
+   "checkedAt": "2026-12-19T18:15:14.560Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3024,24 +3024,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0DD3WC9MB.jpg"
-  },
-  {
-   "asin": "B09Y9FJDG9",
-   "title": "Fractal Design North Chalk White Tempered Glass Clear - Frontale in rovere - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
-   "url": "https://www.amazon.it/dp/B09Y9FJDG9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 25,
-   "discountPct": 16,
-   "publishedAt": "2026-12-10T16:29:13.814Z",
-   "checkedAt": "2026-12-18T18:20:44.645Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B09Y9FJDG9.jpg"
   },
   {
    "asin": "B0H498C4FS",
