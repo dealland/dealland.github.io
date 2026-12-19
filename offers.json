@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:17:12+00:00",
+ "generatedAt": "2026-12-19T12:21:21+00:00",
  "offers": [
   {
    "asin": "B0GZPGB2WB",
@@ -2095,10 +2095,10 @@
    "url": "https://www.amazon.it/dp/B0F74W8T7X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 62,
+   "saving": 61,
    "discountPct": 14,
    "publishedAt": "2026-12-16T10:12:25.573Z",
-   "checkedAt": "2026-12-18T14:22:20.315Z",
+   "checkedAt": "2026-12-19T12:20:14.442Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2113,10 +2113,10 @@
    "url": "https://www.amazon.it/dp/B0GDQWP2HB?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.97,
+   "saving": 5.75,
    "discountPct": 17,
    "publishedAt": "2026-12-16T09:38:15.152Z",
-   "checkedAt": "2026-12-18T14:21:24.198Z",
+   "checkedAt": "2026-12-19T12:19:14.962Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2702,24 +2702,6 @@
    "image": "img/B0GC55M6QT.jpg"
   },
   {
-   "asin": "B0H296H2HV",
-   "title": "Note 56 Plus Smartphone Android 16, 48GB+256GB/TF 2TB Cellulari, 50MP+8MP, 6150mAh Telefono Cellulare, 6.56\" 90Hz Octa-Core Telefoni, Face ID/4G Dual SIM/Widevine L1/NFC - Nero",
-   "url": "https://www.amazon.it/dp/B0H296H2HV?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 27,
-   "discountPct": 14,
-   "publishedAt": "2026-12-13T06:23:30.700Z",
-   "checkedAt": "2026-12-18T14:20:25.820Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H296H2HV.jpg"
-  },
-  {
    "asin": "B0H1RF5Q8Q",
    "title": "OPPO Reno16 F 5G Smartphone 8+256GB 6500mAh 120Hz 50MP, Pop White",
    "url": "https://www.amazon.it/dp/B0H1RF5Q8Q?tag=dealland02-21",
@@ -3160,7 +3142,7 @@
    "saving": 5.91,
    "discountPct": 14,
    "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-18T14:23:17.743Z",
+   "checkedAt": "2026-12-19T12:21:11.662Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3286,7 +3268,7 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-18T14:19:36.944Z",
+   "checkedAt": "2026-12-19T12:17:26.803Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
