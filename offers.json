@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:25:18+00:00",
+ "generatedAt": "2026-12-19T06:18:51+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -583,10 +583,10 @@
    "url": "https://www.amazon.it/dp/B0FCG1WFPY?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 20,
+   "saving": 19,
    "discountPct": 15,
    "publishedAt": "2026-12-18T08:58:19.746Z",
-   "checkedAt": "2026-12-18T08:58:19.746Z",
+   "checkedAt": "2026-12-19T06:17:08.614Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1087,10 +1087,10 @@
    "url": "https://www.amazon.it/dp/B09WPQQS8V?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.66,
+   "saving": 7.56,
    "discountPct": 33,
    "publishedAt": "2026-12-17T14:05:04.504Z",
-   "checkedAt": "2026-12-18T08:21:51.750Z",
+   "checkedAt": "2026-12-19T06:16:13.670Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1105,10 +1105,10 @@
    "url": "https://www.amazon.it/dp/B0HM35C1RB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 179,
+   "saving": 176,
    "discountPct": 11,
    "publishedAt": "2026-12-17T13:53:05.993Z",
-   "checkedAt": "2026-12-18T08:21:00.835Z",
+   "checkedAt": "2026-12-19T06:15:24.519Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3556,7 +3556,7 @@
    "saving": 300,
    "discountPct": 29,
    "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-18T09:15:18.799Z",
+   "checkedAt": "2026-12-19T06:18:09.504Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
