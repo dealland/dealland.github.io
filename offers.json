@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:21:01+00:00",
+ "generatedAt": "2026-12-19T20:25:20+00:00",
  "offers": [
   {
    "asin": "B0HMYZ9BD3",
@@ -1951,10 +1951,10 @@
    "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.68,
+   "saving": 9.51,
    "discountPct": 26,
    "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-18T20:19:49.480Z",
+   "checkedAt": "2026-12-19T20:21:28.800Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2782,7 +2782,7 @@
    "saving": 13,
    "discountPct": 17,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-18T20:21:38.969Z",
+   "checkedAt": "2026-12-19T20:23:14.066Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3798,24 +3798,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0G1MQVVGZ.jpg"
-  },
-  {
-   "asin": "B0GWMW2FLR",
-   "title": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B",
-   "url": "https://www.amazon.it/dp/B0GWMW2FLR?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 79,
-   "discountPct": 12,
-   "publishedAt": "2026-12-07T07:40:16.758Z",
-   "checkedAt": "2026-12-18T20:20:49.034Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GWMW2FLR.jpg"
   },
   {
    "asin": "B07RYKZ6NK",
