@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T09:21:38+00:00",
+ "generatedAt": "2026-12-19T09:25:52+00:00",
  "offers": [
+  {
+   "asin": "B0D3VJQW1F",
+   "title": "moto buds auricolari wireless ANC 50dB Dolby Atmos PANTONE Kiwi Green",
+   "url": "https://www.amazon.it/dp/B0D3VJQW1F?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 35,
+   "publishedAt": "2026-12-19T09:25:23.225Z",
+   "checkedAt": "2026-12-19T09:25:23.225Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-19",
+   "image": "img/B0D3VJQW1F.jpg"
+  },
   {
    "asin": "B0GTQWMVJF",
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Verde",
@@ -2962,7 +2980,7 @@
    "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-18T12:17:05.658Z",
+   "checkedAt": "2026-12-19T09:22:22.105Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
