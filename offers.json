@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:12:47+00:00",
+ "generatedAt": "2026-12-19T20:21:01+00:00",
  "offers": [
   {
    "asin": "B0HMYZ9BD3",
@@ -1982,24 +1982,6 @@
    "image": "img/B0H62MZ69L.jpg"
   },
   {
-   "asin": "B0F2FSTKM9",
-   "title": "Thrustmaster T98 Ferrari 296 GTB - Volante da Corsa e Pedaliera - PS5 e PC",
-   "url": "https://www.amazon.it/dp/B0F2FSTKM9?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 13,
-   "discountPct": 14,
-   "publishedAt": "2026-12-16T13:52:08.039Z",
-   "checkedAt": "2026-12-18T20:18:57.665Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0F2FSTKM9.jpg"
-  },
-  {
    "asin": "B0HJH82P5X",
    "title": "DMOAO Android 17 Tablet Bambini 10,1 Pollici, 30 GB RAM (TF 2 TB), Controllo Parentale, Octa-Core, Bluetooth 5.1, Widevine L1, WiFi 6, Tablet con Custodia EVA + Anello Girevole 360°, Rosa",
    "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
@@ -2023,10 +2005,10 @@
    "url": "https://www.amazon.it/dp/B0GQB5KHWM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.94,
-   "discountPct": 29,
+   "saving": 5.85,
+   "discountPct": 28,
    "publishedAt": "2026-12-16T13:35:37.263Z",
-   "checkedAt": "2026-12-18T20:18:07.377Z",
+   "checkedAt": "2026-12-19T20:19:47.706Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -2492,9 +2474,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 34,
-   "discountPct": 12,
+   "discountPct": 11,
    "publishedAt": "2026-12-15T10:22:23.506Z",
-   "checkedAt": "2026-12-18T20:15:20.643Z",
+   "checkedAt": "2026-12-19T20:16:55.530Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3386,24 +3368,6 @@
    "image": "img/B0GWN2QK2Q.jpg"
   },
   {
-   "asin": "B0GVRB5HS2",
-   "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
-   "url": "https://www.amazon.it/dp/B0GVRB5HS2?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 3.25,
-   "discountPct": 10,
-   "publishedAt": "2026-12-08T06:15:21.799Z",
-   "checkedAt": "2026-12-18T20:16:14.938Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GVRB5HS2.jpg"
-  },
-  {
    "asin": "B0DCW7JKGF",
    "title": "SanDisk 256GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
    "url": "https://www.amazon.it/dp/B0DCW7JKGF?tag=dealland02-21",
@@ -3931,10 +3895,10 @@
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 33,
+   "saving": 32,
    "discountPct": 11,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-18T20:17:12.628Z",
+   "checkedAt": "2026-12-19T20:18:42.674Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
