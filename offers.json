@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T10:24:31+00:00",
+ "generatedAt": "2026-12-19T10:28:39+00:00",
  "offers": [
+  {
+   "asin": "B0BYMYZ1FP",
+   "title": "NZXT F120 RGB Core - Ventola PC RGB su Hub 120mm - Nero",
+   "url": "https://www.amazon.it/dp/B0BYMYZ1FP?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 10,
+   "discountPct": 51,
+   "publishedAt": "2026-12-19T10:25:53.056Z",
+   "checkedAt": "2026-12-19T10:25:53.056Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-19",
+   "image": "img/B0BYMYZ1FP.jpg"
+  },
   {
    "asin": "B0D3VJQW1F",
    "title": "moto buds auricolari wireless ANC 50dB Dolby Atmos PANTONE Kiwi Green",
