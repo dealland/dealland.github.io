@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:17:01+00:00",
+ "generatedAt": "2026-12-19T18:21:05+00:00",
  "offers": [
   {
    "asin": "B0FJGC5MYD",
@@ -416,33 +416,15 @@
    "image": "img/B0F1Z5QHDL.jpg"
   },
   {
-   "asin": "B0C285H79V",
-   "title": "Cooler Master MasterLiquid 240L Core ARGB Dissipatore a Liquido per CPU - Pompa Gen S a Doppia Camera, Radiatore Superiore e Ventole ARGB da 120 mm, Staffe LGA 1700 e AM5 - Bianco",
-   "url": "https://www.amazon.it/dp/B0C285H79V?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 13,
-   "discountPct": 26,
-   "publishedAt": "2026-12-18T18:39:50.480Z",
-   "checkedAt": "2026-12-18T18:39:50.480Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0C285H79V.jpg"
-  },
-  {
    "asin": "B0F2LCBKVN",
    "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Rosa floreale - Edizione limitata",
    "url": "https://www.amazon.it/dp/B0F2LCBKVN?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 41,
+   "saving": 40,
    "discountPct": 18,
    "publishedAt": "2026-12-18T18:25:10.206Z",
-   "checkedAt": "2026-12-18T18:25:10.206Z",
+   "checkedAt": "2026-12-19T18:19:24.600Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -460,7 +442,7 @@
    "saving": 20,
    "discountPct": 10,
    "publishedAt": "2026-12-18T18:24:23.996Z",
-   "checkedAt": "2026-12-18T18:24:23.996Z",
+   "checkedAt": "2026-12-19T18:18:35.741Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -475,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0CCZ26B5V?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 22,
-   "discountPct": 10,
+   "saving": 27,
+   "discountPct": 13,
    "publishedAt": "2026-12-18T18:23:31.640Z",
-   "checkedAt": "2026-12-18T18:23:31.640Z",
+   "checkedAt": "2026-12-19T18:17:48.595Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3448,7 +3430,7 @@
    "saving": 6,
    "discountPct": 13,
    "publishedAt": "2026-12-07T17:49:46.584Z",
-   "checkedAt": "2026-12-18T18:21:40.199Z",
+   "checkedAt": "2026-12-19T18:17:03.494Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
