@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T16:27:47+00:00",
+ "generatedAt": "2026-12-19T17:18:04+00:00",
  "offers": [
+  {
+   "asin": "B01L1IIF1A",
+   "title": "Sennheiser Cuffie posteriori chiuse HD 569 - nere",
+   "url": "https://www.amazon.it/dp/B01L1IIF1A?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 43,
+   "discountPct": 30,
+   "publishedAt": "2026-12-19T17:17:21.569Z",
+   "checkedAt": "2026-12-19T17:17:21.569Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B01L1IIF1A.jpg"
+  },
   {
    "asin": "B07RBMXVG2",
    "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
@@ -478,7 +496,7 @@
    "saving": 28,
    "discountPct": 22,
    "publishedAt": "2026-12-18T17:57:09.630Z",
-   "checkedAt": "2026-12-18T17:57:09.630Z",
+   "checkedAt": "2026-12-19T17:16:17.213Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -494,9 +512,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 30,
+   "discountPct": 29,
    "publishedAt": "2026-12-18T17:56:15.848Z",
-   "checkedAt": "2026-12-18T17:56:15.848Z",
+   "checkedAt": "2026-12-19T17:15:14.695Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
