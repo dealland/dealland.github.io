@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:11:42+00:00",
+ "generatedAt": "2026-12-19T13:15:43+00:00",
  "offers": [
   {
    "asin": "B0DK3V1WJW",
@@ -612,24 +612,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-18",
    "image": "img/B0002QLDLC.jpg"
-  },
-  {
-   "asin": "B0GZ46FTVD",
-   "title": "Eastpak Out of Office Zaino 27L (44 x 29,5 x 22 cm), scomparto laptop 13–15”, zaino scuola e lavoro resistente e idrorepellente con spallacci imbottiti - KONTRAST KHAKI YELLOW",
-   "url": "https://www.amazon.it/dp/B0GZ46FTVD?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 9.2,
-   "discountPct": 21,
-   "publishedAt": "2026-12-18T15:09:18.939Z",
-   "checkedAt": "2026-12-18T15:09:18.939Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B0GZ46FTVD.jpg"
   },
   {
    "asin": "B0HN1XSZJW",
@@ -2944,7 +2926,7 @@
    "saving": 98,
    "discountPct": 16,
    "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-19T04:21:24.657Z",
+   "checkedAt": "2026-12-19T13:14:22.710Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
