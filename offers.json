@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T18:25:11+00:00",
+ "generatedAt": "2026-12-19T18:37:35+00:00",
  "offers": [
+  {
+   "asin": "B0GDWJV1TG",
+   "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
+   "url": "https://www.amazon.it/dp/B0GDWJV1TG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 11,
+   "publishedAt": "2026-12-19T18:34:48.257Z",
+   "checkedAt": "2026-12-19T18:34:48.257Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-19",
+   "image": "img/B0GDWJV1TG.jpg"
+  },
   {
    "asin": "B0FJGC5MYD",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Viola ametista",
