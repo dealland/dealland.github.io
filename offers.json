@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T07:25:01+00:00",
+ "generatedAt": "2026-12-19T07:33:37+00:00",
  "offers": [
+  {
+   "asin": "B0H4LZDPPC",
+   "title": "OPPO Enco Air5 Auricolari BT 6.1 52dB ANC 12mm 54h, Midnight Black",
+   "url": "https://www.amazon.it/dp/B0H4LZDPPC?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 5,
+   "discountPct": 11,
+   "publishedAt": "2026-12-19T07:31:24.140Z",
+   "checkedAt": "2026-12-19T07:31:24.140Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B0H4LZDPPC.jpg"
+  },
   {
    "asin": "B01N9EWE7M",
    "title": "iiyama DS3001C-B1 Staffa per Monitor Singolo, Braccio con Molla a Gas, per Monitor Fino a 27 Pollici, Fino a 5kg, Nero",
