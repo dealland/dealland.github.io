@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T09:00:52+00:00",
+ "generatedAt": "2026-12-19T09:09:14+00:00",
  "offers": [
+  {
+   "asin": "B0BMW3FDZC",
+   "title": "JVC, Cuffie Bluetooth HA-Z37W, Cuffie Wireless On Ear con Deep Bass, 3 Modalità Audio, Funzione Multi Point, Compatibili con Assistenti Vocali, 35 Ore di Riproduzione, Blu",
+   "url": "https://www.amazon.it/dp/B0BMW3FDZC?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 6.17,
+   "discountPct": 24,
+   "publishedAt": "2026-12-19T09:08:23.804Z",
+   "checkedAt": "2026-12-19T09:08:23.804Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B0BMW3FDZC.jpg"
+  },
   {
    "asin": "B00352YBB4",
    "title": "TP-Link TL-SM321A Modulo SFP Mini-GBIC Monomodale, Bidirezionale 1000 Base-BX10-D LC, Colore Argento",
