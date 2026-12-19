@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T20:25:20+00:00",
+ "generatedAt": "2026-12-19T20:29:23+00:00",
  "offers": [
+  {
+   "asin": "B0HJWBF3NM",
+   "title": "DMOAO Tablet Android 17 10 Pollici con 30 GB RAM, Gemini AI, Widevine L1",
+   "url": "https://www.amazon.it/dp/B0HJWBF3NM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 88,
+   "discountPct": 45,
+   "publishedAt": "2026-12-19T20:25:46.421Z",
+   "checkedAt": "2026-12-19T20:25:46.421Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B0HJWBF3NM.jpg"
+  },
   {
    "asin": "B0HMYZ9BD3",
    "title": "Smartwatch Bambini 4G con Videochiamata e GPS, SOS, Impermeabile, Messaggi Vocali, Modalità Scuola, Controllo Genitori, Sveglia, Foto, Calcolatrice, Calendario – Regalo per Bambini 4-15 Anni",
@@ -1468,7 +1486,7 @@
    "saving": 12,
    "discountPct": 23,
    "publishedAt": "2026-12-17T12:02:34.922Z",
-   "checkedAt": "2026-12-19T03:19:53.580Z",
+   "checkedAt": "2026-12-19T20:26:46.470Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
