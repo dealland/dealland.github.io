@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T09:13:23+00:00",
+ "generatedAt": "2026-12-19T09:17:33+00:00",
  "offers": [
+  {
+   "asin": "B0GTQWMVJF",
+   "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Verde",
+   "url": "https://www.amazon.it/dp/B0GTQWMVJF?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30+avg90",
+   "saving": 68,
+   "discountPct": 43,
+   "publishedAt": "2026-12-19T09:14:22.639Z",
+   "checkedAt": "2026-12-19T09:14:22.639Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-16",
+   "image": "img/B0GTQWMVJF.jpg"
+  },
   {
    "asin": "B0BDTW25YL",
    "title": "HEAPHONES Pro",
@@ -2504,24 +2522,6 @@
    "image": "img/B0CFFD1SZ1.jpg"
   },
   {
-   "asin": "B0GTQWMVJF",
-   "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Verde",
-   "url": "https://www.amazon.it/dp/B0GTQWMVJF?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 20,
-   "discountPct": 13,
-   "publishedAt": "2026-12-14T10:05:59.161Z",
-   "checkedAt": "2026-12-19T04:22:25.430Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GTQWMVJF.jpg"
-  },
-  {
    "asin": "B0DDQJLVJW",
    "title": "SanDisk 64GB Phone Drive chiavetta USB per iPhone/iPad, PC e Mac (2-in-1 archiviazione iPhone, con connettori Lightning e USB-C Backup Automatico, Protezione Tramite Password) Metallic Sky",
    "url": "https://www.amazon.it/dp/B0DDQJLVJW?tag=dealland02-21",
@@ -3268,7 +3268,7 @@
    "saving": 100,
    "discountPct": 11,
    "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-18T11:20:14.280Z",
+   "checkedAt": "2026-12-19T09:16:30.192Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -3340,7 +3340,7 @@
    "saving": 25,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-18T11:25:18.721Z",
+   "checkedAt": "2026-12-19T09:17:21.473Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3412,7 +3412,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-18T11:19:19.584Z",
+   "checkedAt": "2026-12-19T09:15:27.723Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
