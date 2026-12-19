@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:41:40+00:00",
+ "generatedAt": "2026-12-19T21:18:54+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -709,10 +709,10 @@
    "url": "https://www.amazon.it/dp/B0HMJ2RBRH?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 49,
-   "discountPct": 66,
+   "saving": 48,
+   "discountPct": 65,
    "publishedAt": "2026-12-18T14:32:53.598Z",
-   "checkedAt": "2026-12-18T20:31:15.850Z",
+   "checkedAt": "2026-12-19T21:18:03.681Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -907,10 +907,10 @@
    "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 125,
-   "discountPct": 56,
+   "saving": 123,
+   "discountPct": 55,
    "publishedAt": "2026-12-18T07:47:55.335Z",
-   "checkedAt": "2026-12-18T20:30:19.508Z",
+   "checkedAt": "2026-12-19T21:17:12.172Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2998,7 +2998,7 @@
    "saving": 6.44,
    "discountPct": 15,
    "publishedAt": "2026-12-10T16:45:11.429Z",
-   "checkedAt": "2026-12-18T20:22:48.846Z",
+   "checkedAt": "2026-12-19T21:15:23.154Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -3232,7 +3232,7 @@
    "saving": 9.11,
    "discountPct": 19,
    "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-18T20:23:49.223Z",
+   "checkedAt": "2026-12-19T21:16:17.498Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
