@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T08:44:01+00:00",
+ "generatedAt": "2026-12-19T09:00:52+00:00",
  "offers": [
+  {
+   "asin": "B00352YBB4",
+   "title": "TP-Link TL-SM321A Modulo SFP Mini-GBIC Monomodale, Bidirezionale 1000 Base-BX10-D LC, Colore Argento",
+   "url": "https://www.amazon.it/dp/B00352YBB4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 6.01,
+   "discountPct": 19,
+   "publishedAt": "2026-12-19T08:57:23.577Z",
+   "checkedAt": "2026-12-19T08:57:23.577Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-19",
+   "image": "img/B00352YBB4.jpg"
+  },
   {
    "asin": "B0DTTYLFJL",
    "title": "DJI Osmo 360 Combo Adventure, Camera 360",
