@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:19:12+00:00",
+ "generatedAt": "2026-12-19T00:23:42+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1375,10 +1375,10 @@
    "url": "https://www.amazon.it/dp/B09YCC3ZPM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 3.99,
+   "saving": 3.97,
    "discountPct": 18,
    "publishedAt": "2026-12-17T00:15:00.367Z",
-   "checkedAt": "2026-12-18T14:18:32.769Z",
+   "checkedAt": "2026-12-19T00:20:00.478Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1576,7 +1576,7 @@
    "saving": 13,
    "discountPct": 11,
    "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-18T03:20:28.679Z",
+   "checkedAt": "2026-12-19T00:21:52.383Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2962,7 +2962,7 @@
    "saving": 36,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-18T03:19:34.098Z",
+   "checkedAt": "2026-12-19T00:20:58.592Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3394,7 +3394,7 @@
    "saving": 6.25,
    "discountPct": 21,
    "publishedAt": "2026-12-07T14:07:37.822Z",
-   "checkedAt": "2026-12-18T04:15:16.542Z",
+   "checkedAt": "2026-12-19T00:22:48.698Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
