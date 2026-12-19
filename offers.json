@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:19:32+00:00",
+ "generatedAt": "2026-12-19T16:23:32+00:00",
  "offers": [
   {
    "asin": "B07RBMXVG2",
@@ -1068,11 +1068,11 @@
    "title": "ASUS Vivobook 15 M1502UA#B09BZBCKZ1 |Notebook con display 15.6\" FHD IPS 60Hz | AMD Ryzen™ 5 125 | RAM 16GB | 512GB SSD | WIN11 HOME| BLUE",
    "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 320,
-   "discountPct": 36,
+   "referenceSource": "avg90",
+   "saving": 299,
+   "discountPct": 34,
    "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-18T17:21:49.641Z",
+   "checkedAt": "2026-12-19T16:21:04.360Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1537,10 +1537,10 @@
    "url": "https://www.amazon.it/dp/B0HKS86B2Z?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 98,
-   "discountPct": 50,
+   "saving": 96,
+   "discountPct": 49,
    "publishedAt": "2026-12-17T08:51:01.589Z",
-   "checkedAt": "2026-12-18T17:20:49.333Z",
+   "checkedAt": "2026-12-19T16:20:12.427Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2224,7 +2224,7 @@
    "saving": 293,
    "discountPct": 32,
    "publishedAt": "2026-12-15T16:18:01.112Z",
-   "checkedAt": "2026-12-19T09:20:30.577Z",
+   "checkedAt": "2026-12-19T16:21:59.867Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3484,7 +3484,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-19T09:15:27.723Z",
+   "checkedAt": "2026-12-19T16:23:02.451Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
