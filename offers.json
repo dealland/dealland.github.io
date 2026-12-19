@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T08:23:01+00:00",
+ "generatedAt": "2026-12-19T08:44:01+00:00",
  "offers": [
+  {
+   "asin": "B0DTTYLFJL",
+   "title": "DJI Osmo 360 Combo Adventure, Camera 360",
+   "url": "https://www.amazon.it/dp/B0DTTYLFJL?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 45,
+   "discountPct": 10,
+   "publishedAt": "2026-12-19T08:41:25.694Z",
+   "checkedAt": "2026-12-19T08:41:25.694Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-19",
+   "image": "img/B0DTTYLFJL.jpg"
+  },
   {
    "asin": "B0H4LZDPPC",
    "title": "OPPO Enco Air5 Auricolari BT 6.1 52dB ANC 12mm 54h, Midnight Black",
