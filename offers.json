@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T15:58:33+00:00",
+ "generatedAt": "2026-12-19T16:19:32+00:00",
  "offers": [
   {
    "asin": "B07RBMXVG2",
@@ -522,24 +522,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-18",
    "image": "img/B0H7K2HNQZ.jpg"
-  },
-  {
-   "asin": "B0DT1CNFQV",
-   "title": "Motorola Razr 50 Ultra (12/512 GB, AI, display esterno 4.0’’ pOLED, interno 6.9\" pOLED, 50+50MP, IPX8, Qualcomm Snapdragon 8s Gen 3, 4000mAh, 45W, wireless 15W, 5G, Dual SIM, Android 14), Peach Fuzz",
-   "url": "https://www.amazon.it/dp/B0DT1CNFQV?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 99,
-   "discountPct": 11,
-   "publishedAt": "2026-12-18T17:01:43.918Z",
-   "checkedAt": "2026-12-18T17:01:43.918Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B0DT1CNFQV.jpg"
   },
   {
    "asin": "B0D362TD16",
@@ -1915,10 +1897,10 @@
    "url": "https://www.amazon.it/dp/B0H62MZ69L?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 181,
+   "saving": 176,
    "discountPct": 22,
    "publishedAt": "2026-12-16T14:04:29.603Z",
-   "checkedAt": "2026-12-18T17:05:18.730Z",
+   "checkedAt": "2026-12-19T16:16:08.556Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2440,7 +2422,7 @@
    "saving": 10,
    "discountPct": 11,
    "publishedAt": "2026-12-15T11:05:04.452Z",
-   "checkedAt": "2026-12-18T17:18:59.895Z",
+   "checkedAt": "2026-12-19T16:19:07.356Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2728,7 +2710,7 @@
    "saving": 25,
    "discountPct": 10,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-18T17:15:21.076Z",
+   "checkedAt": "2026-12-19T16:17:00.718Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3157,10 +3139,10 @@
    "url": "https://www.amazon.it/dp/B0HBZ4DSLC?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 39,
+   "saving": 38,
    "discountPct": 30,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-18T17:16:13.543Z",
+   "checkedAt": "2026-12-19T16:18:04.373Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
