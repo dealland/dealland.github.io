@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T18:00:22+00:00",
+ "generatedAt": "2026-12-19T18:04:35+00:00",
  "offers": [
+  {
+   "asin": "B0FJGC5MYD",
+   "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Viola ametista",
+   "url": "https://www.amazon.it/dp/B0FJGC5MYD?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 17,
+   "publishedAt": "2026-12-19T18:02:15.382Z",
+   "checkedAt": "2026-12-19T18:02:15.382Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B0FJGC5MYD.jpg"
+  },
   {
    "asin": "B0GQDDL8D7",
    "title": "Hisense 85E8S Smart TV 85\" ULED MiniLED Ultra HD 4K 144Hz HDR Dolby Vision",
