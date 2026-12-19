@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:37:38+00:00",
+ "generatedAt": "2026-12-19T20:41:40+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -100,7 +100,7 @@
    "saving": 250,
    "discountPct": 17,
    "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-19T17:57:09.526Z",
+   "checkedAt": "2026-12-19T20:40:22.837Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -162,24 +162,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-19",
    "image": "img/B07NX81YF3.jpg"
-  },
-  {
-   "asin": "B0BXH1V287",
-   "title": "SanDisk Extreme PRO 256GB scheda SDXC, SD Card, V60, UHS-II, fino a 280 MB/s, 6K, 4K UHD, V60, UHS-II, Class 10, U3, software di recupero file RescuePro Deluxe",
-   "url": "https://www.amazon.it/dp/B0BXH1V287?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 69,
-   "discountPct": 24,
-   "publishedAt": "2026-12-19T13:58:24.026Z",
-   "checkedAt": "2026-12-19T13:58:24.026Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0BXH1V287.jpg"
   },
   {
    "asin": "B0DK3V1WJW",
@@ -324,24 +306,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0GTQWMVJF.jpg"
-  },
-  {
-   "asin": "B0BDTW25YL",
-   "title": "HEAPHONES Pro",
-   "url": "https://www.amazon.it/dp/B0BDTW25YL?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 18,
-   "discountPct": 35,
-   "publishedAt": "2026-12-19T09:09:20.680Z",
-   "checkedAt": "2026-12-19T09:09:20.680Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-19",
-   "image": "img/B0BDTW25YL.jpg"
   },
   {
    "asin": "B0BMW3FDZC",
