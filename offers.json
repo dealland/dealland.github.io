@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:16:01+00:00",
+ "generatedAt": "2026-12-19T10:20:10+00:00",
  "offers": [
   {
    "asin": "B0D3VJQW1F",
@@ -632,24 +632,6 @@
    "image": "img/B0CG6LMQHH.jpg"
   },
   {
-   "asin": "B0HJX72N6B",
-   "title": "POCO X8, Smartphone 6+128GB, Nero, Batteria 8340mAh, HyperCharge 67W",
-   "url": "https://www.amazon.it/dp/B0HJX72N6B?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 90,
-   "discountPct": 24,
-   "publishedAt": "2026-12-18T12:20:08.342Z",
-   "checkedAt": "2026-12-18T12:20:08.342Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0HJX72N6B.jpg"
-  },
-  {
    "asin": "B0DS4141DJ",
    "title": "Polaroid - Now Generazione 3 - Fotocamera istantanea - Nero (9154)",
    "url": "https://www.amazon.it/dp/B0DS4141DJ?tag=dealland02-21",
@@ -1087,10 +1069,10 @@
    "url": "https://www.amazon.it/dp/B0CVLH4T52?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 153,
+   "saving": 151,
    "discountPct": 18,
    "publishedAt": "2026-12-17T17:17:07.743Z",
-   "checkedAt": "2026-12-18T12:22:53.217Z",
+   "checkedAt": "2026-12-19T10:20:08.901Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -3034,7 +3016,7 @@
    "saving": 14,
    "discountPct": 15,
    "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-18T12:21:03.783Z",
+   "checkedAt": "2026-12-19T10:18:10.119Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3322,7 +3304,7 @@
    "saving": 21,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-18T12:22:06.200Z",
+   "checkedAt": "2026-12-19T10:19:05.557Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3574,7 +3556,7 @@
    "saving": 4,
    "discountPct": 14,
    "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-18T12:19:04.828Z",
+   "checkedAt": "2026-12-19T10:16:18.329Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
