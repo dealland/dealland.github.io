@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:16:59+00:00",
+ "generatedAt": "2026-12-19T02:21:01+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -673,10 +673,10 @@
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 29,
+   "saving": 28,
    "discountPct": 16,
    "publishedAt": "2026-12-18T05:19:44.356Z",
-   "checkedAt": "2026-12-18T05:19:44.356Z",
+   "checkedAt": "2026-12-19T02:18:27.923Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1504,7 +1504,7 @@
    "saving": 22,
    "discountPct": 10,
    "publishedAt": "2026-12-16T18:45:37.415Z",
-   "checkedAt": "2026-12-18T05:22:23.508Z",
+   "checkedAt": "2026-12-19T02:20:59.783Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1519,10 +1519,10 @@
    "url": "https://www.amazon.it/dp/B0GSRBJYR4?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 46,
+   "saving": 45,
    "discountPct": 14,
    "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-18T05:21:34.386Z",
+   "checkedAt": "2026-12-19T02:20:03.734Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1537,10 +1537,10 @@
    "url": "https://www.amazon.it/dp/B0FQNWDYMS?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 64,
-   "discountPct": 17,
+   "saving": 63,
+   "discountPct": 16,
    "publishedAt": "2026-12-16T18:34:38.407Z",
-   "checkedAt": "2026-12-18T05:18:52.812Z",
+   "checkedAt": "2026-12-19T02:17:23.445Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2347,10 +2347,10 @@
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.88,
+   "saving": 6.8,
    "discountPct": 23,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-18T05:20:38.308Z",
+   "checkedAt": "2026-12-19T02:19:14.765Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
