@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:01:02+00:00",
+ "generatedAt": "2026-12-19T14:17:55+00:00",
  "offers": [
   {
    "asin": "B0BXH1V287",
@@ -576,24 +576,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-18",
    "image": "img/B00VIM9VQ8.jpg"
-  },
-  {
-   "asin": "B0FCDNWDGK",
-   "title": "ANNO 117 Pax Romana PS5",
-   "url": "https://www.amazon.it/dp/B0FCDNWDGK?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 3.91,
-   "discountPct": 15,
-   "publishedAt": "2026-12-18T15:30:49.139Z",
-   "checkedAt": "2026-12-18T15:30:49.139Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B0FCDNWDGK.jpg"
   },
   {
    "asin": "B001NTFCS2",
@@ -2728,7 +2710,7 @@
    "saving": 45,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-19T11:23:31.805Z",
+   "checkedAt": "2026-12-19T14:15:22.959Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2854,7 +2836,7 @@
    "saving": 50,
    "discountPct": 11,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-18T15:23:37.150Z",
+   "checkedAt": "2026-12-19T14:16:21.214Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
