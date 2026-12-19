@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T06:23:01+00:00",
+ "generatedAt": "2026-12-19T06:27:35+00:00",
  "offers": [
+  {
+   "asin": "B01N9EWE7M",
+   "title": "iiyama DS3001C-B1 Staffa per Monitor Singolo, Braccio con Molla a Gas, per Monitor Fino a 27 Pollici, Fino a 5kg, Nero",
+   "url": "https://www.amazon.it/dp/B01N9EWE7M?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 9.78,
+   "discountPct": 35,
+   "publishedAt": "2026-12-19T06:25:22.509Z",
+   "checkedAt": "2026-12-19T06:25:22.509Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-19",
+   "image": "img/B01N9EWE7M.jpg"
+  },
   {
    "asin": "B0HBKJQGZL",
    "title": "NBA 2K27",
