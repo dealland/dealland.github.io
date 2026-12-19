@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T11:39:33+00:00",
+ "generatedAt": "2026-12-19T11:47:56+00:00",
  "offers": [
+  {
+   "asin": "B07W4DHRV2",
+   "title": "Logitech MX Keys S Combo Tastiera e Mouse Wireless con Palm Rest,ITA QWERTY",
+   "url": "https://www.amazon.it/dp/B07W4DHRV2?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 23,
+   "discountPct": 12,
+   "publishedAt": "2026-12-19T11:47:03.934Z",
+   "checkedAt": "2026-12-19T11:47:03.934Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-19",
+   "image": "img/B07W4DHRV2.jpg"
+  },
   {
    "asin": "B0BX98STTD",
    "title": "Lexar Scheda Micro SD 128 GB microSDXC UHS-I con Adattatore SD",
