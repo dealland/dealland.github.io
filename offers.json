@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T12:46:02+00:00",
+ "generatedAt": "2026-12-19T13:11:42+00:00",
  "offers": [
+  {
+   "asin": "B0DK3V1WJW",
+   "title": "JBL Tune Beam 2, Auricolari Wireless con Cancellazione del Rumore, Turchese",
+   "url": "https://www.amazon.it/dp/B0DK3V1WJW?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 22,
+   "publishedAt": "2026-12-19T13:08:23.859Z",
+   "checkedAt": "2026-12-19T13:08:23.859Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-19",
+   "image": "img/B0DK3V1WJW.jpg"
+  },
   {
    "asin": "B0HN1WC19Z",
    "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
