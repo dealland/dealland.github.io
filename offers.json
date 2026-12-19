@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:25:11+00:00",
+ "generatedAt": "2026-12-19T23:19:11+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -1576,7 +1576,7 @@
    "saving": 43,
    "discountPct": 18,
    "publishedAt": "2026-12-17T08:17:03.689Z",
-   "checkedAt": "2026-12-18T22:20:07.346Z",
+   "checkedAt": "2026-12-19T23:18:59.224Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1825,10 +1825,10 @@
    "url": "https://www.amazon.it/dp/B0DMWSJHBL?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.87,
-   "discountPct": 22,
+   "saving": 6.77,
+   "discountPct": 21,
    "publishedAt": "2026-12-16T15:38:32.922Z",
-   "checkedAt": "2026-12-18T22:17:18.839Z",
+   "checkedAt": "2026-12-19T23:18:09.080Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2332,7 +2332,7 @@
    "saving": 38,
    "discountPct": 13,
    "publishedAt": "2026-12-15T12:24:33.196Z",
-   "checkedAt": "2026-12-18T22:16:19.570Z",
+   "checkedAt": "2026-12-19T23:17:13.799Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3224,24 +3224,6 @@
    "image": "img/B0F8B3Y9TS.jpg"
   },
   {
-   "asin": "B0F24Q8X73",
-   "title": "Fossil - Orologio da uomo Fossil Everett a 3 lancette, cassa 42 mm, movimento al quarzo, cinturino in acciaio inossidabile",
-   "url": "https://www.amazon.it/dp/B0F24Q8X73?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 27,
-   "discountPct": 25,
-   "publishedAt": "2026-12-08T16:39:02.080Z",
-   "checkedAt": "2026-12-18T21:21:53.309Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0F24Q8X73.jpg"
-  },
-  {
    "asin": "B076B3Q8JR",
    "title": "Amazon Basics Supporto per monitor doppio, in acciaio, con staffa a braccio con altezza regolabile, rotazione di 360 gradi, inclinazione dello schermo e organizer per cavi, Nero",
    "url": "https://www.amazon.it/dp/B076B3Q8JR?tag=dealland02-21",
@@ -3502,7 +3484,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-18T22:15:18.814Z",
+   "checkedAt": "2026-12-19T23:16:22.546Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
