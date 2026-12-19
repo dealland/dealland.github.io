@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:18:54+00:00",
+ "generatedAt": "2026-12-19T21:23:01+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -416,24 +416,6 @@
    "image": "img/B0HBKJQGZL.jpg"
   },
   {
-   "asin": "B0776YHCJM",
-   "title": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition per PC",
-   "url": "https://www.amazon.it/dp/B0776YHCJM?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 83,
-   "discountPct": 28,
-   "publishedAt": "2026-12-18T20:06:21.625Z",
-   "checkedAt": "2026-12-18T20:34:55.624Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B0776YHCJM.jpg"
-  },
-  {
    "asin": "B0F1Z5QHDL",
    "title": "ASUS B850 MAX GAMING WIFI W, Scheda Madre AMD ATX, Slot DDR5, Bianca",
    "url": "https://www.amazon.it/dp/B0F1Z5QHDL?tag=dealland02-21",
@@ -532,7 +514,7 @@
    "saving": 42,
    "discountPct": 38,
    "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-18T20:34:03.582Z",
+   "checkedAt": "2026-12-19T21:19:55.364Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -817,10 +799,10 @@
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 187,
+   "saving": 183,
    "discountPct": 23,
    "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-18T20:36:49.540Z",
+   "checkedAt": "2026-12-19T21:21:40.611Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -828,24 +810,6 @@
    "photo": "stock",
    "photoDay": "2026-12-18",
    "image": "img/B0H62NRX69.jpg"
-  },
-  {
-   "asin": "B082QNL9ST",
-   "title": "Apc By Schneider Electric Back Ups Es Be850G2 It Gruppo Di Continuità 850 Va, 8 Uscite Protette Da Sovratensioni, 2 Porte Di Ricarica Usb, 520 W, Nero, 850 VA, 520 W",
-   "url": "https://www.amazon.it/dp/B082QNL9ST?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 63,
-   "discountPct": 39,
-   "publishedAt": "2026-12-18T10:20:53.176Z",
-   "checkedAt": "2026-12-18T20:33:17.907Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B082QNL9ST.jpg"
   },
   {
    "asin": "B0DPHFJNQB",
