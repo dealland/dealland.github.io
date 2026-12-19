@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T09:09:14+00:00",
+ "generatedAt": "2026-12-19T09:13:23+00:00",
  "offers": [
+  {
+   "asin": "B0BDTW25YL",
+   "title": "HEAPHONES Pro",
+   "url": "https://www.amazon.it/dp/B0BDTW25YL?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 18,
+   "discountPct": 35,
+   "publishedAt": "2026-12-19T09:09:20.680Z",
+   "checkedAt": "2026-12-19T09:09:20.680Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-19",
+   "image": "img/B0BDTW25YL.jpg"
+  },
   {
    "asin": "B0BMW3FDZC",
    "title": "JVC, Cuffie Bluetooth HA-Z37W, Cuffie Wireless On Ear con Deep Bass, 3 Modalità Audio, Funzione Multi Point, Compatibili con Assistenti Vocali, 35 Ore di Riproduzione, Blu",
