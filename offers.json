@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:22:01+00:00",
+ "generatedAt": "2026-12-19T14:26:11+00:00",
  "offers": [
   {
    "asin": "B0BXH1V287",
@@ -547,10 +547,10 @@
    "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.46,
-   "discountPct": 21,
+   "saving": 6.36,
+   "discountPct": 20,
    "publishedAt": "2026-12-18T15:59:08.580Z",
-   "checkedAt": "2026-12-18T15:59:08.580Z",
+   "checkedAt": "2026-12-19T14:22:45.012Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
