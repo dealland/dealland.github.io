@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-19T15:50:01+00:00",
+ "generatedAt": "2026-12-19T15:58:33+00:00",
  "offers": [
+  {
+   "asin": "B07RBMXVG2",
+   "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
+   "url": "https://www.amazon.it/dp/B07RBMXVG2?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 5.91,
+   "discountPct": 25,
+   "publishedAt": "2026-12-19T15:58:02.837Z",
+   "checkedAt": "2026-12-19T15:58:02.837Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B07RBMXVG2.jpg"
+  },
+  {
+   "asin": "B07NX81YF3",
+   "title": "JBL Live 650BT auricolare per telefono cellulare Stereofonico Padiglione auricolare Bianco Senza fili",
+   "url": "https://www.amazon.it/dp/B07NX81YF3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 28,
+   "discountPct": 35,
+   "publishedAt": "2026-12-19T15:56:06.114Z",
+   "checkedAt": "2026-12-19T15:56:06.114Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-19",
+   "image": "img/B07NX81YF3.jpg"
+  },
   {
    "asin": "B0BXH1V287",
    "title": "SanDisk Extreme PRO 256GB scheda SDXC, SD Card, V60, UHS-II, fino a 280 MB/s, 6K, 4K UHD, V60, UHS-II, Class 10, U3, software di recupero file RescuePro Deluxe",
@@ -2476,7 +2512,7 @@
    "saving": 10,
    "discountPct": 22,
    "publishedAt": "2026-12-14T18:23:07.993Z",
-   "checkedAt": "2026-12-19T03:15:25.215Z",
+   "checkedAt": "2026-12-19T15:57:09.201Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
