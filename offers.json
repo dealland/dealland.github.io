@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:21:21+00:00",
+ "generatedAt": "2026-12-19T12:25:27+00:00",
  "offers": [
   {
    "asin": "B0GZPGB2WB",
@@ -604,7 +604,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-18T14:33:43.822Z",
-   "checkedAt": "2026-12-18T14:33:43.822Z",
+   "checkedAt": "2026-12-19T12:21:57.139Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1338,11 +1338,11 @@
    "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
    "url": "https://www.amazon.it/dp/B09CMFKQJ2?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 42,
-   "discountPct": 22,
+   "referenceSource": "avg90",
+   "saving": 62,
+   "discountPct": 26,
    "publishedAt": "2026-12-17T12:13:05.757Z",
-   "checkedAt": "2026-12-18T17:23:28.878Z",
+   "checkedAt": "2026-12-19T12:24:34.555Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
