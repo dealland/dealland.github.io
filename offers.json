@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:17:01+00:00",
+ "generatedAt": "2026-12-19T05:21:11+00:00",
  "offers": [
   {
    "asin": "B0HBKJQGZL",
@@ -1450,7 +1450,7 @@
    "saving": 12,
    "discountPct": 19,
    "publishedAt": "2026-12-16T20:13:07.733Z",
-   "checkedAt": "2026-12-18T08:17:01.347Z",
+   "checkedAt": "2026-12-19T05:19:03.068Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -1465,10 +1465,10 @@
    "url": "https://www.amazon.it/dp/B0CWVLR5YV?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 31,
+   "saving": 30,
    "discountPct": 11,
    "publishedAt": "2026-12-16T19:24:07.048Z",
-   "checkedAt": "2026-12-18T08:16:09.364Z",
+   "checkedAt": "2026-12-19T05:18:16.084Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1972,7 +1972,7 @@
    "saving": 43,
    "discountPct": 35,
    "publishedAt": "2026-12-15T18:18:13.557Z",
-   "checkedAt": "2026-12-18T08:17:59.793Z",
+   "checkedAt": "2026-12-19T05:20:03.704Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2005,10 +2005,10 @@
    "url": "https://www.amazon.it/dp/B0H9MFBQ7M?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 1052,
+   "saving": 1034,
    "discountPct": 24,
    "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-18T08:15:11.743Z",
+   "checkedAt": "2026-12-19T05:17:21.622Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3664,7 +3664,7 @@
    "saving": 6.05,
    "discountPct": 18,
    "publishedAt": "2026-12-07T06:52:20.572Z",
-   "checkedAt": "2026-12-18T08:18:57.122Z",
+   "checkedAt": "2026-12-19T05:20:57.880Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
