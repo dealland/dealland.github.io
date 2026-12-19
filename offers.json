@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:17:01+00:00",
+ "generatedAt": "2026-12-19T22:21:10+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -1861,10 +1861,10 @@
    "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 53,
+   "saving": 52,
    "discountPct": 15,
    "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-18T21:20:06.196Z",
+   "checkedAt": "2026-12-19T22:20:32.131Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1880,9 +1880,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 13,
-   "discountPct": 25,
+   "discountPct": 24,
    "publishedAt": "2026-12-16T14:22:36.470Z",
-   "checkedAt": "2026-12-18T21:19:10.827Z",
+   "checkedAt": "2026-12-19T22:19:44.444Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2365,10 +2365,10 @@
    "url": "https://www.amazon.it/dp/B0GYPDQ8Y3?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 98,
+   "saving": 97,
    "discountPct": 16,
    "publishedAt": "2026-12-15T11:56:24.016Z",
-   "checkedAt": "2026-12-18T21:17:17.850Z",
+   "checkedAt": "2026-12-19T22:18:55.738Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2800,7 +2800,7 @@
    "saving": 13,
    "discountPct": 18,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-18T21:15:20.861Z",
+   "checkedAt": "2026-12-19T22:17:04.229Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3805,10 +3805,10 @@
    "url": "https://www.amazon.it/dp/B0CWS6WV23?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.33,
+   "saving": 6.18,
    "discountPct": 20,
    "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-18T21:16:18.834Z",
+   "checkedAt": "2026-12-19T22:18:07.980Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
