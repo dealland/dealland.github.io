@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-19T13:28:01+00:00",
+ "generatedAt": "2026-12-19T14:01:02+00:00",
  "offers": [
+  {
+   "asin": "B0BXH1V287",
+   "title": "SanDisk Extreme PRO 256GB scheda SDXC, SD Card, V60, UHS-II, fino a 280 MB/s, 6K, 4K UHD, V60, UHS-II, Class 10, U3, software di recupero file RescuePro Deluxe",
+   "url": "https://www.amazon.it/dp/B0BXH1V287?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 69,
+   "discountPct": 24,
+   "publishedAt": "2026-12-19T13:58:24.026Z",
+   "checkedAt": "2026-12-19T13:58:24.026Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-19",
+   "image": "img/B0BXH1V287.jpg"
+  },
   {
    "asin": "B0DK3V1WJW",
    "title": "JBL Tune Beam 2, Auricolari Wireless con Cancellazione del Rumore, Turchese",
