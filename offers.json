@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:33:37+00:00",
+ "generatedAt": "2026-12-19T08:18:51+00:00",
  "offers": [
   {
    "asin": "B0H4LZDPPC",
@@ -1861,10 +1861,10 @@
    "url": "https://www.amazon.it/dp/B0DJSV2W43?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 57,
+   "saving": 56,
    "discountPct": 22,
    "publishedAt": "2026-12-16T11:47:06.232Z",
-   "checkedAt": "2026-12-18T10:23:39.547Z",
+   "checkedAt": "2026-12-19T08:15:26.437Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1897,10 +1897,10 @@
    "url": "https://www.amazon.it/dp/B0CMQQPHMM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.83,
+   "saving": 5.76,
    "discountPct": 22,
    "publishedAt": "2026-12-16T10:56:22.746Z",
-   "checkedAt": "2026-12-18T11:09:18.909Z",
+   "checkedAt": "2026-12-19T08:17:15.336Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3178,7 +3178,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-18T11:04:19.430Z",
+   "checkedAt": "2026-12-19T08:16:25.376Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3538,7 +3538,7 @@
    "saving": 21,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-18T11:15:20.182Z",
+   "checkedAt": "2026-12-19T08:18:12.396Z",
    "categoryPath": [
     "Elettronica",
     "Elettronica per veicoli"
