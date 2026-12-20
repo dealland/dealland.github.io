@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:16:44+00:00",
+ "generatedAt": "2026-12-20T01:21:01+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -1537,10 +1537,10 @@
    "url": "https://www.amazon.it/dp/B0F1B3RHKW?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.86,
-   "discountPct": 18,
+   "saving": 11,
+   "discountPct": 21,
    "publishedAt": "2026-12-17T09:25:22.440Z",
-   "checkedAt": "2026-12-19T00:17:49.951Z",
+   "checkedAt": "2026-12-20T01:17:05.373Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1609,10 +1609,10 @@
    "url": "https://www.amazon.it/dp/B09YCC3ZPM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 3.97,
+   "saving": 3.92,
    "discountPct": 18,
    "publishedAt": "2026-12-17T00:15:00.367Z",
-   "checkedAt": "2026-12-19T00:20:00.478Z",
+   "checkedAt": "2026-12-20T01:18:08.880Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1810,7 +1810,7 @@
    "saving": 13,
    "discountPct": 11,
    "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-19T00:21:52.383Z",
+   "checkedAt": "2026-12-20T01:19:46.363Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3088,7 +3088,7 @@
    "saving": 36,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-19T00:20:58.592Z",
+   "checkedAt": "2026-12-20T01:19:01.601Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3448,7 +3448,7 @@
    "saving": 6.25,
    "discountPct": 21,
    "publishedAt": "2026-12-07T14:07:37.822Z",
-   "checkedAt": "2026-12-19T00:22:48.698Z",
+   "checkedAt": "2026-12-20T01:20:47.160Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
