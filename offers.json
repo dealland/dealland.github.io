@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T18:40:02+00:00",
+ "generatedAt": "2026-12-20T19:17:46+00:00",
  "offers": [
+  {
+   "asin": "B0HCZW2PNY",
+   "title": "Microsoft Surface Pro, 12\" | Snapdragon X2 Plus | 16GB RAM, 512GB SSD",
+   "url": "https://www.amazon.it/dp/B0HCZW2PNY?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 354,
+   "discountPct": 26,
+   "publishedAt": "2026-12-20T19:17:02.803Z",
+   "checkedAt": "2026-12-20T19:17:02.803Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B0HCZW2PNY.jpg"
+  },
   {
    "asin": "B0D9MDV5L5",
    "title": "Tapo C200C FHD Telecamera WiFi Interno Videocamera Sorveglianza 360°",
@@ -1429,10 +1447,10 @@
    "url": "https://www.amazon.it/dp/B0GHRK2RTC?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 141,
-   "discountPct": 32,
+   "saving": 136,
+   "discountPct": 31,
    "publishedAt": "2026-12-17T15:53:34.756Z",
-   "checkedAt": "2026-12-19T17:20:15.219Z",
+   "checkedAt": "2026-12-20T19:15:14.028Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1771,10 +1789,10 @@
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 135,
+   "saving": 133,
    "discountPct": 32,
    "publishedAt": "2026-12-17T08:05:06.383Z",
-   "checkedAt": "2026-12-19T17:21:16.528Z",
+   "checkedAt": "2026-12-20T19:16:10.803Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
