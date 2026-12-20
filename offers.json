@@ -1,24 +1,6 @@
 {
- "generatedAt": "2026-12-20T20:25:02+00:00",
+ "generatedAt": "2026-12-20T20:33:38+00:00",
  "offers": [
-  {
-   "asin": "B0HLFPGFTG",
-   "title": "Tablet 11 pollici Android, 24 GB RAM/256 GB ROM (2TB TF) Octa-Core-Oro",
-   "url": "https://www.amazon.it/dp/B0HLFPGFTG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 108,
-   "discountPct": 52,
-   "publishedAt": "2026-12-20T20:22:29.034Z",
-   "checkedAt": "2026-12-20T20:22:29.034Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B0HLFPGFTG.jpg"
-  },
   {
    "asin": "B0H73Z4Y65",
    "title": "100W GaN Adattatore Presa Universale con 3 USB-C(C1 Porta PD Ricarica Rapida) e 2 USB-A Adattatore Universale, Adattatore Universale da Viaggio per Europa USA UK Australia Cina Giappone Thailandia",
@@ -152,9 +134,9 @@
    "category": "Informatica",
    "referenceSource": "min30+avg90",
    "saving": 75,
-   "discountPct": 41,
+   "discountPct": 40,
    "publishedAt": "2026-12-20T14:32:23.799Z",
-   "checkedAt": "2026-12-20T14:32:23.799Z",
+   "checkedAt": "2026-12-20T20:32:10.559Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -262,7 +244,7 @@
    "saving": 35,
    "discountPct": 47,
    "publishedAt": "2026-12-20T11:03:44.490Z",
-   "checkedAt": "2026-12-20T11:03:44.490Z",
+   "checkedAt": "2026-12-20T20:33:14.306Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -277,10 +259,10 @@
    "url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 77,
+   "saving": 76,
    "discountPct": 66,
    "publishedAt": "2026-12-20T10:52:13.551Z",
-   "checkedAt": "2026-12-20T10:52:13.551Z",
+   "checkedAt": "2026-12-20T20:30:13.388Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
