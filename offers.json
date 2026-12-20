@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T10:55:54+00:00",
+ "generatedAt": "2026-12-20T11:04:02+00:00",
  "offers": [
+  {
+   "asin": "B0GH9CYX4K",
+   "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
+   "url": "https://www.amazon.it/dp/B0GH9CYX4K?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 35,
+   "discountPct": 47,
+   "publishedAt": "2026-12-20T11:03:44.490Z",
+   "checkedAt": "2026-12-20T11:03:44.490Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B0GH9CYX4K.jpg"
+  },
   {
    "asin": "B0HPT2ZYW9",
    "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
