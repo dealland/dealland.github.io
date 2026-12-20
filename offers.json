@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:19:12+00:00",
+ "generatedAt": "2026-12-20T12:23:30+00:00",
  "offers": [
   {
    "asin": "B0GH9CYX4K",
@@ -1196,9 +1196,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 29,
-   "discountPct": 20,
+   "discountPct": 19,
    "publishedAt": "2026-12-17T17:55:32.815Z",
-   "checkedAt": "2026-12-19T11:20:55.066Z",
+   "checkedAt": "2026-12-20T12:20:55.723Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2599,10 +2599,10 @@
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.77,
-   "discountPct": 23,
+   "saving": 6.68,
+   "discountPct": 22,
    "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-19T11:21:44.144Z",
+   "checkedAt": "2026-12-20T12:22:52.470Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3862,7 +3862,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-19T11:19:55.675Z",
+   "checkedAt": "2026-12-20T12:20:05.589Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
