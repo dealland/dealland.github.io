@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T10:43:32+00:00",
+ "generatedAt": "2026-12-20T10:55:54+00:00",
  "offers": [
+  {
+   "asin": "B0HPT2ZYW9",
+   "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
+   "url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30+avg90",
+   "saving": 77,
+   "discountPct": 66,
+   "publishedAt": "2026-12-20T10:52:13.551Z",
+   "checkedAt": "2026-12-20T10:52:13.551Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B0HPT2ZYW9.jpg"
+  },
   {
    "asin": "B0H37KS2K1",
    "title": "Call of Duty®: Modern Warfare® 4 - PlayStation® 5 | Disco fisico + richiede il download di contenuti",
