@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T13:21:47+00:00",
+ "generatedAt": "2026-12-20T13:34:10+00:00",
  "offers": [
+  {
+   "asin": "B0DYJYHNGQ",
+   "title": "soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On, Comfort Leggero",
+   "url": "https://www.amazon.it/dp/B0DYJYHNGQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 20,
+   "discountPct": 37,
+   "publishedAt": "2026-12-20T13:31:44.561Z",
+   "checkedAt": "2026-12-20T13:31:44.561Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B0DYJYHNGQ.jpg"
+  },
   {
    "asin": "B09T9629T5",
    "title": "ASUS ZENWIFI BT8, Per Modem Operatore e ONT, WiFi 7, Bianco, 2 Pezzi",
