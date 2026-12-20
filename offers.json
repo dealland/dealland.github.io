@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:50:08+00:00",
+ "generatedAt": "2026-12-20T21:19:01+00:00",
  "offers": [
   {
    "asin": "B0H73Z4Y65",
@@ -388,7 +388,7 @@
    "saving": 11,
    "discountPct": 18,
    "publishedAt": "2026-12-19T20:10:00.803Z",
-   "checkedAt": "2026-12-19T20:10:00.803Z",
+   "checkedAt": "2026-12-20T21:17:54.085Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -691,10 +691,10 @@
    "url": "https://www.amazon.it/dp/B0F1Z5QHDL?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 31,
+   "saving": 30,
    "discountPct": 15,
    "publishedAt": "2026-12-18T19:55:49.826Z",
-   "checkedAt": "2026-12-19T19:23:10.876Z",
+   "checkedAt": "2026-12-20T21:15:19.283Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1321,10 +1321,10 @@
    "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 298,
+   "saving": 293,
    "discountPct": 34,
    "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-19T19:58:15.226Z",
+   "checkedAt": "2026-12-20T21:17:05.522Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2599,10 +2599,10 @@
    "url": "https://www.amazon.it/dp/B0GXLL6PLY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 34,
+   "saving": 33,
    "discountPct": 11,
    "publishedAt": "2026-12-15T10:22:23.506Z",
-   "checkedAt": "2026-12-19T20:16:55.530Z",
+   "checkedAt": "2026-12-20T21:18:46.618Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3790,7 +3790,7 @@
    "saving": 10,
    "discountPct": 29,
    "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-19T19:48:02.497Z",
+   "checkedAt": "2026-12-20T21:16:19.511Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
