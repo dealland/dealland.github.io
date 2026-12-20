@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T07:46:01+00:00",
+ "generatedAt": "2026-12-20T08:06:40+00:00",
  "offers": [
+  {
+   "asin": "B0HHMTL6S2",
+   "title": "RAY-BAN Meta Gen 3 Aviator - Occhiali Smart AI - Havana",
+   "url": "https://www.amazon.it/dp/B0HHMTL6S2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 50,
+   "discountPct": 10,
+   "publishedAt": "2026-12-20T08:03:43.595Z",
+   "checkedAt": "2026-12-20T08:03:43.595Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B0HHMTL6S2.jpg"
+  },
   {
    "asin": "B0DZ5V7H86",
    "title": "Amazon Basics Monitor per Computer da 23,8 Pollici 120 Hz, FHD 1080 P, HDMI, DP, VGA, Compatibile VESA, per Ufficio, Casa, Nero",
