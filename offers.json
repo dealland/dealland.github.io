@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:24:51+00:00",
+ "generatedAt": "2026-12-20T23:18:31+00:00",
  "offers": [
   {
    "asin": "B0H73Z4Y65",
@@ -460,7 +460,7 @@
    "saving": 250,
    "discountPct": 17,
    "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-19T20:40:22.837Z",
+   "checkedAt": "2026-12-20T23:17:05.804Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -475,10 +475,10 @@
    "url": "https://www.amazon.it/dp/B01L1IIF1A?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 43,
+   "saving": 42,
    "discountPct": 30,
    "publishedAt": "2026-12-19T17:17:21.569Z",
-   "checkedAt": "2026-12-19T20:36:41.599Z",
+   "checkedAt": "2026-12-20T23:16:11.726Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3114,24 +3114,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0HNZP7MFP.jpg"
-  },
-  {
-   "asin": "B0DD3WC9MB",
-   "title": "Cudy 4G N300 Wi-Fi Router, USB-C, Slot Nano SIM, OpenWRT, LT300",
-   "url": "https://www.amazon.it/dp/B0DD3WC9MB?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 6.44,
-   "discountPct": 15,
-   "publishedAt": "2026-12-10T16:45:11.429Z",
-   "checkedAt": "2026-12-19T21:15:23.154Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DD3WC9MB.jpg"
   },
   {
    "asin": "B0H498C4FS",
