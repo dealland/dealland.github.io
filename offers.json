@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:16:53+00:00",
+ "generatedAt": "2026-12-20T09:21:01+00:00",
  "offers": [
   {
    "asin": "B09BFQDN61",
@@ -380,33 +380,15 @@
    "image": "img/B0GTQWMVJF.jpg"
   },
   {
-   "asin": "B0BMW3FDZC",
-   "title": "JVC, Cuffie Bluetooth HA-Z37W, Cuffie Wireless On Ear con Deep Bass, 3 Modalità Audio, Funzione Multi Point, Compatibili con Assistenti Vocali, 35 Ore di Riproduzione, Blu",
-   "url": "https://www.amazon.it/dp/B0BMW3FDZC?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 6.17,
-   "discountPct": 24,
-   "publishedAt": "2026-12-19T09:08:23.804Z",
-   "checkedAt": "2026-12-19T09:08:23.804Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0BMW3FDZC.jpg"
-  },
-  {
    "asin": "B00352YBB4",
    "title": "TP-Link TL-SM321A Modulo SFP Mini-GBIC Monomodale, Bidirezionale 1000 Base-BX10-D LC, Colore Argento",
    "url": "https://www.amazon.it/dp/B00352YBB4?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.01,
+   "saving": 5.89,
    "discountPct": 19,
    "publishedAt": "2026-12-19T08:57:23.577Z",
-   "checkedAt": "2026-12-19T08:57:23.577Z",
+   "checkedAt": "2026-12-20T09:19:05.988Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -414,24 +396,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-19",
    "image": "img/B00352YBB4.jpg"
-  },
-  {
-   "asin": "B0DTTYLFJL",
-   "title": "DJI Osmo 360 Combo Adventure, Camera 360",
-   "url": "https://www.amazon.it/dp/B0DTTYLFJL?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 45,
-   "discountPct": 10,
-   "publishedAt": "2026-12-19T08:41:25.694Z",
-   "checkedAt": "2026-12-19T08:41:25.694Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-19",
-   "image": "img/B0DTTYLFJL.jpg"
   },
   {
    "asin": "B0H4LZDPPC",
@@ -2530,7 +2494,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T13:42:13.619Z",
-   "checkedAt": "2026-12-19T08:21:45.363Z",
+   "checkedAt": "2026-12-20T09:17:01.952Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3304,7 +3268,7 @@
    "saving": 100,
    "discountPct": 11,
    "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-19T09:16:30.192Z",
+   "checkedAt": "2026-12-20T09:20:53.176Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
