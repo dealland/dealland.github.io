@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:16:01+00:00",
+ "generatedAt": "2026-12-20T14:20:22+00:00",
  "offers": [
   {
    "asin": "B07BPF7L6H",
@@ -378,24 +378,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-19",
    "image": "img/B07NX81YF3.jpg"
-  },
-  {
-   "asin": "B0DK3V1WJW",
-   "title": "JBL Tune Beam 2, Auricolari Wireless con Cancellazione del Rumore, Turchese",
-   "url": "https://www.amazon.it/dp/B0DK3V1WJW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 17,
-   "discountPct": 22,
-   "publishedAt": "2026-12-19T13:08:23.859Z",
-   "checkedAt": "2026-12-19T13:08:23.859Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-19",
-   "image": "img/B0DK3V1WJW.jpg"
   },
   {
    "asin": "B0HN1WC19Z",
@@ -799,10 +781,10 @@
    "url": "https://www.amazon.it/dp/B001NTFCS2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30",
-   "saving": 27,
-   "discountPct": 31,
+   "saving": 24,
+   "discountPct": 28,
    "publishedAt": "2026-12-18T15:11:22.760Z",
-   "checkedAt": "2026-12-19T13:16:20.073Z",
+   "checkedAt": "2026-12-20T14:19:57.720Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -838,7 +820,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-18T14:33:43.822Z",
-   "checkedAt": "2026-12-19T12:21:57.139Z",
+   "checkedAt": "2026-12-20T14:16:03.910Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1512,24 +1494,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0GBZ2KF6N.jpg"
-  },
-  {
-   "asin": "B09CMFKQJ2",
-   "title": "ASUS TUF GAMING B850M-PLUS WIFI7, Scheda Madre Micro ATX, Socket AM5, Nera",
-   "url": "https://www.amazon.it/dp/B09CMFKQJ2?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 62,
-   "discountPct": 26,
-   "publishedAt": "2026-12-17T12:13:05.757Z",
-   "checkedAt": "2026-12-19T12:24:34.555Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-17",
-   "image": "img/B09CMFKQJ2.jpg"
   },
   {
    "asin": "B0D1RJYP78",
@@ -3034,7 +2998,7 @@
    "saving": 98,
    "discountPct": 16,
    "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-19T13:14:22.710Z",
+   "checkedAt": "2026-12-20T14:19:03.917Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
