@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:22:01+00:00",
+ "generatedAt": "2026-12-20T19:26:06+00:00",
  "offers": [
   {
    "asin": "B0HCZW2PNY",
@@ -727,10 +727,10 @@
    "url": "https://www.amazon.it/dp/B0CCZ26B5V?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 27,
-   "discountPct": 13,
+   "saving": 26,
+   "discountPct": 12,
    "publishedAt": "2026-12-18T18:23:31.640Z",
-   "checkedAt": "2026-12-19T18:17:48.595Z",
+   "checkedAt": "2026-12-20T19:22:14.528Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -943,10 +943,10 @@
    "url": "https://www.amazon.it/dp/B0HMJ2RBRH?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 48,
-   "discountPct": 65,
+   "saving": 46,
+   "discountPct": 64,
    "publishedAt": "2026-12-18T14:32:53.598Z",
-   "checkedAt": "2026-12-19T21:18:03.681Z",
+   "checkedAt": "2026-12-20T19:23:59.628Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
