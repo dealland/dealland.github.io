@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-20T13:34:10+00:00",
+ "generatedAt": "2026-12-20T13:51:02+00:00",
  "offers": [
+  {
+   "asin": "B07BPF7L6H",
+   "title": "CyberPower CP550EPFCLCD gruppo di continuità (UPS) A linea interattiva 550 VA 330 W 6 presa(e) AC",
+   "url": "https://www.amazon.it/dp/B07BPF7L6H?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 40,
+   "discountPct": 17,
+   "publishedAt": "2026-12-20T13:50:21.025Z",
+   "checkedAt": "2026-12-20T13:50:21.025Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B07BPF7L6H.jpg"
+  },
+  {
+   "asin": "B0D9Q41N6P",
+   "title": "Moleskine Zaino PRO Collezione Classic, Zaino Professionale Porta PC Compatibile con Laptop, iPad, Notebook fino a 14'', Dimensioni 30 x 41 x 12 cm, Colore Nero",
+   "url": "https://www.amazon.it/dp/B0D9Q41N6P?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 34,
+   "discountPct": 21,
+   "publishedAt": "2026-12-20T13:49:19.683Z",
+   "checkedAt": "2026-12-20T13:49:19.683Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B0D9Q41N6P.jpg"
+  },
   {
    "asin": "B0DYJYHNGQ",
    "title": "soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On, Comfort Leggero",
