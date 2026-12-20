@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T08:19:07+00:00",
+ "generatedAt": "2026-12-20T08:23:22+00:00",
  "offers": [
+  {
+   "asin": "B09BFQDN61",
+   "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
+   "url": "https://www.amazon.it/dp/B09BFQDN61?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 34,
+   "discountPct": 17,
+   "publishedAt": "2026-12-20T08:20:19.634Z",
+   "checkedAt": "2026-12-20T08:20:19.634Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B09BFQDN61.jpg"
+  },
   {
    "asin": "B0HHMTL6S2",
    "title": "RAY-BAN Meta Gen 3 Aviator - Occhiali Smart AI - Havana",
@@ -2095,10 +2113,10 @@
    "url": "https://www.amazon.it/dp/B0CMQQPHMM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.76,
+   "saving": 5.69,
    "discountPct": 22,
    "publishedAt": "2026-12-16T10:56:22.746Z",
-   "checkedAt": "2026-12-19T08:17:15.336Z",
+   "checkedAt": "2026-12-20T08:21:23.118Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3268,7 +3286,7 @@
    "saving": 90,
    "discountPct": 17,
    "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-19T08:16:25.376Z",
+   "checkedAt": "2026-12-20T08:19:22.312Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3610,7 +3628,7 @@
    "saving": 21,
    "discountPct": 17,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-19T08:18:12.396Z",
+   "checkedAt": "2026-12-20T08:22:27.463Z",
    "categoryPath": [
     "Elettronica",
     "Elettronica per veicoli"
