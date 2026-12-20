@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T14:24:30+00:00",
+ "generatedAt": "2026-12-20T14:32:46+00:00",
  "offers": [
+  {
+   "asin": "B0HN1TW9HP",
+   "title": "Tablet 10 Pollici Android 15 con Gemini AI, 30GB RAM 128GB+2TB Esp., Octa-Core, WiFi 6 BT 5.0, Widevine L1, Batteria 8000mAh, Fotocamera 8/5 MP, Tastiera Mouse Custodia, Corpo in Metallo - Verde",
+   "url": "https://www.amazon.it/dp/B0HN1TW9HP?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 75,
+   "discountPct": 41,
+   "publishedAt": "2026-12-20T14:32:23.799Z",
+   "checkedAt": "2026-12-20T14:32:23.799Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B0HN1TW9HP.jpg"
+  },
   {
    "asin": "B07BPF7L6H",
    "title": "CyberPower CP550EPFCLCD gruppo di continuità (UPS) A linea interattiva 550 VA 330 W 6 presa(e) AC",
@@ -2692,7 +2710,7 @@
    "saving": 8.9,
    "discountPct": 15,
    "publishedAt": "2026-12-14T08:56:27.667Z",
-   "checkedAt": "2026-12-19T19:15:15.114Z",
+   "checkedAt": "2026-12-20T14:30:32.265Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
