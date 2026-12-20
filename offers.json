@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:33:38+00:00",
+ "generatedAt": "2026-12-20T20:37:41+00:00",
  "offers": [
   {
    "asin": "B0H73Z4Y65",
@@ -25,10 +25,10 @@
    "url": "https://www.amazon.it/dp/B0HCZW2PNY?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 354,
+   "saving": 353,
    "discountPct": 26,
    "publishedAt": "2026-12-20T19:17:02.803Z",
-   "checkedAt": "2026-12-20T19:17:02.803Z",
+   "checkedAt": "2026-12-20T20:34:04.648Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -64,7 +64,7 @@
    "saving": 18,
    "discountPct": 30,
    "publishedAt": "2026-12-20T17:31:13.362Z",
-   "checkedAt": "2026-12-20T17:31:13.362Z",
+   "checkedAt": "2026-12-20T20:36:43.510Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -118,7 +118,7 @@
    "saving": 43,
    "discountPct": 24,
    "publishedAt": "2026-12-20T15:52:44.345Z",
-   "checkedAt": "2026-12-20T15:52:44.345Z",
+   "checkedAt": "2026-12-20T20:35:41.112Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox One"
@@ -190,7 +190,7 @@
    "saving": 20,
    "discountPct": 37,
    "publishedAt": "2026-12-20T13:31:44.561Z",
-   "checkedAt": "2026-12-20T13:31:44.561Z",
+   "checkedAt": "2026-12-20T20:34:53.446Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
