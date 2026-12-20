@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:23:01+00:00",
+ "generatedAt": "2026-12-20T22:16:41+00:00",
  "offers": [
   {
    "asin": "B0H73Z4Y65",
@@ -1622,24 +1622,6 @@
    "image": "img/B0GBZ2KF6N.jpg"
   },
   {
-   "asin": "B0D1RJYP78",
-   "title": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
-   "url": "https://www.amazon.it/dp/B0D1RJYP78?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 12,
-   "discountPct": 23,
-   "publishedAt": "2026-12-17T12:02:34.922Z",
-   "checkedAt": "2026-12-19T20:26:46.470Z",
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0D1RJYP78.jpg"
-  },
-  {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
    "url": "https://www.amazon.it/dp/B0F671CKSW?tag=dealland02-21",
@@ -2905,10 +2887,10 @@
    "url": "https://www.amazon.it/dp/B0FV3QWBJN?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 13,
+   "saving": 12,
    "discountPct": 17,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-19T20:23:14.066Z",
+   "checkedAt": "2026-12-20T22:15:19.905Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
