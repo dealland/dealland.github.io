@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T09:21:01+00:00",
+ "generatedAt": "2026-12-20T09:25:09+00:00",
  "offers": [
+  {
+   "asin": "B0H37KS2K1",
+   "title": "Call of Duty®: Modern Warfare® 4 - PlayStation® 5 | Disco fisico + richiede il download di contenuti",
+   "url": "https://www.amazon.it/dp/B0H37KS2K1?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 9.79,
+   "discountPct": 15,
+   "publishedAt": "2026-12-20T09:23:43.105Z",
+   "checkedAt": "2026-12-20T09:23:43.105Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B0H37KS2K1.jpg"
+  },
   {
    "asin": "B09BFQDN61",
    "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
@@ -3322,7 +3340,7 @@
    "saving": 25,
    "discountPct": 45,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-19T09:17:21.473Z",
+   "checkedAt": "2026-12-20T09:21:47.102Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
