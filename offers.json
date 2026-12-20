@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T15:18:51+00:00",
+ "generatedAt": "2026-12-20T15:23:01+00:00",
  "offers": [
   {
    "asin": "B0HN1TW9HP",
@@ -784,7 +784,7 @@
    "saving": 7.17,
    "discountPct": 15,
    "publishedAt": "2026-12-18T15:51:49.184Z",
-   "checkedAt": "2026-12-19T14:19:48.817Z",
+   "checkedAt": "2026-12-20T15:21:52.040Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2252,24 +2252,6 @@
    "image": "img/B0GDQWP2HB.jpg"
   },
   {
-   "asin": "B0GGC342WJ",
-   "title": "Google Pixel 10a - 7 anni di nuovi aggiornamenti e funzionalità, oltre 30 ore di autonomia, Guida fotografica, Gemini Live, Sicurezza Pixel - Rosso lampone, 256GB",
-   "url": "https://www.amazon.it/dp/B0GGC342WJ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 100,
-   "discountPct": 18,
-   "publishedAt": "2026-12-16T08:59:07.355Z",
-   "checkedAt": "2026-12-19T14:18:59.119Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GGC342WJ.jpg"
-  },
-  {
    "asin": "B082KJCR7N",
    "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
    "url": "https://www.amazon.it/dp/B082KJCR7N?tag=dealland02-21",
@@ -2818,7 +2800,7 @@
    "saving": 45,
    "discountPct": 10,
    "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-19T14:15:22.959Z",
+   "checkedAt": "2026-12-20T15:19:13.610Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2944,7 +2926,7 @@
    "saving": 50,
    "discountPct": 11,
    "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-19T14:16:21.214Z",
+   "checkedAt": "2026-12-20T15:20:00.525Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
