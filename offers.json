@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T17:20:03+00:00",
+ "generatedAt": "2026-12-20T17:24:34+00:00",
  "offers": [
+  {
+   "asin": "B07W6J6TG5",
+   "title": "Logitech G G335, cuffia gaming cablata con microfono flip-to-mute",
+   "url": "https://www.amazon.it/dp/B07W6J6TG5?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 3.65,
+   "discountPct": 10,
+   "publishedAt": "2026-12-20T17:24:13.606Z",
+   "checkedAt": "2026-12-20T17:24:13.606Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B07W6J6TG5.jpg"
+  },
   {
    "asin": "B086BZZHRZ",
    "title": "DJI Osmo Pocket 4P Combo Standard, bianco perla",
@@ -396,24 +414,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B01L1IIF1A.jpg"
-  },
-  {
-   "asin": "B07RBMXVG2",
-   "title": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
-   "url": "https://www.amazon.it/dp/B07RBMXVG2?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 5.91,
-   "discountPct": 25,
-   "publishedAt": "2026-12-19T15:58:02.837Z",
-   "checkedAt": "2026-12-19T15:58:02.837Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B07RBMXVG2.jpg"
   },
   {
    "asin": "B07NX81YF3",
@@ -2059,10 +2059,10 @@
    "url": "https://www.amazon.it/dp/B0H62MZ69L?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 176,
-   "discountPct": 22,
+   "saving": 148,
+   "discountPct": 19,
    "publishedAt": "2026-12-16T14:04:29.603Z",
-   "checkedAt": "2026-12-19T16:16:08.556Z",
+   "checkedAt": "2026-12-20T17:22:20.688Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2602,7 +2602,7 @@
    "saving": 10,
    "discountPct": 22,
    "publishedAt": "2026-12-14T18:23:07.993Z",
-   "checkedAt": "2026-12-19T15:57:09.201Z",
+   "checkedAt": "2026-12-20T17:20:12.297Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2818,7 +2818,7 @@
    "saving": 25,
    "discountPct": 10,
    "publishedAt": "2026-12-13T07:24:26.115Z",
-   "checkedAt": "2026-12-19T16:17:00.718Z",
+   "checkedAt": "2026-12-20T17:23:16.245Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
