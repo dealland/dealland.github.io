@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T03:16:42+00:00",
+ "generatedAt": "2026-12-20T03:20:51+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -910,7 +910,7 @@
    "saving": 60,
    "discountPct": 25,
    "publishedAt": "2026-12-18T06:08:41.692Z",
-   "checkedAt": "2026-12-19T02:21:56.984Z",
+   "checkedAt": "2026-12-20T03:19:09.906Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1756,7 +1756,7 @@
    "saving": 22,
    "discountPct": 10,
    "publishedAt": "2026-12-16T18:45:37.415Z",
-   "checkedAt": "2026-12-19T02:20:59.783Z",
+   "checkedAt": "2026-12-20T03:18:20.856Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1774,7 +1774,7 @@
    "saving": 45,
    "discountPct": 14,
    "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-19T02:20:03.734Z",
+   "checkedAt": "2026-12-20T03:17:18.827Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2564,9 +2564,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 17,
-   "discountPct": 22,
+   "discountPct": 21,
    "publishedAt": "2026-12-14T10:29:19.270Z",
-   "checkedAt": "2026-12-19T03:09:55.282Z",
+   "checkedAt": "2026-12-20T03:20:12.525Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
