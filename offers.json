@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:23:11+00:00",
+ "generatedAt": "2026-12-20T05:17:11+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -848,24 +848,6 @@
    "image": "img/B0FCG1WFPY.jpg"
   },
   {
-   "asin": "B0HHBN1JB8",
-   "title": "Fitbit Edge di Google: cassa argento lucido/cinturino grigio nebbia",
-   "url": "https://www.amazon.it/dp/B0HHBN1JB8?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 10,
-   "publishedAt": "2026-12-18T08:02:12.269Z",
-   "checkedAt": "2026-12-19T05:16:22.645Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0HHBN1JB8.jpg"
-  },
-  {
    "asin": "B0FPCTBXWZ",
    "title": "Tablet 10 Pollici Android 15 con 30 GB RAM+2TB ROM Espansione, Widevine L1",
    "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
@@ -1375,10 +1357,10 @@
    "url": "https://www.amazon.it/dp/B0GBZ2KF6N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 20,
+   "saving": 17,
+   "discountPct": 18,
    "publishedAt": "2026-12-17T13:02:36.708Z",
-   "checkedAt": "2026-12-19T04:20:20.392Z",
+   "checkedAt": "2026-12-20T05:15:13.760Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1933,10 +1915,10 @@
    "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 106,
-   "discountPct": 49,
+   "saving": 103,
+   "discountPct": 48,
    "publishedAt": "2026-12-16T13:41:34.537Z",
-   "checkedAt": "2026-12-19T05:15:25.689Z",
+   "checkedAt": "2026-12-20T05:16:14.692Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
