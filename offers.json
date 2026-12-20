@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:13:01+00:00",
+ "generatedAt": "2026-12-20T13:17:31+00:00",
  "offers": [
   {
    "asin": "B09T9629T5",
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B07W4DHRV2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 23,
+   "saving": 22,
    "discountPct": 12,
    "publishedAt": "2026-12-19T11:47:03.934Z",
-   "checkedAt": "2026-12-19T11:47:03.934Z",
+   "checkedAt": "2026-12-20T13:17:05.704Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3070,7 +3070,7 @@
    "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:50:16.038Z",
-   "checkedAt": "2026-12-19T11:38:22.709Z",
+   "checkedAt": "2026-12-20T13:16:14.466Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -3376,7 +3376,7 @@
    "saving": 21,
    "discountPct": 30,
    "publishedAt": "2026-12-08T06:08:22.649Z",
-   "checkedAt": "2026-12-19T11:25:37.902Z",
+   "checkedAt": "2026-12-20T13:15:12.748Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
