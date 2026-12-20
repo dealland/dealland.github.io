@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:12:26+00:00",
+ "generatedAt": "2026-12-20T11:16:52+00:00",
  "offers": [
   {
    "asin": "B0GH9CYX4K",
@@ -835,10 +835,10 @@
    "url": "https://www.amazon.it/dp/B0CG6LMQHH?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 20,
+   "saving": 19,
    "discountPct": 10,
    "publishedAt": "2026-12-18T12:25:20.483Z",
-   "checkedAt": "2026-12-19T10:22:00.507Z",
+   "checkedAt": "2026-12-20T11:16:12.851Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1249,10 +1249,10 @@
    "url": "https://www.amazon.it/dp/B0CVLH4T52?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 151,
+   "saving": 149,
    "discountPct": 18,
    "publishedAt": "2026-12-17T17:17:07.743Z",
-   "checkedAt": "2026-12-19T10:20:08.901Z",
+   "checkedAt": "2026-12-20T11:15:13.466Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
