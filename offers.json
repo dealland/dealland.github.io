@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T07:16:51+00:00",
+ "generatedAt": "2026-12-20T07:20:51+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -802,7 +802,7 @@
    "saving": 60,
    "discountPct": 25,
    "publishedAt": "2026-12-18T09:25:49.177Z",
-   "checkedAt": "2026-12-19T07:17:15.534Z",
+   "checkedAt": "2026-12-20T07:18:42.696Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1249,10 +1249,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.89,
-   "discountPct": 19,
+   "saving": 6.77,
+   "discountPct": 18,
    "publishedAt": "2026-12-17T14:32:05.312Z",
-   "checkedAt": "2026-12-19T07:18:04.097Z",
+   "checkedAt": "2026-12-20T07:19:29.674Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1267,10 +1267,10 @@
    "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 3.74,
+   "saving": 3.67,
    "discountPct": 22,
    "publishedAt": "2026-12-17T14:27:47.789Z",
-   "checkedAt": "2026-12-19T07:16:27.726Z",
+   "checkedAt": "2026-12-20T07:17:43.812Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
