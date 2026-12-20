@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:19:01+00:00",
+ "generatedAt": "2026-12-20T21:23:01+00:00",
  "offers": [
   {
    "asin": "B0H73Z4Y65",
@@ -2113,10 +2113,10 @@
    "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.51,
+   "saving": 9.34,
    "discountPct": 26,
    "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-19T20:21:28.800Z",
+   "checkedAt": "2026-12-20T21:21:19.458Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2167,10 +2167,10 @@
    "url": "https://www.amazon.it/dp/B0GQB5KHWM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.85,
+   "saving": 5.76,
    "discountPct": 28,
    "publishedAt": "2026-12-16T13:35:37.263Z",
-   "checkedAt": "2026-12-19T20:19:47.706Z",
+   "checkedAt": "2026-12-20T21:20:33.132Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -3970,7 +3970,7 @@
    "saving": 32,
    "discountPct": 11,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-19T20:18:42.674Z",
+   "checkedAt": "2026-12-20T21:19:34.506Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
