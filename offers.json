@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:17:31+00:00",
+ "generatedAt": "2026-12-20T13:21:47+00:00",
  "offers": [
   {
    "asin": "B09T9629T5",
@@ -367,10 +367,10 @@
    "url": "https://www.amazon.it/dp/B0GZPGB2WB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.38,
-   "discountPct": 11,
+   "saving": 8.47,
+   "discountPct": 10,
    "publishedAt": "2026-12-19T12:00:53.267Z",
-   "checkedAt": "2026-12-19T12:00:53.267Z",
+   "checkedAt": "2026-12-20T13:17:53.201Z",
    "categoryPath": [
     "Elettronica",
     "Elettronica per veicoli"
@@ -812,24 +812,6 @@
    "image": "img/B0HMJ2RBRH.jpg"
   },
   {
-   "asin": "B0FBH25WV3",
-   "title": "Samsung Galaxy Watch8 (Silver, BT, 40mm), Galaxy AI [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0FBH25WV3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 63,
-   "discountPct": 24,
-   "publishedAt": "2026-12-18T14:02:49.241Z",
-   "checkedAt": "2026-12-19T12:16:24.568Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B0FBH25WV3.jpg"
-  },
-  {
    "asin": "B0DB9Y81C1",
    "title": "Turtle Beach Stealth 700 Cuffie wireless per PC e PS5",
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
@@ -838,7 +820,7 @@
    "saving": 23,
    "discountPct": 15,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-19T12:15:22.987Z",
+   "checkedAt": "2026-12-20T13:18:40.381Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2221,10 +2203,10 @@
    "url": "https://www.amazon.it/dp/B0GDQWP2HB?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.75,
-   "discountPct": 17,
+   "saving": 5.55,
+   "discountPct": 16,
    "publishedAt": "2026-12-16T09:38:15.152Z",
-   "checkedAt": "2026-12-19T12:19:14.962Z",
+   "checkedAt": "2026-12-20T13:21:19.983Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3304,7 +3286,7 @@
    "saving": 6.9,
    "discountPct": 18,
    "publishedAt": "2026-12-08T14:29:52.416Z",
-   "checkedAt": "2026-12-19T12:17:26.803Z",
+   "checkedAt": "2026-12-20T13:20:20.467Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
