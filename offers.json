@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T23:22:41+00:00",
+ "generatedAt": "2026-12-20T23:31:02+00:00",
  "offers": [
+  {
+   "asin": "B0F3JD7M8M",
+   "title": "CORSAIR HX1200i (2025) Alimentatore ATX Modulare Silenzioso 12V-2x6 – Nero",
+   "url": "https://www.amazon.it/dp/B0F3JD7M8M?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 30,
+   "discountPct": 12,
+   "publishedAt": "2026-12-20T23:27:12.879Z",
+   "checkedAt": "2026-12-20T23:27:12.879Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0F3JD7M8M.jpg"
+  },
   {
    "asin": "B0H73Z4Y65",
    "title": "100W GaN Adattatore Presa Universale con 3 USB-C(C1 Porta PD Ricarica Rapida) e 2 USB-A Adattatore Universale, Adattatore Universale da Viaggio per Europa USA UK Australia Cina Giappone Thailandia",
