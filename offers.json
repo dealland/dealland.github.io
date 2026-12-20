@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T06:23:11+00:00",
+ "generatedAt": "2026-12-20T07:16:51+00:00",
  "offers": [
   {
    "asin": "B0HJWBF3NM",
@@ -378,24 +378,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B0H4LZDPPC.jpg"
-  },
-  {
-   "asin": "B01N9EWE7M",
-   "title": "iiyama DS3001C-B1 Staffa per Monitor Singolo, Braccio con Molla a Gas, per Monitor Fino a 27 Pollici, Fino a 5kg, Nero",
-   "url": "https://www.amazon.it/dp/B01N9EWE7M?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 9.78,
-   "discountPct": 35,
-   "publishedAt": "2026-12-19T06:25:22.509Z",
-   "checkedAt": "2026-12-19T06:25:22.509Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-19",
-   "image": "img/B01N9EWE7M.jpg"
   },
   {
    "asin": "B0HBKJQGZL",
@@ -2152,7 +2134,7 @@
    "saving": 118,
    "discountPct": 33,
    "publishedAt": "2026-12-16T08:32:39.011Z",
-   "checkedAt": "2026-12-19T07:15:23.168Z",
+   "checkedAt": "2026-12-20T07:16:48.912Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3481,10 +3463,10 @@
    "url": "https://www.amazon.it/dp/B07H3GFJJ2?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.49,
+   "saving": 5.39,
    "discountPct": 25,
    "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-19T07:03:53.660Z",
+   "checkedAt": "2026-12-20T07:16:00.484Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
