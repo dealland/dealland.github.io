@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T15:23:01+00:00",
+ "generatedAt": "2026-12-20T15:56:32+00:00",
  "offers": [
+  {
+   "asin": "B099XLFW95",
+   "title": "Thrustmaster T.Flight Full Kit X - Joystick e pedaliera per XBOX",
+   "url": "https://www.amazon.it/dp/B099XLFW95?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 43,
+   "discountPct": 24,
+   "publishedAt": "2026-12-20T15:52:44.345Z",
+   "checkedAt": "2026-12-20T15:52:44.345Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Xbox One"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-20",
+   "image": "img/B099XLFW95.jpg"
+  },
   {
    "asin": "B0HN1TW9HP",
    "title": "Tablet 10 Pollici Android 15 con Gemini AI, 30GB RAM 128GB+2TB Esp., Octa-Core, WiFi 6 BT 5.0, Widevine L1, Batteria 8000mAh, Fotocamera 8/5 MP, Tastiera Mouse Custodia, Corpo in Metallo - Verde",
