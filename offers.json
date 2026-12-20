@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:32:51+00:00",
+ "generatedAt": "2026-12-20T18:18:51+00:00",
  "offers": [
   {
    "asin": "B0HF524V1Q",
@@ -1717,10 +1717,10 @@
    "url": "https://www.amazon.it/dp/B0HKS86B2Z?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 96,
-   "discountPct": 49,
+   "saving": 93,
+   "discountPct": 48,
    "publishedAt": "2026-12-17T08:51:01.589Z",
-   "checkedAt": "2026-12-19T16:20:12.427Z",
+   "checkedAt": "2026-12-20T18:16:52.656Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2350,7 +2350,7 @@
    "saving": 293,
    "discountPct": 32,
    "publishedAt": "2026-12-15T16:18:01.112Z",
-   "checkedAt": "2026-12-19T16:21:59.867Z",
+   "checkedAt": "2026-12-20T18:17:48.282Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2538,24 +2538,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B09X7DMBVF.jpg"
-  },
-  {
-   "asin": "B07W4DJF29",
-   "title": "Logitech G G735 Cuffie Gaming Wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B07W4DJF29?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 11,
-   "publishedAt": "2026-12-15T11:05:04.452Z",
-   "checkedAt": "2026-12-19T16:19:07.356Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B07W4DJF29.jpg"
   },
   {
    "asin": "B0GXLL6PLY",
@@ -3250,7 +3232,7 @@
    "saving": 38,
    "discountPct": 30,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-19T16:18:04.373Z",
+   "checkedAt": "2026-12-20T18:15:13.106Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3538,7 +3520,7 @@
    "saving": 9.99,
    "discountPct": 16,
    "publishedAt": "2026-12-07T16:11:11.912Z",
-   "checkedAt": "2026-12-19T16:23:02.451Z",
+   "checkedAt": "2026-12-20T18:18:42.118Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
