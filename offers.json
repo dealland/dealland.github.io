@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T13:01:00+00:00",
+ "generatedAt": "2026-12-20T13:05:02+00:00",
  "offers": [
+  {
+   "asin": "B09T9629T5",
+   "title": "ASUS ZENWIFI BT8, Per Modem Operatore e ONT, WiFi 7, Bianco, 2 Pezzi",
+   "url": "https://www.amazon.it/dp/B09T9629T5?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 55,
+   "discountPct": 15,
+   "publishedAt": "2026-12-20T13:04:13.567Z",
+   "checkedAt": "2026-12-20T13:04:13.567Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-20",
+   "image": "img/B09T9629T5.jpg"
+  },
   {
    "asin": "B0H83KCKKY",
    "title": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
