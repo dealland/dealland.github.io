@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T18:23:01+00:00",
+ "generatedAt": "2026-12-20T18:40:02+00:00",
  "offers": [
+  {
+   "asin": "B0D9MDV5L5",
+   "title": "Tapo C200C FHD Telecamera WiFi Interno Videocamera Sorveglianza 360°",
+   "url": "https://www.amazon.it/dp/B0D9MDV5L5?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 4,
+   "discountPct": 17,
+   "publishedAt": "2026-12-20T18:37:44.744Z",
+   "checkedAt": "2026-12-20T18:37:44.744Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-20",
+   "image": "img/B0D9MDV5L5.jpg"
+  },
   {
    "asin": "B0HF524V1Q",
    "title": "Krysenix Cuffie gaming wireless per PS5, PS4, PC, Switch e Mac",
