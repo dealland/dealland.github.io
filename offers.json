@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:06:40+00:00",
+ "generatedAt": "2026-12-20T08:19:07+00:00",
  "offers": [
   {
    "asin": "B0HHMTL6S2",
@@ -424,7 +424,7 @@
    "saving": 5,
    "discountPct": 11,
    "publishedAt": "2026-12-19T07:31:24.140Z",
-   "checkedAt": "2026-12-19T07:31:24.140Z",
+   "checkedAt": "2026-12-20T08:17:24.956Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1862,9 +1862,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 18,
-   "discountPct": 32,
+   "discountPct": 31,
    "publishedAt": "2026-12-16T14:44:08.484Z",
-   "checkedAt": "2026-12-19T07:20:53.574Z",
+   "checkedAt": "2026-12-20T08:15:29.115Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -2059,10 +2059,10 @@
    "url": "https://www.amazon.it/dp/B0DJSV2W43?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 56,
+   "saving": 55,
    "discountPct": 22,
    "publishedAt": "2026-12-16T11:47:06.232Z",
-   "checkedAt": "2026-12-19T08:15:26.437Z",
+   "checkedAt": "2026-12-20T08:18:17.069Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2113,10 +2113,10 @@
    "url": "https://www.amazon.it/dp/B0FS26MCHL?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 31,
+   "saving": 17,
+   "discountPct": 30,
    "publishedAt": "2026-12-16T10:16:49.189Z",
-   "checkedAt": "2026-12-19T07:21:42.860Z",
+   "checkedAt": "2026-12-20T08:16:21.414Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
