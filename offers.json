@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:18:31+00:00",
+ "generatedAt": "2026-12-20T23:22:41+00:00",
  "offers": [
   {
    "asin": "B0H73Z4Y65",
@@ -781,10 +781,10 @@
    "url": "https://www.amazon.it/dp/B0H292R8ZZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 42,
+   "saving": 43,
    "discountPct": 38,
    "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-19T21:19:55.364Z",
+   "checkedAt": "2026-12-20T23:20:31.239Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1051,10 +1051,10 @@
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 183,
-   "discountPct": 23,
+   "saving": 154,
+   "discountPct": 19,
    "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-19T21:21:40.611Z",
+   "checkedAt": "2026-12-20T23:21:25.729Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1105,10 +1105,10 @@
    "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 123,
+   "saving": 122,
    "discountPct": 55,
    "publishedAt": "2026-12-18T07:47:55.335Z",
-   "checkedAt": "2026-12-19T21:17:12.172Z",
+   "checkedAt": "2026-12-20T23:19:30.557Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1206,24 +1206,6 @@
    "photo": "stock",
    "photoDay": "2026-12-18",
    "image": "img/B0DR8SJ1HN.jpg"
-  },
-  {
-   "asin": "B09NSBD1BG",
-   "title": "Thermalright Assassin X 120 SE CPU Air Cooler, AX120 SE, 4 Heatpipes, TL-C12C PWM Silent Fan CPU Cooler con cuscinetto S-FDB, per AMD AM4/Intel 1150/1151/1155/1156/1200/1700/17XX",
-   "url": "https://www.amazon.it/dp/B09NSBD1BG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 4.79,
-   "discountPct": 18,
-   "publishedAt": "2026-12-17T21:33:05.124Z",
-   "checkedAt": "2026-12-19T21:37:22.714Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B09NSBD1BG.jpg"
   },
   {
    "asin": "B09M2R8JK5",
@@ -3312,24 +3294,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0B82MS3S4.jpg"
-  },
-  {
-   "asin": "B0DZ72YXFY",
-   "title": "MERCUSYS ME80X Ripetitore Wi-Fi 6 AX3000Mbps, Dual-Band, Porta Gigabit",
-   "url": "https://www.amazon.it/dp/B0DZ72YXFY?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 9.11,
-   "discountPct": 19,
-   "publishedAt": "2026-12-08T17:36:56.130Z",
-   "checkedAt": "2026-12-19T21:16:17.498Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DZ72YXFY.jpg"
   },
   {
    "asin": "B0F8B3Y9TS",
