@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T07:37:50+00:00",
+ "generatedAt": "2026-12-20T07:46:01+00:00",
  "offers": [
+  {
+   "asin": "B0DZ5V7H86",
+   "title": "Amazon Basics Monitor per Computer da 23,8 Pollici 120 Hz, FHD 1080 P, HDMI, DP, VGA, Compatibile VESA, per Ufficio, Casa, Nero",
+   "url": "https://www.amazon.it/dp/B0DZ5V7H86?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 14,
+   "discountPct": 15,
+   "publishedAt": "2026-12-20T07:42:39.174Z",
+   "checkedAt": "2026-12-20T07:42:39.174Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B0DZ5V7H86.jpg"
+  },
   {
    "asin": "B0HBRH1F9G",
    "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosso corallo esclusivo Amazon",
