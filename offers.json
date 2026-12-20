@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T15:56:32+00:00",
+ "generatedAt": "2026-12-20T16:12:51+00:00",
  "offers": [
+  {
+   "asin": "B086BZZHRZ",
+   "title": "DJI Osmo Pocket 4P Combo Standard, bianco perla",
+   "url": "https://www.amazon.it/dp/B086BZZHRZ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 71,
+   "discountPct": 12,
+   "publishedAt": "2026-12-20T16:09:16.422Z",
+   "checkedAt": "2026-12-20T16:09:16.422Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-20",
+   "image": "img/B086BZZHRZ.jpg"
+  },
   {
    "asin": "B099XLFW95",
    "title": "Thrustmaster T.Flight Full Kit X - Joystick e pedaliera per XBOX",
