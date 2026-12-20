@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T17:24:34+00:00",
+ "generatedAt": "2026-12-20T17:32:51+00:00",
  "offers": [
+  {
+   "asin": "B0HF524V1Q",
+   "title": "Krysenix Cuffie gaming wireless per PS5, PS4, PC, Switch e Mac",
+   "url": "https://www.amazon.it/dp/B0HF524V1Q?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 18,
+   "discountPct": 30,
+   "publishedAt": "2026-12-20T17:31:13.362Z",
+   "checkedAt": "2026-12-20T17:31:13.362Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 4"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B0HF524V1Q.jpg"
+  },
   {
    "asin": "B07W6J6TG5",
    "title": "Logitech G G335, cuffia gaming cablata con microfono flip-to-mute",
