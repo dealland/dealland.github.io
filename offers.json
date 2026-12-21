@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T17:19:02+00:00",
+ "generatedAt": "2026-12-21T17:23:22+00:00",
  "offers": [
+  {
+   "asin": "B0GXLP2TKQ",
+   "title": "Meta Glasses, AI glasses Fury, Racing Green, Lenti Light Blue",
+   "url": "https://www.amazon.it/dp/B0GXLP2TKQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 32,
+   "discountPct": 11,
+   "publishedAt": "2026-12-21T17:22:45.719Z",
+   "checkedAt": "2026-12-21T17:22:45.719Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GXLP2TKQ.jpg"
+  },
   {
    "asin": "B0H4HCWZVX",
    "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Sky Blue, Batteria da 8340 mAh",
@@ -1208,33 +1226,15 @@
    "image": "img/B0D362TD16.jpg"
   },
   {
-   "asin": "B0HK8CPTRS",
-   "title": "Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1",
-   "url": "https://www.amazon.it/dp/B0HK8CPTRS?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 3.47,
-   "discountPct": 15,
-   "publishedAt": "2026-12-18T15:59:56.380Z",
-   "checkedAt": "2026-12-20T16:18:19.413Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0HK8CPTRS.jpg"
-  },
-  {
    "asin": "B0FRV2D8QG",
    "title": "Turtle Beach Afterglow Wave Controller con cavo RGB, Nintendo Switch 2",
    "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.24,
+   "saving": 6.12,
    "discountPct": 20,
    "publishedAt": "2026-12-18T15:59:08.580Z",
-   "checkedAt": "2026-12-20T16:17:28.255Z",
+   "checkedAt": "2026-12-21T17:21:04.723Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -2718,24 +2718,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0FV3VX75R.jpg"
-  },
-  {
-   "asin": "B07TJB41BY",
-   "title": "PNY Attaché 4 16GB Pack 5 Chiavetta USB USB 2.0 Nero",
-   "url": "https://www.amazon.it/dp/B07TJB41BY?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 5.41,
-   "discountPct": 21,
-   "publishedAt": "2026-12-12T09:09:57.074Z",
-   "checkedAt": "2026-12-20T16:16:25.466Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B07TJB41BY.jpg"
   },
   {
    "asin": "B0HBRCHBG7",
