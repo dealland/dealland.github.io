@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T08:29:01+00:00",
+ "generatedAt": "2026-12-21T08:58:22+00:00",
  "offers": [
+  {
+   "asin": "B0H4HDGQT6",
+   "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Black, Batteria da 8340 mAh",
+   "url": "https://www.amazon.it/dp/B0H4HDGQT6?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 63,
+   "discountPct": 15,
+   "publishedAt": "2026-12-21T08:54:39.993Z",
+   "checkedAt": "2026-12-21T08:54:39.993Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0H4HDGQT6.jpg"
+  },
   {
    "asin": "B0DCHKHZNS",
    "title": "GLORIOUS GMMK 3 TKL 75% Tastiera Meccanica - US QWERTY",
