@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-21T18:26:11+00:00",
+ "generatedAt": "2026-12-21T18:47:02+00:00",
  "offers": [
+  {
+   "asin": "B0DQDMHSBM",
+   "title": "HUAWEI 4G CPE 5s, B320, Router LTE con SIM, 30 Mesi di Garanzia",
+   "url": "https://www.amazon.it/dp/B0DQDMHSBM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 4.72,
+   "discountPct": 11,
+   "publishedAt": "2026-12-21T18:46:51.363Z",
+   "checkedAt": "2026-12-21T18:46:51.363Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0DQDMHSBM.jpg"
+  },
+  {
+   "asin": "B0GS9PNG5N",
+   "title": "Patagonia Refugio Daypack - Zaino da 30 l, in poliestere riciclato, con borsa per computer portatile fino a 15\", colore: Nero",
+   "url": "https://www.amazon.it/dp/B0GS9PNG5N?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 33,
+   "discountPct": 28,
+   "publishedAt": "2026-12-21T18:44:15.392Z",
+   "checkedAt": "2026-12-21T18:44:15.392Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GS9PNG5N.jpg"
+  },
+  {
+   "asin": "B00CBNXWSQ",
+   "title": "DIGITUS Armadio di rete 19 pollici 7 U - non montato - montaggio a parete - profondità 400 mm - carico massimo 60 kg - porta in vetro - grigio",
+   "url": "https://www.amazon.it/dp/B00CBNXWSQ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 27,
+   "discountPct": 35,
+   "publishedAt": "2026-12-21T18:43:14.867Z",
+   "checkedAt": "2026-12-21T18:43:14.867Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B00CBNXWSQ.jpg"
+  },
   {
    "asin": "B0D42BR1WT",
    "title": "Logitech Combo Touch per iPad Air 11 pollici (M2,M3,M4) ITA QWERTY, Grigio",
@@ -928,7 +982,7 @@
    "saving": 11,
    "discountPct": 11,
    "publishedAt": "2026-12-19T18:34:48.257Z",
-   "checkedAt": "2026-12-20T20:18:03.204Z",
+   "checkedAt": "2026-12-21T18:46:00.105Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
