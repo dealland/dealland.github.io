@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-21T17:27:55+00:00",
+ "generatedAt": "2026-12-21T17:53:02+00:00",
  "offers": [
+  {
+   "asin": "B0F66TFJY3",
+   "title": "CMF Watch 3 Pro – Smartwatch con Display AMOLED da 1,43\", 13 giorni di autonomia, Dual-band GPS integrato, chiamate Bluetooth e monitoraggio della frequenza cardiaca – Arancione",
+   "url": "https://www.amazon.it/dp/B0F66TFJY3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 19,
+   "publishedAt": "2026-12-21T17:52:00.636Z",
+   "checkedAt": "2026-12-21T17:52:00.636Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0F66TFJY3.jpg"
+  },
+  {
+   "asin": "B0FLK83CMY",
+   "title": "CMF Headphone Pro - Cuffie Bluetooth Over-Ear Wireless – Fino a 100h di Batteria, Hi-Res con LDAC, Audio Spaziale, con Cancellazione Attiva del Rumore – Verde Chiaro",
+   "url": "https://www.amazon.it/dp/B0FLK83CMY?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 20,
+   "publishedAt": "2026-12-21T17:51:05.484Z",
+   "checkedAt": "2026-12-21T17:51:05.484Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0FLK83CMY.jpg"
+  },
+  {
+   "asin": "B0GRCBQLM7",
+   "title": "Pokémon Pokopia Standard | Nintendo Switch 2 - Codice download",
+   "url": "https://www.amazon.it/dp/B0GRCBQLM7?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 14,
+   "discountPct": 20,
+   "publishedAt": "2026-12-21T17:50:12.509Z",
+   "checkedAt": "2026-12-21T17:50:12.509Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GRCBQLM7.jpg"
+  },
   {
    "asin": "B0GXLP2TKQ",
    "title": "Meta Glasses, AI glasses Fury, Racing Green, Lenti Light Blue",
