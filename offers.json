@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:17:16+00:00",
+ "generatedAt": "2026-12-21T12:21:27+00:00",
  "offers": [
   {
    "asin": "B0GQVFJN6B",
@@ -1766,24 +1766,6 @@
    "image": "img/B0HL96DTLD.jpg"
   },
   {
-   "asin": "B0HJ6G9G2V",
-   "title": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 8GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6G9G2V?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 260,
-   "discountPct": 33,
-   "publishedAt": "2026-12-17T10:46:04.787Z",
-   "checkedAt": "2026-12-20T11:19:54.117Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-17",
-   "image": "img/B0HJ6G9G2V.jpg"
-  },
-  {
    "asin": "B0F1B3RHKW",
    "title": "DEATH STRANDING 2: ON THE BEACH",
    "url": "https://www.amazon.it/dp/B0F1B3RHKW?tag=dealland02-21",
@@ -2383,10 +2365,10 @@
    "url": "https://www.amazon.it/dp/B0FQNTZPX1?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 58,
+   "saving": 57,
    "discountPct": 16,
    "publishedAt": "2026-12-15T11:57:11.014Z",
-   "checkedAt": "2026-12-20T11:42:12.951Z",
+   "checkedAt": "2026-12-21T12:20:53.949Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2828,24 +2810,6 @@
    "image": "img/B0GQM1RCYY.jpg"
   },
   {
-   "asin": "B0HNZP7MFP",
-   "title": "fanxiang SSD 120GB SATA III 2,5\" SSD Interno, Fino a 400 MB/s. 3D NAND",
-   "url": "https://www.amazon.it/dp/B0HNZP7MFP?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 33,
-   "publishedAt": "2026-12-10T17:24:42.126Z",
-   "checkedAt": "2026-12-20T11:21:40.479Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HNZP7MFP.jpg"
-  },
-  {
    "asin": "B0H498C4FS",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Nero",
    "url": "https://www.amazon.it/dp/B0H498C4FS?tag=dealland02-21",
@@ -2994,11 +2958,11 @@
    "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
    "url": "https://www.amazon.it/dp/B07TKGGJ1T?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 25,
-   "discountPct": 45,
+   "referenceSource": "avg90",
+   "saving": 6,
+   "discountPct": 11,
    "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-20T11:30:42.501Z",
+   "checkedAt": "2026-12-21T12:19:55.538Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
