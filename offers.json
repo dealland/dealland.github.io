@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T10:50:01+00:00",
+ "generatedAt": "2026-12-21T11:11:02+00:00",
  "offers": [
+  {
+   "asin": "B0FHHSZ8WM",
+   "title": "Logitech MX Master 4, mouse wireless ergonomico",
+   "url": "https://www.amazon.it/dp/B0FHHSZ8WM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 18,
+   "discountPct": 16,
+   "publishedAt": "2026-12-21T11:07:08.839Z",
+   "checkedAt": "2026-12-21T11:07:08.839Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0FHHSZ8WM.jpg"
+  },
   {
    "asin": "B0H8ZF4X5L",
    "title": "Thermaltake Dockpower FI 850W Alimentatore | ATX 3.1 | Connettore PCIe 5.1 12V-2x6 | Unità principale e modulo di docking | Cavi a profilo ribassato | Modulare |",
