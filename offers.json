@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T10:41:25+00:00",
+ "generatedAt": "2026-12-21T10:50:01+00:00",
  "offers": [
+  {
+   "asin": "B0H8ZF4X5L",
+   "title": "Thermaltake Dockpower FI 850W Alimentatore | ATX 3.1 | Connettore PCIe 5.1 12V-2x6 | Unità principale e modulo di docking | Cavi a profilo ribassato | Modulare |",
+   "url": "https://www.amazon.it/dp/B0H8ZF4X5L?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 31,
+   "discountPct": 24,
+   "publishedAt": "2026-12-21T10:46:01.420Z",
+   "checkedAt": "2026-12-21T10:46:01.420Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0H8ZF4X5L.jpg"
+  },
   {
    "asin": "B0FHQKC7Q9",
    "title": "Xiaomi OpenWear Stereo Pro Open-Ear Auricolari, 45h Batteria,Grigio Titanio",
