@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T04:19:21+00:00",
+ "generatedAt": "2026-12-21T04:23:28+00:00",
  "offers": [
   {
    "asin": "B0H4H2DC7H",
@@ -1136,24 +1136,6 @@
    "image": "img/B0FPCTBXWZ.jpg"
   },
   {
-   "asin": "B0HFJ7NVPB",
-   "title": "Soundcore Anker AeroClip 2, Auricolari open-ear con clip, chiamate nitide",
-   "url": "https://www.amazon.it/dp/B0HFJ7NVPB?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 10,
-   "publishedAt": "2026-12-18T06:24:42.719Z",
-   "checkedAt": "2026-12-20T04:17:22.658Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B0HFJ7NVPB.jpg"
-  },
-  {
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?tag=dealland02-21",
@@ -1666,7 +1648,7 @@
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-17T11:26:09.574Z",
-   "checkedAt": "2026-12-20T03:21:04.933Z",
+   "checkedAt": "2026-12-21T04:19:47.613Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3078,24 +3060,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B076B3Q8JR.jpg"
-  },
-  {
-   "asin": "B00UPW8KE6",
-   "title": "Trackting SMART V3 Europa - Antifurto GPS localizzatore per Auto e Moto",
-   "url": "https://www.amazon.it/dp/B00UPW8KE6?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 23,
-   "discountPct": 10,
-   "publishedAt": "2026-12-08T14:14:49.378Z",
-   "checkedAt": "2026-12-20T04:18:21.498Z",
-   "categoryPath": [
-    "Elettronica",
-    "GPS, Trova oggetti e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B00UPW8KE6.jpg"
   },
   {
    "asin": "B0H762BFXJ",
