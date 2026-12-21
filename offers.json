@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:47:02+00:00",
+ "generatedAt": "2026-12-21T19:16:38+00:00",
  "offers": [
   {
    "asin": "B0DQDMHSBM",
@@ -2221,10 +2221,10 @@
    "url": "https://www.amazon.it/dp/B0H62MZ69L?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 148,
-   "discountPct": 19,
+   "saving": 143,
+   "discountPct": 18,
    "publishedAt": "2026-12-16T14:04:29.603Z",
-   "checkedAt": "2026-12-20T17:22:20.688Z",
+   "checkedAt": "2026-12-21T19:16:17.764Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3114,24 +3114,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0DCWBT22Y.jpg"
-  },
-  {
-   "asin": "B0CVGZBYBQ",
-   "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B0CVGZBYBQ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 4,
-   "discountPct": 14,
-   "publishedAt": "2026-12-07T10:41:28.704Z",
-   "checkedAt": "2026-12-20T17:19:17.354Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Audio e Hi-Fi"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CVGZBYBQ.jpg"
   },
   {
    "asin": "B0F9KDG3GG",
