@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T07:21:52+00:00",
+ "generatedAt": "2026-12-21T07:34:29+00:00",
  "offers": [
+  {
+   "asin": "B0GY51NWZP",
+   "title": "DIGITUS Cavo LAN Cat 6 – 5 m – 10 pezzi – Slim – U/UTP – Rosso",
+   "url": "https://www.amazon.it/dp/B0GY51NWZP?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 8.38,
+   "discountPct": 23,
+   "publishedAt": "2026-12-21T07:33:38.724Z",
+   "checkedAt": "2026-12-21T07:33:38.724Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GY51NWZP.jpg"
+  },
   {
    "asin": "B01H6KXGDY",
    "title": "Thrustmaster T16000M FCS HOTAS - Bundle Leva di Comando e Manetta - PC",
