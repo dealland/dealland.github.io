@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:20:42+00:00",
+ "generatedAt": "2026-12-21T08:24:51+00:00",
  "offers": [
   {
    "asin": "B0DCHKHZNS",
@@ -468,60 +468,6 @@
    "photo": "stock",
    "photoDay": "2026-12-20",
    "image": "img/B09BFQDN61.jpg"
-  },
-  {
-   "asin": "B0HHMTL6S2",
-   "title": "RAY-BAN Meta Gen 3 Aviator - Occhiali Smart AI - Havana",
-   "url": "https://www.amazon.it/dp/B0HHMTL6S2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 50,
-   "discountPct": 10,
-   "publishedAt": "2026-12-20T08:03:43.595Z",
-   "checkedAt": "2026-12-20T08:03:43.595Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-20",
-   "image": "img/B0HHMTL6S2.jpg"
-  },
-  {
-   "asin": "B0DZ5V7H86",
-   "title": "Amazon Basics Monitor per Computer da 23,8 Pollici 120 Hz, FHD 1080 P, HDMI, DP, VGA, Compatibile VESA, per Ufficio, Casa, Nero",
-   "url": "https://www.amazon.it/dp/B0DZ5V7H86?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 14,
-   "discountPct": 15,
-   "publishedAt": "2026-12-20T07:42:39.174Z",
-   "checkedAt": "2026-12-20T07:42:39.174Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B0DZ5V7H86.jpg"
-  },
-  {
-   "asin": "B0HBRH1F9G",
-   "title": "Sony WH-CH530 Cuffie Bluetooth Wireless - Rosso corallo esclusivo Amazon",
-   "url": "https://www.amazon.it/dp/B0HBRH1F9G?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 6,
-   "discountPct": 13,
-   "publishedAt": "2026-12-20T07:36:14.928Z",
-   "checkedAt": "2026-12-20T07:36:14.928Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B0HBRH1F9G.jpg"
   },
   {
    "asin": "B0HJWBF3NM",
@@ -1990,7 +1936,7 @@
    "saving": 18,
    "discountPct": 31,
    "publishedAt": "2026-12-16T14:44:08.484Z",
-   "checkedAt": "2026-12-20T08:15:29.115Z",
+   "checkedAt": "2026-12-21T08:24:06.764Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
