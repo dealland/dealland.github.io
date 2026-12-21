@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T12:25:31+00:00",
+ "generatedAt": "2026-12-21T12:47:01+00:00",
  "offers": [
+  {
+   "asin": "B0HMCJ587H",
+   "title": "GMKtec Mini PC AMD Ryzen 7 7735HS, 3 anni di supporto, 24GB LPDDR5 RAM, 1TB SSD, SSD 256GB, 3×M.2 fino a 17TB, PD 100W, LAN 2.5G, WiFi 6E, Radeon 680M, M10 Plus Mini Computer per Ufficio e Casa",
+   "url": "https://www.amazon.it/dp/B0HMCJ587H?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 121,
+   "discountPct": 16,
+   "publishedAt": "2026-12-21T12:44:38.242Z",
+   "checkedAt": "2026-12-21T12:44:38.242Z",
+   "categoryPath": [
+    "Informatica",
+    "Desktop"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0HMCJ587H.jpg"
+  },
   {
    "asin": "B0GQVFJN6B",
    "title": "Lenovo Duet Chromebook 11” Touch IPS, Memoria 64GB, RAM 4GB, Chrome OS, Folio Stand e Tastiera inclusi, Notebook e Tablet Convertibile per Studio e Lavoro, MediaTek Kompanio 838",
