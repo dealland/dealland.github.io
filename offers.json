@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T13:37:30+00:00",
+ "generatedAt": "2026-12-21T13:41:41+00:00",
  "offers": [
+  {
+   "asin": "B0HR1FMLMN",
+   "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
+   "url": "https://www.amazon.it/dp/B0HR1FMLMN?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30+avg90",
+   "saving": 57,
+   "discountPct": 71,
+   "publishedAt": "2026-12-21T13:39:37.895Z",
+   "checkedAt": "2026-12-21T13:39:37.895Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0HR1FMLMN.jpg"
+  },
   {
    "asin": "B0GQZG9LFD",
    "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
