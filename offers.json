@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T01:15:44+00:00",
+ "generatedAt": "2026-12-21T01:20:01+00:00",
  "offers": [
   {
    "asin": "B0F3JD7M8M",
@@ -2436,11 +2436,11 @@
    "title": "Lexar RAM DDR4 U-DIMM 8GB 3200 MHz",
    "url": "https://www.amazon.it/dp/B0C7Z4C6YJ?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 13,
-   "discountPct": 16,
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 19,
    "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-20T00:17:14.448Z",
+   "checkedAt": "2026-12-21T01:19:16.412Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2448,24 +2448,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0C7Z4C6YJ.jpg"
-  },
-  {
-   "asin": "B0B5CH6B2L",
-   "title": "fanxiang S101 SSD SATA 500GB 2,5\" SATA III 6Gb/s Lettura fino a 540 MB/s",
-   "url": "https://www.amazon.it/dp/B0B5CH6B2L?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 11,
-   "discountPct": 14,
-   "publishedAt": "2026-12-15T12:53:38.604Z",
-   "checkedAt": "2026-12-19T23:19:51.189Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0B5CH6B2L.jpg"
   },
   {
    "asin": "B0BM42X58C",
@@ -3458,24 +3440,6 @@
    "image": "img/B0C9PS1F87.jpg"
   },
   {
-   "asin": "B0HRVT2HS8",
-   "title": "Tapo C550WS 4K 8MP Telecamera Wi-Fi Esterno 360° PTZ Starlight IP66",
-   "url": "https://www.amazon.it/dp/B0HRVT2HS8?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 20,
-   "discountPct": 20,
-   "publishedAt": "2026-12-07T16:33:15.735Z",
-   "checkedAt": "2026-12-20T00:15:22.420Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HRVT2HS8.jpg"
-  },
-  {
    "asin": "B0F29V7L14",
    "title": "MARS GAMING MPB750SIM, Alimentatore ATX Full Modulare 750W, Garanzia 7 Anni, 80Plus Bronze 230V EU, 90% di Efficienza, Ventola SI Extreme Silence 140mm, Tecnologie AI2-RPM, DC-DC e SMD, Bianco",
    "url": "https://www.amazon.it/dp/B0F29V7L14?tag=dealland02-21",
@@ -3823,10 +3787,10 @@
    "url": "https://www.amazon.it/dp/B0H5X7KKVH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 357,
+   "saving": 352,
    "discountPct": 31,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-19T23:21:34.566Z",
+   "checkedAt": "2026-12-21T01:17:26.868Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
