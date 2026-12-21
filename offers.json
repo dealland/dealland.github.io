@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T06:52:36+00:00",
+ "generatedAt": "2026-12-21T06:56:48+00:00",
  "offers": [
+  {
+   "asin": "B01H6KXGDY",
+   "title": "Thrustmaster T16000M FCS HOTAS - Bundle Leva di Comando e Manetta - PC",
+   "url": "https://www.amazon.it/dp/B01H6KXGDY?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 21,
+   "discountPct": 15,
+   "publishedAt": "2026-12-21T06:55:09.315Z",
+   "checkedAt": "2026-12-21T06:55:09.315Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B01H6KXGDY.jpg"
+  },
   {
    "asin": "B0DZ81TM6Y",
    "title": "CMF by Nothing Buds 2 Auricolari Wireless con ANC Ibrido da 48 dB, Autonomia di 55 Ore, Driver PMI da 11mm, 6 Microfoni HD e Audio Spaziale, resistente ad acqua IP55 – Grigio Scuro",
