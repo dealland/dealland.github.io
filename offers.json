@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-21T08:16:32+00:00",
+ "generatedAt": "2026-12-21T08:20:42+00:00",
  "offers": [
+  {
+   "asin": "B0DCHKHZNS",
+   "title": "GLORIOUS GMMK 3 TKL 75% Tastiera Meccanica - US QWERTY",
+   "url": "https://www.amazon.it/dp/B0DCHKHZNS?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 38,
+   "discountPct": 26,
+   "publishedAt": "2026-12-21T08:19:23.585Z",
+   "checkedAt": "2026-12-21T08:19:23.585Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-21",
+   "image": "img/B0DCHKHZNS.jpg"
+  },
+  {
+   "asin": "B096CYZRRX",
+   "title": "GLORIOUS GMMK 2 Full Size 96% Barebones Kit Custom (Rosa) - ISO",
+   "url": "https://www.amazon.it/dp/B096CYZRRX?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 23,
+   "discountPct": 31,
+   "publishedAt": "2026-12-21T08:18:28.750Z",
+   "checkedAt": "2026-12-21T08:18:28.750Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-21",
+   "image": "img/B096CYZRRX.jpg"
+  },
+  {
+   "asin": "B08TRFKBQH",
+   "title": "Corsair KATAR PRO XT Mouse Gaming Leggero, Forma Simmetrica, Per Una presa Claw oppure Finger, Pulsanti con Tecnologia Corsair QUICKSTRIKE, Sensore Ottico da 18.000 DPI, Nero",
+   "url": "https://www.amazon.it/dp/B08TRFKBQH?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 7.44,
+   "discountPct": 20,
+   "publishedAt": "2026-12-21T08:17:25.742Z",
+   "checkedAt": "2026-12-21T08:17:25.742Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B08TRFKBQH.jpg"
+  },
   {
    "asin": "B0GY51NWZP",
    "title": "DIGITUS Cavo LAN Cat 6 – 5 m – 10 pezzi – Slim – U/UTP – Rosso",
@@ -1681,10 +1735,10 @@
    "url": "https://www.amazon.it/dp/B0F32BQ7L3?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 42,
+   "saving": 41,
    "discountPct": 15,
    "publishedAt": "2026-12-17T11:35:35.439Z",
-   "checkedAt": "2026-12-20T07:25:12.677Z",
+   "checkedAt": "2026-12-21T08:20:16.586Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1800,24 +1854,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0FJFXT7TZ.jpg"
-  },
-  {
-   "asin": "B0CYGFQ5BJ",
-   "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Comet Grey",
-   "url": "https://www.amazon.it/dp/B0CYGFQ5BJ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 40,
-   "discountPct": 29,
-   "publishedAt": "2026-12-16T20:26:58.417Z",
-   "checkedAt": "2026-12-20T07:22:13.697Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CYGFQ5BJ.jpg"
   },
   {
    "asin": "B076GT6XJ9",
