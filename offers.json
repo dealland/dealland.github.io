@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T11:27:41+00:00",
+ "generatedAt": "2026-12-21T11:48:42+00:00",
  "offers": [
+  {
+   "asin": "B0GP1Y4F93",
+   "title": "moto buds 2 auricolari wireless ANC 55dB Hi-Res Audio PANTONE Violet Ice",
+   "url": "https://www.amazon.it/dp/B0GP1Y4F93?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 35,
+   "publishedAt": "2026-12-21T11:46:30.599Z",
+   "checkedAt": "2026-12-21T11:46:30.599Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GP1Y4F93.jpg"
+  },
   {
    "asin": "B0FHHSZ8WM",
    "title": "Logitech MX Master 4, mouse wireless ergonomico",
