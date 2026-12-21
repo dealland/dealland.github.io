@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T16:25:01+00:00",
+ "generatedAt": "2026-12-21T16:33:17+00:00",
  "offers": [
+  {
+   "asin": "B0DPHFYNY4",
+   "title": "KOORUI Monitor Gaming 27 Pollici 180Hz IPS FHD Schermo PC Piatto G2711V",
+   "url": "https://www.amazon.it/dp/B0DPHFYNY4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 24,
+   "discountPct": 21,
+   "publishedAt": "2026-12-21T16:33:08.517Z",
+   "checkedAt": "2026-12-21T16:33:08.517Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0DPHFYNY4.jpg"
+  },
   {
    "asin": "B0CG6LLQX3",
    "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Navy",
