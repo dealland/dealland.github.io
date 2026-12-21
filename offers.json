@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:18:31+00:00",
+ "generatedAt": "2026-12-21T02:22:41+00:00",
  "offers": [
   {
    "asin": "B0F3JD7M8M",
@@ -1720,7 +1720,7 @@
    "saving": 11,
    "discountPct": 21,
    "publishedAt": "2026-12-17T09:25:22.440Z",
-   "checkedAt": "2026-12-20T01:17:05.373Z",
+   "checkedAt": "2026-12-21T02:19:47.208Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1782,24 +1782,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0FJFXT7TZ.jpg"
-  },
-  {
-   "asin": "B09YCC3ZPM",
-   "title": "Thermalright Assassin King 120 SE CPU Air Cooler, 5 tubi di calore,ventola TL-C12C PWM, per AM5/ AM4/Intel LGA115X/1200/1700/1851",
-   "url": "https://www.amazon.it/dp/B09YCC3ZPM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 3.92,
-   "discountPct": 18,
-   "publishedAt": "2026-12-17T00:15:00.367Z",
-   "checkedAt": "2026-12-20T01:18:08.880Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B09YCC3ZPM.jpg"
   },
   {
    "asin": "B0CYGFQ5BJ",
@@ -1932,11 +1914,11 @@
    "title": "Fossil Orologio Raquel per donna, Movimento al quarzo a tre lancette con cinturino in acciaio inossidabile",
    "url": "https://www.amazon.it/dp/B0B155Q95X?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 13,
-   "discountPct": 11,
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 12,
    "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-20T01:19:46.363Z",
+   "checkedAt": "2026-12-21T02:22:31.952Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2540,24 +2522,6 @@
    "image": "img/B0GT9BQ2MR.jpg"
   },
   {
-   "asin": "B0H2XLCVLC",
-   "title": "Baseus Bass EP10 Ultra Cuffie Bluetooth In-Ear con ANC",
-   "url": "https://www.amazon.it/dp/B0H2XLCVLC?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 3.8,
-   "discountPct": 12,
-   "publishedAt": "2026-12-14T12:25:25.841Z",
-   "checkedAt": "2026-12-20T01:16:12.004Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H2XLCVLC.jpg"
-  },
-  {
    "asin": "B0DMWS8DX2",
    "title": "Thermalright Assassin X 120R - Raffreddatore d'aria digitale per processore TL-P12 PWM Silent Fan Support AM4/AM5 Intel LGA1851/1700/1150/1151/1200, nero",
    "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
@@ -3088,7 +3052,7 @@
    "saving": 36,
    "discountPct": 11,
    "publishedAt": "2026-12-09T15:09:12.476Z",
-   "checkedAt": "2026-12-20T01:19:01.601Z",
+   "checkedAt": "2026-12-21T02:21:36.611Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
