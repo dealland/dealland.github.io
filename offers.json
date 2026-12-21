@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T15:26:01+00:00",
+ "generatedAt": "2026-12-21T15:55:26+00:00",
  "offers": [
+  {
+   "asin": "B0DCHD7CWP",
+   "title": "GLORIOUS GMMK 3 Pro 75% Tastiera Meccanica - US QWERTY",
+   "url": "https://www.amazon.it/dp/B0DCHD7CWP?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 44,
+   "discountPct": 23,
+   "publishedAt": "2026-12-21T15:53:07.929Z",
+   "checkedAt": "2026-12-21T15:53:07.929Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-21",
+   "image": "img/B0DCHD7CWP.jpg"
+  },
   {
    "asin": "B0FS1RLBRR",
    "title": "YUNZII B87 TKL Tastiera Meccanica Wireless (Matcha Cuore, Milk V2)",
@@ -730,7 +748,7 @@
    "saving": 11,
    "discountPct": 18,
    "publishedAt": "2026-12-19T20:10:00.803Z",
-   "checkedAt": "2026-12-20T21:17:54.085Z",
+   "checkedAt": "2026-12-21T15:54:02.890Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
