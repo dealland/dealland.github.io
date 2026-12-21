@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T11:52:42+00:00",
+ "generatedAt": "2026-12-21T12:17:16+00:00",
  "offers": [
   {
    "asin": "B0GQVFJN6B",
@@ -1162,7 +1162,7 @@
    "saving": 8.12,
    "discountPct": 39,
    "publishedAt": "2026-12-18T12:30:49.825Z",
-   "checkedAt": "2026-12-20T11:17:05.730Z",
+   "checkedAt": "2026-12-21T12:15:58.744Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1170,24 +1170,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-18",
    "image": "img/B004X8R7HY.jpg"
-  },
-  {
-   "asin": "B0CG6LMQHH",
-   "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Orchid",
-   "url": "https://www.amazon.it/dp/B0CG6LMQHH?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 19,
-   "discountPct": 10,
-   "publishedAt": "2026-12-18T12:25:20.483Z",
-   "checkedAt": "2026-12-20T11:16:12.851Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0CG6LMQHH.jpg"
   },
   {
    "asin": "B0DS4141DJ",
@@ -2418,11 +2400,11 @@
    "title": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità fino a 200 MB/s, RescuePRO Deluxe, UHS-I, Class 10, U3, V30, RescuePro Deluxe)",
    "url": "https://www.amazon.it/dp/B09X7DMBVF?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
+   "referenceSource": "avg90",
    "saving": 17,
    "discountPct": 22,
    "publishedAt": "2026-12-15T11:09:38.878Z",
-   "checkedAt": "2026-12-20T11:19:07.317Z",
+   "checkedAt": "2026-12-21T12:16:56.308Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
