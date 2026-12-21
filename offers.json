@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T04:23:28+00:00",
+ "generatedAt": "2026-12-21T05:12:50+00:00",
  "offers": [
+  {
+   "asin": "B0HFP18YKP",
+   "title": "Garmin fēnix 9, 51mm, Smartwatch GPS Multisport, Pebble Grey",
+   "url": "https://www.amazon.it/dp/B0HFP18YKP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 96,
+   "discountPct": 11,
+   "publishedAt": "2026-12-21T05:12:08.852Z",
+   "checkedAt": "2026-12-21T05:12:08.852Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0HFP18YKP.jpg"
+  },
   {
    "asin": "B0H4H2DC7H",
    "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Purple, Batteria da 8340 mAh",
