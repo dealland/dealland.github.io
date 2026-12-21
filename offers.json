@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T13:20:28+00:00",
+ "generatedAt": "2026-12-21T13:24:56+00:00",
  "offers": [
+  {
+   "asin": "B0GQZG9LFD",
+   "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
+   "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 160,
+   "discountPct": 11,
+   "publishedAt": "2026-12-21T13:23:41.106Z",
+   "checkedAt": "2026-12-21T13:23:41.106Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GQZG9LFD.jpg"
+  },
   {
    "asin": "B0HMCJ587H",
    "title": "GMKtec Mini PC AMD Ryzen 7 7735HS, 3 anni di supporto, 24GB LPDDR5 RAM, 1TB SSD, SSD 256GB, 3×M.2 fino a 17TB, PD 100W, LAN 2.5G, WiFi 6E, Radeon 680M, M10 Plus Mini Computer per Ufficio e Casa",
@@ -1465,10 +1483,10 @@
    "url": "https://www.amazon.it/dp/B0DYF37QSM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 29,
+   "saving": 28,
    "discountPct": 19,
    "publishedAt": "2026-12-17T17:55:32.815Z",
-   "checkedAt": "2026-12-20T12:20:55.723Z",
+   "checkedAt": "2026-12-21T13:22:53.754Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1486,7 +1504,7 @@
    "saving": 31,
    "discountPct": 14,
    "publishedAt": "2026-12-17T17:26:53.422Z",
-   "checkedAt": "2026-12-20T12:18:58.651Z",
+   "checkedAt": "2026-12-21T13:20:54.485Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3258,24 +3276,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0GXLCJZWB.jpg"
-  },
-  {
-   "asin": "B0CWS5461M",
-   "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5461M?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 29,
-   "publishedAt": "2026-12-05T07:19:48.253Z",
-   "checkedAt": "2026-12-20T12:20:05.589Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Xbox Series X e S"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CWS5461M.jpg"
   }
  ]
 }
