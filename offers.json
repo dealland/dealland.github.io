@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:16:40+00:00",
+ "generatedAt": "2026-12-21T10:20:52+00:00",
  "offers": [
   {
    "asin": "B0H4HDGQT6",
@@ -460,7 +460,7 @@
    "saving": 9.79,
    "discountPct": 15,
    "publishedAt": "2026-12-20T09:23:43.105Z",
-   "checkedAt": "2026-12-20T09:23:43.105Z",
+   "checkedAt": "2026-12-21T10:17:09.434Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1645,10 +1645,10 @@
    "url": "https://www.amazon.it/dp/B0D3WLV9Q1?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 42,
+   "saving": 41,
    "discountPct": 14,
    "publishedAt": "2026-12-17T11:36:35.918Z",
-   "checkedAt": "2026-12-20T09:42:07.855Z",
+   "checkedAt": "2026-12-21T10:18:08.866Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2041,10 +2041,10 @@
    "url": "https://www.amazon.it/dp/B0CX95S55W?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 11,
+   "saving": 10,
    "discountPct": 19,
    "publishedAt": "2026-12-16T13:23:58.994Z",
-   "checkedAt": "2026-12-20T09:58:18.036Z",
+   "checkedAt": "2026-12-21T10:19:01.433Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -2898,24 +2898,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0HBZ4DSLC.jpg"
-  },
-  {
-   "asin": "B0DCW7MST8",
-   "title": "SanDisk 128GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon",
-   "url": "https://www.amazon.it/dp/B0DCW7MST8?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 5.91,
-   "discountPct": 14,
-   "publishedAt": "2026-12-09T11:29:04.641Z",
-   "checkedAt": "2026-12-20T09:59:22.704Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DCW7MST8.jpg"
   },
   {
    "asin": "B076B3Q8JR",
