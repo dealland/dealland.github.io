@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T15:55:26+00:00",
+ "generatedAt": "2026-12-21T15:59:31+00:00",
  "offers": [
+  {
+   "asin": "B0FBH25WV3",
+   "title": "Samsung Galaxy Watch8 (Silver, BT, 40mm), Galaxy AI [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0FBH25WV3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 62,
+   "discountPct": 24,
+   "publishedAt": "2026-12-21T15:56:57.895Z",
+   "checkedAt": "2026-12-21T15:56:57.895Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-21",
+   "image": "img/B0FBH25WV3.jpg"
+  },
   {
    "asin": "B0DCHD7CWP",
    "title": "GLORIOUS GMMK 3 Pro 75% Tastiera Meccanica - US QWERTY",
