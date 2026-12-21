@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:46:02+00:00",
+ "generatedAt": "2026-12-21T17:19:02+00:00",
  "offers": [
   {
    "asin": "B0H4HCWZVX",
@@ -594,24 +594,6 @@
    "photo": "stock",
    "photoDay": "2026-12-20",
    "image": "img/B07W6J6TG5.jpg"
-  },
-  {
-   "asin": "B086BZZHRZ",
-   "title": "DJI Osmo Pocket 4P Combo Standard, bianco perla",
-   "url": "https://www.amazon.it/dp/B086BZZHRZ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 71,
-   "discountPct": 12,
-   "publishedAt": "2026-12-20T16:09:16.422Z",
-   "checkedAt": "2026-12-20T16:09:16.422Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-20",
-   "image": "img/B086BZZHRZ.jpg"
   },
   {
    "asin": "B099XLFW95",
@@ -1260,24 +1242,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-18",
    "image": "img/B0FRV2D8QG.jpg"
-  },
-  {
-   "asin": "B00VIM9VQ8",
-   "title": "Amazon Basics Borsa per laptop con ruote",
-   "url": "https://www.amazon.it/dp/B00VIM9VQ8?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 7.17,
-   "discountPct": 15,
-   "publishedAt": "2026-12-18T15:51:49.184Z",
-   "checkedAt": "2026-12-20T15:21:52.040Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B00VIM9VQ8.jpg"
   },
   {
    "asin": "B0HN1XSZJW",
@@ -2404,7 +2368,7 @@
    "saving": 36,
    "discountPct": 17,
    "publishedAt": "2026-12-15T15:36:15.302Z",
-   "checkedAt": "2026-12-20T16:15:31.774Z",
+   "checkedAt": "2026-12-21T17:19:02.235Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2772,24 +2736,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B07TJB41BY.jpg"
-  },
-  {
-   "asin": "B0GWMY7FZF",
-   "title": "LG QNED AI MiniLED 55 Pollici, Serie QNED7EB 2026 Smart TV 4K - 55QNED7EB3C",
-   "url": "https://www.amazon.it/dp/B0GWMY7FZF?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 50,
-   "discountPct": 11,
-   "publishedAt": "2026-12-11T17:36:46.575Z",
-   "checkedAt": "2026-12-20T15:20:00.525Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GWMY7FZF.jpg"
   },
   {
    "asin": "B0HBRCHBG7",
