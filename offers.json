@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T03:25:16+00:00",
+ "generatedAt": "2026-12-21T04:19:21+00:00",
  "offers": [
   {
    "asin": "B0H4H2DC7H",
@@ -1154,24 +1154,6 @@
    "image": "img/B0HFJ7NVPB.jpg"
   },
   {
-   "asin": "B09C2613PX",
-   "title": "ASUS ROG FALCHION ACE 75 HE, Tastiera Gaming Cablata, RGB, Nera",
-   "url": "https://www.amazon.it/dp/B09C2613PX?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 60,
-   "discountPct": 25,
-   "publishedAt": "2026-12-18T06:08:41.692Z",
-   "checkedAt": "2026-12-20T03:19:09.906Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B09C2613PX.jpg"
-  },
-  {
    "asin": "B0DF2QL2GK",
    "title": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 switch - Attuazione regolabile - Innesco rapido - Tocco rapido/SOCD - OLED - RGB - USB-C - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?tag=dealland02-21",
@@ -1864,7 +1846,7 @@
    "saving": 22,
    "discountPct": 10,
    "publishedAt": "2026-12-16T18:45:37.415Z",
-   "checkedAt": "2026-12-20T03:18:20.856Z",
+   "checkedAt": "2026-12-21T04:16:48.857Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1879,10 +1861,10 @@
    "url": "https://www.amazon.it/dp/B0GSRBJYR4?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 45,
+   "saving": 44,
    "discountPct": 14,
    "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-20T03:17:18.827Z",
+   "checkedAt": "2026-12-21T04:16:00.769Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1897,10 +1879,10 @@
    "url": "https://www.amazon.it/dp/B0FQNWDYMS?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 62,
+   "saving": 60,
    "discountPct": 16,
    "publishedAt": "2026-12-16T18:34:38.407Z",
-   "checkedAt": "2026-12-20T03:15:22.075Z",
+   "checkedAt": "2026-12-21T04:15:08.981Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2538,24 +2520,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0DMWS8DX2.jpg"
-  },
-  {
-   "asin": "B07XZLN9KM",
-   "title": "PNY CS900 500GB SSD interno SATA III 2.5\"",
-   "url": "https://www.amazon.it/dp/B07XZLN9KM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 17,
-   "discountPct": 21,
-   "publishedAt": "2026-12-14T10:29:19.270Z",
-   "checkedAt": "2026-12-20T03:20:12.525Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B07XZLN9KM.jpg"
   },
   {
    "asin": "B0CFFD1SZ1",
