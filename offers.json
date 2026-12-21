@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:06:32+00:00",
+ "generatedAt": "2026-12-21T09:18:54+00:00",
  "offers": [
   {
    "asin": "B0H4HDGQT6",
@@ -470,24 +470,6 @@
    "image": "img/B0H37KS2K1.jpg"
   },
   {
-   "asin": "B09BFQDN61",
-   "title": "ASUS TUF GAMING 1200W PLATINUM, Alimentatore Modulare per PC, Nero",
-   "url": "https://www.amazon.it/dp/B09BFQDN61?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 34,
-   "discountPct": 17,
-   "publishedAt": "2026-12-20T08:20:19.634Z",
-   "checkedAt": "2026-12-20T08:20:19.634Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B09BFQDN61.jpg"
-  },
-  {
    "asin": "B0HJWBF3NM",
    "title": "DMOAO Tablet Android 17 10 Pollici con 30 GB RAM, Gemini AI, Widevine L1",
    "url": "https://www.amazon.it/dp/B0HJWBF3NM?tag=dealland02-21",
@@ -774,24 +756,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-19",
    "image": "img/B00352YBB4.jpg"
-  },
-  {
-   "asin": "B0H4LZDPPC",
-   "title": "OPPO Enco Air5 Auricolari BT 6.1 52dB ANC 12mm 54h, Midnight Black",
-   "url": "https://www.amazon.it/dp/B0H4LZDPPC?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 5,
-   "discountPct": 11,
-   "publishedAt": "2026-12-19T07:31:24.140Z",
-   "checkedAt": "2026-12-20T08:17:24.956Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0H4LZDPPC.jpg"
   },
   {
    "asin": "B0HBKJQGZL",
@@ -2150,9 +2114,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 55,
-   "discountPct": 22,
+   "discountPct": 21,
    "publishedAt": "2026-12-16T11:47:06.232Z",
-   "checkedAt": "2026-12-20T08:18:17.069Z",
+   "checkedAt": "2026-12-21T09:16:07.936Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2178,24 +2142,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0B5CXR2NN.jpg"
-  },
-  {
-   "asin": "B0CMQQPHMM",
-   "title": "Thermalright ASSIN X 90 SE V2 - Radiatore ad aria CPU, 4 dissipatori di calore, TL-P9 PWM, tecnologia AGHP 4.0, per AMD AM4 AM5/Intel LGA 1150/1151/1155/1156/1200/1700 (AX90 SE V2)",
-   "url": "https://www.amazon.it/dp/B0CMQQPHMM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 5.69,
-   "discountPct": 22,
-   "publishedAt": "2026-12-16T10:56:22.746Z",
-   "checkedAt": "2026-12-20T08:21:23.118Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CMQQPHMM.jpg"
   },
   {
    "asin": "B0FS26MCHL",
@@ -3282,11 +3228,11 @@
    "title": "INTERPHONE LINK - Doppio - Interfono Bluetooth da Casco per Moto, Uso Pilota - Pilota, Distanza 300Mt, Autonomia Fino a 20 Ore, Mp3, GPS, Impermeabile, Universale.",
    "url": "https://www.amazon.it/dp/B079T5Q8D1?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 21,
-   "discountPct": 17,
+   "referenceSource": "avg90",
+   "saving": 22,
+   "discountPct": 15,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-20T08:22:27.463Z",
+   "checkedAt": "2026-12-21T09:18:42.394Z",
    "categoryPath": [
     "Elettronica",
     "Elettronica per veicoli"
