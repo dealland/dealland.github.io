@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T19:54:01+00:00",
+ "generatedAt": "2026-12-21T20:19:05+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -1280,24 +1280,6 @@
    "image": "img/B0CCZ26B5V.jpg"
   },
   {
-   "asin": "B0GWM1FLFR",
-   "title": "Turtle Beach Rematch Controller wireless: Mario Kart, Nintendo Switch 2",
-   "url": "https://www.amazon.it/dp/B0GWM1FLFR?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 12,
-   "discountPct": 19,
-   "publishedAt": "2026-12-18T18:07:19.764Z",
-   "checkedAt": "2026-12-20T18:21:43.087Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B0GWM1FLFR.jpg"
-  },
-  {
    "asin": "B0H292R8ZZ",
    "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
    "url": "https://www.amazon.it/dp/B0H292R8ZZ?tag=dealland02-21",
@@ -1320,11 +1302,11 @@
    "title": "Jabra Evolve2 50 USB C-A UC Stereo",
    "url": "https://www.amazon.it/dp/B0DYR945FD?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 28,
-   "discountPct": 22,
+   "referenceSource": "avg90",
+   "saving": 15,
+   "discountPct": 11,
    "publishedAt": "2026-12-18T17:57:09.630Z",
-   "checkedAt": "2026-12-20T18:20:39.754Z",
+   "checkedAt": "2026-12-21T20:18:04.170Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1342,7 +1324,7 @@
    "saving": 11,
    "discountPct": 29,
    "publishedAt": "2026-12-18T17:56:15.848Z",
-   "checkedAt": "2026-12-20T18:19:39.848Z",
+   "checkedAt": "2026-12-21T20:17:13.364Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
