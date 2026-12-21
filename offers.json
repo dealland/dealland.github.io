@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:17:01+00:00",
+ "generatedAt": "2026-12-21T00:21:17+00:00",
  "offers": [
   {
    "asin": "B0F3JD7M8M",
@@ -2041,10 +2041,10 @@
    "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 52,
+   "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-19T22:20:32.131Z",
+   "checkedAt": "2026-12-21T00:20:08.200Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2522,24 +2522,6 @@
    "image": "img/B0FQNTZPX1.jpg"
   },
   {
-   "asin": "B0GYPDQ8Y3",
-   "title": "TCL 65A400 – Smart TV QLED 4K HDR10+ da 65\", design piatto e sottile",
-   "url": "https://www.amazon.it/dp/B0GYPDQ8Y3?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 97,
-   "discountPct": 16,
-   "publishedAt": "2026-12-15T11:56:24.016Z",
-   "checkedAt": "2026-12-19T22:18:55.738Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GYPDQ8Y3.jpg"
-  },
-  {
    "asin": "B09X7DMBVF",
    "title": "SANDISK Extreme PRO 256GB scheda microSDXC + adattatore SD (Velocità fino a 200 MB/s, RescuePRO Deluxe, UHS-I, Class 10, U3, V30, RescuePro Deluxe)",
    "url": "https://www.amazon.it/dp/B09X7DMBVF?tag=dealland02-21",
@@ -2942,9 +2924,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 13,
-   "discountPct": 18,
+   "discountPct": 17,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-19T22:17:04.229Z",
+   "checkedAt": "2026-12-21T00:17:15.904Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3566,24 +3548,6 @@
    "image": "img/B0FHK4PCHX.jpg"
   },
   {
-   "asin": "B0DFQG44Z6",
-   "title": "Tapo C201 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
-   "url": "https://www.amazon.it/dp/B0DFQG44Z6?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 3,
-   "discountPct": 12,
-   "publishedAt": "2026-12-07T14:03:08.809Z",
-   "checkedAt": "2026-12-19T23:16:22.546Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DFQG44Z6.jpg"
-  },
-  {
    "asin": "B0CP7SD8SW",
    "title": "Amazon Basics Monitor da gaming, 24\", FHD 1080p, 165 Hz, compatibile con VESA, sincronizzazione adattiva, risposta in 1 ms, Nero",
    "url": "https://www.amazon.it/dp/B0CP7SD8SW?tag=dealland02-21",
@@ -3870,24 +3834,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0H5X7KKVH.jpg"
-  },
-  {
-   "asin": "B0CWS6WV23",
-   "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
-   "url": "https://www.amazon.it/dp/B0CWS6WV23?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 6.18,
-   "discountPct": 20,
-   "publishedAt": "2026-12-06T07:46:18.922Z",
-   "checkedAt": "2026-12-19T22:18:07.980Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 4"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CWS6WV23.jpg"
   },
   {
    "asin": "B0GXLCJZWB",
