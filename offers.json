@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T01:20:01+00:00",
+ "generatedAt": "2026-12-21T01:24:01+00:00",
  "offers": [
   {
    "asin": "B0F3JD7M8M",
@@ -1820,42 +1820,6 @@
    "image": "img/B0B5L3K293.jpg"
   },
   {
-   "asin": "B0CP95ZN78",
-   "title": "THERMALRIGHT Aqua Elite 240 ARGB-Raffreddatore per CPU liquido, 240mm Aio, 2 ventole PWM da 120mm, per AM4/AM5, Intel LGA1150/1151/1155/1156/1200/1851/1700",
-   "url": "https://www.amazon.it/dp/B0CP95ZN78?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 10,
-   "discountPct": 21,
-   "publishedAt": "2026-12-16T23:48:37.708Z",
-   "checkedAt": "2026-12-20T00:19:57.218Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0CP95ZN78.jpg"
-  },
-  {
-   "asin": "B0DQ4VW5H9",
-   "title": "THERMALRIGHT Peerless Assassin 120 Digital ARGB Nero Dissipatore per CPU, Raffreddamento a Doppia Torre e Doppia Ventola, Dissipatore d'aria per CPU, Schermo Digitale, per AM4/AM5, Intel LGA1851/1700",
-   "url": "https://www.amazon.it/dp/B0DQ4VW5H9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 8.23,
-   "discountPct": 18,
-   "publishedAt": "2026-12-16T23:42:06.939Z",
-   "checkedAt": "2026-12-20T00:19:10.576Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0DQ4VW5H9.jpg"
-  },
-  {
    "asin": "B0CYGFQ5BJ",
    "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Comet Grey",
    "url": "https://www.amazon.it/dp/B0CYGFQ5BJ?tag=dealland02-21",
@@ -2412,24 +2376,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0DFYGDF2M.jpg"
-  },
-  {
-   "asin": "B0FJY461CJ",
-   "title": "Battlefield 6 Standard Edition PS5 | Disco | Videogiochi | Italiano",
-   "url": "https://www.amazon.it/dp/B0FJY461CJ?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 5.09,
-   "discountPct": 17,
-   "publishedAt": "2026-12-15T13:45:06.679Z",
-   "checkedAt": "2026-12-20T00:18:15.761Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FJY461CJ.jpg"
   },
   {
    "asin": "B0C7Z4C6YJ",
