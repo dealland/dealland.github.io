@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T13:41:41+00:00",
+ "generatedAt": "2026-12-21T14:14:52+00:00",
  "offers": [
+  {
+   "asin": "B0GN3MDYY6",
+   "title": "ASUS Zenbook A16 UX3607QA#B0GN3MDYY6, Notebook con display 16\" OLED, Glossy,60Hz,Snapdragon® X X1 26 100 Processor, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
+   "url": "https://www.amazon.it/dp/B0GN3MDYY6?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 278,
+   "discountPct": 24,
+   "publishedAt": "2026-12-21T14:14:07.532Z",
+   "checkedAt": "2026-12-21T14:14:07.532Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GN3MDYY6.jpg"
+  },
   {
    "asin": "B0HR1FMLMN",
    "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
