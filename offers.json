@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T15:59:31+00:00",
+ "generatedAt": "2026-12-21T16:03:52+00:00",
  "offers": [
+  {
+   "asin": "B0CG6LLQX3",
+   "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Navy",
+   "url": "https://www.amazon.it/dp/B0CG6LLQX3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 39,
+   "discountPct": 21,
+   "publishedAt": "2026-12-21T16:00:40.269Z",
+   "checkedAt": "2026-12-21T16:00:40.269Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0CG6LLQX3.jpg"
+  },
   {
    "asin": "B0FBH25WV3",
    "title": "Samsung Galaxy Watch8 (Silver, BT, 40mm), Galaxy AI [Versione Italiana]",
