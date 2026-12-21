@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:09:06+00:00",
+ "generatedAt": "2026-12-21T07:17:44+00:00",
  "offers": [
   {
    "asin": "B01H6KXGDY",
@@ -1162,7 +1162,7 @@
    "saving": 18,
    "discountPct": 14,
    "publishedAt": "2026-12-18T08:58:19.746Z",
-   "checkedAt": "2026-12-20T06:18:04.950Z",
+   "checkedAt": "2026-12-21T07:15:08.406Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3070,7 +3070,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-20T06:19:45.039Z",
+   "checkedAt": "2026-12-21T07:16:57.820Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3330,24 +3330,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0C2C8YG8B.jpg"
-  },
-  {
-   "asin": "B0HJ6CQ8N9",
-   "title": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-   "url": "https://www.amazon.it/dp/B0HJ6CQ8N9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 300,
-   "discountPct": 29,
-   "publishedAt": "2026-12-07T08:30:41.829Z",
-   "checkedAt": "2026-12-20T06:18:58.429Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJ6CQ8N9.jpg"
   },
   {
    "asin": "B0FMGSJN6H",
