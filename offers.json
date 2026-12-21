@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T11:19:31+00:00",
+ "generatedAt": "2026-12-21T11:23:38+00:00",
  "offers": [
   {
    "asin": "B0FHHSZ8WM",
@@ -1501,10 +1501,10 @@
    "url": "https://www.amazon.it/dp/B0CVLH4T52?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 149,
-   "discountPct": 18,
+   "saving": 147,
+   "discountPct": 17,
    "publishedAt": "2026-12-17T17:17:07.743Z",
-   "checkedAt": "2026-12-20T11:15:13.466Z",
+   "checkedAt": "2026-12-21T11:21:40.951Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1962,24 +1962,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0B155Q95X.jpg"
-  },
-  {
-   "asin": "B0DMWSJHBL",
-   "title": "Thermalright Assassin X 120R TL-P12-S PWM Ventilatore silenzioso per processore, supporto AM4/AM5, Intel LGA1851/1700/1150/1151/1200 Nero",
-   "url": "https://www.amazon.it/dp/B0DMWSJHBL?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.73,
-   "discountPct": 21,
-   "publishedAt": "2026-12-16T15:38:32.922Z",
-   "checkedAt": "2026-12-20T10:41:43.762Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DMWSJHBL.jpg"
   },
   {
    "asin": "B0FS25DTXM",
@@ -2970,24 +2952,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B076B3Q8JR.jpg"
-  },
-  {
-   "asin": "B0H762BFXJ",
-   "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H762BFXJ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 90,
-   "discountPct": 17,
-   "publishedAt": "2026-12-08T11:05:51.865Z",
-   "checkedAt": "2026-12-20T11:09:43.413Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H762BFXJ.jpg"
   },
   {
    "asin": "B0DCW7JKGF",
