@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T11:11:02+00:00",
+ "generatedAt": "2026-12-21T11:19:31+00:00",
  "offers": [
   {
    "asin": "B0FHHSZ8WM",
@@ -784,7 +784,7 @@
    "saving": 12,
    "discountPct": 34,
    "publishedAt": "2026-12-19T09:25:23.225Z",
-   "checkedAt": "2026-12-20T10:19:24.675Z",
+   "checkedAt": "2026-12-21T11:16:59.401Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2890,7 +2890,7 @@
    "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-20T10:18:22.485Z",
+   "checkedAt": "2026-12-21T11:15:55.928Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -2898,24 +2898,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0H49GX54W.jpg"
-  },
-  {
-   "asin": "B01936N73I",
-   "title": "Kensington Mouse Expert Wireless Ergonomico con Trackball, per Mac E Windows, Design Ambidestro, Tracciamento Ottico, Rotella di Scorrimento & Sfera da 55 Mm, con poggiapolsi integrato, K72359WW, Nero",
-   "url": "https://www.amazon.it/dp/B01936N73I?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 14,
-   "discountPct": 15,
-   "publishedAt": "2026-12-09T19:17:53.418Z",
-   "checkedAt": "2026-12-20T10:23:13.900Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B01936N73I.jpg"
   },
   {
    "asin": "B0DF7HZ6SJ",
@@ -3192,11 +3174,11 @@
    "title": "Panasonic RB-F10DE-C Cuffie Wireless Open-Ear, Beige",
    "url": "https://www.amazon.it/dp/B0F9KDG3GG?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 6,
-   "discountPct": 11,
+   "referenceSource": "avg90",
+   "saving": 8.23,
+   "discountPct": 13,
    "publishedAt": "2026-12-07T10:01:37.675Z",
-   "checkedAt": "2026-12-20T10:22:14.519Z",
+   "checkedAt": "2026-12-21T11:17:52.812Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3264,11 +3246,11 @@
    "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
    "url": "https://www.amazon.it/dp/B0C2C8YG8B?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 30,
-   "discountPct": 12,
+   "referenceSource": "avg90",
+   "saving": 54,
+   "discountPct": 19,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-20T10:17:37.776Z",
+   "checkedAt": "2026-12-21T11:15:08.483Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
