@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:16:11+00:00",
+ "generatedAt": "2026-12-21T16:20:31+00:00",
  "offers": [
   {
    "asin": "B0CG6LLQX3",
@@ -1496,24 +1496,6 @@
    "image": "img/B0GH5QMCJG.jpg"
   },
   {
-   "asin": "B0CY5BRJFJ",
-   "title": "Reolink 4K Telecamera Esterno, Inseguimento Automatico, E1 Outdoor SE PoE",
-   "url": "https://www.amazon.it/dp/B0CY5BRJFJ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 24,
-   "discountPct": 20,
-   "publishedAt": "2026-12-17T19:16:48.245Z",
-   "checkedAt": "2026-12-20T15:17:08.786Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0CY5BRJFJ.jpg"
-  },
-  {
    "asin": "B0GYG3VLMR",
    "title": "Alienware 27 Monitor Gaming - AW2726DM, QHD (2560x1440), 240Hz, QD OLED",
    "url": "https://www.amazon.it/dp/B0GYG3VLMR?tag=dealland02-21",
@@ -1522,7 +1504,7 @@
    "saving": 48,
    "discountPct": 11,
    "publishedAt": "2026-12-17T18:54:05.145Z",
-   "checkedAt": "2026-12-20T15:15:14.655Z",
+   "checkedAt": "2026-12-21T16:18:26.407Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -2095,10 +2077,10 @@
    "url": "https://www.amazon.it/dp/B0GQLWNHY9?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 13,
+   "saving": 12,
    "discountPct": 24,
    "publishedAt": "2026-12-16T14:22:36.470Z",
-   "checkedAt": "2026-12-20T15:03:38.882Z",
+   "checkedAt": "2026-12-21T16:17:33.308Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2576,24 +2558,6 @@
    "image": "img/B0GT9BQ2MR.jpg"
   },
   {
-   "asin": "B0DDQJLVJW",
-   "title": "SanDisk 64GB Phone Drive chiavetta USB per iPhone/iPad, PC e Mac (2-in-1 archiviazione iPhone, con connettori Lightning e USB-C Backup Automatico, Protezione Tramite Password) Metallic Sky",
-   "url": "https://www.amazon.it/dp/B0DDQJLVJW?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 8.9,
-   "discountPct": 15,
-   "publishedAt": "2026-12-14T08:56:27.667Z",
-   "checkedAt": "2026-12-20T14:30:32.265Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DDQJLVJW.jpg"
-  },
-  {
    "asin": "B09BZBR45Y",
    "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
@@ -2638,7 +2602,7 @@
    "saving": 18,
    "discountPct": 15,
    "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-20T15:16:15.463Z",
+   "checkedAt": "2026-12-21T16:19:17.622Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
