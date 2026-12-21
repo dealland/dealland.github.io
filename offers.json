@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:19:01+00:00",
+ "generatedAt": "2026-12-21T23:23:22+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -1152,24 +1152,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0HBKJQGZL.jpg"
-  },
-  {
-   "asin": "B0F1Z5QHDL",
-   "title": "ASUS B850 MAX GAMING WIFI W, Scheda Madre AMD ATX, Slot DDR5, Bianca",
-   "url": "https://www.amazon.it/dp/B0F1Z5QHDL?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 15,
-   "publishedAt": "2026-12-18T19:55:49.826Z",
-   "checkedAt": "2026-12-20T21:15:19.283Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B0F1Z5QHDL.jpg"
   },
   {
    "asin": "B0F2LCBKVN",
@@ -2630,24 +2612,6 @@
    "image": "img/B0GT124KCW.jpg"
   },
   {
-   "asin": "B0H1RF5Q8Q",
-   "title": "OPPO Reno16 F 5G Smartphone 8+256GB 6500mAh 120Hz 50MP, Pop White",
-   "url": "https://www.amazon.it/dp/B0H1RF5Q8Q?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 45,
-   "discountPct": 10,
-   "publishedAt": "2026-12-12T19:23:11.795Z",
-   "checkedAt": "2026-12-20T20:50:03.217Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H1RF5Q8Q.jpg"
-  },
-  {
    "asin": "B0FV3QWBJN",
    "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Bianco",
    "url": "https://www.amazon.it/dp/B0FV3QWBJN?tag=dealland02-21",
@@ -2952,24 +2916,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B079T5Q8D1.jpg"
-  },
-  {
-   "asin": "B0CWS5Q6YJ",
-   "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
-   "url": "https://www.amazon.it/dp/B0CWS5Q6YJ?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 29,
-   "publishedAt": "2026-12-07T09:02:55.612Z",
-   "checkedAt": "2026-12-20T21:16:19.511Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Xbox Series X e S"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CWS5Q6YJ.jpg"
   },
   {
    "asin": "B0C2C8YG8B",
