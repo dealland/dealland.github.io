@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-21T10:24:55+00:00",
+ "generatedAt": "2026-12-21T10:37:11+00:00",
  "offers": [
+  {
+   "asin": "B0FHQKC7Q9",
+   "title": "Xiaomi OpenWear Stereo Pro Open-Ear Auricolari, 45h Batteria,Grigio Titanio",
+   "url": "https://www.amazon.it/dp/B0FHQKC7Q9?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 23,
+   "discountPct": 19,
+   "publishedAt": "2026-12-21T10:35:33.470Z",
+   "checkedAt": "2026-12-21T10:35:33.470Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0FHQKC7Q9.jpg"
+  },
+  {
+   "asin": "B0HLMFTZ5S",
+   "title": "The Legend of Zelda: Ocarina of Time Standard | Nintendo Switch 2 - Codice download",
+   "url": "https://www.amazon.it/dp/B0HLMFTZ5S?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 12,
+   "discountPct": 20,
+   "publishedAt": "2026-12-21T10:34:57.565Z",
+   "checkedAt": "2026-12-21T10:34:57.565Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-21",
+   "image": "img/B0HLMFTZ5S.jpg"
+  },
   {
    "asin": "B0H4HDGQT6",
    "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Black, Batteria da 8340 mAh",
