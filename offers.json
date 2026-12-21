@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T05:12:50+00:00",
+ "generatedAt": "2026-12-21T05:16:51+00:00",
  "offers": [
   {
    "asin": "B0HFP18YKP",
@@ -1828,7 +1828,7 @@
    "saving": 9.52,
    "discountPct": 25,
    "publishedAt": "2026-12-16T19:07:36.377Z",
-   "checkedAt": "2026-12-20T04:19:21.872Z",
+   "checkedAt": "2026-12-21T05:15:08.552Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2682,24 +2682,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0FV3QWBJN.jpg"
-  },
-  {
-   "asin": "B09WNFVB87",
-   "title": "Amazon Basics Supporto per Laptop Ergonomico Ventilato, Regolabile su 7 Livelli, Griglia di Raffreddamento, Per la Visualizzazione e la Digitazione Leggera, Laptop da 10” a 17,3”(25,4-43,9cm), Nero",
-   "url": "https://www.amazon.it/dp/B09WNFVB87?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 3.45,
-   "discountPct": 18,
-   "publishedAt": "2026-12-12T15:57:34.427Z",
-   "checkedAt": "2026-12-20T04:20:09.163Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B09WNFVB87.jpg"
   },
   {
    "asin": "B0D3LGQ841",
