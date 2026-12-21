@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:51:54+00:00",
+ "generatedAt": "2026-12-21T10:16:40+00:00",
  "offers": [
   {
    "asin": "B0H4HDGQT6",
@@ -745,10 +745,10 @@
    "url": "https://www.amazon.it/dp/B00352YBB4?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.89,
+   "saving": 5.83,
    "discountPct": 19,
    "publishedAt": "2026-12-19T08:57:23.577Z",
-   "checkedAt": "2026-12-20T09:19:05.988Z",
+   "checkedAt": "2026-12-21T10:15:09.612Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2952,24 +2952,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0H762BFXJ.jpg"
-  },
-  {
-   "asin": "B0GWN2QK2Q",
-   "title": "LG NANO AI UHD 85 Pollici, Serie NU8E 2026 Smart TV 4K - 85NU8E0B3LA",
-   "url": "https://www.amazon.it/dp/B0GWN2QK2Q?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 100,
-   "discountPct": 11,
-   "publishedAt": "2026-12-08T07:19:54.071Z",
-   "checkedAt": "2026-12-20T09:20:53.176Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GWN2QK2Q.jpg"
   },
   {
    "asin": "B0DCW7JKGF",
