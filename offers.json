@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-21T14:14:52+00:00",
+ "generatedAt": "2026-12-21T14:18:59+00:00",
  "offers": [
+  {
+   "asin": "B0GLSPPZJ4",
+   "title": "Marshall Cuffie sovraurali wireless Milton ANC con cancellazione attiva del rumore adattiva e fino a 80 ore di riproduzione, Nero",
+   "url": "https://www.amazon.it/dp/B0GLSPPZJ4?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 23,
+   "discountPct": 12,
+   "publishedAt": "2026-12-21T14:14:54.149Z",
+   "checkedAt": "2026-12-21T14:14:54.149Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GLSPPZJ4.jpg"
+  },
   {
    "asin": "B0GN3MDYY6",
    "title": "ASUS Zenbook A16 UX3607QA#B0GN3MDYY6, Notebook con display 16\" OLED, Glossy,60Hz,Snapdragon® X X1 26 100 Processor, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
@@ -564,11 +582,11 @@
    "title": "ASUS ZENWIFI BT8, Per Modem Operatore e ONT, WiFi 7, Bianco, 2 Pezzi",
    "url": "https://www.amazon.it/dp/B09T9629T5?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 55,
-   "discountPct": 15,
+   "referenceSource": "avg90",
+   "saving": 95,
+   "discountPct": 23,
    "publishedAt": "2026-12-20T13:04:13.567Z",
-   "checkedAt": "2026-12-20T13:04:13.567Z",
+   "checkedAt": "2026-12-21T14:17:30.082Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -583,10 +601,10 @@
    "url": "https://www.amazon.it/dp/B0H83KCKKY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 367,
+   "saving": 361,
    "discountPct": 11,
    "publishedAt": "2026-12-20T12:59:35.306Z",
-   "checkedAt": "2026-12-20T12:59:35.306Z",
+   "checkedAt": "2026-12-21T14:16:39.772Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1676,24 +1694,6 @@
    "image": "img/B077115N5R.jpg"
   },
   {
-   "asin": "B0DSQ2VM6X",
-   "title": "HyperX Pulsefire Haste 2 S, Mouse Gaming Wireless, Blu",
-   "url": "https://www.amazon.it/dp/B0DSQ2VM6X?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 16,
-   "discountPct": 35,
-   "publishedAt": "2026-12-17T14:27:00.248Z",
-   "checkedAt": "2026-12-20T13:11:13.326Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-17",
-   "image": "img/B0DSQ2VM6X.jpg"
-  },
-  {
    "asin": "B09WPQQS8V",
    "title": "Instant Sports All-Star Playstation 5",
    "url": "https://www.amazon.it/dp/B09WPQQS8V?tag=dealland02-21",
@@ -2538,24 +2538,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0GT9BQ2MR.jpg"
-  },
-  {
-   "asin": "B0DMWS8DX2",
-   "title": "Thermalright Assassin X 120R - Raffreddatore d'aria digitale per processore TL-P12 PWM Silent Fan Support AM4/AM5 Intel LGA1851/1700/1150/1151/1200, nero",
-   "url": "https://www.amazon.it/dp/B0DMWS8DX2?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.68,
-   "discountPct": 22,
-   "publishedAt": "2026-12-14T10:57:48.534Z",
-   "checkedAt": "2026-12-20T12:22:52.470Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DMWS8DX2.jpg"
   },
   {
    "asin": "B0DDQJLVJW",
