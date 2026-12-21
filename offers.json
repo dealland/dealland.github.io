@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:17:37+00:00",
+ "generatedAt": "2026-12-21T15:21:57+00:00",
  "offers": [
   {
    "asin": "B0FS1RLBRR",
@@ -565,10 +565,10 @@
    "url": "https://www.amazon.it/dp/B07BPF7L6H?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 40,
+   "saving": 39,
    "discountPct": 17,
    "publishedAt": "2026-12-20T13:50:21.025Z",
-   "checkedAt": "2026-12-20T13:50:21.025Z",
+   "checkedAt": "2026-12-21T15:17:50.784Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1648,7 +1648,7 @@
    "saving": 32,
    "discountPct": 14,
    "publishedAt": "2026-12-17T15:10:35.478Z",
-   "checkedAt": "2026-12-20T14:09:15.702Z",
+   "checkedAt": "2026-12-21T15:18:52.685Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2275,10 +2275,10 @@
    "url": "https://www.amazon.it/dp/B0F74W8T7X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 60,
-   "discountPct": 14,
+   "saving": 58,
+   "discountPct": 13,
    "publishedAt": "2026-12-16T10:12:25.573Z",
-   "checkedAt": "2026-12-20T14:15:13.551Z",
+   "checkedAt": "2026-12-21T15:20:43.228Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2810,24 +2810,6 @@
    "image": "img/B0DYV9NTG5.jpg"
   },
   {
-   "asin": "B0H75Y47N1",
-   "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Intel Core 5 320, RAM 8GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non incluso",
-   "url": "https://www.amazon.it/dp/B0H75Y47N1?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 98,
-   "discountPct": 16,
-   "publishedAt": "2026-12-10T18:43:58.856Z",
-   "checkedAt": "2026-12-20T14:19:03.917Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H75Y47N1.jpg"
-  },
-  {
    "asin": "B0GQM1RCYY",
    "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
    "url": "https://www.amazon.it/dp/B0GQM1RCYY?tag=dealland02-21",
@@ -3031,10 +3013,10 @@
    "url": "https://www.amazon.it/dp/B0CL929HFX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.42,
+   "saving": 8.29,
    "discountPct": 29,
    "publishedAt": "2026-12-07T15:02:37.012Z",
-   "checkedAt": "2026-12-20T14:11:04.882Z",
+   "checkedAt": "2026-12-21T15:19:43.719Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
