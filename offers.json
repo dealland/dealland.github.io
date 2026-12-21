@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T11:23:38+00:00",
+ "generatedAt": "2026-12-21T11:27:41+00:00",
  "offers": [
   {
    "asin": "B0FHHSZ8WM",
@@ -738,24 +738,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-19",
    "image": "img/B07W4DHRV2.jpg"
-  },
-  {
-   "asin": "B0BX98STTD",
-   "title": "Lexar Scheda Micro SD 128 GB microSDXC UHS-I con Adattatore SD",
-   "url": "https://www.amazon.it/dp/B0BX98STTD?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 33,
-   "publishedAt": "2026-12-19T10:56:00.572Z",
-   "checkedAt": "2026-12-20T11:20:43.704Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0BX98STTD.jpg"
   },
   {
    "asin": "B0BYMYZ1FP",
