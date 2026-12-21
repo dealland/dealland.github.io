@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:18:54+00:00",
+ "generatedAt": "2026-12-21T09:22:56+00:00",
  "offers": [
   {
    "asin": "B0H4HDGQT6",
@@ -2468,24 +2468,6 @@
    "image": "img/B0DMWS8DX2.jpg"
   },
   {
-   "asin": "B0CFFD1SZ1",
-   "title": "TP-Link Archer TX20U Adattatore USB Wi-Fi 6 AX1800Mbps High-Gain PC",
-   "url": "https://www.amazon.it/dp/B0CFFD1SZ1?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 3,
-   "discountPct": 13,
-   "publishedAt": "2026-12-14T10:11:29.969Z",
-   "checkedAt": "2026-12-20T09:16:10.111Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0CFFD1SZ1.jpg"
-  },
-  {
    "asin": "B0DDQJLVJW",
    "title": "SanDisk 64GB Phone Drive chiavetta USB per iPhone/iPad, PC e Mac (2-in-1 archiviazione iPhone, con connettori Lightning e USB-C Backup Automatico, Protezione Tramite Password) Metallic Sky",
    "url": "https://www.amazon.it/dp/B0DDQJLVJW?tag=dealland02-21",
@@ -2630,33 +2612,15 @@
    "image": "img/B0FV3QWBJN.jpg"
   },
   {
-   "asin": "B0D3LGQ841",
-   "title": "Sennheiser ACCENTUM Special Edition - ACCENTUM Cuffie e BTD 600 Bluetooth Dongle - Durata della batteria di 50 ore, ibrida ANC e dongle con adattatore USB-A/USB-C - Nero/Rame",
-   "url": "https://www.amazon.it/dp/B0D3LGQ841?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 47,
-   "discountPct": 32,
-   "publishedAt": "2026-12-12T13:44:59.985Z",
-   "checkedAt": "2026-12-20T08:23:29.556Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0D3LGQ841.jpg"
-  },
-  {
    "asin": "B0H44H5QPH",
    "title": "Xiaomi TV F 65 2026,165 cm (65 pollici), 4K UHD Smart TV,Fire TV",
    "url": "https://www.amazon.it/dp/B0H44H5QPH?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 140,
-   "discountPct": 24,
+   "referenceSource": "avg90",
+   "saving": 68,
+   "discountPct": 12,
    "publishedAt": "2026-12-12T13:06:19.141Z",
-   "checkedAt": "2026-12-20T09:15:13.752Z",
+   "checkedAt": "2026-12-21T09:20:34.492Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
