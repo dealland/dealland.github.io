@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:04:38+00:00",
+ "generatedAt": "2026-12-22T21:17:01+00:00",
  "offers": [
   {
    "asin": "B0H26W59PS",
@@ -2437,10 +2437,10 @@
    "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.16,
+   "saving": 9.01,
    "discountPct": 25,
    "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-22T00:18:55.113Z",
+   "checkedAt": "2026-12-22T21:16:23.306Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2491,10 +2491,10 @@
    "url": "https://www.amazon.it/dp/B0GQB5KHWM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.66,
-   "discountPct": 28,
+   "saving": 5.58,
+   "discountPct": 27,
    "publishedAt": "2026-12-16T13:35:37.263Z",
-   "checkedAt": "2026-12-22T00:18:02.768Z",
+   "checkedAt": "2026-12-22T21:15:27.335Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
