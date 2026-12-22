@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T09:21:37+00:00",
+ "generatedAt": "2026-12-22T09:26:02+00:00",
  "offers": [
+  {
+   "asin": "B0FLKC5JN4",
+   "title": "CMF Headphone Pro - Cuffie Bluetooth Over-Ear Wireless – Fino a 100h di Batteria, Hi-Res con LDAC, Audio Spaziale, con Cancellazione Attiva del Rumore – Grigio Chiaro",
+   "url": "https://www.amazon.it/dp/B0FLKC5JN4?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 22,
+   "publishedAt": "2026-12-22T09:22:25.834Z",
+   "checkedAt": "2026-12-22T09:22:25.834Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0FLKC5JN4.jpg"
+  },
   {
    "asin": "B0GZLFC5ZL",
    "title": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026",
@@ -2620,7 +2638,7 @@
    "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-21T11:15:55.928Z",
+   "checkedAt": "2026-12-22T09:21:38.688Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
