@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:25:33+00:00",
+ "generatedAt": "2026-12-22T22:19:32+00:00",
  "offers": [
   {
    "asin": "B0H26W59PS",
@@ -1216,7 +1216,7 @@
    "saving": 30,
    "discountPct": 12,
    "publishedAt": "2026-12-20T23:27:12.879Z",
-   "checkedAt": "2026-12-22T01:22:00.827Z",
+   "checkedAt": "2026-12-22T22:16:24.798Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1789,10 +1789,10 @@
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 149,
-   "discountPct": 19,
+   "saving": 116,
+   "discountPct": 15,
    "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-22T01:21:02.726Z",
+   "checkedAt": "2026-12-22T22:15:26.543Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2095,10 +2095,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.56,
+   "saving": 6.46,
    "discountPct": 18,
    "publishedAt": "2026-12-17T14:32:05.312Z",
-   "checkedAt": "2026-12-22T02:16:10.891Z",
+   "checkedAt": "2026-12-22T22:18:24.900Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2257,10 +2257,10 @@
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 130,
+   "saving": 127,
    "discountPct": 31,
    "publishedAt": "2026-12-17T08:05:06.383Z",
-   "checkedAt": "2026-12-22T02:15:15.114Z",
+   "checkedAt": "2026-12-22T22:17:21.339Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2887,10 +2887,10 @@
    "url": "https://www.amazon.it/dp/B0FV3VX75R?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 12,
-   "discountPct": 17,
+   "saving": 10,
+   "discountPct": 14,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-22T02:17:02.998Z",
+   "checkedAt": "2026-12-22T22:19:31.244Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
