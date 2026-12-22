@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T00:17:41+00:00",
+ "generatedAt": "2026-12-22T00:22:01+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -902,24 +902,6 @@
    "image": "img/B0H37KS2K1.jpg"
   },
   {
-   "asin": "B0HJWBF3NM",
-   "title": "DMOAO Tablet Android 17 10 Pollici con 30 GB RAM, Gemini AI, Widevine L1",
-   "url": "https://www.amazon.it/dp/B0HJWBF3NM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 86,
-   "discountPct": 44,
-   "publishedAt": "2026-12-19T20:25:46.421Z",
-   "checkedAt": "2026-12-20T22:18:15.860Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0HJWBF3NM.jpg"
-  },
-  {
    "asin": "B0HMYZ9BD3",
    "title": "Smartwatch Bambini 4G con Videochiamata e GPS, SOS, Impermeabile, Messaggi Vocali, Modalità Scuola, Controllo Genitori, Sveglia, Foto, Calcolatrice, Calendario – Regalo per Bambini 4-15 Anni",
    "url": "https://www.amazon.it/dp/B0HMYZ9BD3?tag=dealland02-21",
@@ -936,24 +918,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B0HMYZ9BD3.jpg"
-  },
-  {
-   "asin": "B0CGVSLM1C",
-   "title": "Google Pixel 8 Pro - Smartphone Android sbloccato con teleobiettivo, batteria con 24 ore di autonomia e display Super Actua Nero ossidiana, 512GB",
-   "url": "https://www.amazon.it/dp/B0CGVSLM1C?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 267,
-   "discountPct": 35,
-   "publishedAt": "2026-12-19T19:18:03.865Z",
-   "checkedAt": "2026-12-20T22:19:20.618Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0CGVSLM1C.jpg"
   },
   {
    "asin": "B0GDWJV1TG",
@@ -2131,10 +2095,10 @@
    "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.34,
-   "discountPct": 26,
+   "saving": 9.16,
+   "discountPct": 25,
    "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-20T21:21:19.458Z",
+   "checkedAt": "2026-12-22T00:18:55.113Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2185,10 +2149,10 @@
    "url": "https://www.amazon.it/dp/B0GQB5KHWM?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.76,
+   "saving": 5.66,
    "discountPct": 28,
    "publishedAt": "2026-12-16T13:35:37.263Z",
-   "checkedAt": "2026-12-20T21:20:33.132Z",
+   "checkedAt": "2026-12-22T00:18:02.768Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -2620,7 +2584,7 @@
    "saving": 12,
    "discountPct": 17,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-20T22:15:19.905Z",
+   "checkedAt": "2026-12-22T00:19:42.501Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
