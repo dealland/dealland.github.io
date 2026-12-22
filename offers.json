@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:18:13+00:00",
+ "generatedAt": "2026-12-22T20:22:31+00:00",
  "offers": [
   {
    "asin": "B09S9PMN5T",
@@ -1213,10 +1213,10 @@
    "url": "https://www.amazon.it/dp/B0H73Z4Y65?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 35,
+   "saving": 10,
+   "discountPct": 34,
    "publishedAt": "2026-12-20T19:50:40.693Z",
-   "checkedAt": "2026-12-21T23:17:55.604Z",
+   "checkedAt": "2026-12-22T20:20:02.931Z",
    "categoryPath": [
     "Elettronica",
     "Accessori di alimentazione elettrica"
@@ -1242,24 +1242,6 @@
    "photo": "stock",
    "photoDay": "2026-12-20",
    "image": "img/B0HCZW2PNY.jpg"
-  },
-  {
-   "asin": "B0HF524V1Q",
-   "title": "Krysenix Cuffie gaming wireless per PS5, PS4, PC, Switch e Mac",
-   "url": "https://www.amazon.it/dp/B0HF524V1Q?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 30,
-   "publishedAt": "2026-12-20T17:31:13.362Z",
-   "checkedAt": "2026-12-21T23:17:10.305Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 4"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B0HF524V1Q.jpg"
   },
   {
    "asin": "B07W6J6TG5",
@@ -1933,10 +1915,10 @@
    "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 286,
+   "saving": 282,
    "discountPct": 33,
    "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-22T00:15:12.497Z",
+   "checkedAt": "2026-12-22T20:20:59.755Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3211,10 +3193,10 @@
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 31,
-   "discountPct": 11,
+   "saving": 30,
+   "discountPct": 10,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-22T00:17:11.602Z",
+   "checkedAt": "2026-12-22T20:21:53.538Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
