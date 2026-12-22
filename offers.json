@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T02:19:13+00:00",
+ "generatedAt": "2026-12-22T02:23:43+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -1874,24 +1874,6 @@
    "image": "img/B0HKS86B2Z.jpg"
   },
   {
-   "asin": "B0DZPCGF7T",
-   "title": "ASUS ROG STRIX 1000P GAMING, Alimentatore Modulare per PC, Bianco",
-   "url": "https://www.amazon.it/dp/B0DZPCGF7T?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 42,
-   "discountPct": 18,
-   "publishedAt": "2026-12-17T08:17:03.689Z",
-   "checkedAt": "2026-12-21T01:15:38.186Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-17",
-   "image": "img/B0DZPCGF7T.jpg"
-  },
-  {
    "asin": "B0FJFXT7TZ",
    "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con tracker per fitness e benessere, e assistente virtuale Gemini - Cassa in alluminio argento lucido - Cinturino sportivo grigio creta - LTE",
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
@@ -2311,10 +2293,10 @@
    "url": "https://www.amazon.it/dp/B0C7Z4C6YJ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 20,
-   "discountPct": 19,
+   "saving": 19,
+   "discountPct": 18,
    "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-21T01:19:16.412Z",
+   "checkedAt": "2026-12-22T02:21:35.692Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2941,10 +2923,10 @@
    "url": "https://www.amazon.it/dp/B0H5X7KKVH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 352,
-   "discountPct": 31,
+   "saving": 347,
+   "discountPct": 30,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-21T01:17:26.868Z",
+   "checkedAt": "2026-12-22T02:20:43.838Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
