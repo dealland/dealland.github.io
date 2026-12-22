@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T11:05:02+00:00",
+ "generatedAt": "2026-12-22T11:09:16+00:00",
  "offers": [
+  {
+   "asin": "B0GR9LPTP2",
+   "title": "HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali",
+   "url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 5.07,
+   "discountPct": 11,
+   "publishedAt": "2026-12-22T11:07:27.399Z",
+   "checkedAt": "2026-12-22T11:07:27.399Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-22",
+   "image": "img/B0GR9LPTP2.jpg"
+  },
   {
    "asin": "B0FKG6TDRR",
    "title": "CMF Headphone Pro - Cuffie Bluetooth Over-Ear Wireless – Fino a 100h di Batteria, Hi-Res con LDAC, Audio Spaziale, con Cancellazione Attiva del Rumore – Grigio Scuro",
