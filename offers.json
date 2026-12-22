@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:15:44+00:00",
+ "generatedAt": "2026-12-22T07:19:59+00:00",
  "offers": [
   {
    "asin": "B077115N5R",
@@ -511,10 +511,10 @@
    "url": "https://www.amazon.it/dp/B0H4HDGQT6?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 63,
+   "saving": 61,
    "discountPct": 15,
    "publishedAt": "2026-12-21T08:54:39.993Z",
-   "checkedAt": "2026-12-21T08:54:39.993Z",
+   "checkedAt": "2026-12-22T07:17:56.111Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1874,24 +1874,6 @@
    "image": "img/B076GT6XJ9.jpg"
   },
   {
-   "asin": "B0FP4G8Y5M",
-   "title": "TELESIN Fun Shot Impugnatura (Nera) + C03 Luce Magnetica Selfie Set",
-   "url": "https://www.amazon.it/dp/B0FP4G8Y5M?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 9.52,
-   "discountPct": 25,
-   "publishedAt": "2026-12-16T19:07:36.377Z",
-   "checkedAt": "2026-12-21T09:05:37.919Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FP4G8Y5M.jpg"
-  },
-  {
    "asin": "B0DM6CD8NG",
    "title": "Acer Nitro XV272UW2bmiiprfx Monitor Gaming 27\" WQHD IPS 240 Hz",
    "url": "https://www.amazon.it/dp/B0DM6CD8NG?tag=dealland02-21",
@@ -1972,7 +1954,7 @@
    "saving": 18,
    "discountPct": 31,
    "publishedAt": "2026-12-16T14:44:08.484Z",
-   "checkedAt": "2026-12-21T08:24:06.764Z",
+   "checkedAt": "2026-12-22T07:16:20.785Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -2131,10 +2113,10 @@
    "url": "https://www.amazon.it/dp/B0DJSV2W43?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 55,
+   "saving": 54,
    "discountPct": 21,
    "publishedAt": "2026-12-16T11:47:06.232Z",
-   "checkedAt": "2026-12-21T09:16:07.936Z",
+   "checkedAt": "2026-12-22T07:19:39.295Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2170,7 +2152,7 @@
    "saving": 17,
    "discountPct": 30,
    "publishedAt": "2026-12-16T10:16:49.189Z",
-   "checkedAt": "2026-12-21T08:25:10.218Z",
+   "checkedAt": "2026-12-22T07:17:08.978Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
