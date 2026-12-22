@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T13:01:01+00:00",
+ "generatedAt": "2026-12-22T13:05:02+00:00",
  "offers": [
+  {
+   "asin": "B0GQZQ9NZ4",
+   "title": "HP OmniBook 5 16-bp0001slx, Notebook, Ryzen AI 5 330, 16 GB RAM, 512 GB, AMD Radeon 820M, Display 16\" 2K OLED lucido 300 nits, Copilot+ PC, 1080p IR TNR Cam, Laptop, Windows 11, Portatile, Argento",
+   "url": "https://www.amazon.it/dp/B0GQZQ9NZ4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 180,
+   "discountPct": 20,
+   "publishedAt": "2026-12-22T13:03:26.390Z",
+   "checkedAt": "2026-12-22T13:03:26.390Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0GQZQ9NZ4.jpg"
+  },
   {
    "asin": "B0FS7JG7WM",
    "title": "SteelSeries Arctis Nova 7X Wireless Gen 2 - Xbox cuffie da gioco - Controllo app in tempo reale - Oltre 50 h -Driver magnetici al neodimio - Mixabile 2,4 GHz/Bluetooth -Xbox, PS5,PC,Switch 1/2, Mobile",
