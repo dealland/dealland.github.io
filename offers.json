@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T01:16:12+00:00",
+ "generatedAt": "2026-12-22T01:20:31+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -943,10 +943,10 @@
    "url": "https://www.amazon.it/dp/B0GQDDL8D7?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 250,
+   "saving": 252,
    "discountPct": 17,
    "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-20T23:17:05.804Z",
+   "checkedAt": "2026-12-22T01:18:11.061Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -964,7 +964,7 @@
    "saving": 42,
    "discountPct": 30,
    "publishedAt": "2026-12-19T17:17:21.569Z",
-   "checkedAt": "2026-12-20T23:16:11.726Z",
+   "checkedAt": "2026-12-22T01:17:03.554Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -972,24 +972,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B01L1IIF1A.jpg"
-  },
-  {
-   "asin": "B07NX81YF3",
-   "title": "JBL Live 650BT auricolare per telefono cellulare Stereofonico Padiglione auricolare Bianco Senza fili",
-   "url": "https://www.amazon.it/dp/B07NX81YF3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 28,
-   "discountPct": 35,
-   "publishedAt": "2026-12-19T15:56:06.114Z",
-   "checkedAt": "2026-12-20T22:22:05.649Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-19",
-   "image": "img/B07NX81YF3.jpg"
   },
   {
    "asin": "B0HN1WC19Z",
@@ -1180,7 +1162,7 @@
    "saving": 43,
    "discountPct": 38,
    "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-20T23:20:31.239Z",
+   "checkedAt": "2026-12-22T01:20:04.699Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1411,10 +1393,10 @@
    "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 122,
+   "saving": 120,
    "discountPct": 55,
    "publishedAt": "2026-12-18T07:47:55.335Z",
-   "checkedAt": "2026-12-20T23:19:30.557Z",
+   "checkedAt": "2026-12-22T01:19:11.867Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
