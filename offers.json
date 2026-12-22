@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-22T08:01:52+00:00",
+ "generatedAt": "2026-12-22T08:18:22+00:00",
  "offers": [
+  {
+   "asin": "B0D8QH7JFW",
+   "title": "Armani Exchange Orologio da uomo, Movimento cronografo al quarzo e cassa da 42 mm con cinturino in acciaio inossidabile",
+   "url": "https://www.amazon.it/dp/B0D8QH7JFW?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 48,
+   "discountPct": 24,
+   "publishedAt": "2026-12-22T08:18:19.135Z",
+   "checkedAt": "2026-12-22T08:18:19.135Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B0D8QH7JFW.jpg"
+  },
+  {
+   "asin": "B0D4B49KSD",
+   "title": "Samsung Galaxy Watch7 Smartwatch Galaxy AI, Analisi del Sonno, Controllo con doppio avvicinamento di dita, Batteria a lunga durata, GPS, BT, Ghiera Touch in Alluminio 40mm Cream [Versione italiana]",
+   "url": "https://www.amazon.it/dp/B0D4B49KSD?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 48,
+   "discountPct": 20,
+   "publishedAt": "2026-12-22T08:16:28.222Z",
+   "checkedAt": "2026-12-22T08:16:28.222Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-22",
+   "image": "img/B0D4B49KSD.jpg"
+  },
   {
    "asin": "B077115N5R",
    "title": "Fujifilm instax WIDE Film 10 Pellicole Instantanee per Fotocamere Mono Chrome, Mono Cromato, 10 colpi",
@@ -1088,9 +1124,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 14,
-   "discountPct": 23,
+   "discountPct": 22,
    "publishedAt": "2026-12-18T20:37:49.548Z",
-   "checkedAt": "2026-12-21T09:33:07.688Z",
+   "checkedAt": "2026-12-22T08:15:25.848Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
