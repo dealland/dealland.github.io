@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T17:05:24+00:00",
+ "generatedAt": "2026-12-22T17:18:02+00:00",
  "offers": [
+  {
+   "asin": "B0D49NN28D",
+   "title": "CORSAIR RS140 ARGB 140 mm PWM Ventole – Connessione a Margherita – Basso Rumore – Cuscinetto a Cupola Magnetica – Confezione Doppia – Nero",
+   "url": "https://www.amazon.it/dp/B0D49NN28D?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 8.4,
+   "discountPct": 22,
+   "publishedAt": "2026-12-22T17:16:18.760Z",
+   "checkedAt": "2026-12-22T17:16:18.760Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B0D49NN28D.jpg"
+  },
   {
    "asin": "B0H2YWDJ1V",
    "title": "HP OmniBook X Flip 14-Kb0000slx, Convertibile 14\" Touch OLED, Windows 11",
@@ -504,24 +522,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B077115N5R.jpg"
-  },
-  {
-   "asin": "B0GR1RYBWW",
-   "title": "JBL Xtreme 5, Diffusore Waterproof Portatile, Nero",
-   "url": "https://www.amazon.it/dp/B0GR1RYBWW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 31,
-   "discountPct": 11,
-   "publishedAt": "2026-12-21T19:22:16.892Z",
-   "checkedAt": "2026-12-21T19:22:16.892Z",
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GR1RYBWW.jpg"
   },
   {
    "asin": "B0DQDMHSBM",
@@ -1738,7 +1738,7 @@
    "saving": 8.13,
    "discountPct": 39,
    "publishedAt": "2026-12-18T12:30:49.825Z",
-   "checkedAt": "2026-12-21T19:53:43.487Z",
+   "checkedAt": "2026-12-22T17:17:17.849Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
