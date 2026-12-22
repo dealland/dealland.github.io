@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T14:36:41+00:00",
+ "generatedAt": "2026-12-22T14:45:07+00:00",
  "offers": [
+  {
+   "asin": "B0CG6NR413",
+   "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Black",
+   "url": "https://www.amazon.it/dp/B0CG6NR413?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 41,
+   "discountPct": 21,
+   "publishedAt": "2026-12-22T14:41:58.410Z",
+   "checkedAt": "2026-12-22T14:41:58.410Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0CG6NR413.jpg"
+  },
   {
    "asin": "B0F1RB87RR",
    "title": "Turtle Beach Afterglow Wave Controller gaming RGB con cavo per Xbox & PC",
