@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T04:16:01+00:00",
+ "generatedAt": "2026-12-22T04:20:31+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -622,7 +622,7 @@
    "saving": 96,
    "discountPct": 11,
    "publishedAt": "2026-12-21T05:12:08.852Z",
-   "checkedAt": "2026-12-21T05:12:08.852Z",
+   "checkedAt": "2026-12-22T04:17:20.914Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1738,7 +1738,7 @@
    "saving": 16,
    "discountPct": 17,
    "publishedAt": "2026-12-17T13:02:36.708Z",
-   "checkedAt": "2026-12-21T05:18:54.999Z",
+   "checkedAt": "2026-12-22T04:18:05.592Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1810,7 +1810,7 @@
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-17T11:26:09.574Z",
-   "checkedAt": "2026-12-21T04:19:47.613Z",
+   "checkedAt": "2026-12-22T04:16:18.186Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2073,14 +2073,14 @@
   },
   {
    "asin": "B0HJH82P5X",
-   "title": "DMOAO Android 17 Tablet Bambini 10,1 Pollici, 30 GB RAM (TF 2 TB), Controllo Parentale, Octa-Core, Bluetooth 5.1, Widevine L1, WiFi 6, Tablet con Custodia EVA + Anello Girevole 360°, Rosa",
+   "title": "DMOAO Android 17 Tablet 10,1 Pollici, 30 GB RAM (TF 2 TB), Controllo Parentale, Octa-Core, Bluetooth 5.1, Widevine L1, WiFi 6, Tablet con Custodia + Anello Girevole 360°, Rosa",
    "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 100,
-   "discountPct": 48,
+   "saving": 97,
+   "discountPct": 47,
    "publishedAt": "2026-12-16T13:41:34.537Z",
-   "checkedAt": "2026-12-21T05:19:44.747Z",
+   "checkedAt": "2026-12-22T04:19:02.525Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2239,10 +2239,10 @@
    "url": "https://www.amazon.it/dp/B0H9MFBQ7M?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 993,
+   "saving": 979,
    "discountPct": 23,
    "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-21T05:20:42.752Z",
+   "checkedAt": "2026-12-22T04:20:05.499Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
