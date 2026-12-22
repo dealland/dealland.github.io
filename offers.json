@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T10:23:54+00:00",
+ "generatedAt": "2026-12-22T10:28:02+00:00",
  "offers": [
+  {
+   "asin": "B0FKG6TDRR",
+   "title": "CMF Headphone Pro - Cuffie Bluetooth Over-Ear Wireless – Fino a 100h di Batteria, Hi-Res con LDAC, Audio Spaziale, con Cancellazione Attiva del Rumore – Grigio Scuro",
+   "url": "https://www.amazon.it/dp/B0FKG6TDRR?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 20,
+   "publishedAt": "2026-12-22T10:24:23.888Z",
+   "checkedAt": "2026-12-22T10:24:23.888Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0FKG6TDRR.jpg"
+  },
   {
    "asin": "B0DTTYLFJL",
    "title": "DJI Osmo 360 Combo Adventure, Camera 360",
