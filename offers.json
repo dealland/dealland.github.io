@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:17:01+00:00",
+ "generatedAt": "2026-12-22T21:21:11+00:00",
  "offers": [
   {
    "asin": "B0H26W59PS",
@@ -1468,7 +1468,7 @@
    "saving": 252,
    "discountPct": 17,
    "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-22T01:18:11.061Z",
+   "checkedAt": "2026-12-22T21:19:59.168Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1483,10 +1483,10 @@
    "url": "https://www.amazon.it/dp/B01L1IIF1A?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 42,
-   "discountPct": 30,
+   "saving": 41,
+   "discountPct": 29,
    "publishedAt": "2026-12-19T17:17:21.569Z",
-   "checkedAt": "2026-12-22T01:17:03.554Z",
+   "checkedAt": "2026-12-22T21:19:07.746Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1512,24 +1512,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B0HN1WC19Z.jpg"
-  },
-  {
-   "asin": "B0BYMYZ1FP",
-   "title": "NZXT F120 RGB Core - Ventola PC RGB su Hub 120mm - Nero",
-   "url": "https://www.amazon.it/dp/B0BYMYZ1FP?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.68,
-   "discountPct": 29,
-   "publishedAt": "2026-12-19T10:25:53.056Z",
-   "checkedAt": "2026-12-22T01:15:12.874Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-19",
-   "image": "img/B0BYMYZ1FP.jpg"
   },
   {
    "asin": "B0D3VJQW1F",
@@ -1861,10 +1843,10 @@
    "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 120,
-   "discountPct": 55,
+   "saving": 119,
+   "discountPct": 54,
    "publishedAt": "2026-12-18T07:47:55.335Z",
-   "checkedAt": "2026-12-22T01:19:11.867Z",
+   "checkedAt": "2026-12-22T21:20:51.770Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2872,7 +2854,7 @@
    "saving": 12,
    "discountPct": 17,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-22T00:19:42.501Z",
+   "checkedAt": "2026-12-22T21:17:16.066Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
