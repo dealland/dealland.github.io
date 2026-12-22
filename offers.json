@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T16:24:09+00:00",
+ "generatedAt": "2026-12-22T16:28:11+00:00",
  "offers": [
+  {
+   "asin": "B0DLVWB25N",
+   "title": "LOVEVOOK Zaino per donne con grande capacità, ideale per laptop da 15,6 pollici. Perfetto per viaggio, lavoro, affari, college e insegnanti grazie alla sua impermeabilità.",
+   "url": "https://www.amazon.it/dp/B0DLVWB25N?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 5,
+   "discountPct": 13,
+   "publishedAt": "2026-12-22T16:25:31.881Z",
+   "checkedAt": "2026-12-22T16:25:31.881Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B0DLVWB25N.jpg"
+  },
   {
    "asin": "B0HC7JV5DX",
    "title": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e collegamento HDMI-ARC, dialoghi nitidi, Dolby Atmos, bassi profondi, telecomando incluso per una configurazione semplice, nero",
