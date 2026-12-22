@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T11:25:42+00:00",
+ "generatedAt": "2026-12-22T11:38:11+00:00",
  "offers": [
+  {
+   "asin": "B0HKJZCSQV",
+   "title": "OBSBOT Meet SE 2 - Webcam 2K per PC/Laptop/Mac, Auto Inquadratura IA",
+   "url": "https://www.amazon.it/dp/B0HKJZCSQV?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 15,
+   "discountPct": 15,
+   "publishedAt": "2026-12-22T11:35:23.708Z",
+   "checkedAt": "2026-12-22T11:35:23.708Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0HKJZCSQV.jpg"
+  },
   {
    "asin": "B0DNDSP6ML",
    "title": "N4 Neo Mini PC Ryzen 7 6800H 24GB LPDDR5X 512GB SSD Radeon 680M",
