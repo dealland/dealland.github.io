@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:17:21+00:00",
+ "generatedAt": "2026-12-22T06:21:30+00:00",
  "offers": [
   {
    "asin": "B077115N5R",
@@ -583,10 +583,10 @@
    "url": "https://www.amazon.it/dp/B0GY51NWZP?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 8.38,
+   "saving": 8.27,
    "discountPct": 23,
    "publishedAt": "2026-12-21T07:33:38.724Z",
-   "checkedAt": "2026-12-21T07:33:38.724Z",
+   "checkedAt": "2026-12-22T06:18:03.757Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1663,10 +1663,10 @@
    "url": "https://www.amazon.it/dp/B0GY8F68S5?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 57,
+   "saving": 56,
    "discountPct": 11,
    "publishedAt": "2026-12-17T14:55:20.672Z",
-   "checkedAt": "2026-12-21T08:15:40.211Z",
+   "checkedAt": "2026-12-22T06:21:00.636Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2400,11 +2400,11 @@
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
    "url": "https://www.amazon.it/dp/B07TNQXQ6N?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
+   "referenceSource": "avg90",
    "saving": 10,
    "discountPct": 22,
    "publishedAt": "2026-12-14T18:23:07.993Z",
-   "checkedAt": "2026-12-21T07:55:38.218Z",
+   "checkedAt": "2026-12-22T06:19:07.416Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2422,7 +2422,7 @@
    "saving": 20,
    "discountPct": 13,
    "publishedAt": "2026-12-14T13:42:13.619Z",
-   "checkedAt": "2026-12-21T08:01:58.844Z",
+   "checkedAt": "2026-12-22T06:20:08.221Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
