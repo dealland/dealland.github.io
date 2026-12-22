@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:18:02+00:00",
+ "generatedAt": "2026-12-22T17:22:11+00:00",
  "offers": [
   {
    "asin": "B0D49NN28D",
@@ -838,7 +838,7 @@
    "saving": 57,
    "discountPct": 71,
    "publishedAt": "2026-12-21T13:39:37.895Z",
-   "checkedAt": "2026-12-21T20:30:12.387Z",
+   "checkedAt": "2026-12-22T17:21:52.209Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1609,10 +1609,10 @@
    "url": "https://www.amazon.it/dp/B0DYR945FD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 15,
-   "discountPct": 11,
+   "saving": 14,
+   "discountPct": 10,
    "publishedAt": "2026-12-18T17:57:09.630Z",
-   "checkedAt": "2026-12-21T20:18:04.170Z",
+   "checkedAt": "2026-12-22T17:19:09.463Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1628,9 +1628,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 29,
+   "discountPct": 28,
    "publishedAt": "2026-12-18T17:56:15.848Z",
-   "checkedAt": "2026-12-21T20:17:13.364Z",
+   "checkedAt": "2026-12-22T17:18:12.339Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2005,10 +2005,10 @@
    "url": "https://www.amazon.it/dp/B0CPNY59RJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 25,
-   "discountPct": 15,
+   "saving": 24,
+   "discountPct": 14,
    "publishedAt": "2026-12-17T15:54:30.381Z",
-   "checkedAt": "2026-12-21T20:24:31.741Z",
+   "checkedAt": "2026-12-22T17:20:54.539Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2023,10 +2023,10 @@
    "url": "https://www.amazon.it/dp/B0GHRK2RTC?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 132,
-   "discountPct": 31,
+   "saving": 128,
+   "discountPct": 30,
    "publishedAt": "2026-12-17T15:53:34.756Z",
-   "checkedAt": "2026-12-21T20:23:44.771Z",
+   "checkedAt": "2026-12-22T17:20:08.646Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
