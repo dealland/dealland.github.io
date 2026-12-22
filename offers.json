@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T05:31:46+00:00",
+ "generatedAt": "2026-12-22T06:17:21+00:00",
  "offers": [
+  {
+   "asin": "B077115N5R",
+   "title": "Fujifilm instax WIDE Film 10 Pellicole Instantanee per Fotocamere Mono Chrome, Mono Cromato, 10 colpi",
+   "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 4.52,
+   "discountPct": 27,
+   "publishedAt": "2026-12-22T06:16:04.640Z",
+   "checkedAt": "2026-12-22T06:16:04.640Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-17",
+   "image": "img/B077115N5R.jpg"
+  },
   {
    "asin": "B0GR1RYBWW",
    "title": "JBL Xtreme 5, Diffusore Waterproof Portatile, Nero",
@@ -1360,7 +1378,7 @@
    "saving": 60,
    "discountPct": 25,
    "publishedAt": "2026-12-18T09:25:49.177Z",
-   "checkedAt": "2026-12-21T07:21:34.735Z",
+   "checkedAt": "2026-12-22T06:17:00.680Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1674,24 +1692,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-17",
    "image": "img/B0D2BJTX1L.jpg"
-  },
-  {
-   "asin": "B077115N5R",
-   "title": "Fujifilm instax WIDE Film 10 Pellicole Instantanee per Fotocamere Mono Chrome, Mono Cromato, 10 colpi",
-   "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 3.6,
-   "discountPct": 22,
-   "publishedAt": "2026-12-17T14:27:47.789Z",
-   "checkedAt": "2026-12-21T07:20:34.831Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B077115N5R.jpg"
   },
   {
    "asin": "B09WPQQS8V",
@@ -2214,24 +2214,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0F74W8T7X.jpg"
-  },
-  {
-   "asin": "B082KJCR7N",
-   "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
-   "url": "https://www.amazon.it/dp/B082KJCR7N?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 118,
-   "discountPct": 33,
-   "publishedAt": "2026-12-16T08:32:39.011Z",
-   "checkedAt": "2026-12-21T07:19:49.092Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B082KJCR7N.jpg"
   },
   {
    "asin": "B0H9MFBQ7M",
