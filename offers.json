@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T23:30:41+00:00",
+ "generatedAt": "2026-12-22T23:34:48+00:00",
  "offers": [
+  {
+   "asin": "B0CS3FD17C",
+   "title": "TP-Link TL-MR110 Router 4G con Sim Cat4 N300 fino a 300Mbps Antenne",
+   "url": "https://www.amazon.it/dp/B0CS3FD17C?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 20,
+   "publishedAt": "2026-12-22T23:34:06.761Z",
+   "checkedAt": "2026-12-22T23:34:06.761Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0CS3FD17C.jpg"
+  },
   {
    "asin": "B0H26W59PS",
    "title": "Samsung 75\" QE75QN72HAUXZT NeoQLED 4K QD Mini LED Smart TV Vision AI 2026",
