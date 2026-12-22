@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:18:07+00:00",
+ "generatedAt": "2026-12-22T15:22:21+00:00",
  "offers": [
   {
    "asin": "B0CG6NR413",
@@ -460,7 +460,7 @@
    "saving": 27,
    "discountPct": 17,
    "publishedAt": "2026-12-21T18:12:06.829Z",
-   "checkedAt": "2026-12-21T18:12:06.829Z",
+   "checkedAt": "2026-12-22T15:18:32.320Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1756,7 +1756,7 @@
    "saving": 10,
    "discountPct": 25,
    "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2026-12-21T18:17:10.328Z",
+   "checkedAt": "2026-12-22T15:21:28.980Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2414,24 +2414,6 @@
    "image": "img/B0DJSV2W43.jpg"
   },
   {
-   "asin": "B0B5CXR2NN",
-   "title": "fanxiang S101 SSD SATA 250GB 2,5\" SATA III 6Gb/s Lettura fino a 520 MB/s",
-   "url": "https://www.amazon.it/dp/B0B5CXR2NN?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 8.5,
-   "discountPct": 18,
-   "publishedAt": "2026-12-16T10:59:18.348Z",
-   "checkedAt": "2026-12-21T18:16:17.522Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0B5CXR2NN.jpg"
-  },
-  {
    "asin": "B0FS26MCHL",
    "title": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2",
    "url": "https://www.amazon.it/dp/B0FS26MCHL?tag=dealland02-21",
@@ -2869,10 +2851,10 @@
    "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.82,
-   "discountPct": 17,
+   "saving": 3.7,
+   "discountPct": 13,
    "publishedAt": "2026-12-09T16:42:17.182Z",
-   "checkedAt": "2026-12-21T18:15:13.305Z",
+   "checkedAt": "2026-12-22T15:19:35.660Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
