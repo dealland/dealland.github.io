@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T12:23:31+00:00",
+ "generatedAt": "2026-12-22T12:27:42+00:00",
  "offers": [
+  {
+   "asin": "B0GXWBMC8T",
+   "title": "Samsung 77\" QE77S83HAEXZT OLED 4K AI Football Mode Smart TV Vision AI 2026",
+   "url": "https://www.amazon.it/dp/B0GXWBMC8T?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 367,
+   "discountPct": 18,
+   "publishedAt": "2026-12-22T12:25:57.213Z",
+   "checkedAt": "2026-12-22T12:25:57.213Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0GXWBMC8T.jpg"
+  },
   {
    "asin": "B082KLQBD5",
    "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Transparente",
@@ -838,7 +856,7 @@
    "saving": 96,
    "discountPct": 11,
    "publishedAt": "2026-12-21T05:12:08.852Z",
-   "checkedAt": "2026-12-22T04:17:20.914Z",
+   "checkedAt": "2026-12-22T12:26:42.527Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
