@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:17:31+00:00",
+ "generatedAt": "2026-12-22T11:21:40+00:00",
  "offers": [
   {
    "asin": "B0G1MQVVGZ",
@@ -532,7 +532,7 @@
    "saving": 160,
    "discountPct": 11,
    "publishedAt": "2026-12-21T13:23:41.106Z",
-   "checkedAt": "2026-12-21T13:23:41.106Z",
+   "checkedAt": "2026-12-22T11:20:06.324Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1191,14 +1191,14 @@
   },
   {
    "asin": "B0GTQWMVJF",
-   "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
+   "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Verde",
    "url": "https://www.amazon.it/dp/B0GTQWMVJF?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 20,
-   "discountPct": 13,
+   "referenceSource": "min30+avg90",
+   "saving": 68,
+   "discountPct": 43,
    "publishedAt": "2026-12-19T09:14:22.639Z",
-   "checkedAt": "2026-12-21T13:35:29.676Z",
+   "checkedAt": "2026-12-22T11:21:06.576Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1684,7 +1684,7 @@
    "saving": 28,
    "discountPct": 19,
    "publishedAt": "2026-12-17T17:55:32.815Z",
-   "checkedAt": "2026-12-21T13:22:53.754Z",
+   "checkedAt": "2026-12-22T11:19:03.689Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1702,7 +1702,7 @@
    "saving": 31,
    "discountPct": 14,
    "publishedAt": "2026-12-17T17:26:53.422Z",
-   "checkedAt": "2026-12-21T13:20:54.485Z",
+   "checkedAt": "2026-12-22T11:18:02.672Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
