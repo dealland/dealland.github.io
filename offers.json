@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T10:19:41+00:00",
+ "generatedAt": "2026-12-22T10:23:54+00:00",
  "offers": [
+  {
+   "asin": "B0DTTYLFJL",
+   "title": "DJI Osmo 360 Combo Adventure, Camera 360",
+   "url": "https://www.amazon.it/dp/B0DTTYLFJL?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 42,
+   "discountPct": 10,
+   "publishedAt": "2026-12-22T10:23:34.305Z",
+   "checkedAt": "2026-12-22T10:23:34.305Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B0DTTYLFJL.jpg"
+  },
   {
    "asin": "B0HJGHY593",
    "title": "Tablet 10 Pollici Android 15 con 30 GB RAM+2TB ROM Espansione, Widevine L1",
@@ -1808,9 +1826,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 17,
-   "discountPct": 18,
+   "discountPct": 17,
    "publishedAt": "2026-12-17T11:37:33.098Z",
-   "checkedAt": "2026-12-21T12:21:45.407Z",
+   "checkedAt": "2026-12-22T10:22:41.470Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2347,10 +2365,10 @@
    "url": "https://www.amazon.it/dp/B0FQNTZPX1?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 57,
+   "saving": 56,
    "discountPct": 16,
    "publishedAt": "2026-12-15T11:57:11.014Z",
-   "checkedAt": "2026-12-21T12:20:53.949Z",
+   "checkedAt": "2026-12-22T10:21:48.529Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2368,7 +2386,7 @@
    "saving": 17,
    "discountPct": 22,
    "publishedAt": "2026-12-15T11:09:38.878Z",
-   "checkedAt": "2026-12-21T12:16:56.308Z",
+   "checkedAt": "2026-12-22T10:19:55.607Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2736,24 +2754,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0HH9B158X.jpg"
-  },
-  {
-   "asin": "B07TKGGJ1T",
-   "title": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
-   "url": "https://www.amazon.it/dp/B07TKGGJ1T?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6,
-   "discountPct": 11,
-   "publishedAt": "2026-12-07T17:54:46.101Z",
-   "checkedAt": "2026-12-21T12:19:55.538Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B07TKGGJ1T.jpg"
   },
   {
    "asin": "B0CL929HFX",
