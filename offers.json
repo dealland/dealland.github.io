@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T11:09:16+00:00",
+ "generatedAt": "2026-12-22T11:17:31+00:00",
  "offers": [
+  {
+   "asin": "B0G1MQVVGZ",
+   "title": "GIGABYTE H610M D3W WIFI6 Scheda Madre - Supporta CPU Intel Core di 14ª generazione, VRM a 5+1+1 fasi, fino a 5600MHz DDR4, 1xPCIe 3.0 M.2, Wi-Fi 6, LAN 1GbE, USB 3.2 Gen 1",
+   "url": "https://www.amazon.it/dp/B0G1MQVVGZ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 22,
+   "discountPct": 22,
+   "publishedAt": "2026-12-22T11:17:12.886Z",
+   "checkedAt": "2026-12-22T11:17:12.886Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-16",
+   "image": "img/B0G1MQVVGZ.jpg"
+  },
   {
    "asin": "B0GR9LPTP2",
    "title": "HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali",
@@ -532,7 +550,7 @@
    "saving": 121,
    "discountPct": 16,
    "publishedAt": "2026-12-21T12:44:38.242Z",
-   "checkedAt": "2026-12-21T12:44:38.242Z",
+   "checkedAt": "2026-12-22T11:15:26.836Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -2450,24 +2468,6 @@
    "image": "img/B0GXLL6PLY.jpg"
   },
   {
-   "asin": "B0F1YS1QFS",
-   "title": "Logitech G PRO X SUPERLIGHT 2 SE mouse gaming wireless - Bianco",
-   "url": "https://www.amazon.it/dp/B0F1YS1QFS?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 17,
-   "discountPct": 17,
-   "publishedAt": "2026-12-14T19:39:58.480Z",
-   "checkedAt": "2026-12-21T13:15:38.190Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0F1YS1QFS.jpg"
-  },
-  {
    "asin": "B07117LXZ1",
    "title": "STEINER Binocolo Safari UltraSharp 10x42 - qualità del marchio tedesco, 10 anni di garanzia, zoom 10x, binocolo di alta qualità per viaggi, osservazione della natura e degli animali",
    "url": "https://www.amazon.it/dp/B07117LXZ1?tag=dealland02-21",
@@ -2916,24 +2916,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B08TP4QYT2.jpg"
-  },
-  {
-   "asin": "B0G1MQVVGZ",
-   "title": "GIGABYTE H610M D3W WIFI6 Scheda Madre - Supporta CPU Intel Core di 14ª generazione, VRM a 5+1+1 fasi, fino a 5600MHz DDR4, 1xPCIe 3.0 M.2, Wi-Fi 6, LAN 1GbE, USB 3.2 Gen 1",
-   "url": "https://www.amazon.it/dp/B0G1MQVVGZ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 13,
-   "discountPct": 13,
-   "publishedAt": "2026-12-07T07:43:15.348Z",
-   "checkedAt": "2026-12-21T13:18:57.256Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0G1MQVVGZ.jpg"
   },
   {
    "asin": "B0H5X7KKVH",
