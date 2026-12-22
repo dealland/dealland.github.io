@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T17:22:11+00:00",
+ "generatedAt": "2026-12-22T17:26:26+00:00",
  "offers": [
+  {
+   "asin": "B0D3VKDQSN",
+   "title": "moto buds auricolari wireless ANC 50dB Dolby Atmos PANTONE Starlight Blue",
+   "url": "https://www.amazon.it/dp/B0D3VKDQSN?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 27,
+   "publishedAt": "2026-12-22T17:24:26.816Z",
+   "checkedAt": "2026-12-22T17:24:26.816Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-22",
+   "image": "img/B0D3VKDQSN.jpg"
+  },
   {
    "asin": "B0D49NN28D",
    "title": "CORSAIR RS140 ARGB 140 mm PWM Ventole – Connessione a Margherita – Basso Rumore – Cuscinetto a Cupola Magnetica – Confezione Doppia – Nero",
@@ -810,24 +828,6 @@
    "photo": "stock",
    "photoDay": "2026-12-21",
    "image": "img/B0GLSPPZJ4.jpg"
-  },
-  {
-   "asin": "B0GN3MDYY6",
-   "title": "ASUS Zenbook A16 UX3607QA#B0GN3MDYY6, Notebook con display 16\" OLED, Glossy,60Hz,Snapdragon® X X1 26 100 Processor, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
-   "url": "https://www.amazon.it/dp/B0GN3MDYY6?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 276,
-   "discountPct": 24,
-   "publishedAt": "2026-12-21T14:14:07.532Z",
-   "checkedAt": "2026-12-21T20:31:01.488Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GN3MDYY6.jpg"
   },
   {
    "asin": "B0HR1FMLMN",
