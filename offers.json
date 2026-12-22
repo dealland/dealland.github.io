@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:45:07+00:00",
+ "generatedAt": "2026-12-22T15:18:07+00:00",
  "offers": [
   {
    "asin": "B0CG6NR413",
@@ -475,10 +475,10 @@
    "url": "https://www.amazon.it/dp/B0F66TFJY3?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 19,
+   "saving": 15,
+   "discountPct": 18,
    "publishedAt": "2026-12-21T17:52:00.636Z",
-   "checkedAt": "2026-12-21T17:52:00.636Z",
+   "checkedAt": "2026-12-22T15:17:35.937Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -496,7 +496,7 @@
    "saving": 17,
    "discountPct": 20,
    "publishedAt": "2026-12-21T17:51:05.484Z",
-   "checkedAt": "2026-12-21T17:51:05.484Z",
+   "checkedAt": "2026-12-22T15:16:41.159Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -514,7 +514,7 @@
    "saving": 14,
    "discountPct": 20,
    "publishedAt": "2026-12-21T17:50:12.509Z",
-   "checkedAt": "2026-12-21T17:50:12.509Z",
+   "checkedAt": "2026-12-22T15:15:41.929Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch 2"
@@ -658,7 +658,7 @@
    "saving": 10,
    "discountPct": 11,
    "publishedAt": "2026-12-21T14:41:38.602Z",
-   "checkedAt": "2026-12-22T12:20:04.472Z",
+   "checkedAt": "2026-12-22T15:14:56.774Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
