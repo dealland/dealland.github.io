@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T03:17:44+00:00",
+ "generatedAt": "2026-12-22T03:21:51+00:00",
  "offers": [
   {
    "asin": "B0GR1RYBWW",
@@ -1424,24 +1424,6 @@
    "image": "img/B0DF2QL2GK.jpg"
   },
   {
-   "asin": "B0DR8SJ1HN",
-   "title": "TR FM 240 Bianco ARGB V2 Raffreddatore per CPU liquida, 240 file di raffreddamento con doppie ventole PWM ARGB da 120 mm, per AMD / AM4/AM5, Intel LGA1150/1151/1200/2011/1700/1851",
-   "url": "https://www.amazon.it/dp/B0DR8SJ1HN?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 7.49,
-   "discountPct": 20,
-   "publishedAt": "2026-12-18T04:19:33.797Z",
-   "checkedAt": "2026-12-21T03:18:51.614Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0DR8SJ1HN.jpg"
-  },
-  {
    "asin": "B0GWN2MYKY",
    "title": "LG NANO AI UHD 75 Pollici, Serie NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
    "url": "https://www.amazon.it/dp/B0GWN2MYKY?tag=dealland02-21",
@@ -1951,10 +1933,10 @@
    "url": "https://www.amazon.it/dp/B0GSRBJYR4?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 44,
-   "discountPct": 14,
+   "saving": 43,
+   "discountPct": 13,
    "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-21T04:16:00.769Z",
+   "checkedAt": "2026-12-22T03:21:30.632Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1969,10 +1951,10 @@
    "url": "https://www.amazon.it/dp/B0FQNWDYMS?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 60,
+   "saving": 59,
    "discountPct": 16,
    "publishedAt": "2026-12-16T18:34:38.407Z",
-   "checkedAt": "2026-12-21T04:15:08.981Z",
+   "checkedAt": "2026-12-22T03:20:29.684Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2473,10 +2455,10 @@
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 244,
+   "saving": 240,
    "discountPct": 29,
    "publishedAt": "2026-12-14T08:05:57.490Z",
-   "checkedAt": "2026-12-21T03:17:49.619Z",
+   "checkedAt": "2026-12-22T03:17:48.579Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2592,24 +2574,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0FV3VX75R.jpg"
-  },
-  {
-   "asin": "B00009KH63",
-   "title": "Kensington Mouse Trackball Expert con cavo, Ambidestro, Tracciamento Ottico",
-   "url": "https://www.amazon.it/dp/B00009KH63?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 14,
-   "discountPct": 15,
-   "publishedAt": "2026-12-11T16:25:25.713Z",
-   "checkedAt": "2026-12-21T03:21:36.805Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B00009KH63.jpg"
   },
   {
    "asin": "B0DYV9NTG5",
