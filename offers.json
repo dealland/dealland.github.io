@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:17:58+00:00",
+ "generatedAt": "2026-12-22T13:22:01+00:00",
  "offers": [
   {
    "asin": "B0GQZQ9NZ4",
@@ -529,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B0CG6LLQX3?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 39,
-   "discountPct": 21,
+   "saving": 38,
+   "discountPct": 20,
    "publishedAt": "2026-12-21T16:00:40.269Z",
-   "checkedAt": "2026-12-21T16:00:40.269Z",
+   "checkedAt": "2026-12-22T13:19:11.412Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1190,24 +1190,6 @@
    "image": "img/B0H37KS2K1.jpg"
   },
   {
-   "asin": "B0HMYZ9BD3",
-   "title": "Smartwatch Bambini 4G con Videochiamata e GPS, SOS, Impermeabile, Messaggi Vocali, Modalità Scuola, Controllo Genitori, Sveglia, Foto, Calcolatrice, Calendario – Regalo per Bambini 4-15 Anni",
-   "url": "https://www.amazon.it/dp/B0HMYZ9BD3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 11,
-   "discountPct": 18,
-   "publishedAt": "2026-12-19T20:10:00.803Z",
-   "checkedAt": "2026-12-21T15:54:02.890Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0HMYZ9BD3.jpg"
-  },
-  {
    "asin": "B0GDWJV1TG",
    "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
    "url": "https://www.amazon.it/dp/B0GDWJV1TG?tag=dealland02-21",
@@ -1771,10 +1753,10 @@
    "url": "https://www.amazon.it/dp/B08P24Q1TD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.68,
+   "saving": 6.57,
    "discountPct": 12,
    "publishedAt": "2026-12-17T18:39:29.626Z",
-   "checkedAt": "2026-12-21T16:15:58.372Z",
+   "checkedAt": "2026-12-22T13:21:15.465Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1792,7 +1774,7 @@
    "saving": 6.51,
    "discountPct": 14,
    "publishedAt": "2026-12-17T18:23:38.929Z",
-   "checkedAt": "2026-12-21T16:15:08.564Z",
+   "checkedAt": "2026-12-22T13:20:13.506Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
