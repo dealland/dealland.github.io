@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:11:41+00:00",
+ "generatedAt": "2026-12-22T14:19:51+00:00",
  "offers": [
   {
    "asin": "B0GQZQ9NZ4",
@@ -493,10 +493,10 @@
    "url": "https://www.amazon.it/dp/B0H4HCWZVX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 59,
+   "saving": 57,
    "discountPct": 14,
    "publishedAt": "2026-12-21T16:44:29.145Z",
-   "checkedAt": "2026-12-21T16:44:29.145Z",
+   "checkedAt": "2026-12-22T14:19:09.864Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -514,7 +514,7 @@
    "saving": 24,
    "discountPct": 21,
    "publishedAt": "2026-12-21T16:33:08.517Z",
-   "checkedAt": "2026-12-21T16:33:08.517Z",
+   "checkedAt": "2026-12-22T14:18:03.670Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1712,24 +1712,6 @@
    "image": "img/B0GH5QMCJG.jpg"
   },
   {
-   "asin": "B0GYG3VLMR",
-   "title": "Alienware 27 Monitor Gaming - AW2726DM, QHD (2560x1440), 240Hz, QD OLED",
-   "url": "https://www.amazon.it/dp/B0GYG3VLMR?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 48,
-   "discountPct": 11,
-   "publishedAt": "2026-12-17T18:54:05.145Z",
-   "checkedAt": "2026-12-21T16:18:26.407Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0GYG3VLMR.jpg"
-  },
-  {
    "asin": "B09BZBCKZ1",
    "title": "ASUS Vivobook 15 M1502UA#B09BZBCKZ1 |Notebook con display 15.6\" FHD IPS 60Hz | AMD Ryzen™ 5 125 | RAM 16GB | 512GB SSD | WIN11 HOME| BLUE",
    "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
@@ -2671,10 +2653,10 @@
    "url": "https://www.amazon.it/dp/B0GKHGCPCJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 18,
+   "saving": 17,
    "discountPct": 15,
    "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-21T16:19:17.622Z",
+   "checkedAt": "2026-12-22T14:17:05.685Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
