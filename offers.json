@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T16:28:11+00:00",
+ "generatedAt": "2026-12-22T16:44:46+00:00",
  "offers": [
+  {
+   "asin": "B0H2YWDJ1V",
+   "title": "HP OmniBook X Flip 14-Kb0000slx, Convertibile 14\" Touch OLED, Windows 11",
+   "url": "https://www.amazon.it/dp/B0H2YWDJ1V?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 100,
+   "discountPct": 10,
+   "publishedAt": "2026-12-22T16:43:26.641Z",
+   "checkedAt": "2026-12-22T16:43:26.641Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B0H2YWDJ1V.jpg"
+  },
   {
    "asin": "B0DLVWB25N",
    "title": "LOVEVOOK Zaino per donne con grande capacità, ideale per laptop da 15,6 pollici. Perfetto per viaggio, lavoro, affari, college e insegnanti grazie alla sua impermeabilità.",
