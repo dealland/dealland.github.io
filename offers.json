@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T14:24:01+00:00",
+ "generatedAt": "2026-12-22T14:32:40+00:00",
  "offers": [
+  {
+   "asin": "B0DDTXQYVN",
+   "title": "JBL Tour Pro 3 Auricolari Wireless, Cancellazione del Rumore, Caffellatte",
+   "url": "https://www.amazon.it/dp/B0DDTXQYVN?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 48,
+   "discountPct": 21,
+   "publishedAt": "2026-12-22T14:31:59.073Z",
+   "checkedAt": "2026-12-22T14:31:59.073Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-22",
+   "image": "img/B0DDTXQYVN.jpg"
+  },
   {
    "asin": "B0GQZQ9NZ4",
    "title": "HP OmniBook 5 16-bp0001slx, Notebook, Ryzen AI 5 330, 16 GB RAM, 512 GB, AMD Radeon 820M, Display 16\" 2K OLED lucido 300 nits, Copilot+ PC, 1080p IR TNR Cam, Laptop, Windows 11, Portatile, Argento",
