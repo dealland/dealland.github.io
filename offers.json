@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-22T16:20:01+00:00",
+ "generatedAt": "2026-12-22T16:24:09+00:00",
  "offers": [
+  {
+   "asin": "B0HC7JV5DX",
+   "title": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e collegamento HDMI-ARC, dialoghi nitidi, Dolby Atmos, bassi profondi, telecomando incluso per una configurazione semplice, nero",
+   "url": "https://www.amazon.it/dp/B0HC7JV5DX?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 50,
+   "discountPct": 17,
+   "publishedAt": "2026-12-22T16:23:48.560Z",
+   "checkedAt": "2026-12-22T16:23:48.560Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B0HC7JV5DX.jpg"
+  },
   {
    "asin": "B0FQ5D6XBJ",
    "title": "CHiQ M55QA9 55 Pollici 4K Mini QLED Smart TV, 60Hz MEMC & Local Dimming, Dolby Vision & Atmos, HEVC Main 10, DLG 120Hz* (Migliorato via software), HDR10",
@@ -1141,10 +1159,10 @@
    "url": "https://www.amazon.it/dp/B07W6J6TG5?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 3.62,
+   "saving": 3.57,
    "discountPct": 10,
    "publishedAt": "2026-12-20T17:24:13.606Z",
-   "checkedAt": "2026-12-21T19:18:09.417Z",
+   "checkedAt": "2026-12-22T16:20:11.173Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2180,24 +2198,6 @@
    "image": "img/B0F1B3RHKW.jpg"
   },
   {
-   "asin": "B0HKS86B2Z",
-   "title": "DMOAO Tablet 10 Pollici Android 15 con 30GB RAM, 5G Wi-Fi 6, 64GB ROM(TF 2TB), Octa-Core, 8MP+5MP, 6000mAh, Custodia Protettiva + Supporto Girevole a 360°, Nero",
-   "url": "https://www.amazon.it/dp/B0HKS86B2Z?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 91,
-   "discountPct": 48,
-   "publishedAt": "2026-12-17T08:51:01.589Z",
-   "checkedAt": "2026-12-21T19:19:55.747Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0HKS86B2Z.jpg"
-  },
-  {
    "asin": "B0FJFXT7TZ",
    "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con tracker per fitness e benessere, e assistente virtuale Gemini - Cassa in alluminio argento lucido - Cinturino sportivo grigio creta - LTE",
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
@@ -2962,7 +2962,7 @@
    "saving": 37,
    "discountPct": 29,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-21T19:19:04.037Z",
+   "checkedAt": "2026-12-22T16:21:11.427Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
