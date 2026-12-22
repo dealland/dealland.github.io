@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:22:48+00:00",
+ "generatedAt": "2026-12-22T08:26:51+00:00",
  "offers": [
   {
    "asin": "B0D8QH7JFW",
@@ -1358,9 +1358,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 12,
-   "discountPct": 11,
+   "discountPct": 10,
    "publishedAt": "2026-12-18T12:06:06.359Z",
-   "checkedAt": "2026-12-21T10:20:54.596Z",
+   "checkedAt": "2026-12-22T08:25:05.512Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1789,10 +1789,10 @@
    "url": "https://www.amazon.it/dp/B0D3WLV9Q1?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 41,
-   "discountPct": 14,
+   "saving": 40,
+   "discountPct": 13,
    "publishedAt": "2026-12-17T11:36:35.918Z",
-   "checkedAt": "2026-12-21T10:18:08.866Z",
+   "checkedAt": "2026-12-22T08:23:16.892Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1900,7 +1900,7 @@
    "saving": 12,
    "discountPct": 19,
    "publishedAt": "2026-12-16T20:13:07.733Z",
-   "checkedAt": "2026-12-22T04:21:07.178Z",
+   "checkedAt": "2026-12-22T08:26:01.896Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -2116,7 +2116,7 @@
    "saving": 10,
    "discountPct": 19,
    "publishedAt": "2026-12-16T13:23:58.994Z",
-   "checkedAt": "2026-12-21T10:19:01.433Z",
+   "checkedAt": "2026-12-22T08:24:11.703Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
