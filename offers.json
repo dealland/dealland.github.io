@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:50:27+00:00",
+ "generatedAt": "2026-12-22T19:19:51+00:00",
  "offers": [
   {
    "asin": "B09S9PMN5T",
@@ -1609,10 +1609,10 @@
    "url": "https://www.amazon.it/dp/B0F2LCBKVN?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 39,
+   "saving": 38,
    "discountPct": 17,
    "publishedAt": "2026-12-18T18:25:10.206Z",
-   "checkedAt": "2026-12-21T21:21:01.369Z",
+   "checkedAt": "2026-12-22T19:18:37.445Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1622,33 +1622,15 @@
    "image": "img/B0F2LCBKVN.jpg"
   },
   {
-   "asin": "B0CCZC9J1V",
-   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Bianco Fumo",
-   "url": "https://www.amazon.it/dp/B0CCZC9J1V?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 20,
-   "discountPct": 10,
-   "publishedAt": "2026-12-18T18:24:23.996Z",
-   "checkedAt": "2026-12-21T21:20:12.858Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0CCZC9J1V.jpg"
-  },
-  {
    "asin": "B0CCZ26B5V",
    "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Nero",
    "url": "https://www.amazon.it/dp/B0CCZ26B5V?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 26,
+   "saving": 25,
    "discountPct": 12,
    "publishedAt": "2026-12-18T18:23:31.640Z",
-   "checkedAt": "2026-12-21T21:18:08.689Z",
+   "checkedAt": "2026-12-22T19:15:49.598Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1764,24 +1746,6 @@
    "photo": "stock",
    "photoDay": "2026-12-18",
    "image": "img/B0HN1XSZJW.jpg"
-  },
-  {
-   "asin": "B0HMJ2RBRH",
-   "title": "Smartwatch Uomo Donna, 2026 Bluetooth Chiamate 1.91\"HD Orologio Smart Watch",
-   "url": "https://www.amazon.it/dp/B0HMJ2RBRH?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30+avg90",
-   "saving": 45,
-   "discountPct": 63,
-   "publishedAt": "2026-12-18T14:32:53.598Z",
-   "checkedAt": "2026-12-21T21:19:14.722Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0HMJ2RBRH.jpg"
   },
   {
    "asin": "B0DB9Y81C1",
@@ -2962,7 +2926,7 @@
    "saving": 15,
    "discountPct": 14,
    "publishedAt": "2026-12-11T12:47:16.616Z",
-   "checkedAt": "2026-12-21T21:21:47.849Z",
+   "checkedAt": "2026-12-22T19:19:41.624Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
