@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:58:41+00:00",
+ "generatedAt": "2026-12-22T12:19:26+00:00",
  "offers": [
   {
    "asin": "B082KLQBD5",
@@ -1033,10 +1033,10 @@
    "url": "https://www.amazon.it/dp/B09T9629T5?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 95,
+   "saving": 93,
    "discountPct": 23,
    "publishedAt": "2026-12-20T13:04:13.567Z",
-   "checkedAt": "2026-12-21T14:17:30.082Z",
+   "checkedAt": "2026-12-22T12:16:27.519Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1051,10 +1051,10 @@
    "url": "https://www.amazon.it/dp/B0H83KCKKY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 361,
+   "saving": 356,
    "discountPct": 11,
    "publishedAt": "2026-12-20T12:59:35.306Z",
-   "checkedAt": "2026-12-21T14:16:39.772Z",
+   "checkedAt": "2026-12-22T12:15:27.744Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1206,24 +1206,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B0HN1WC19Z.jpg"
-  },
-  {
-   "asin": "B07W4DHRV2",
-   "title": "Logitech MX Keys S Combo Tastiera e Mouse Wireless con Palm Rest,ITA QWERTY",
-   "url": "https://www.amazon.it/dp/B07W4DHRV2?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 22,
-   "discountPct": 12,
-   "publishedAt": "2026-12-19T11:47:03.934Z",
-   "checkedAt": "2026-12-21T14:20:31.269Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-19",
-   "image": "img/B07W4DHRV2.jpg"
   },
   {
    "asin": "B0BYMYZ1FP",
@@ -1504,7 +1486,7 @@
    "saving": 23,
    "discountPct": 15,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-21T14:22:10.643Z",
+   "checkedAt": "2026-12-22T12:19:03.350Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2764,7 +2746,7 @@
    "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:50:16.038Z",
-   "checkedAt": "2026-12-21T14:19:34.917Z",
+   "checkedAt": "2026-12-22T12:17:17.342Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
