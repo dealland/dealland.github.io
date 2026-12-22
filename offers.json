@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:49:01+00:00",
+ "generatedAt": "2026-12-22T08:01:52+00:00",
  "offers": [
   {
    "asin": "B077115N5R",
@@ -764,9 +764,9 @@
    "category": "Informatica",
    "referenceSource": "min30+avg90",
    "saving": 72,
-   "discountPct": 40,
+   "discountPct": 39,
    "publishedAt": "2026-12-20T14:32:23.799Z",
-   "checkedAt": "2026-12-21T22:19:55.461Z",
+   "checkedAt": "2026-12-22T07:59:57.091Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
