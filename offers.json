@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T09:17:07+00:00",
+ "generatedAt": "2026-12-22T09:21:37+00:00",
  "offers": [
   {
    "asin": "B0GZLFC5ZL",
@@ -488,33 +488,15 @@
    "image": "img/B0GP1Y4F93.jpg"
   },
   {
-   "asin": "B0FHHSZ8WM",
-   "title": "Logitech MX Master 4, mouse wireless ergonomico",
-   "url": "https://www.amazon.it/dp/B0FHHSZ8WM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 16,
-   "publishedAt": "2026-12-21T11:07:08.839Z",
-   "checkedAt": "2026-12-21T11:07:08.839Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0FHHSZ8WM.jpg"
-  },
-  {
    "asin": "B0H8ZF4X5L",
    "title": "Thermaltake Dockpower FI 850W Alimentatore | ATX 3.1 | Connettore PCIe 5.1 12V-2x6 | Unità principale e modulo di docking | Cavi a profilo ribassato | Modulare |",
    "url": "https://www.amazon.it/dp/B0H8ZF4X5L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 31,
+   "saving": 30,
    "discountPct": 24,
    "publishedAt": "2026-12-21T10:46:01.420Z",
-   "checkedAt": "2026-12-21T10:46:01.420Z",
+   "checkedAt": "2026-12-22T09:18:58.423Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -532,7 +514,7 @@
    "saving": 23,
    "discountPct": 19,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-21T10:35:33.470Z",
+   "checkedAt": "2026-12-22T09:17:19.237Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2296,7 +2278,7 @@
    "saving": 31,
    "discountPct": 12,
    "publishedAt": "2026-12-15T12:43:55.285Z",
-   "checkedAt": "2026-12-21T10:39:37.793Z",
+   "checkedAt": "2026-12-22T09:18:08.648Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2815,10 +2797,10 @@
    "url": "https://www.amazon.it/dp/B0C2C8YG8B?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 54,
+   "saving": 53,
    "discountPct": 19,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-21T11:15:08.483Z",
+   "checkedAt": "2026-12-22T09:20:36.849Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
