@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:19:51+00:00",
+ "generatedAt": "2026-12-22T14:24:01+00:00",
  "offers": [
   {
    "asin": "B0GQZQ9NZ4",
@@ -475,10 +475,10 @@
    "url": "https://www.amazon.it/dp/B0GXLP2TKQ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 32,
+   "saving": 31,
    "discountPct": 11,
    "publishedAt": "2026-12-21T17:22:45.719Z",
-   "checkedAt": "2026-12-21T17:22:45.719Z",
+   "checkedAt": "2026-12-22T14:21:54.645Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1483,10 +1483,10 @@
    "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.12,
-   "discountPct": 20,
+   "saving": 6.03,
+   "discountPct": 19,
    "publishedAt": "2026-12-18T15:59:08.580Z",
-   "checkedAt": "2026-12-21T17:21:04.723Z",
+   "checkedAt": "2026-12-22T14:21:01.785Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -2440,7 +2440,7 @@
    "saving": 36,
    "discountPct": 17,
    "publishedAt": "2026-12-15T15:36:15.302Z",
-   "checkedAt": "2026-12-21T17:19:02.235Z",
+   "checkedAt": "2026-12-22T14:20:13.412Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2995,10 +2995,10 @@
    "url": "https://www.amazon.it/dp/B08TP4QYT2?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 96,
+   "saving": 95,
    "discountPct": 20,
    "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-21T17:23:49.646Z",
+   "checkedAt": "2026-12-22T14:22:54.565Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
