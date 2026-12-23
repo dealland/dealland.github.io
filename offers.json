@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T21:19:00+00:00",
+ "generatedAt": "2026-12-23T21:23:01+00:00",
  "offers": [
   {
    "asin": "B0GP1TCQYP",
@@ -2599,10 +2599,10 @@
    "url": "https://www.amazon.it/dp/B09WPQQS8V?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.13,
+   "saving": 7.03,
    "discountPct": 31,
    "publishedAt": "2026-12-17T14:05:04.504Z",
-   "checkedAt": "2026-12-23T00:19:45.474Z",
+   "checkedAt": "2026-12-23T21:21:34.651Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2617,10 +2617,10 @@
    "url": "https://www.amazon.it/dp/B0HM35C1RB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 167,
+   "saving": 165,
    "discountPct": 10,
    "publishedAt": "2026-12-17T13:53:05.993Z",
-   "checkedAt": "2026-12-23T00:19:00.482Z",
+   "checkedAt": "2026-12-23T21:20:51.127Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3042,24 +3042,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0F74W8T7X.jpg"
-  },
-  {
-   "asin": "B0H9MFBQ7M",
-   "title": "ASUS ROG Strix G16 G614PW#B0H9MFBQ7M |Notebook con display 16\" IPS 300Hz | AMD Ryzen™ 9 8940HX | RAM 32GB | NVIDIA® GeForce RTX™ 5080 | 2TB SSD | WIN11 HOME| GRAY",
-   "url": "https://www.amazon.it/dp/B0H9MFBQ7M?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 968,
-   "discountPct": 23,
-   "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-23T00:17:19.050Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H9MFBQ7M.jpg"
   },
   {
    "asin": "B0DFYGDF2M",
