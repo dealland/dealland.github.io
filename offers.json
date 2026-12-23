@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:23:41+00:00",
+ "generatedAt": "2026-12-23T02:17:51+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -2077,10 +2077,10 @@
    "url": "https://www.amazon.it/dp/B0GY8F68S5?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 56,
+   "saving": 55,
    "discountPct": 11,
    "publishedAt": "2026-12-17T14:55:20.672Z",
-   "checkedAt": "2026-12-22T06:21:00.636Z",
+   "checkedAt": "2026-12-23T02:15:37.278Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2188,7 +2188,7 @@
    "saving": 40,
    "discountPct": 14,
    "publishedAt": "2026-12-17T11:35:35.439Z",
-   "checkedAt": "2026-12-22T07:15:26.701Z",
+   "checkedAt": "2026-12-23T02:16:37.731Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2347,10 +2347,10 @@
    "url": "https://www.amazon.it/dp/B0FS25DTXM?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 31,
+   "saving": 17,
+   "discountPct": 30,
    "publishedAt": "2026-12-16T14:44:08.484Z",
-   "checkedAt": "2026-12-22T07:16:20.785Z",
+   "checkedAt": "2026-12-23T02:17:31.152Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
