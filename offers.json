@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T16:36:41+00:00",
+ "generatedAt": "2026-12-23T16:53:02+00:00",
  "offers": [
+  {
+   "asin": "B0HRBQ4XCT",
+   "title": "MERCUSYS MB525-5G Router 5G con SIM, Wi-Fi 6 AX3000Mbps Dual Band",
+   "url": "https://www.amazon.it/dp/B0HRBQ4XCT?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 100,
+   "discountPct": 33,
+   "publishedAt": "2026-12-23T16:50:59.234Z",
+   "checkedAt": "2026-12-23T16:50:59.234Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HRBQ4XCT.jpg"
+  },
   {
    "asin": "B0GTZK6R47",
    "title": "ZTE K20 Modem Router 4G LTE cat6 con SIM, WI-Fi dual-band AC1200, 4 Ethernet Ports, Connette fino a 64 Dispositivi, 2 antenne alto guadagno, alimentatore di rete, [Italia]",
@@ -2977,10 +2995,10 @@
    "url": "https://www.amazon.it/dp/B0GXLJ9N66?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 35,
+   "saving": 34,
    "discountPct": 12,
    "publishedAt": "2026-12-15T12:24:33.196Z",
-   "checkedAt": "2026-12-22T22:21:10.748Z",
+   "checkedAt": "2026-12-23T16:52:00.678Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
