@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T10:44:47+00:00",
+ "generatedAt": "2026-12-23T10:57:22+00:00",
  "offers": [
+  {
+   "asin": "B0CMWJSQMB",
+   "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
+   "url": "https://www.amazon.it/dp/B0CMWJSQMB?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 21,
+   "discountPct": 25,
+   "publishedAt": "2026-12-23T10:54:59.671Z",
+   "checkedAt": "2026-12-23T10:54:59.671Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0CMWJSQMB.jpg"
+  },
   {
    "asin": "B0HC3G4JJD",
    "title": "Samsung Galaxy S26 FE, 256GB, Pistachio [Versione Italiana]",
