@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:19:50+00:00",
+ "generatedAt": "2026-12-23T10:23:56+00:00",
  "offers": [
   {
    "asin": "B0HC3G4JJD",
@@ -514,7 +514,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-22T14:33:56.555Z",
+   "checkedAt": "2026-12-23T10:23:09.864Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -946,7 +946,7 @@
    "saving": 31,
    "discountPct": 11,
    "publishedAt": "2026-12-21T17:22:45.719Z",
-   "checkedAt": "2026-12-22T14:21:54.645Z",
+   "checkedAt": "2026-12-23T10:21:10.620Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1807,10 +1807,10 @@
    "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 6.03,
+   "saving": 5.93,
    "discountPct": 19,
    "publishedAt": "2026-12-18T15:59:08.580Z",
-   "checkedAt": "2026-12-22T14:21:01.785Z",
+   "checkedAt": "2026-12-23T10:20:18.258Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -3139,10 +3139,10 @@
    "url": "https://www.amazon.it/dp/B08TP4QYT2?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 95,
+   "saving": 93,
    "discountPct": 20,
    "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-22T14:22:54.565Z",
+   "checkedAt": "2026-12-23T10:22:17.076Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
