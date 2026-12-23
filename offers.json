@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:20:09+00:00",
+ "generatedAt": "2026-12-23T16:24:21+00:00",
  "offers": [
   {
    "asin": "B0CQXV24N9",
@@ -1609,10 +1609,10 @@
    "url": "https://www.amazon.it/dp/B0HCZW2PNY?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 345,
+   "saving": 342,
    "discountPct": 25,
    "publishedAt": "2026-12-20T19:17:02.803Z",
-   "checkedAt": "2026-12-22T20:16:27.713Z",
+   "checkedAt": "2026-12-23T16:22:16.714Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1752,11 +1752,11 @@
    "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
    "url": "https://www.amazon.it/dp/B0GH9CYX4K?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 35,
-   "discountPct": 47,
+   "referenceSource": "avg90",
+   "saving": 26,
+   "discountPct": 35,
    "publishedAt": "2026-12-20T11:03:44.490Z",
-   "checkedAt": "2026-12-22T20:15:27.914Z",
+   "checkedAt": "2026-12-23T16:21:21.524Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3142,7 +3142,7 @@
    "saving": 11,
    "discountPct": 22,
    "publishedAt": "2026-12-10T17:31:55.357Z",
-   "checkedAt": "2026-12-22T19:23:13.036Z",
+   "checkedAt": "2026-12-23T16:20:17.872Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
