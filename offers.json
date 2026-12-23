@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T08:34:59+00:00",
+ "generatedAt": "2026-12-23T08:39:02+00:00",
  "offers": [
+  {
+   "asin": "B0HJD8SPJD",
+   "title": "Tablet Android 17 10 Pollici con 30 GB RAM, A537 Octa-Core, Widevine L1",
+   "url": "https://www.amazon.it/dp/B0HJD8SPJD?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 115,
+   "discountPct": 51,
+   "publishedAt": "2026-12-23T08:38:29.884Z",
+   "checkedAt": "2026-12-23T08:38:29.884Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HJD8SPJD.jpg"
+  },
   {
    "asin": "B0GT6VTZV4",
    "title": "Mercusys MT110 Saponetta WiFi con Sim 4G Cat4 WiFi 6 AX300 Batteria | Per Viaggi e Connessione Mobile, Plug&Play, Batteria 2400mAh fino a 10 Ore, Controllo da App, WiFi Portatile con SIM",
