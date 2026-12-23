@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:08:38+00:00",
+ "generatedAt": "2026-12-23T09:17:00+00:00",
  "offers": [
   {
    "asin": "B0D63F3P5G",
@@ -514,7 +514,7 @@
    "saving": 17,
    "discountPct": 10,
    "publishedAt": "2026-12-22T12:59:51.930Z",
-   "checkedAt": "2026-12-22T12:59:51.930Z",
+   "checkedAt": "2026-12-23T09:16:18.753Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -522,24 +522,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0FS7JG7WM.jpg"
-  },
-  {
-   "asin": "B0DP2LPL7H",
-   "title": "INIU Power Bank, Piccolo 45W Ricarica Rapida 10000mAh Caricatore Portatile",
-   "url": "https://www.amazon.it/dp/B0DP2LPL7H?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 6.77,
-   "discountPct": 26,
-   "publishedAt": "2026-12-22T12:57:57.158Z",
-   "checkedAt": "2026-12-22T12:57:57.158Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0DP2LPL7H.jpg"
   },
   {
    "asin": "B0GXWBMC8T",
