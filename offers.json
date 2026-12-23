@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T14:23:07+00:00",
+ "generatedAt": "2026-12-23T14:31:32+00:00",
  "offers": [
+  {
+   "asin": "B0FBH7YK3Y",
+   "title": "PHILIPS TAQ2000BK auricolari ear-cuff True Wireless open-ear Multipoint Bluetooth - 28 ore di riproduzione, Ricarica tascabile, Chiamate chiare per spostamenti ed allenamento - Nero",
+   "url": "https://www.amazon.it/dp/B0FBH7YK3Y?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 4.27,
+   "discountPct": 14,
+   "publishedAt": "2026-12-23T14:27:59.609Z",
+   "checkedAt": "2026-12-23T14:27:59.609Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-23",
+   "image": "img/B0FBH7YK3Y.jpg"
+  },
   {
    "asin": "B0DMTG5G88",
    "title": "Thermaltake Versa H16 TG ARGB | Micro Tower | Nero",
