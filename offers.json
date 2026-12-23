@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T13:25:01+00:00",
+ "generatedAt": "2026-12-23T13:50:02+00:00",
  "offers": [
+  {
+   "asin": "B0DMTG5G88",
+   "title": "Thermaltake Versa H16 TG ARGB | Micro Tower | Nero",
+   "url": "https://www.amazon.it/dp/B0DMTG5G88?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 21,
+   "publishedAt": "2026-12-23T13:48:59.530Z",
+   "checkedAt": "2026-12-23T13:48:59.530Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0DMTG5G88.jpg"
+  },
   {
    "asin": "B0HRFW2Z8X",
    "title": "Blackview Smartwatch per Bambini con 4G Chiamate, GPS+LBS+Wi-Fi Tracciatrice, SOS, Chat vocale, Videochiamata, Gioco, Fotocamera, Calcolatrice, Contapassi, Sveglia per Regalo Bambini",
