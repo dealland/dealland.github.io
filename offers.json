@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T19:26:42+00:00",
+ "generatedAt": "2026-12-23T19:47:02+00:00",
  "offers": [
+  {
+   "asin": "B0CVBD37D9",
+   "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
+   "url": "https://www.amazon.it/dp/B0CVBD37D9?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 44,
+   "discountPct": 26,
+   "publishedAt": "2026-12-23T19:44:23.336Z",
+   "checkedAt": "2026-12-23T19:44:23.336Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0CVBD37D9.jpg"
+  },
   {
    "asin": "B0DM1Y6JDB",
    "title": "American Tourister Upventure - Backpack per laptop 15,6 pollici, 44 cm, 26,5 L, verde (foresta scura)",
