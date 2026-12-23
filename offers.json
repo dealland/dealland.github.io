@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T11:18:21+00:00",
+ "generatedAt": "2026-12-23T11:23:02+00:00",
  "offers": [
+  {
+   "asin": "B0FMKQSFYH",
+   "title": "PHILIPS Fidelio L4SE Cuffie wireless over-ear con cancellazione del rumore",
+   "url": "https://www.amazon.it/dp/B0FMKQSFYH?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 26,
+   "discountPct": 16,
+   "publishedAt": "2026-12-23T11:22:28.338Z",
+   "checkedAt": "2026-12-23T11:22:28.338Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0FMKQSFYH.jpg"
+  },
   {
    "asin": "B0CMWJSQMB",
    "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
@@ -890,9 +908,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 27,
-   "discountPct": 17,
+   "discountPct": 16,
    "publishedAt": "2026-12-21T18:12:06.829Z",
-   "checkedAt": "2026-12-22T15:18:32.320Z",
+   "checkedAt": "2026-12-23T11:18:51.448Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1838,24 +1856,6 @@
    "image": "img/B0FRV2D8QG.jpg"
   },
   {
-   "asin": "B0HN1XSZJW",
-   "title": "Blackview Smartwatch Donna, Effettua e Rispondi alle Chiamate, 1.26' HD Orologio Smartwatch Fitness con 120+ Sportive/SpO2/Monitoraggio del Sonno/Cardiofrequenzimetro per Android IOS",
-   "url": "https://www.amazon.it/dp/B0HN1XSZJW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 20,
-   "discountPct": 33,
-   "publishedAt": "2026-12-18T14:33:43.822Z",
-   "checkedAt": "2026-12-22T15:22:22.571Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0HN1XSZJW.jpg"
-  },
-  {
    "asin": "B0DB9Y81C1",
    "title": "Turtle Beach Stealth 700 Cuffie wireless per PC e PS5",
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
@@ -2008,7 +2008,7 @@
    "saving": 10,
    "discountPct": 25,
    "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2026-12-22T15:21:28.980Z",
+   "checkedAt": "2026-12-23T11:20:40.263Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2977,10 +2977,10 @@
    "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 3.7,
-   "discountPct": 13,
+   "saving": 4.57,
+   "discountPct": 17,
    "publishedAt": "2026-12-09T16:42:17.182Z",
-   "checkedAt": "2026-12-22T15:19:35.660Z",
+   "checkedAt": "2026-12-23T11:19:37.061Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
