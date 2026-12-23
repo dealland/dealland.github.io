@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:15:20+00:00",
+ "generatedAt": "2026-12-23T01:19:40+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -655,10 +655,10 @@
    "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.52,
+   "saving": 4.47,
    "discountPct": 27,
    "publishedAt": "2026-12-22T06:16:04.640Z",
-   "checkedAt": "2026-12-22T06:16:04.640Z",
+   "checkedAt": "2026-12-23T01:18:37.384Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1879,10 +1879,10 @@
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 27,
+   "saving": 26,
    "discountPct": 15,
    "publishedAt": "2026-12-18T05:19:44.356Z",
-   "checkedAt": "2026-12-22T05:30:41.918Z",
+   "checkedAt": "2026-12-23T01:17:48.127Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2720,24 +2720,6 @@
    "image": "img/B0GXLL6PLY.jpg"
   },
   {
-   "asin": "B07117LXZ1",
-   "title": "STEINER Binocolo Safari UltraSharp 10x42 - qualità del marchio tedesco, 10 anni di garanzia, zoom 10x, binocolo di alta qualità per viaggi, osservazione della natura e degli animali",
-   "url": "https://www.amazon.it/dp/B07117LXZ1?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 105,
-   "discountPct": 40,
-   "publishedAt": "2026-12-14T19:23:01.624Z",
-   "checkedAt": "2026-12-22T05:21:14.152Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B07117LXZ1.jpg"
-  },
-  {
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
    "url": "https://www.amazon.it/dp/B07TNQXQ6N?tag=dealland02-21",
@@ -3016,7 +2998,7 @@
    "saving": 250,
    "discountPct": 13,
    "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-22T05:20:25.415Z",
+   "checkedAt": "2026-12-23T01:15:58.606Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
