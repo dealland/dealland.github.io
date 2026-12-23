@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T04:18:01+00:00",
+ "generatedAt": "2026-12-23T04:22:09+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -1051,10 +1051,10 @@
    "url": "https://www.amazon.it/dp/B0FHQKC7Q9?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30",
-   "saving": 23,
-   "discountPct": 19,
+   "saving": 27,
+   "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-22T09:17:19.237Z",
+   "checkedAt": "2026-12-23T04:20:27.598Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1072,7 +1072,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-21T10:34:57.565Z",
-   "checkedAt": "2026-12-22T09:16:37.124Z",
+   "checkedAt": "2026-12-23T04:19:40.063Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch 2"
@@ -2602,7 +2602,7 @@
    "saving": 31,
    "discountPct": 12,
    "publishedAt": "2026-12-15T12:43:55.285Z",
-   "checkedAt": "2026-12-22T09:18:08.648Z",
+   "checkedAt": "2026-12-23T04:21:24.362Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2736,24 +2736,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B09BZBR45Y.jpg"
-  },
-  {
-   "asin": "B0DKCZ1PZZ",
-   "title": "TR Grand Vision 360 ARGB Bianco CPU AIO Cooler, sistema di raffreddamento ad acqua PC 360, display LCD IPS con risoluzione 480x480 e 3,4 pollici, per AM4 / AM5 e Intel LGA1700 / 1851, pompa alta",
-   "url": "https://www.amazon.it/dp/B0DKCZ1PZZ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 19,
-   "discountPct": 20,
-   "publishedAt": "2026-12-14T07:37:57.923Z",
-   "checkedAt": "2026-12-22T09:15:26.503Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DKCZ1PZZ.jpg"
   },
   {
    "asin": "B0GKHGCPCJ",
