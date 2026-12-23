@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T15:26:09+00:00",
+ "generatedAt": "2026-12-23T15:30:09+00:00",
  "offers": [
+  {
+   "asin": "B0BBMZR2QF",
+   "title": "Canon SELPHY CP1500 | Stampante Fotografica Mini Professionale",
+   "url": "https://www.amazon.it/dp/B0BBMZR2QF?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 17,
+   "publishedAt": "2026-12-23T15:28:29.299Z",
+   "checkedAt": "2026-12-23T15:28:29.299Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-23",
+   "image": "img/B0BBMZR2QF.jpg"
+  },
   {
    "asin": "B0H9S7R8QP",
    "title": "Meta Glasses, AI glasses Nova Standard, Arenaria, Lenti cioccolato",
