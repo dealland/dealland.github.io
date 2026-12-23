@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:07:52+00:00",
+ "generatedAt": "2026-12-23T03:16:08+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -1321,10 +1321,10 @@
    "url": "https://www.amazon.it/dp/B0HN1TW9HP?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 72,
+   "saving": 70,
    "discountPct": 39,
    "publishedAt": "2026-12-20T14:32:23.799Z",
-   "checkedAt": "2026-12-22T07:59:57.091Z",
+   "checkedAt": "2026-12-23T03:16:07.967Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1429,10 +1429,10 @@
    "url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 73,
-   "discountPct": 65,
+   "saving": 71,
+   "discountPct": 64,
    "publishedAt": "2026-12-20T10:52:13.551Z",
-   "checkedAt": "2026-12-22T07:45:27.734Z",
+   "checkedAt": "2026-12-23T03:15:06.081Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
