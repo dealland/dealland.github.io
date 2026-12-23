@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:47:21+00:00",
+ "generatedAt": "2026-12-23T00:16:48+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -2162,24 +2162,6 @@
    "image": "img/B0HM35C1RB.jpg"
   },
   {
-   "asin": "B0GBZ2KF6N",
-   "title": "CORSAIR 3200D RS ARGB Case PC Mid Tower – Fumo",
-   "url": "https://www.amazon.it/dp/B0GBZ2KF6N?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 17,
-   "publishedAt": "2026-12-17T13:02:36.708Z",
-   "checkedAt": "2026-12-22T04:18:05.592Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0GBZ2KF6N.jpg"
-  },
-  {
    "asin": "B0F671CKSW",
    "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
    "url": "https://www.amazon.it/dp/B0F671CKSW?tag=dealland02-21",
@@ -2473,10 +2455,10 @@
    "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 97,
-   "discountPct": 47,
+   "saving": 95,
+   "discountPct": 46,
    "publishedAt": "2026-12-16T13:41:34.537Z",
-   "checkedAt": "2026-12-22T04:19:02.525Z",
+   "checkedAt": "2026-12-23T00:16:29.153Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
