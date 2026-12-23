@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T09:21:01+00:00",
+ "generatedAt": "2026-12-23T09:25:16+00:00",
  "offers": [
+  {
+   "asin": "B0HLFPDHP9",
+   "title": "11 pollici Android Tablet, 24 GB RAM/256 GB ROM, 8000 mAh, BT 5.0, Grigio",
+   "url": "https://www.amazon.it/dp/B0HLFPDHP9?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 95,
+   "discountPct": 49,
+   "publishedAt": "2026-12-23T09:24:36.293Z",
+   "checkedAt": "2026-12-23T09:24:36.293Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HLFPDHP9.jpg"
+  },
   {
    "asin": "B0D63F3P5G",
    "title": "NOBIS Power Bank 35W Powerbank 10000mAh",
@@ -2438,9 +2456,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 12,
-   "discountPct": 24,
+   "discountPct": 23,
    "publishedAt": "2026-12-16T14:22:36.470Z",
-   "checkedAt": "2026-12-22T13:22:02.612Z",
+   "checkedAt": "2026-12-23T09:22:50.183Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
