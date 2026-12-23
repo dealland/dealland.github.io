@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T19:47:02+00:00",
+ "generatedAt": "2026-12-23T20:12:00+00:00",
  "offers": [
+  {
+   "asin": "B0GP1TCQYP",
+   "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist",
+   "url": "https://www.amazon.it/dp/B0GP1TCQYP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 15,
+   "discountPct": 40,
+   "publishedAt": "2026-12-23T20:11:20.918Z",
+   "checkedAt": "2026-12-23T20:11:20.918Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-23",
+   "image": "img/B0GP1TCQYP.jpg"
+  },
   {
    "asin": "B0CVBD37D9",
    "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
