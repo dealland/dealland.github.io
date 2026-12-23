@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:13:42+00:00",
+ "generatedAt": "2026-12-23T15:17:53+00:00",
  "offers": [
   {
    "asin": "B0CVBFPWF8",
@@ -1010,24 +1010,6 @@
    "image": "img/B077115N5R.jpg"
   },
   {
-   "asin": "B0GS9PNG5N",
-   "title": "Patagonia Refugio Daypack - Zaino da 30 l, in poliestere riciclato, con borsa per computer portatile fino a 15\", colore: Nero",
-   "url": "https://www.amazon.it/dp/B0GS9PNG5N?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 32,
-   "discountPct": 28,
-   "publishedAt": "2026-12-21T18:44:15.392Z",
-   "checkedAt": "2026-12-22T18:19:03.708Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GS9PNG5N.jpg"
-  },
-  {
    "asin": "B00CBNXWSQ",
    "title": "DIGITUS Armadio di rete 19 pollici 7 U - non montato - montaggio a parete - profondità 400 mm - carico massimo 60 kg - porta in vetro - grigio",
    "url": "https://www.amazon.it/dp/B00CBNXWSQ?tag=dealland02-21",
@@ -1396,7 +1378,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2026-12-22T18:21:02.173Z",
+   "checkedAt": "2026-12-23T15:17:09.722Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1411,10 +1393,10 @@
    "url": "https://www.amazon.it/dp/B096CYZRRX?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 22,
+   "saving": 21,
    "discountPct": 30,
    "publishedAt": "2026-12-21T08:18:28.750Z",
-   "checkedAt": "2026-12-22T18:20:08.051Z",
+   "checkedAt": "2026-12-23T15:16:17.665Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
