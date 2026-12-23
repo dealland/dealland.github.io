@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:20:21+00:00",
+ "generatedAt": "2026-12-23T03:24:22+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -1555,10 +1555,10 @@
    "url": "https://www.amazon.it/dp/B00352YBB4?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.78,
-   "discountPct": 19,
+   "saving": 3.79,
+   "discountPct": 12,
    "publishedAt": "2026-12-19T08:57:23.577Z",
-   "checkedAt": "2026-12-22T08:21:15.184Z",
+   "checkedAt": "2026-12-23T03:20:47.864Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2152,7 +2152,7 @@
    "saving": 40,
    "discountPct": 13,
    "publishedAt": "2026-12-17T11:36:35.918Z",
-   "checkedAt": "2026-12-22T08:23:16.892Z",
+   "checkedAt": "2026-12-23T03:21:45.830Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
