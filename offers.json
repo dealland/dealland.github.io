@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T19:22:29+00:00",
+ "generatedAt": "2026-12-23T19:26:42+00:00",
  "offers": [
+  {
+   "asin": "B0DM1Y6JDB",
+   "title": "American Tourister Upventure - Backpack per laptop 15,6 pollici, 44 cm, 26,5 L, verde (foresta scura)",
+   "url": "https://www.amazon.it/dp/B0DM1Y6JDB?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 29,
+   "publishedAt": "2026-12-23T19:26:28.641Z",
+   "checkedAt": "2026-12-23T19:26:28.641Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0DM1Y6JDB.jpg"
+  },
   {
    "asin": "B0D9Q3N11P",
    "title": "Moleskine Borsa per Dispositivi Verticale Collezione Classic, Zaino Porta PC Compatibile con Laptop, Notebook, iPad, Computer fino a 15'', Dimensioni 29 x 39 x 6 cm, Colore Blu Zaffiro",
@@ -3232,7 +3250,7 @@
    "saving": 10,
    "discountPct": 14,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-22T22:19:31.244Z",
+   "checkedAt": "2026-12-23T19:22:49.501Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
