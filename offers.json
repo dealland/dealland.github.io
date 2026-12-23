@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T08:47:32+00:00",
+ "generatedAt": "2026-12-23T09:00:02+00:00",
  "offers": [
+  {
+   "asin": "B0HJK1DX4W",
+   "title": "MERCUSYS MA47BE Scheda di Rete PCIe Wi-Fi 7 BE9300Mbps Bluetooth 5.4 PC",
+   "url": "https://www.amazon.it/dp/B0HJK1DX4W?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 5,
+   "discountPct": 10,
+   "publishedAt": "2026-12-23T08:59:59.646Z",
+   "checkedAt": "2026-12-23T08:59:59.646Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HJK1DX4W.jpg"
+  },
   {
    "asin": "B0H26V48FQ",
    "title": "Xiaomi TV FX Mini LED 75\" QD Mini LED Smart TV, 4K UHD, Fire TV, HDR10+, 60Hz with 120Hz Game Boost Mode, MEMC, DTS:X, AirPlay 2, HDMI, Filmmaker Mode, Voice Control with Alexa",
