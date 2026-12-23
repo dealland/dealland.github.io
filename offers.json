@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-23T11:23:02+00:00",
+ "generatedAt": "2026-12-23T11:27:23+00:00",
  "offers": [
+  {
+   "asin": "B0F5QVCHDF",
+   "title": "Cuffie Bluetooth Sport, 2026 Auricolari Bluetooth 5.4 HiFi Stereo 50 Ore",
+   "url": "https://www.amazon.it/dp/B0F5QVCHDF?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 4,
+   "discountPct": 17,
+   "publishedAt": "2026-12-23T11:24:03.627Z",
+   "checkedAt": "2026-12-23T11:24:03.627Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0F5QVCHDF.jpg"
+  },
+  {
+   "asin": "B0HM7FKNY2",
+   "title": "ZIOVO Tablet 10 Pollici Android 17 con Smart Gemini AI,Wi-Fi 6 Tablet,30GB RAM+64GB ROM (TF 4TB),Octa-Core/8000mAh/Widevine L1/BT 5.1/Bubble Mode/Screen Record,2 in 1 Tablet con Tastiera e Mouse-Nero",
+   "url": "https://www.amazon.it/dp/B0HM7FKNY2?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 70,
+   "discountPct": 37,
+   "publishedAt": "2026-12-23T11:23:16.447Z",
+   "checkedAt": "2026-12-23T11:23:16.447Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HM7FKNY2.jpg"
+  },
   {
    "asin": "B0FMKQSFYH",
    "title": "PHILIPS Fidelio L4SE Cuffie wireless over-ear con cancellazione del rumore",
