@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T15:22:01+00:00",
+ "generatedAt": "2026-12-23T15:26:09+00:00",
  "offers": [
+  {
+   "asin": "B0H9S7R8QP",
+   "title": "Meta Glasses, AI glasses Nova Standard, Arenaria, Lenti cioccolato",
+   "url": "https://www.amazon.it/dp/B0H9S7R8QP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 30,
+   "discountPct": 10,
+   "publishedAt": "2026-12-23T15:25:16.978Z",
+   "checkedAt": "2026-12-23T15:25:16.978Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0H9S7R8QP.jpg"
+  },
   {
    "asin": "B0CVBFPWF8",
    "title": "Trust Bayo+ Mouse Verticale Wireless Bluetooth + RF 2.4GHz, Bianco",
