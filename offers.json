@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T05:24:01+00:00",
+ "generatedAt": "2026-12-23T06:05:42+00:00",
  "offers": [
+  {
+   "asin": "B0FLDBZMWP",
+   "title": "ASUS ROG PELTA, Cuffie Gaming Wireless, Bianche",
+   "url": "https://www.amazon.it/dp/B0FLDBZMWP?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 26,
+   "discountPct": 22,
+   "publishedAt": "2026-12-23T06:05:06.856Z",
+   "checkedAt": "2026-12-23T06:05:06.856Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-23",
+   "image": "img/B0FLDBZMWP.jpg"
+  },
   {
    "asin": "B0CS3FD17C",
    "title": "TP-Link TL-MR110 Router 4G con Sim Cat4 N300 fino a 300Mbps Antenne",
