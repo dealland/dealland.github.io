@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:17:53+00:00",
+ "generatedAt": "2026-12-23T15:22:01+00:00",
  "offers": [
   {
    "asin": "B0CVBFPWF8",
@@ -511,10 +511,10 @@
    "url": "https://www.amazon.it/dp/B0D9Q31MMJ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 27,
+   "saving": 26,
    "discountPct": 23,
    "publishedAt": "2026-12-22T18:39:14.295Z",
-   "checkedAt": "2026-12-22T18:39:14.295Z",
+   "checkedAt": "2026-12-23T15:20:42.013Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -529,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B08LQDHQ38?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 26,
+   "saving": 25,
    "discountPct": 22,
    "publishedAt": "2026-12-22T18:37:26.802Z",
-   "checkedAt": "2026-12-22T18:37:26.802Z",
+   "checkedAt": "2026-12-23T15:19:43.601Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -547,10 +547,10 @@
    "url": "https://www.amazon.it/dp/B0DK3W2XK3?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 7.16,
+   "saving": 7.17,
    "discountPct": 11,
    "publishedAt": "2026-12-22T18:26:57.380Z",
-   "checkedAt": "2026-12-22T18:26:57.380Z",
+   "checkedAt": "2026-12-23T15:18:52.990Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1159,10 +1159,10 @@
    "url": "https://www.amazon.it/dp/B0DCHD7CWP?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 41,
-   "discountPct": 22,
+   "saving": 39,
+   "discountPct": 21,
    "publishedAt": "2026-12-21T15:53:07.929Z",
-   "checkedAt": "2026-12-22T18:22:03.259Z",
+   "checkedAt": "2026-12-23T15:18:05.050Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2908,7 +2908,7 @@
    "saving": 32,
    "discountPct": 11,
    "publishedAt": "2026-12-15T10:22:23.506Z",
-   "checkedAt": "2026-12-22T18:42:56.452Z",
+   "checkedAt": "2026-12-23T15:21:38.705Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
