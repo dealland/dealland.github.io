@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:16:08+00:00",
+ "generatedAt": "2026-12-23T03:20:21+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -640,7 +640,7 @@
    "saving": 48,
    "discountPct": 20,
    "publishedAt": "2026-12-22T08:16:28.222Z",
-   "checkedAt": "2026-12-22T08:16:28.222Z",
+   "checkedAt": "2026-12-23T03:17:47.801Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1514,24 +1514,6 @@
    "image": "img/B01L1IIF1A.jpg"
   },
   {
-   "asin": "B0HN1WC19Z",
-   "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
-   "url": "https://www.amazon.it/dp/B0HN1WC19Z?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30+avg90",
-   "saving": 43,
-   "discountPct": 65,
-   "publishedAt": "2026-12-19T12:44:54.372Z",
-   "checkedAt": "2026-12-22T08:19:24.426Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B0HN1WC19Z.jpg"
-  },
-  {
    "asin": "B0D3VJQW1F",
    "title": "moto buds auricolari wireless ANC 50dB Dolby Atmos PANTONE Kiwi Green",
    "url": "https://www.amazon.it/dp/B0D3VJQW1F?tag=dealland02-21",
@@ -1591,10 +1573,10 @@
    "url": "https://www.amazon.it/dp/B0HBKJQGZL?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 22,
+   "saving": 12,
+   "discountPct": 20,
    "publishedAt": "2026-12-18T20:37:49.548Z",
-   "checkedAt": "2026-12-22T08:15:25.848Z",
+   "checkedAt": "2026-12-23T03:16:59.457Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2221,10 +2203,10 @@
    "url": "https://www.amazon.it/dp/B0F1B3RHKW?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.29,
+   "saving": 9.14,
    "discountPct": 17,
    "publishedAt": "2026-12-17T09:25:22.440Z",
-   "checkedAt": "2026-12-22T08:20:20.500Z",
+   "checkedAt": "2026-12-23T03:19:50.570Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
