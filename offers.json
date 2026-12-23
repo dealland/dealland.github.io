@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:17:56+00:00",
+ "generatedAt": "2026-12-23T17:22:01+00:00",
  "offers": [
   {
    "asin": "B0CDC6C4TQ",
@@ -726,11 +726,11 @@
    "title": "ASUS Vivobook 15 M1502UA#B09BZD8X6X |Notebook con display 15.6\" FHD IPS 60Hz | AMD Ryzen™ 5 125 | RAM 8GB | 256GB SSD| WIN11 HOME| BLUE",
    "url": "https://www.amazon.it/dp/B09BZD8X6X?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 206,
-   "discountPct": 28,
+   "referenceSource": "avg90",
+   "saving": 198,
+   "discountPct": 27,
    "publishedAt": "2026-12-22T17:26:27.139Z",
-   "checkedAt": "2026-12-22T20:31:17.348Z",
+   "checkedAt": "2026-12-23T17:21:05.574Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1069,10 +1069,10 @@
    "url": "https://www.amazon.it/dp/B0HJGHY593?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 116,
-   "discountPct": 54,
+   "saving": 114,
+   "discountPct": 53,
    "publishedAt": "2026-12-22T09:57:20.477Z",
-   "checkedAt": "2026-12-22T20:30:27.491Z",
+   "checkedAt": "2026-12-23T17:20:11.462Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2293,10 +2293,10 @@
    "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 282,
-   "discountPct": 33,
+   "saving": 277,
+   "discountPct": 32,
    "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-22T20:20:59.755Z",
+   "checkedAt": "2026-12-23T17:18:20.736Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -3466,7 +3466,7 @@
    "saving": 30,
    "discountPct": 10,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-22T20:21:53.538Z",
+   "checkedAt": "2026-12-23T17:19:25.037Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
