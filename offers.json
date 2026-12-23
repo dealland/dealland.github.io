@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T02:17:51+00:00",
+ "generatedAt": "2026-12-23T02:21:56+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -1087,10 +1087,10 @@
    "url": "https://www.amazon.it/dp/B0H4HDGQT6?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 61,
+   "saving": 60,
    "discountPct": 15,
    "publishedAt": "2026-12-21T08:54:39.993Z",
-   "checkedAt": "2026-12-22T07:17:56.111Z",
+   "checkedAt": "2026-12-23T02:19:22.900Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2512,7 +2512,7 @@
    "saving": 54,
    "discountPct": 21,
    "publishedAt": "2026-12-16T11:47:06.232Z",
-   "checkedAt": "2026-12-22T07:19:39.295Z",
+   "checkedAt": "2026-12-23T02:20:23.216Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2530,7 +2530,7 @@
    "saving": 17,
    "discountPct": 30,
    "publishedAt": "2026-12-16T10:16:49.189Z",
-   "checkedAt": "2026-12-22T07:17:08.978Z",
+   "checkedAt": "2026-12-23T02:18:28.143Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -3052,7 +3052,7 @@
    "saving": 19,
    "discountPct": 13,
    "publishedAt": "2026-12-07T09:09:22.644Z",
-   "checkedAt": "2026-12-22T07:20:31.655Z",
+   "checkedAt": "2026-12-23T02:21:22.759Z",
    "categoryPath": [
     "Elettronica",
     "Elettronica per veicoli"
