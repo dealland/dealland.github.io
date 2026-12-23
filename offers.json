@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:44:03+00:00",
+ "generatedAt": "2026-12-23T12:18:01+00:00",
  "offers": [
   {
    "asin": "B0FGPDXKP6",
@@ -565,10 +565,10 @@
    "url": "https://www.amazon.it/dp/B0CB5SBK53?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 15,
+   "saving": 14,
    "discountPct": 24,
    "publishedAt": "2026-12-22T15:55:05.466Z",
-   "checkedAt": "2026-12-22T15:55:05.466Z",
+   "checkedAt": "2026-12-23T12:17:30.796Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -576,42 +576,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0CB5SBK53.jpg"
-  },
-  {
-   "asin": "B0FGYDGJ3H",
-   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Grigio Chiaro di Luna - Edizione limitata",
-   "url": "https://www.amazon.it/dp/B0FGYDGJ3H?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 29,
-   "discountPct": 13,
-   "publishedAt": "2026-12-22T15:54:19.485Z",
-   "checkedAt": "2026-12-22T15:54:19.485Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0FGYDGJ3H.jpg"
-  },
-  {
-   "asin": "B0DH59QTR6",
-   "title": "AOC Gaming Monitor AG346UCDAM 34\" Curvo 3440x1440, UW-QHD, 175Hz, QD-OLED Panel, 0.03ms GtG, USB Hub Speakers, Height Adjustment, (HDMI2x 2.0 DP 1x 1.4) HDR400 TB, FreeSync Prem. G-Sync Comp., Nero",
-   "url": "https://www.amazon.it/dp/B0DH59QTR6?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 79,
-   "discountPct": 13,
-   "publishedAt": "2026-12-22T15:26:03.384Z",
-   "checkedAt": "2026-12-22T15:26:03.384Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0DH59QTR6.jpg"
   },
   {
    "asin": "B0CG6NR413",
