@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-23T11:39:57+00:00",
+ "generatedAt": "2026-12-23T11:44:03+00:00",
  "offers": [
+  {
+   "asin": "B0FGPDXKP6",
+   "title": "JVC Nearphones HA-NP1T cuffie wireless stile earcuff, archetto lucido, vestibilità confortevole, connessione multipoint, Bluetooth 5.3, 24 h batteria, Pearl Edition Salty Olive",
+   "url": "https://www.amazon.it/dp/B0FGPDXKP6?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 35,
+   "discountPct": 33,
+   "publishedAt": "2026-12-23T11:43:58.938Z",
+   "checkedAt": "2026-12-23T11:43:58.938Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0FGPDXKP6.jpg"
+  },
+  {
+   "asin": "B0GLQMFW8G",
+   "title": "HP 302XL/304XL Tricromia, Cartuccia Inchiostro Originale, Alta Capacità",
+   "url": "https://www.amazon.it/dp/B0GLQMFW8G?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 8.2,
+   "discountPct": 19,
+   "publishedAt": "2026-12-23T11:40:19.775Z",
+   "checkedAt": "2026-12-23T11:40:19.775Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-23",
+   "image": "img/B0GLQMFW8G.jpg"
+  },
   {
    "asin": "B0H9WPDTJG",
    "title": "Hwagol Occhiali Smart con Fotocamera 8MP,Smart Glasses AI,Occhiali Intelligenti con Fotografia/Registrazione/Chiamate Intelligenti/Musicale/Traduzione/Riconoscimento Immagini, Nero",
