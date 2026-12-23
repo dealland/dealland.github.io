@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:15:42+00:00",
+ "generatedAt": "2026-12-23T18:20:01+00:00",
  "offers": [
   {
    "asin": "B0HHRCVCB2",
@@ -871,10 +871,10 @@
    "url": "https://www.amazon.it/dp/B0CG6NR413?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 41,
+   "saving": 40,
    "discountPct": 21,
    "publishedAt": "2026-12-22T14:41:58.410Z",
-   "checkedAt": "2026-12-22T20:38:21.749Z",
+   "checkedAt": "2026-12-23T18:19:28.053Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -900,24 +900,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-22",
    "image": "img/B0F1RB87RR.jpg"
-  },
-  {
-   "asin": "B0DDTXQYVN",
-   "title": "JBL Tour Pro 3 Auricolari Wireless, Cancellazione del Rumore, Caffellatte",
-   "url": "https://www.amazon.it/dp/B0DDTXQYVN?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 48,
-   "discountPct": 21,
-   "publishedAt": "2026-12-22T14:31:59.073Z",
-   "checkedAt": "2026-12-22T20:37:19.756Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-22",
-   "image": "img/B0DDTXQYVN.jpg"
   },
   {
    "asin": "B0GQZQ9NZ4",
@@ -961,10 +943,10 @@
    "url": "https://www.amazon.it/dp/B0GXWBMC8T?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 364,
+   "saving": 358,
    "discountPct": 18,
    "publishedAt": "2026-12-22T12:25:57.213Z",
-   "checkedAt": "2026-12-22T20:33:46.447Z",
+   "checkedAt": "2026-12-23T18:16:17.292Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -978,11 +960,11 @@
    "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Transparente",
    "url": "https://www.amazon.it/dp/B082KLQBD5?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 79,
-   "discountPct": 21,
+   "referenceSource": "avg90",
+   "saving": 106,
+   "discountPct": 26,
    "publishedAt": "2026-12-22T11:56:56.703Z",
-   "checkedAt": "2026-12-22T20:36:30.745Z",
+   "checkedAt": "2026-12-23T18:17:55.704Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1141,10 +1123,10 @@
    "url": "https://www.amazon.it/dp/B0D8QH7JFW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 48,
+   "saving": 47,
    "discountPct": 24,
    "publishedAt": "2026-12-22T08:18:19.135Z",
-   "checkedAt": "2026-12-22T20:35:30.890Z",
+   "checkedAt": "2026-12-23T18:17:06.659Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
