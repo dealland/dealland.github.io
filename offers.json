@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:16:46+00:00",
+ "generatedAt": "2026-12-23T13:20:51+00:00",
  "offers": [
   {
    "asin": "B0HRFW2Z8X",
@@ -532,7 +532,7 @@
    "saving": 8.4,
    "discountPct": 22,
    "publishedAt": "2026-12-22T17:16:18.760Z",
-   "checkedAt": "2026-12-22T17:16:18.760Z",
+   "checkedAt": "2026-12-23T13:20:35.461Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -550,7 +550,7 @@
    "saving": 100,
    "discountPct": 10,
    "publishedAt": "2026-12-22T16:43:26.641Z",
-   "checkedAt": "2026-12-22T16:43:26.641Z",
+   "checkedAt": "2026-12-23T13:18:49.655Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -568,7 +568,7 @@
    "saving": 5,
    "discountPct": 13,
    "publishedAt": "2026-12-22T16:25:31.881Z",
-   "checkedAt": "2026-12-22T16:25:31.881Z",
+   "checkedAt": "2026-12-23T13:17:59.632Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -586,7 +586,7 @@
    "saving": 50,
    "discountPct": 17,
    "publishedAt": "2026-12-22T16:23:48.560Z",
-   "checkedAt": "2026-12-22T16:23:48.560Z",
+   "checkedAt": "2026-12-23T13:17:08.164Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1684,7 +1684,7 @@
    "saving": 9.79,
    "discountPct": 15,
    "publishedAt": "2026-12-20T09:23:43.105Z",
-   "checkedAt": "2026-12-22T17:04:26.325Z",
+   "checkedAt": "2026-12-23T13:19:39.680Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
