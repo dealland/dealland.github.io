@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T10:15:32+00:00",
+ "generatedAt": "2026-12-23T10:19:50+00:00",
  "offers": [
+  {
+   "asin": "B0HC3G4JJD",
+   "title": "Samsung Galaxy S26 FE, 256GB, Pistachio [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0HC3G4JJD?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 71,
+   "discountPct": 11,
+   "publishedAt": "2026-12-23T10:17:27.326Z",
+   "checkedAt": "2026-12-23T10:17:27.326Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HC3G4JJD.jpg"
+  },
   {
    "asin": "B07NSPWHXX",
    "title": "PremiumCord Cavo Prolunga USB Attivo con Ripetitore 10m, USB a Femmina a A Maschio, Cavo USB 3.2 Super Speed, 2X Schermato, AWG20/28, Colore Nero, Lunghezza 10m",
@@ -943,10 +961,10 @@
    "url": "https://www.amazon.it/dp/B0H4HCWZVX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 57,
+   "saving": 56,
    "discountPct": 14,
    "publishedAt": "2026-12-21T16:44:29.145Z",
-   "checkedAt": "2026-12-22T14:19:09.864Z",
+   "checkedAt": "2026-12-23T10:19:16.069Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -954,24 +972,6 @@
    "photo": "stock",
    "photoDay": "2026-12-21",
    "image": "img/B0H4HCWZVX.jpg"
-  },
-  {
-   "asin": "B0DPHFYNY4",
-   "title": "KOORUI Monitor Gaming 27 Pollici 180Hz IPS FHD Schermo PC Piatto G2711V",
-   "url": "https://www.amazon.it/dp/B0DPHFYNY4?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 24,
-   "discountPct": 21,
-   "publishedAt": "2026-12-21T16:33:08.517Z",
-   "checkedAt": "2026-12-22T14:18:03.670Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0DPHFYNY4.jpg"
   },
   {
    "asin": "B0CG6LLQX3",
@@ -2844,24 +2844,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B09BZBR45Y.jpg"
-  },
-  {
-   "asin": "B0GKHGCPCJ",
-   "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
-   "url": "https://www.amazon.it/dp/B0GKHGCPCJ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 17,
-   "discountPct": 15,
-   "publishedAt": "2026-12-14T06:52:27.438Z",
-   "checkedAt": "2026-12-22T14:17:05.685Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GKHGCPCJ.jpg"
   },
   {
    "asin": "B0FV3QWBJN",
