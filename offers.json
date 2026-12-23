@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T13:08:06+00:00",
+ "generatedAt": "2026-12-23T13:16:46+00:00",
  "offers": [
+  {
+   "asin": "B0HRFW2Z8X",
+   "title": "Blackview Smartwatch per Bambini con 4G Chiamate, GPS+LBS+Wi-Fi Tracciatrice, SOS, Chat vocale, Videochiamata, Gioco, Fotocamera, Calcolatrice, Contapassi, Sveglia per Regalo Bambini",
+   "url": "https://www.amazon.it/dp/B0HRFW2Z8X?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 17,
+   "publishedAt": "2026-12-23T13:12:49.667Z",
+   "checkedAt": "2026-12-23T13:12:49.667Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HRFW2Z8X.jpg"
+  },
   {
    "asin": "B0GVG68LQK",
    "title": "Sony INZONE H6 Air Cuffie gaming open-back, 360 Spatial Sound, 199g",
@@ -1501,10 +1519,10 @@
    "url": "https://www.amazon.it/dp/B07W6J6TG5?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 3.57,
+   "saving": 3.52,
    "discountPct": 10,
    "publishedAt": "2026-12-20T17:24:13.606Z",
-   "checkedAt": "2026-12-22T16:20:11.173Z",
+   "checkedAt": "2026-12-23T13:15:30.139Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -3085,10 +3103,10 @@
    "url": "https://www.amazon.it/dp/B0HBZ4DSLC?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 37,
+   "saving": 36,
    "discountPct": 29,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-22T16:21:11.427Z",
+   "checkedAt": "2026-12-23T13:16:16.516Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
