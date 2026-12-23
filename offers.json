@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T17:26:11+00:00",
+ "generatedAt": "2026-12-23T17:38:32+00:00",
  "offers": [
+  {
+   "asin": "B0HHRCVCB2",
+   "title": "Amazfit T-Rex Dual Solar Smartwatch, 51mm, AMOLED, Mappe Offline",
+   "url": "https://www.amazon.it/dp/B0HHRCVCB2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 172,
+   "discountPct": 26,
+   "publishedAt": "2026-12-23T17:34:45.735Z",
+   "checkedAt": "2026-12-23T17:34:45.735Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HHRCVCB2.jpg"
+  },
   {
    "asin": "B0CDC6C4TQ",
    "title": "Garmin Venu 3S, 41mm, Smartwatch GPS, Ivory",
