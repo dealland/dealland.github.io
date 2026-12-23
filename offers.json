@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T08:39:02+00:00",
+ "generatedAt": "2026-12-23T08:47:32+00:00",
  "offers": [
+  {
+   "asin": "B0H26V48FQ",
+   "title": "Xiaomi TV FX Mini LED 75\" QD Mini LED Smart TV, 4K UHD, Fire TV, HDR10+, 60Hz with 120Hz Game Boost Mode, MEMC, DTS:X, AirPlay 2, HDMI, Filmmaker Mode, Voice Control with Alexa",
+   "url": "https://www.amazon.it/dp/B0H26V48FQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 108,
+   "discountPct": 14,
+   "publishedAt": "2026-12-23T08:43:29.760Z",
+   "checkedAt": "2026-12-23T08:43:29.760Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0H26V48FQ.jpg"
+  },
   {
    "asin": "B0HJD8SPJD",
    "title": "Tablet Android 17 10 Pollici con 30 GB RAM, A537 Octa-Core, Widevine L1",
