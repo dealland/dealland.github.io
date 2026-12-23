@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T07:44:57+00:00",
+ "generatedAt": "2026-12-23T08:18:02+00:00",
  "offers": [
+  {
+   "asin": "B0GT6VTZV4",
+   "title": "Mercusys MT110 Saponetta WiFi con Sim 4G Cat4 WiFi 6 AX300 Batteria | Per Viaggi e Connessione Mobile, Plug&Play, Batteria 2400mAh fino a 10 Ore, Controllo da App, WiFi Portatile con SIM",
+   "url": "https://www.amazon.it/dp/B0GT6VTZV4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 7.38,
+   "discountPct": 20,
+   "publishedAt": "2026-12-23T08:16:24.212Z",
+   "checkedAt": "2026-12-23T08:16:24.212Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0GT6VTZV4.jpg"
+  },
   {
    "asin": "B0HRFSN2LD",
    "title": "Blackview Smartwatch per Bambini con 4G Chiamate, GPS+LBS+Wi-Fi Tracciatrice, SOS, Chat vocale, Videochiamata, Gioco, Fotocamera, Calcolatrice, Contapassi, Sveglia per Regalo Bambini",
@@ -1411,10 +1429,10 @@
    "url": "https://www.amazon.it/dp/B0H83KCKKY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 356,
+   "saving": 351,
    "discountPct": 11,
    "publishedAt": "2026-12-20T12:59:35.306Z",
-   "checkedAt": "2026-12-22T12:15:27.744Z",
+   "checkedAt": "2026-12-23T08:17:16.406Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2710,7 +2728,7 @@
    "saving": 10,
    "discountPct": 22,
    "publishedAt": "2026-12-14T18:23:07.993Z",
-   "checkedAt": "2026-12-22T11:45:27.661Z",
+   "checkedAt": "2026-12-23T08:15:29.735Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
