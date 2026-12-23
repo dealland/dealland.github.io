@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T06:26:11+00:00",
+ "generatedAt": "2026-12-23T06:55:02+00:00",
  "offers": [
+  {
+   "asin": "B0HHBN1JB8",
+   "title": "Fitbit Edge di Google: cassa argento lucido/cinturino grigio nebbia",
+   "url": "https://www.amazon.it/dp/B0HHBN1JB8?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 10,
+   "publishedAt": "2026-12-23T06:54:02.405Z",
+   "checkedAt": "2026-12-23T06:54:02.405Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0HHBN1JB8.jpg"
+  },
   {
    "asin": "B0FLDBZMWP",
    "title": "ASUS ROG PELTA, Cuffie Gaming Wireless, Bianche",
