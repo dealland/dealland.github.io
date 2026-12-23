@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-23T15:50:54+00:00",
+ "generatedAt": "2026-12-23T15:55:01+00:00",
  "offers": [
+  {
+   "asin": "B0CQXV24N9",
+   "title": "Fossil Raquel Watch Ring for Women, Quartz Two Hand Movement with Stainless Steel Strap",
+   "url": "https://www.amazon.it/dp/B0CQXV24N9?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 13,
+   "publishedAt": "2026-12-23T15:52:20.691Z",
+   "checkedAt": "2026-12-23T15:52:20.691Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0CQXV24N9.jpg"
+  },
+  {
+   "asin": "B0FD9WN77Y",
+   "title": "Fossil Pearson Orologio Uomo, Movimento Multifunzione al Quarzo con cinturino in acciaio inossidabile o pelle",
+   "url": "https://www.amazon.it/dp/B0FD9WN77Y?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 46,
+   "discountPct": 32,
+   "publishedAt": "2026-12-23T15:51:32.105Z",
+   "checkedAt": "2026-12-23T15:51:32.105Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0FD9WN77Y.jpg"
+  },
   {
    "asin": "B0CX4TCLVX",
    "title": "Emporio Armani Bracciale da uomo in acciaio inossidabile o con perline con chiusura a moschettone",
