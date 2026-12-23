@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T14:31:32+00:00",
+ "generatedAt": "2026-12-23T14:35:48+00:00",
  "offers": [
+  {
+   "asin": "B0H33F2KQ2",
+   "title": "Energizer Alkaline Power",
+   "url": "https://www.amazon.it/dp/B0H33F2KQ2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 11,
+   "discountPct": 28,
+   "publishedAt": "2026-12-23T14:35:00.021Z",
+   "checkedAt": "2026-12-23T14:35:00.021Z",
+   "categoryPath": [
+    "Elettronica",
+    "Pile e caricabatterie"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0H33F2KQ2.jpg"
+  },
   {
    "asin": "B0FBH7YK3Y",
    "title": "PHILIPS TAQ2000BK auricolari ear-cuff True Wireless open-ear Multipoint Bluetooth - 28 ore di riproduzione, Ricarica tascabile, Chiamate chiare per spostamenti ed allenamento - Nero",
