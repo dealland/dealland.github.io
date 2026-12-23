@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T16:53:02+00:00",
+ "generatedAt": "2026-12-23T17:13:42+00:00",
  "offers": [
+  {
+   "asin": "B0CDC6C4TQ",
+   "title": "Garmin Venu 3S, 41mm, Smartwatch GPS, Ivory",
+   "url": "https://www.amazon.it/dp/B0CDC6C4TQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 39,
+   "discountPct": 12,
+   "publishedAt": "2026-12-23T17:13:00.524Z",
+   "checkedAt": "2026-12-23T17:13:00.524Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0CDC6C4TQ.jpg"
+  },
   {
    "asin": "B0HRBQ4XCT",
    "title": "MERCUSYS MB525-5G Router 5G con SIM, Wi-Fi 6 AX3000Mbps Dual Band",
