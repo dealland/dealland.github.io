@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T19:18:12+00:00",
+ "generatedAt": "2026-12-23T19:22:29+00:00",
  "offers": [
+  {
+   "asin": "B0D9Q3N11P",
+   "title": "Moleskine Borsa per Dispositivi Verticale Collezione Classic, Zaino Porta PC Compatibile con Laptop, Notebook, iPad, Computer fino a 15'', Dimensioni 29 x 39 x 6 cm, Colore Blu Zaffiro",
+   "url": "https://www.amazon.it/dp/B0D9Q3N11P?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 29,
+   "discountPct": 28,
+   "publishedAt": "2026-12-23T19:20:56.674Z",
+   "checkedAt": "2026-12-23T19:20:56.674Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0D9Q3N11P.jpg"
+  },
   {
    "asin": "B0GY3Z2ZXC",
    "title": "NEWFAST Ripetitore WiFi Potente per Casa, 1200Mbps WiFi Extender Dual Band",
@@ -1936,7 +1954,7 @@
    "saving": 252,
    "discountPct": 17,
    "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-22T21:19:59.168Z",
+   "checkedAt": "2026-12-23T19:19:16.995Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1951,10 +1969,10 @@
    "url": "https://www.amazon.it/dp/B01L1IIF1A?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 41,
+   "saving": 40,
    "discountPct": 29,
    "publishedAt": "2026-12-19T17:17:21.569Z",
-   "checkedAt": "2026-12-22T21:19:07.746Z",
+   "checkedAt": "2026-12-23T19:18:14.487Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2080,7 +2098,7 @@
    "saving": 43,
    "discountPct": 38,
    "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-22T21:21:55.874Z",
+   "checkedAt": "2026-12-23T19:20:06.039Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2221,10 +2239,10 @@
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 116,
-   "discountPct": 15,
+   "saving": 112,
+   "discountPct": 14,
    "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-22T22:15:26.543Z",
+   "checkedAt": "2026-12-23T19:21:52.169Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
