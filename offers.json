@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:19:40+00:00",
+ "generatedAt": "2026-12-23T01:23:41+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -1141,10 +1141,10 @@
    "url": "https://www.amazon.it/dp/B0GY51NWZP?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 8.27,
+   "saving": 8.19,
    "discountPct": 23,
    "publishedAt": "2026-12-21T07:33:38.724Z",
-   "checkedAt": "2026-12-22T06:18:03.757Z",
+   "checkedAt": "2026-12-23T01:20:42.994Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1818,24 +1818,6 @@
    "photo": "stock",
    "photoDay": "2026-12-18",
    "image": "img/B0H62NRX69.jpg"
-  },
-  {
-   "asin": "B0DPHFJNQB",
-   "title": "KOORUI Monitor Gaming 27 Pollici HDR400 IPS QHD 320Hz Schermo PC G2721E",
-   "url": "https://www.amazon.it/dp/B0DPHFJNQB?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 60,
-   "discountPct": 25,
-   "publishedAt": "2026-12-18T09:25:49.177Z",
-   "checkedAt": "2026-12-22T06:17:00.680Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0DPHFJNQB.jpg"
   },
   {
    "asin": "B0FCG1WFPY",
@@ -2742,11 +2724,11 @@
    "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
    "url": "https://www.amazon.it/dp/B0GT9BQ2MR?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 20,
-   "discountPct": 13,
+   "referenceSource": "avg90",
+   "saving": 29,
+   "discountPct": 17,
    "publishedAt": "2026-12-14T13:42:13.619Z",
-   "checkedAt": "2026-12-22T06:20:08.221Z",
+   "checkedAt": "2026-12-23T01:21:39.840Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
