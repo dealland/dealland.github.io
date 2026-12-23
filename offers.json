@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T09:00:02+00:00",
+ "generatedAt": "2026-12-23T09:08:38+00:00",
  "offers": [
+  {
+   "asin": "B0D63F3P5G",
+   "title": "NOBIS Power Bank 35W Powerbank 10000mAh",
+   "url": "https://www.amazon.it/dp/B0D63F3P5G?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 5.65,
+   "discountPct": 22,
+   "publishedAt": "2026-12-23T09:05:00.063Z",
+   "checkedAt": "2026-12-23T09:05:00.063Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0D63F3P5G.jpg"
+  },
   {
    "asin": "B0HJK1DX4W",
    "title": "MERCUSYS MA47BE Scheda di Rete PCIe Wi-Fi 7 BE9300Mbps Bluetooth 5.4 PC",
