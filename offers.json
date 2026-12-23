@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T12:30:35+00:00",
+ "generatedAt": "2026-12-23T13:08:06+00:00",
  "offers": [
+  {
+   "asin": "B0GVG68LQK",
+   "title": "Sony INZONE H6 Air Cuffie gaming open-back, 360 Spatial Sound, 199g",
+   "url": "https://www.amazon.it/dp/B0GVG68LQK?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 31,
+   "discountPct": 17,
+   "publishedAt": "2026-12-23T13:06:00.838Z",
+   "checkedAt": "2026-12-23T13:06:00.838Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0GVG68LQK.jpg"
+  },
   {
    "asin": "B0HR1CJFYK",
    "title": "Blackview Smartwatch Uomo, Smartwatch Militare Uomo Fitness con Chiamate Bluetooth Orologio Intelligente 120+ Modalità Sportive/900 mAh/Sonno/Cardiofrequenzimetro/Torcia/Bussola per Android IOS",
