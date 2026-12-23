@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:16:48+00:00",
+ "generatedAt": "2026-12-23T00:21:01+00:00",
  "offers": [
   {
    "asin": "B0CS3FD17C",
@@ -1162,7 +1162,7 @@
    "saving": 21,
    "discountPct": 15,
    "publishedAt": "2026-12-21T06:55:09.315Z",
-   "checkedAt": "2026-12-22T05:17:47.449Z",
+   "checkedAt": "2026-12-23T00:20:40.586Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2131,10 +2131,10 @@
    "url": "https://www.amazon.it/dp/B09WPQQS8V?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.22,
-   "discountPct": 32,
+   "saving": 7.13,
+   "discountPct": 31,
    "publishedAt": "2026-12-17T14:05:04.504Z",
-   "checkedAt": "2026-12-22T05:16:59.325Z",
+   "checkedAt": "2026-12-23T00:19:45.474Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -2149,10 +2149,10 @@
    "url": "https://www.amazon.it/dp/B0HM35C1RB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 169,
+   "saving": 167,
    "discountPct": 10,
    "publishedAt": "2026-12-17T13:53:05.993Z",
-   "checkedAt": "2026-12-22T05:16:03.428Z",
+   "checkedAt": "2026-12-23T00:19:00.482Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2581,10 +2581,10 @@
    "url": "https://www.amazon.it/dp/B0H9MFBQ7M?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 979,
+   "saving": 968,
    "discountPct": 23,
    "publishedAt": "2026-12-15T16:17:03.594Z",
-   "checkedAt": "2026-12-22T04:20:05.499Z",
+   "checkedAt": "2026-12-23T00:17:19.050Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2826,24 +2826,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0GKHGCPCJ.jpg"
-  },
-  {
-   "asin": "B0GT124KCW",
-   "title": "Sony BRAVIA Theatre Rear 9, diffusori posteriori wireless da 200 W per soundbar/sistema home theater, compatibili con HT-A9M2 / A8 / A9000 / A8000 / A7100, SA-RS9, modello 2026",
-   "url": "https://www.amazon.it/dp/B0GT124KCW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 141,
-   "discountPct": 21,
-   "publishedAt": "2026-12-13T18:36:33.140Z",
-   "checkedAt": "2026-12-22T05:15:11.783Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GT124KCW.jpg"
   },
   {
    "asin": "B0FV3QWBJN",
