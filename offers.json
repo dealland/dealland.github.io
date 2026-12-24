@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T11:22:50+00:00",
+ "generatedAt": "2026-12-24T11:27:01+00:00",
  "offers": [
+  {
+   "asin": "B082KLQBD5",
+   "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Transparente",
+   "url": "https://www.amazon.it/dp/B082KLQBD5?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 46,
+   "discountPct": 15,
+   "publishedAt": "2026-12-24T11:23:27.819Z",
+   "checkedAt": "2026-12-24T11:23:27.819Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-22",
+   "image": "img/B082KLQBD5.jpg"
+  },
   {
    "asin": "B0DMTG5G88",
    "title": "Thermaltake Versa H16 TG ARGB | Micro Tower | Nero",
@@ -1170,24 +1188,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GXWBMC8T.jpg"
-  },
-  {
-   "asin": "B082KLQBD5",
-   "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Transparente",
-   "url": "https://www.amazon.it/dp/B082KLQBD5?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 106,
-   "discountPct": 26,
-   "publishedAt": "2026-12-22T11:56:56.703Z",
-   "checkedAt": "2026-12-23T18:17:55.704Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B082KLQBD5.jpg"
   },
   {
    "asin": "B0GZ3NDJ5M",
