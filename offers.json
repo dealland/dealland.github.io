@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T03:18:09+00:00",
+ "generatedAt": "2026-12-24T03:22:21+00:00",
  "offers": [
   {
    "asin": "B0GP1TCQYP",
@@ -1504,7 +1504,7 @@
    "saving": 150,
    "discountPct": 10,
    "publishedAt": "2026-12-21T13:23:41.106Z",
-   "checkedAt": "2026-12-23T07:17:31.080Z",
+   "checkedAt": "2026-12-24T03:20:41.638Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2044,7 +2044,7 @@
    "saving": 29,
    "discountPct": 17,
    "publishedAt": "2026-12-19T09:14:22.639Z",
-   "checkedAt": "2026-12-23T07:18:19.536Z",
+   "checkedAt": "2026-12-24T03:21:39.153Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2414,24 +2414,6 @@
    "image": "img/B0H3C3HWKD.jpg"
   },
   {
-   "asin": "B0DYF37QSM",
-   "title": "Microsoft Tastiera Surface Pro 12'' | Compatibile con Surface Pro 12'' | Viola",
-   "url": "https://www.amazon.it/dp/B0DYF37QSM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 27,
-   "discountPct": 19,
-   "publishedAt": "2026-12-17T17:55:32.815Z",
-   "checkedAt": "2026-12-23T07:16:29.941Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0DYF37QSM.jpg"
-  },
-  {
    "asin": "B0DJ336HC8",
    "title": "SanDisk Ultra Fit USB 3.2 1TB Small Form Fact - USB-Stick (SDCZ430-1T00-G46)",
    "url": "https://www.amazon.it/dp/B0DJ336HC8?tag=dealland02-21",
@@ -2440,7 +2422,7 @@
    "saving": 31,
    "discountPct": 14,
    "publishedAt": "2026-12-17T17:26:53.422Z",
-   "checkedAt": "2026-12-23T07:15:28.301Z",
+   "checkedAt": "2026-12-24T03:18:49.040Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
