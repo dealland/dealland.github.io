@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-12-24T14:19:08+00:00",
+ "generatedAt": "2026-12-24T14:23:39+00:00",
  "offers": [
+  {
+   "asin": "B0DLTXRFJ6",
+   "title": "BOSGAME P4 Plus Dual 2.5G LAN Mini PC da gioco, processore Ryzen 7 5825U (fino a 4,5 GHz), Windows 11 Pro Mini Computer da 16 GB DDR4 RAM, SSD da 512 GB PCIe 3.0, Mini PC da gioco",
+   "url": "https://www.amazon.it/dp/B0DLTXRFJ6?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 65,
+   "discountPct": 15,
+   "publishedAt": "2026-12-24T14:23:38.203Z",
+   "checkedAt": "2026-12-24T14:23:38.203Z",
+   "categoryPath": [
+    "Informatica"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B0DLTXRFJ6.jpg"
+  },
   {
    "asin": "B0GFXQ9SSZ",
    "title": "Sennheiser HD 400U - Cuffie over-ear con smart remoto, colore: Nero",
@@ -1915,10 +1932,10 @@
    "url": "https://www.amazon.it/dp/B0HCZW2PNY?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 342,
+   "saving": 339,
    "discountPct": 25,
    "publishedAt": "2026-12-20T19:17:02.803Z",
-   "checkedAt": "2026-12-23T16:22:16.714Z",
+   "checkedAt": "2026-12-24T14:22:37.182Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2060,9 +2077,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 26,
-   "discountPct": 35,
+   "discountPct": 34,
    "publishedAt": "2026-12-20T11:03:44.490Z",
-   "checkedAt": "2026-12-23T16:21:21.524Z",
+   "checkedAt": "2026-12-24T14:21:38.726Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3031,10 +3048,10 @@
    "url": "https://www.amazon.it/dp/B0C6TRPB66?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.27,
+   "saving": 6.19,
    "discountPct": 12,
    "publishedAt": "2026-12-16T12:31:13.888Z",
-   "checkedAt": "2026-12-23T16:19:15.748Z",
+   "checkedAt": "2026-12-24T14:19:33.426Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3338,9 +3355,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 22,
+   "discountPct": 21,
    "publishedAt": "2026-12-10T17:31:55.357Z",
-   "checkedAt": "2026-12-23T16:20:17.872Z",
+   "checkedAt": "2026-12-24T14:20:35.884Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
