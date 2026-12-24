@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:20:00+00:00",
+ "generatedAt": "2026-12-24T19:24:01+00:00",
  "offers": [
   {
    "asin": "B0F1QNFXVN",
@@ -3031,10 +3031,10 @@
    "url": "https://www.amazon.it/dp/B0B155Q95X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 15,
+   "saving": 14,
    "discountPct": 11,
    "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-23T20:18:12.154Z",
+   "checkedAt": "2026-12-24T19:20:53.086Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3278,24 +3278,6 @@
    "image": "img/B0DFYGDF2M.jpg"
   },
   {
-   "asin": "B0C7Z4C6YJ",
-   "title": "Lexar RAM DDR4 U-DIMM 8GB 3200 MHz",
-   "url": "https://www.amazon.it/dp/B0C7Z4C6YJ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 17,
-   "publishedAt": "2026-12-15T13:27:18.241Z",
-   "checkedAt": "2026-12-23T20:17:06.649Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0C7Z4C6YJ.jpg"
-  },
-  {
    "asin": "B0GXLJ9N66",
    "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti trasparenti",
    "url": "https://www.amazon.it/dp/B0GXLJ9N66?tag=dealland02-21",
@@ -3409,10 +3391,10 @@
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 235,
+   "saving": 232,
    "discountPct": 28,
    "publishedAt": "2026-12-14T08:05:57.490Z",
-   "checkedAt": "2026-12-23T20:18:59.135Z",
+   "checkedAt": "2026-12-24T19:21:53.423Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
