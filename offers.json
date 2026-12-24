@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:17:45+00:00",
+ "generatedAt": "2026-12-24T20:21:51+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -640,7 +640,7 @@
    "saving": 100,
    "discountPct": 33,
    "publishedAt": "2026-12-23T16:50:59.234Z",
-   "checkedAt": "2026-12-23T20:33:05.888Z",
+   "checkedAt": "2026-12-24T20:21:43.796Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -907,10 +907,10 @@
    "url": "https://www.amazon.it/dp/B0HM7FKNY2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 70,
-   "discountPct": 37,
+   "saving": 69,
+   "discountPct": 36,
    "publishedAt": "2026-12-23T11:23:16.447Z",
-   "checkedAt": "2026-12-23T20:32:20.204Z",
+   "checkedAt": "2026-12-24T20:20:55.092Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -997,10 +997,10 @@
    "url": "https://www.amazon.it/dp/B0HLFPDHP9?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 94,
+   "saving": 91,
    "discountPct": 48,
    "publishedAt": "2026-12-23T09:24:36.293Z",
-   "checkedAt": "2026-12-23T20:31:25.564Z",
+   "checkedAt": "2026-12-24T20:19:52.480Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1069,10 +1069,10 @@
    "url": "https://www.amazon.it/dp/B0HJD8SPJD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 114,
-   "discountPct": 51,
+   "saving": 112,
+   "discountPct": 50,
    "publishedAt": "2026-12-23T08:38:29.884Z",
-   "checkedAt": "2026-12-23T20:30:29.612Z",
+   "checkedAt": "2026-12-24T20:19:01.304Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2998,7 +2998,7 @@
    "saving": 21,
    "discountPct": 10,
    "publishedAt": "2026-12-16T18:45:37.415Z",
-   "checkedAt": "2026-12-23T20:21:29.462Z",
+   "checkedAt": "2026-12-24T20:18:04.214Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
