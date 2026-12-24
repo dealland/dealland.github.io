@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T05:15:48+00:00",
+ "generatedAt": "2026-12-24T05:20:01+00:00",
  "offers": [
   {
    "asin": "B0GP1TCQYP",
@@ -622,7 +622,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-23T08:59:59.646Z",
+   "checkedAt": "2026-12-24T05:19:28.856Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -637,10 +637,10 @@
    "url": "https://www.amazon.it/dp/B0H26V48FQ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 108,
-   "discountPct": 14,
+   "saving": 107,
+   "discountPct": 13,
    "publishedAt": "2026-12-23T08:43:29.760Z",
-   "checkedAt": "2026-12-23T08:43:29.760Z",
+   "checkedAt": "2026-12-24T05:18:34.739Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1846,7 +1846,7 @@
    "saving": 38,
    "discountPct": 16,
    "publishedAt": "2026-12-20T13:50:21.025Z",
-   "checkedAt": "2026-12-23T08:21:57.994Z",
+   "checkedAt": "2026-12-24T05:16:29.928Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2980,7 +2980,7 @@
    "saving": 36,
    "discountPct": 17,
    "publishedAt": "2026-12-15T15:36:15.302Z",
-   "checkedAt": "2026-12-23T08:33:23.040Z",
+   "checkedAt": "2026-12-24T05:17:34.472Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
