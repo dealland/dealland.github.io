@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T19:24:01+00:00",
+ "generatedAt": "2026-12-24T19:48:52+00:00",
  "offers": [
+  {
+   "asin": "B0FGYDGJ3H",
+   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Grigio Chiaro di Luna - Edizione limitata",
+   "url": "https://www.amazon.it/dp/B0FGYDGJ3H?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 29,
+   "discountPct": 14,
+   "publishedAt": "2026-12-24T19:45:29.823Z",
+   "checkedAt": "2026-12-24T19:45:29.823Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-24",
+   "image": "img/B0FGYDGJ3H.jpg"
+  },
   {
    "asin": "B0F1QNFXVN",
    "title": "Turtle Beach Afterglow Wave Controller gaming RGB con cavo per Xbox & PC",
