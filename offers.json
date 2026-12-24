@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:48:54+00:00",
+ "generatedAt": "2026-12-24T15:17:39+00:00",
  "offers": [
   {
    "asin": "B0FBH25WV3",
@@ -486,24 +486,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-23",
    "image": "img/B0HRBQ4XCT.jpg"
-  },
-  {
-   "asin": "B0GTZK6R47",
-   "title": "ZTE K20 Modem Router 4G LTE cat6 con SIM, WI-Fi dual-band AC1200, 4 Ethernet Ports, Connette fino a 64 Dispositivi, 2 antenne alto guadagno, alimentatore di rete, [Italia]",
-   "url": "https://www.amazon.it/dp/B0GTZK6R47?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 25,
-   "publishedAt": "2026-12-23T16:36:00.544Z",
-   "checkedAt": "2026-12-23T16:36:00.544Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0GTZK6R47.jpg"
   },
   {
    "asin": "B0CJ9NZZ54",
@@ -3013,10 +2995,10 @@
    "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 94,
-   "discountPct": 46,
+   "saving": 91,
+   "discountPct": 45,
    "publishedAt": "2026-12-16T13:41:34.537Z",
-   "checkedAt": "2026-12-23T16:29:31.104Z",
+   "checkedAt": "2026-12-24T15:15:31.456Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -3178,7 +3160,7 @@
    "saving": 34,
    "discountPct": 12,
    "publishedAt": "2026-12-15T12:24:33.196Z",
-   "checkedAt": "2026-12-23T16:52:00.678Z",
+   "checkedAt": "2026-12-24T15:17:06.764Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
