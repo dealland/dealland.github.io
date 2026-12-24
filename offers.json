@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:20:29+00:00",
+ "generatedAt": "2026-12-24T07:24:40+00:00",
  "offers": [
   {
    "asin": "B0HQ6CZQ2D",
@@ -1054,7 +1054,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-23T10:23:09.864Z",
+   "checkedAt": "2026-12-24T07:22:03.054Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -3060,24 +3060,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0C7Z4C6YJ.jpg"
-  },
-  {
-   "asin": "B0BM42X58C",
-   "title": "Samsung Memorie MZ-V9P1T0C 990 PRO SSD Interno con Dissipatore di Calore da 1TB, compatibile con Playstation 5, PCIe Gen 4.0 x4 NVMe M.2",
-   "url": "https://www.amazon.it/dp/B0BM42X58C?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 31,
-   "discountPct": 12,
-   "publishedAt": "2026-12-15T12:43:55.285Z",
-   "checkedAt": "2026-12-23T10:44:29.198Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0BM42X58C.jpg"
   },
   {
    "asin": "B0GXLJ9N66",
