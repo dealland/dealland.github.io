@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:09:01+00:00",
+ "generatedAt": "2026-12-24T12:17:34+00:00",
  "offers": [
   {
    "asin": "B0GQZG9LFD",
@@ -1412,9 +1412,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 27,
-   "discountPct": 35,
+   "discountPct": 34,
    "publishedAt": "2026-12-21T18:43:14.867Z",
-   "checkedAt": "2026-12-23T14:20:55.355Z",
+   "checkedAt": "2026-12-24T12:17:24.544Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1620,24 +1620,6 @@
    "photo": "stock",
    "photoDay": "2026-12-21",
    "image": "img/B0GLSPPZJ4.jpg"
-  },
-  {
-   "asin": "B0HR1FMLMN",
-   "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
-   "url": "https://www.amazon.it/dp/B0HR1FMLMN?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 17,
-   "publishedAt": "2026-12-21T13:39:37.895Z",
-   "checkedAt": "2026-12-23T14:18:48.424Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0HR1FMLMN.jpg"
   },
   {
    "asin": "B0HMCJ587H",
@@ -2563,10 +2545,10 @@
    "url": "https://www.amazon.it/dp/B0CPNY59RJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 23,
-   "discountPct": 14,
+   "saving": 22,
+   "discountPct": 13,
    "publishedAt": "2026-12-17T15:54:30.381Z",
-   "checkedAt": "2026-12-23T14:17:52.619Z",
+   "checkedAt": "2026-12-24T12:15:28.737Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
