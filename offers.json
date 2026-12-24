@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:15:51+00:00",
+ "generatedAt": "2026-12-24T19:20:00+00:00",
  "offers": [
   {
    "asin": "B0F1QNFXVN",
@@ -506,33 +506,15 @@
    "image": "img/B0GP1TCQYP.jpg"
   },
   {
-   "asin": "B0CVBD37D9",
-   "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
-   "url": "https://www.amazon.it/dp/B0CVBD37D9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 44,
-   "discountPct": 26,
-   "publishedAt": "2026-12-23T19:44:23.336Z",
-   "checkedAt": "2026-12-23T19:44:23.336Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0CVBD37D9.jpg"
-  },
-  {
    "asin": "B0DM1Y6JDB",
    "title": "American Tourister Upventure - Backpack per laptop 15,6 pollici, 44 cm, 26,5 L, verde (foresta scura)",
    "url": "https://www.amazon.it/dp/B0DM1Y6JDB?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 29,
+   "discountPct": 28,
    "publishedAt": "2026-12-23T19:26:28.641Z",
-   "checkedAt": "2026-12-23T19:26:28.641Z",
+   "checkedAt": "2026-12-24T19:16:23.717Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3085,10 +3067,10 @@
    "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 49,
+   "saving": 48,
    "discountPct": 14,
    "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-23T20:15:29.481Z",
+   "checkedAt": "2026-12-24T19:18:13.598Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -3733,10 +3715,10 @@
    "url": "https://www.amazon.it/dp/B0H5X7KKVH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 338,
-   "discountPct": 30,
+   "saving": 333,
+   "discountPct": 29,
    "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-23T20:16:20.547Z",
+   "checkedAt": "2026-12-24T19:19:13.899Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
