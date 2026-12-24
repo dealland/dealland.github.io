@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T18:21:28+00:00",
+ "generatedAt": "2026-12-24T18:25:49+00:00",
  "offers": [
+  {
+   "asin": "B0FGL1VSPZ",
+   "title": "EA SPORTS FC 26 Standard Edition Switch 2 | Chiave elettronica con software I Videogiochi | Italiano",
+   "url": "https://www.amazon.it/dp/B0FGL1VSPZ?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 4.35,
+   "discountPct": 22,
+   "publishedAt": "2026-12-24T18:22:58.900Z",
+   "checkedAt": "2026-12-24T18:22:58.900Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B0FGL1VSPZ.jpg"
+  },
   {
    "asin": "B0FBMDBYFK",
    "title": "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
@@ -2527,10 +2545,10 @@
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 112,
-   "discountPct": 14,
+   "saving": 139,
+   "discountPct": 18,
    "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-23T19:21:52.169Z",
+   "checkedAt": "2026-12-24T18:21:53.673Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
