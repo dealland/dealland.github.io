@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:16:08+00:00",
+ "generatedAt": "2026-12-24T16:20:20+00:00",
  "offers": [
   {
    "asin": "B0G81WDB33",
@@ -1090,7 +1090,7 @@
    "saving": 28,
    "discountPct": 37,
    "publishedAt": "2026-12-22T18:48:57.855Z",
-   "checkedAt": "2026-12-23T17:22:03.851Z",
+   "checkedAt": "2026-12-24T16:18:16.789Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -1141,10 +1141,10 @@
    "url": "https://www.amazon.it/dp/B09BZD8X6X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 198,
+   "saving": 196,
    "discountPct": 27,
    "publishedAt": "2026-12-22T17:26:27.139Z",
-   "checkedAt": "2026-12-23T17:21:05.574Z",
+   "checkedAt": "2026-12-24T16:17:21.681Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1378,7 +1378,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-23T17:25:06.446Z",
+   "checkedAt": "2026-12-24T16:19:52.236Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -1447,10 +1447,10 @@
    "url": "https://www.amazon.it/dp/B0HJGHY593?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 114,
+   "saving": 112,
    "discountPct": 53,
    "publishedAt": "2026-12-22T09:57:20.477Z",
-   "checkedAt": "2026-12-23T17:20:11.462Z",
+   "checkedAt": "2026-12-24T16:16:22.597Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1486,7 +1486,7 @@
    "saving": 49,
    "discountPct": 10,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-23T17:24:01.428Z",
+   "checkedAt": "2026-12-24T16:19:07.260Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
