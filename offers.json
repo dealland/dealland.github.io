@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T16:24:24+00:00",
+ "generatedAt": "2026-12-24T16:32:54+00:00",
  "offers": [
+  {
+   "asin": "B07MLYZ5LP",
+   "title": "SEYMAC Custodia Per iPad da 9,7 Pollici 2018, 2017, Cavalletto Girevole a 360 Gradi [cinghia da polso e tracolla]Custodia Integrale Antiurto Per iPad 2017/2018 Nero/Rosa",
+   "url": "https://www.amazon.it/dp/B07MLYZ5LP?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 7.83,
+   "discountPct": 20,
+   "publishedAt": "2026-12-24T16:30:59.267Z",
+   "checkedAt": "2026-12-24T16:30:59.267Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B07MLYZ5LP.jpg"
+  },
   {
    "asin": "B0G81WDB33",
    "title": "Gigabyte G27U Monitor da gioco 27” 4K UHD - Modalità doppia (4K 160Hz o FHD 320Hz), 3840 x 2160, 1ms, 350 cd/m², FreeSync Premium, DisplayHDR400, HDMI 2.1, DisplayPort 1.4",
