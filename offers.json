@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T12:04:50+00:00",
+ "generatedAt": "2026-12-24T12:09:01+00:00",
  "offers": [
+  {
+   "asin": "B0GQZG9LFD",
+   "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
+   "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 396,
+   "discountPct": 25,
+   "publishedAt": "2026-12-24T12:06:57.811Z",
+   "checkedAt": "2026-12-24T12:06:57.811Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-21",
+   "image": "img/B0GQZG9LFD.jpg"
+  },
   {
    "asin": "B0H2YQSYX6",
    "title": "HP OmniBook 3 17-dk0000slx 17,3\" FHD, Core 7 150U, 16GB, 512GB, Win11",
@@ -1620,24 +1638,6 @@
    "photo": "stock",
    "photoDay": "2026-12-21",
    "image": "img/B0HR1FMLMN.jpg"
-  },
-  {
-   "asin": "B0GQZG9LFD",
-   "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
-   "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 150,
-   "discountPct": 10,
-   "publishedAt": "2026-12-21T13:23:41.106Z",
-   "checkedAt": "2026-12-24T03:20:41.638Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GQZG9LFD.jpg"
   },
   {
    "asin": "B0HMCJ587H",
