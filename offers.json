@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T12:25:50+00:00",
+ "generatedAt": "2026-12-24T12:30:02+00:00",
  "offers": [
+  {
+   "asin": "B0H754TLQG",
+   "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
+   "url": "https://www.amazon.it/dp/B0H754TLQG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 22,
+   "discountPct": 27,
+   "publishedAt": "2026-12-24T12:28:59.969Z",
+   "checkedAt": "2026-12-24T12:28:59.969Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B0H754TLQG.jpg"
+  },
   {
    "asin": "B0GQZG9LFD",
    "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
