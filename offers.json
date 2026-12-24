@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:22:18+00:00",
+ "generatedAt": "2026-12-24T23:17:01+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -3373,10 +3373,10 @@
    "url": "https://www.amazon.it/dp/B0GT9BQ2MR?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 29,
+   "saving": 28,
    "discountPct": 17,
    "publishedAt": "2026-12-14T13:42:13.619Z",
-   "checkedAt": "2026-12-23T22:21:13.685Z",
+   "checkedAt": "2026-12-24T23:15:29.437Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -3582,24 +3582,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0CL929HFX.jpg"
-  },
-  {
-   "asin": "B07H3GFJJ2",
-   "title": "HyperX Pulsefire Core, Mouse Gaming Cablato, Illuminazione RGB, 7 Tasti Personalizzabili, 6200 DPI, Resistenza fino a 20 Milioni di Clic, Design Simmetrico, Compatibile con Varie Piattaforme, Nero",
-   "url": "https://www.amazon.it/dp/B07H3GFJJ2?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 3.06,
-   "discountPct": 14,
-   "publishedAt": "2026-12-07T11:22:37.881Z",
-   "checkedAt": "2026-12-23T22:22:02.181Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B07H3GFJJ2.jpg"
   },
   {
    "asin": "B0F9KDG3GG",
