@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:18:50+00:00",
+ "generatedAt": "2026-12-24T00:23:01+00:00",
  "offers": [
   {
    "asin": "B0GP1TCQYP",
@@ -1244,24 +1244,6 @@
    "image": "img/B0D8QH7JFW.jpg"
   },
   {
-   "asin": "B0D4B49KSD",
-   "title": "Samsung Galaxy Watch7 Smartwatch Galaxy AI, Analisi del Sonno, Controllo con doppio avvicinamento di dita, Batteria a lunga durata, GPS, BT, Ghiera Touch in Alluminio 40mm Cream [Versione italiana]",
-   "url": "https://www.amazon.it/dp/B0D4B49KSD?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 48,
-   "discountPct": 20,
-   "publishedAt": "2026-12-22T08:16:28.222Z",
-   "checkedAt": "2026-12-23T03:17:47.801Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-22",
-   "image": "img/B0D4B49KSD.jpg"
-  },
-  {
    "asin": "B077115N5R",
    "title": "Fujifilm instax WIDE Film 10 Pellicole Instantanee per Fotocamere Mono Chrome, Mono Cromato, 10 colpi",
    "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
@@ -2072,33 +2054,15 @@
    "image": "img/B0GTQWMVJF.jpg"
   },
   {
-   "asin": "B00352YBB4",
-   "title": "TP-Link TL-SM321A Modulo SFP Mini-GBIC Monomodale, Bidirezionale 1000 Base-BX10-D LC, Colore Argento",
-   "url": "https://www.amazon.it/dp/B00352YBB4?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 3.79,
-   "discountPct": 12,
-   "publishedAt": "2026-12-19T08:57:23.577Z",
-   "checkedAt": "2026-12-23T03:20:47.864Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-19",
-   "image": "img/B00352YBB4.jpg"
-  },
-  {
    "asin": "B0HBKJQGZL",
    "title": "NBA 2K27",
    "url": "https://www.amazon.it/dp/B0HBKJQGZL?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 12,
-   "discountPct": 20,
+   "saving": 15,
+   "discountPct": 24,
    "publishedAt": "2026-12-18T20:37:49.548Z",
-   "checkedAt": "2026-12-23T03:16:59.457Z",
+   "checkedAt": "2026-12-24T00:19:08.462Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2689,10 +2653,10 @@
    "url": "https://www.amazon.it/dp/B0F1B3RHKW?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 9.14,
+   "saving": 8.99,
    "discountPct": 17,
    "publishedAt": "2026-12-17T09:25:22.440Z",
-   "checkedAt": "2026-12-23T03:19:50.570Z",
+   "checkedAt": "2026-12-24T00:21:05.998Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
