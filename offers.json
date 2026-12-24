@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T06:55:22+00:00",
+ "generatedAt": "2026-12-24T07:12:02+00:00",
  "offers": [
+  {
+   "asin": "B0HQ6CZQ2D",
+   "title": "Sanorum Smartwatch Uomo Salute con ECG/𝐆𝐥𝐢𝐜𝐞𝐦𝐢𝐚, 1.97\" AMOLED, Nero",
+   "url": "https://www.amazon.it/dp/B0HQ6CZQ2D?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 42,
+   "discountPct": 30,
+   "publishedAt": "2026-12-24T07:09:58.911Z",
+   "checkedAt": "2026-12-24T07:09:58.911Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-24",
+   "image": "img/B0HQ6CZQ2D.jpg"
+  },
   {
    "asin": "B0DF7H9S8R",
    "title": "OtterBox Cover Defender MagSafe per iPhone 16, Nero",
