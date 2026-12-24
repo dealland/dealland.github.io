@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:26:01+00:00",
+ "generatedAt": "2026-12-24T20:34:16+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -79,10 +79,10 @@
    "url": "https://www.amazon.it/dp/B0HQCJ5D88?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 514,
-   "discountPct": 66,
+   "saving": 512,
+   "discountPct": 65,
    "publishedAt": "2026-12-24T16:36:29.293Z",
-   "checkedAt": "2026-12-24T16:36:29.293Z",
+   "checkedAt": "2026-12-24T20:30:28.912Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -118,7 +118,7 @@
    "saving": 95,
    "discountPct": 32,
    "publishedAt": "2026-12-24T15:51:00.084Z",
-   "checkedAt": "2026-12-24T15:51:00.084Z",
+   "checkedAt": "2026-12-24T20:33:07.593Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -205,10 +205,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 368,
+   "saving": 367,
    "discountPct": 30,
    "publishedAt": "2026-12-24T14:41:57.974Z",
-   "checkedAt": "2026-12-24T14:41:57.974Z",
+   "checkedAt": "2026-12-24T20:31:26.001Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -313,10 +313,10 @@
    "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 396,
+   "saving": 395,
    "discountPct": 25,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-24T12:06:57.811Z",
+   "checkedAt": "2026-12-24T20:32:19.511Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0HQ6CZQ2D?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 42,
+   "saving": 43,
    "discountPct": 30,
    "publishedAt": "2026-12-24T07:09:58.911Z",
-   "checkedAt": "2026-12-24T07:09:58.911Z",
+   "checkedAt": "2026-12-24T20:34:07.170Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
