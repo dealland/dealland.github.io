@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T17:22:49+00:00",
+ "generatedAt": "2026-12-24T17:27:00+00:00",
  "offers": [
+  {
+   "asin": "B0FBMDBYFK",
+   "title": "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
+   "url": "https://www.amazon.it/dp/B0FBMDBYFK?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 25,
+   "publishedAt": "2026-12-24T17:25:58.883Z",
+   "checkedAt": "2026-12-24T17:25:58.883Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-24",
+   "image": "img/B0FBMDBYFK.jpg"
+  },
   {
    "asin": "B0HQCJ5D88",
    "title": "Pc Portatile 14 Pollici Celeron N5095 Upto 2,9 GHz Notebook 8GB+256GB SSD",
@@ -1036,7 +1054,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-24T04:19:10.152Z",
+   "checkedAt": "2026-12-24T17:23:14.050Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
