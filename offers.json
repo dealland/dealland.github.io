@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T14:32:01+00:00",
+ "generatedAt": "2026-12-24T14:44:39+00:00",
  "offers": [
+  {
+   "asin": "B0H264DD2N",
+   "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
+   "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 368,
+   "discountPct": 30,
+   "publishedAt": "2026-12-24T14:41:57.974Z",
+   "checkedAt": "2026-12-24T14:41:57.974Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-24",
+   "image": "img/B0H264DD2N.jpg"
+  },
   {
    "asin": "B0DLTXRFJ6",
    "title": "BOSGAME P4 Plus Dual 2.5G LAN Mini PC da gioco, processore Ryzen 7 5825U (fino a 4,5 GHz), Windows 11 Pro Mini Computer da 16 GB DDR4 RAM, SSD da 512 GB PCIe 3.0, Mini PC da gioco",
