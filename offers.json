@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:16:21+00:00",
+ "generatedAt": "2026-12-24T10:20:25+00:00",
  "offers": [
   {
    "asin": "B0HRFF435F",
@@ -460,7 +460,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-23T13:12:49.667Z",
-   "checkedAt": "2026-12-23T13:12:49.667Z",
+   "checkedAt": "2026-12-24T10:18:25.453Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -478,7 +478,7 @@
    "saving": 31,
    "discountPct": 17,
    "publishedAt": "2026-12-23T13:06:00.838Z",
-   "checkedAt": "2026-12-23T13:06:00.838Z",
+   "checkedAt": "2026-12-24T10:17:28.256Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -496,7 +496,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-23T12:27:57.768Z",
-   "checkedAt": "2026-12-23T12:27:57.768Z",
+   "checkedAt": "2026-12-24T10:16:33.588Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1861,10 +1861,10 @@
    "url": "https://www.amazon.it/dp/B07W6J6TG5?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 3.52,
+   "saving": 3.48,
    "discountPct": 10,
    "publishedAt": "2026-12-20T17:24:13.606Z",
-   "checkedAt": "2026-12-23T13:15:30.139Z",
+   "checkedAt": "2026-12-24T10:19:26.782Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -3338,9 +3338,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 36,
-   "discountPct": 29,
+   "discountPct": 28,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-23T13:16:16.516Z",
+   "checkedAt": "2026-12-24T10:20:20.695Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
