@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:16:24+00:00",
+ "generatedAt": "2026-12-24T07:20:29+00:00",
  "offers": [
   {
    "asin": "B0HQ6CZQ2D",
@@ -601,10 +601,10 @@
    "url": "https://www.amazon.it/dp/B0HC3G4JJD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 71,
-   "discountPct": 11,
+   "saving": 68,
+   "discountPct": 10,
    "publishedAt": "2026-12-23T10:17:27.326Z",
-   "checkedAt": "2026-12-23T10:17:27.326Z",
+   "checkedAt": "2026-12-24T07:16:33.359Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1411,10 +1411,10 @@
    "url": "https://www.amazon.it/dp/B0GXLP2TKQ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 31,
-   "discountPct": 11,
+   "saving": 30,
+   "discountPct": 10,
    "publishedAt": "2026-12-21T17:22:45.719Z",
-   "checkedAt": "2026-12-23T10:21:10.620Z",
+   "checkedAt": "2026-12-24T07:19:29.326Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1429,10 +1429,10 @@
    "url": "https://www.amazon.it/dp/B0H4HCWZVX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 56,
-   "discountPct": 14,
+   "saving": 54,
+   "discountPct": 13,
    "publishedAt": "2026-12-21T16:44:29.145Z",
-   "checkedAt": "2026-12-23T10:19:16.069Z",
+   "checkedAt": "2026-12-24T07:17:30.110Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2239,10 +2239,10 @@
    "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.93,
+   "saving": 5.84,
    "discountPct": 19,
    "publishedAt": "2026-12-18T15:59:08.580Z",
-   "checkedAt": "2026-12-23T10:20:18.258Z",
+   "checkedAt": "2026-12-24T07:18:29.802Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -3492,24 +3492,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0FMGSJN6H.jpg"
-  },
-  {
-   "asin": "B08TP4QYT2",
-   "title": "Fujifilm Fujinon XF27mm F2.8 R WR",
-   "url": "https://www.amazon.it/dp/B08TP4QYT2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 93,
-   "discountPct": 20,
-   "publishedAt": "2026-12-07T07:44:45.344Z",
-   "checkedAt": "2026-12-23T10:22:17.076Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B08TP4QYT2.jpg"
   },
   {
    "asin": "B0H5X7KKVH",
