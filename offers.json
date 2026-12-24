@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T13:33:21+00:00",
+ "generatedAt": "2026-12-24T13:37:36+00:00",
  "offers": [
+  {
+   "asin": "B0GFXQ9SSZ",
+   "title": "Sennheiser HD 400U - Cuffie over-ear con smart remoto, colore: Nero",
+   "url": "https://www.amazon.it/dp/B0GFXQ9SSZ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 10,
+   "discountPct": 17,
+   "publishedAt": "2026-12-24T13:35:57.670Z",
+   "checkedAt": "2026-12-24T13:35:57.670Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-24",
+   "image": "img/B0GFXQ9SSZ.jpg"
+  },
   {
    "asin": "B0D9Q31MMJ",
    "title": "Moleskine Borsa per Dispositivi Professionale Collezione Classic Pro, Zaino Professionale Porta Pc per Laptop, iPad, Notebook fino a 15'', 30 x 41,5 x 6,5 cm, Colore Blu",
