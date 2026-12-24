@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-24T06:26:01+00:00",
+ "generatedAt": "2026-12-24T06:55:22+00:00",
  "offers": [
+  {
+   "asin": "B0DF7H9S8R",
+   "title": "OtterBox Cover Defender MagSafe per iPhone 16, Nero",
+   "url": "https://www.amazon.it/dp/B0DF7H9S8R?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 5.29,
+   "discountPct": 16,
+   "publishedAt": "2026-12-24T06:53:24.099Z",
+   "checkedAt": "2026-12-24T06:53:24.099Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B0DF7H9S8R.jpg"
+  },
+  {
+   "asin": "B07YQ9C7CM",
+   "title": "Mean Well HDR-100-24N - Alimentatore di rete per guida DIN-Rail, 24 V/DC, 4,2 A, 100,8 W, 1 x",
+   "url": "https://www.amazon.it/dp/B07YQ9C7CM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 4.71,
+   "discountPct": 15,
+   "publishedAt": "2026-12-24T06:52:28.046Z",
+   "checkedAt": "2026-12-24T06:52:28.046Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B07YQ9C7CM.jpg"
+  },
   {
    "asin": "B0GP1TCQYP",
    "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist",
