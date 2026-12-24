@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:20:31+00:00",
+ "generatedAt": "2026-12-24T13:25:01+00:00",
  "offers": [
   {
    "asin": "B0D9Q31MMJ",
@@ -452,24 +452,6 @@
    "image": "img/B0CJ9NZZ54.jpg"
   },
   {
-   "asin": "B0CQXV24N9",
-   "title": "Fossil Raquel Watch Ring for Women, Quartz Two Hand Movement with Stainless Steel Strap",
-   "url": "https://www.amazon.it/dp/B0CQXV24N9?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 13,
-   "publishedAt": "2026-12-23T15:52:20.691Z",
-   "checkedAt": "2026-12-23T15:52:20.691Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0CQXV24N9.jpg"
-  },
-  {
    "asin": "B0FD9WN77Y",
    "title": "Fossil Pearson Orologio Uomo, Movimento Multifunzione al Quarzo con cinturino in acciaio inossidabile o pelle",
    "url": "https://www.amazon.it/dp/B0FD9WN77Y?tag=dealland02-21",
@@ -514,7 +496,7 @@
    "saving": 20,
    "discountPct": 17,
    "publishedAt": "2026-12-23T15:28:29.299Z",
-   "checkedAt": "2026-12-23T15:28:29.299Z",
+   "checkedAt": "2026-12-24T13:21:01.407Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
