@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-24T11:18:32+00:00",
+ "generatedAt": "2026-12-24T11:22:50+00:00",
  "offers": [
+  {
+   "asin": "B0DMTG5G88",
+   "title": "Thermaltake Versa H16 TG ARGB | Micro Tower | Nero",
+   "url": "https://www.amazon.it/dp/B0DMTG5G88?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 28,
+   "publishedAt": "2026-12-24T11:19:40.726Z",
+   "checkedAt": "2026-12-24T11:19:40.726Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-23",
+   "image": "img/B0DMTG5G88.jpg"
+  },
+  {
+   "asin": "B086J5Y814",
+   "title": "Thrustmaster TCA Sidestick Airbus Edition - Joystick per il Volo - PC",
+   "url": "https://www.amazon.it/dp/B086J5Y814?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 24,
+   "publishedAt": "2026-12-24T11:18:45.284Z",
+   "checkedAt": "2026-12-24T11:18:45.284Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B086J5Y814.jpg"
+  },
   {
    "asin": "B0GP24SCNN",
    "title": "moto buds 2 auricolari wireless ANC 55dB Hi-Res Audio PANTONE Carbon",
@@ -450,24 +486,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-23",
    "image": "img/B0FBH7YK3Y.jpg"
-  },
-  {
-   "asin": "B0DMTG5G88",
-   "title": "Thermaltake Versa H16 TG ARGB | Micro Tower | Nero",
-   "url": "https://www.amazon.it/dp/B0DMTG5G88?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 21,
-   "publishedAt": "2026-12-23T13:48:59.530Z",
-   "checkedAt": "2026-12-23T13:48:59.530Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0DMTG5G88.jpg"
   },
   {
    "asin": "B0HRFW2Z8X",
@@ -2206,7 +2224,7 @@
    "saving": 14,
    "discountPct": 10,
    "publishedAt": "2026-12-18T17:57:09.630Z",
-   "checkedAt": "2026-12-23T14:16:14.480Z",
+   "checkedAt": "2026-12-24T11:21:33.543Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2221,10 +2239,10 @@
    "url": "https://www.amazon.it/dp/B0BJKS1RRK?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 11,
+   "saving": 10,
    "discountPct": 28,
    "publishedAt": "2026-12-18T17:56:15.848Z",
-   "checkedAt": "2026-12-23T14:15:28.392Z",
+   "checkedAt": "2026-12-24T11:20:35.498Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2545,10 +2563,10 @@
    "url": "https://www.amazon.it/dp/B0GHRK2RTC?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 125,
+   "saving": 122,
    "discountPct": 29,
    "publishedAt": "2026-12-17T15:53:34.756Z",
-   "checkedAt": "2026-12-23T14:17:05.727Z",
+   "checkedAt": "2026-12-24T11:22:27.544Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
