@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T04:17:25+00:00",
+ "generatedAt": "2026-12-24T04:21:31+00:00",
  "offers": [
   {
    "asin": "B0GP1TCQYP",
@@ -676,7 +676,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-23T08:16:24.212Z",
+   "checkedAt": "2026-12-24T04:19:10.152Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1879,10 +1879,10 @@
    "url": "https://www.amazon.it/dp/B09T9629T5?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 92,
-   "discountPct": 23,
+   "saving": 91,
+   "discountPct": 22,
    "publishedAt": "2026-12-20T13:04:13.567Z",
-   "checkedAt": "2026-12-23T08:18:09.356Z",
+   "checkedAt": "2026-12-24T04:21:17.815Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1897,10 +1897,10 @@
    "url": "https://www.amazon.it/dp/B0H83KCKKY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 351,
-   "discountPct": 11,
+   "saving": 346,
+   "discountPct": 10,
    "publishedAt": "2026-12-20T12:59:35.306Z",
-   "checkedAt": "2026-12-23T08:17:16.406Z",
+   "checkedAt": "2026-12-24T04:20:14.839Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -3103,10 +3103,10 @@
    "url": "https://www.amazon.it/dp/B07TNQXQ6N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 10,
+   "saving": 9.98,
    "discountPct": 22,
    "publishedAt": "2026-12-14T18:23:07.993Z",
-   "checkedAt": "2026-12-23T08:15:29.735Z",
+   "checkedAt": "2026-12-24T04:18:12.323Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
