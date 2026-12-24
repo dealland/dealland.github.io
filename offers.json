@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T14:44:39+00:00",
+ "generatedAt": "2026-12-24T14:48:54+00:00",
  "offers": [
+  {
+   "asin": "B0FBH25WV3",
+   "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0FBH25WV3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 30,
+   "discountPct": 13,
+   "publishedAt": "2026-12-24T14:48:24.314Z",
+   "checkedAt": "2026-12-24T14:48:24.314Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-24",
+   "image": "img/B0FBH25WV3.jpg"
+  },
   {
    "asin": "B0H264DD2N",
    "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
