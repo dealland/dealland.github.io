@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:18:11+00:00",
+ "generatedAt": "2026-12-24T22:22:18+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -1591,10 +1591,10 @@
    "url": "https://www.amazon.it/dp/B077115N5R?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.41,
+   "saving": 4.34,
    "discountPct": 27,
    "publishedAt": "2026-12-22T06:16:04.640Z",
-   "checkedAt": "2026-12-23T22:19:06.086Z",
+   "checkedAt": "2026-12-24T22:20:53.861Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1969,10 +1969,10 @@
    "url": "https://www.amazon.it/dp/B0GY51NWZP?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 8.09,
+   "saving": 7.98,
    "discountPct": 22,
    "publishedAt": "2026-12-21T07:33:38.724Z",
-   "checkedAt": "2026-12-23T22:20:08.620Z",
+   "checkedAt": "2026-12-24T22:21:40.878Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2563,10 +2563,10 @@
    "url": "https://www.amazon.it/dp/B0FCG1WFPY?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 17,
+   "saving": 16,
    "discountPct": 13,
    "publishedAt": "2026-12-18T08:58:19.746Z",
-   "checkedAt": "2026-12-23T22:16:17.894Z",
+   "checkedAt": "2026-12-24T22:19:01.174Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -3564,24 +3564,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0HBZ4DSLC.jpg"
-  },
-  {
-   "asin": "B0HH9B158X",
-   "title": "Lenovo LOQ 15AHP11 | Gaming Laptop | R7 | RTX 5060",
-   "url": "https://www.amazon.it/dp/B0HH9B158X?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 250,
-   "discountPct": 13,
-   "publishedAt": "2026-12-07T20:28:45.140Z",
-   "checkedAt": "2026-12-23T22:17:07.989Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HH9B158X.jpg"
   },
   {
    "asin": "B0CL929HFX",
