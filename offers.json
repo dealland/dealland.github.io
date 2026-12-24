@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T11:27:01+00:00",
+ "generatedAt": "2026-12-24T11:31:05+00:00",
  "offers": [
+  {
+   "asin": "B0H2YQSYX6",
+   "title": "HP OmniBook 3 17-dk0000slx 17,3\" FHD, Core 7 150U, 16GB, 512GB, Win11",
+   "url": "https://www.amazon.it/dp/B0H2YQSYX6?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 182,
+   "discountPct": 20,
+   "publishedAt": "2026-12-24T11:29:28.477Z",
+   "checkedAt": "2026-12-24T11:29:28.477Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B0H2YQSYX6.jpg"
+  },
   {
    "asin": "B082KLQBD5",
    "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Transparente",
