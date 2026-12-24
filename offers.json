@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T15:34:30+00:00",
+ "generatedAt": "2026-12-24T15:46:56+00:00",
  "offers": [
+  {
+   "asin": "B0H3P7HMSP",
+   "title": "UGREEN Uno 45W Power Bank 10000mAh Caricatore Portatile PC Ricarica Rapida",
+   "url": "https://www.amazon.it/dp/B0H3P7HMSP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 15,
+   "publishedAt": "2026-12-24T15:45:30.409Z",
+   "checkedAt": "2026-12-24T15:45:30.409Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-24",
+   "image": "img/B0H3P7HMSP.jpg"
+  },
   {
    "asin": "B0FCDNWDGK",
    "title": "ANNO 117 Pax Romana PS5",
