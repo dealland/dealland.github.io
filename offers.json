@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:17:39+00:00",
+ "generatedAt": "2026-12-24T15:21:56+00:00",
  "offers": [
   {
    "asin": "B0FBH25WV3",
@@ -460,7 +460,7 @@
    "saving": 39,
    "discountPct": 12,
    "publishedAt": "2026-12-23T17:13:00.524Z",
-   "checkedAt": "2026-12-23T17:13:00.524Z",
+   "checkedAt": "2026-12-24T15:18:10.587Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1915,10 +1915,10 @@
    "url": "https://www.amazon.it/dp/B0H73Z4Y65?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 10,
-   "discountPct": 34,
+   "saving": 9.94,
+   "discountPct": 33,
    "publishedAt": "2026-12-20T19:50:40.693Z",
-   "checkedAt": "2026-12-23T17:17:24.846Z",
+   "checkedAt": "2026-12-24T15:20:59.591Z",
    "categoryPath": [
     "Elettronica",
     "Accessori di alimentazione elettrica"
@@ -1972,7 +1972,7 @@
    "saving": 23,
    "discountPct": 13,
    "publishedAt": "2026-12-20T15:52:44.345Z",
-   "checkedAt": "2026-12-23T17:16:27.826Z",
+   "checkedAt": "2026-12-24T15:20:02.867Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox One"
@@ -2026,7 +2026,7 @@
    "saving": 13,
    "discountPct": 24,
    "publishedAt": "2026-12-20T13:31:44.561Z",
-   "checkedAt": "2026-12-23T17:15:29.438Z",
+   "checkedAt": "2026-12-24T15:19:11.917Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2509,10 +2509,10 @@
    "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 277,
+   "saving": 272,
    "discountPct": 32,
    "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-23T17:18:20.736Z",
+   "checkedAt": "2026-12-24T15:21:45.666Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
