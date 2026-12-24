@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T09:22:01+00:00",
+ "generatedAt": "2026-12-24T09:26:11+00:00",
  "offers": [
   {
    "asin": "B0HRFF435F",
@@ -2034,24 +2034,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-20",
    "image": "img/B0H37KS2K1.jpg"
-  },
-  {
-   "asin": "B0GDWJV1TG",
-   "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
-   "url": "https://www.amazon.it/dp/B0GDWJV1TG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 10,
-   "discountPct": 10,
-   "publishedAt": "2026-12-19T18:34:48.257Z",
-   "checkedAt": "2026-12-23T12:20:18.997Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-19",
-   "image": "img/B0GDWJV1TG.jpg"
   },
   {
    "asin": "B0GQDDL8D7",
