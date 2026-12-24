@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T15:21:56+00:00",
+ "generatedAt": "2026-12-24T15:26:02+00:00",
  "offers": [
+  {
+   "asin": "B0FNRFF7XL",
+   "title": "Xiaomi TV S Pro Mini LED 65, Smart TV, 4K QLED, 144Hz Google TV, 1700 nits",
+   "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 102,
+   "discountPct": 12,
+   "publishedAt": "2026-12-24T15:24:31.625Z",
+   "checkedAt": "2026-12-24T15:24:31.625Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-24",
+   "image": "img/B0FNRFF7XL.jpg"
+  },
   {
    "asin": "B0FBH25WV3",
    "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
