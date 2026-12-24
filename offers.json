@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:23:39+00:00",
+ "generatedAt": "2026-12-24T14:27:55+00:00",
  "offers": [
   {
    "asin": "B0DLTXRFJ6",
@@ -12,7 +12,8 @@
    "publishedAt": "2026-12-24T14:23:38.203Z",
    "checkedAt": "2026-12-24T14:23:38.203Z",
    "categoryPath": [
-    "Informatica"
+    "Informatica",
+    "Desktop"
    ],
    "photo": "drawing",
    "photoDay": "2026-12-24",
