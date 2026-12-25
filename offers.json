@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T13:51:21+00:00",
+ "generatedAt": "2026-12-25T14:03:57+00:00",
  "offers": [
+  {
+   "asin": "B0CFQ7ZHBL",
+   "title": "Nintendo Switch Online + Expansion Pack (Individual Membership) - Standard | Nintendo Switch - Codice download",
+   "url": "https://www.amazon.it/dp/B0CFQ7ZHBL?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 8,
+   "discountPct": 20,
+   "publishedAt": "2026-12-25T13:59:46.389Z",
+   "checkedAt": "2026-12-25T13:59:46.389Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Abbonamenti e carte prepagate"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-25",
+   "image": "img/B0CFQ7ZHBL.jpg"
+  },
   {
    "asin": "B0HC3C2TGC",
    "title": "Samsung Galaxy S26 FE, 256GB, Graphite [Versione Italiana]",
