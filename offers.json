@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:45:23+00:00",
+ "generatedAt": "2026-12-25T20:18:23+00:00",
  "offers": [
   {
    "asin": "B01CU11IAW",
@@ -342,24 +342,6 @@
    "photo": "stock",
    "photoDay": "2026-12-23",
    "image": "img/B0H26V48FQ.jpg"
-  },
-  {
-   "asin": "B0FGYDGJ3H",
-   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Grigio Chiaro di Luna - Edizione limitata",
-   "url": "https://www.amazon.it/dp/B0FGYDGJ3H?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 29,
-   "discountPct": 14,
-   "publishedAt": "2026-12-24T19:45:29.823Z",
-   "checkedAt": "2026-12-24T19:45:29.823Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-24",
-   "image": "img/B0FGYDGJ3H.jpg"
   },
   {
    "asin": "B0F1QNFXVN",
@@ -2936,42 +2918,6 @@
    "image": "img/B0DM6CD8NG.jpg"
   },
   {
-   "asin": "B0GSRBJYR4",
-   "title": "Insta360 GO 3S Pack POV Moto 128GB - Cam 4K per vlog, action cam magnetica",
-   "url": "https://www.amazon.it/dp/B0GSRBJYR4?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 41,
-   "discountPct": 13,
-   "publishedAt": "2026-12-16T18:35:27.848Z",
-   "checkedAt": "2026-12-24T20:17:02.841Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GSRBJYR4.jpg"
-  },
-  {
-   "asin": "B0FQNWDYMS",
-   "title": "Insta360 X4 Air Pack Starter - Videocamera 8K 360, leggera 165g, 8K30fps",
-   "url": "https://www.amazon.it/dp/B0FQNWDYMS?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 56,
-   "discountPct": 15,
-   "publishedAt": "2026-12-16T18:34:38.407Z",
-   "checkedAt": "2026-12-24T20:16:04.853Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FQNWDYMS.jpg"
-  },
-  {
    "asin": "B0B155Q95X",
    "title": "Fossil Orologio Raquel per donna, Movimento al quarzo a tre lancette con cinturino in acciaio inossidabile",
    "url": "https://www.amazon.it/dp/B0B155Q95X?tag=dealland02-21",
@@ -3319,10 +3265,10 @@
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 232,
+   "saving": 228,
    "discountPct": 28,
    "publishedAt": "2026-12-14T08:05:57.490Z",
-   "checkedAt": "2026-12-24T19:21:53.423Z",
+   "checkedAt": "2026-12-25T20:15:16.370Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
