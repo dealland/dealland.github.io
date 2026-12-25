@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:22:01+00:00",
+ "generatedAt": "2026-12-25T07:47:17+00:00",
  "offers": [
   {
    "asin": "B0BHJFWB6L",
@@ -2095,10 +2095,10 @@
    "url": "https://www.amazon.it/dp/B0HN1TW9HP?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 67,
-   "discountPct": 38,
+   "saving": 66,
+   "discountPct": 37,
    "publishedAt": "2026-12-20T14:32:23.799Z",
-   "checkedAt": "2026-12-25T00:16:29.587Z",
+   "checkedAt": "2026-12-25T07:46:38.207Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2527,10 +2527,10 @@
    "url": "https://www.amazon.it/dp/B0FPCTBXWZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 116,
+   "saving": 115,
    "discountPct": 54,
    "publishedAt": "2026-12-18T07:47:55.335Z",
-   "checkedAt": "2026-12-24T17:21:16.855Z",
+   "checkedAt": "2026-12-25T07:45:42.070Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
