@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:16:02+00:00",
+ "generatedAt": "2026-12-25T17:20:11+00:00",
  "offers": [
   {
    "asin": "B0GXWBMC8T",
@@ -836,9 +836,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 17,
-   "discountPct": 22,
+   "discountPct": 21,
    "publishedAt": "2026-12-23T18:35:29.567Z",
-   "checkedAt": "2026-12-24T17:19:21.641Z",
+   "checkedAt": "2026-12-25T17:19:10.722Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1504,7 +1504,7 @@
    "saving": 39,
    "discountPct": 21,
    "publishedAt": "2026-12-22T14:41:58.410Z",
-   "checkedAt": "2026-12-24T17:17:24.022Z",
+   "checkedAt": "2026-12-25T17:17:19.564Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1674,24 +1674,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GZLFC5ZL.jpg"
-  },
-  {
-   "asin": "B0D8QH7JFW",
-   "title": "Armani Exchange Orologio da uomo, Movimento cronografo al quarzo e cassa da 42 mm con cinturino in acciaio inossidabile",
-   "url": "https://www.amazon.it/dp/B0D8QH7JFW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 46,
-   "discountPct": 23,
-   "publishedAt": "2026-12-22T08:18:19.135Z",
-   "checkedAt": "2026-12-24T17:16:28.153Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B0D8QH7JFW.jpg"
   },
   {
    "asin": "B077115N5R",
@@ -1882,7 +1864,7 @@
    "saving": 10,
    "discountPct": 11,
    "publishedAt": "2026-12-21T14:41:38.602Z",
-   "checkedAt": "2026-12-24T17:20:21.466Z",
+   "checkedAt": "2026-12-25T17:20:08.467Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1934,9 +1916,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 72,
-   "discountPct": 23,
+   "discountPct": 22,
    "publishedAt": "2026-12-21T11:52:04.424Z",
-   "checkedAt": "2026-12-24T17:18:22.414Z",
+   "checkedAt": "2026-12-25T17:18:22.153Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
