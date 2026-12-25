@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:24:33+00:00",
+ "generatedAt": "2026-12-25T01:19:01+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -1861,10 +1861,10 @@
    "url": "https://www.amazon.it/dp/B0H8ZF4X5L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 23,
+   "saving": 15,
+   "discountPct": 12,
    "publishedAt": "2026-12-21T10:46:01.420Z",
-   "checkedAt": "2026-12-24T01:19:55.866Z",
+   "checkedAt": "2026-12-25T01:16:30.560Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1882,7 +1882,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-24T01:19:03.649Z",
+   "checkedAt": "2026-12-25T01:15:29.984Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3484,7 +3484,7 @@
    "saving": 51,
    "discountPct": 15,
    "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-24T01:21:47.884Z",
+   "checkedAt": "2026-12-25T01:18:16.924Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -3607,10 +3607,10 @@
    "url": "https://www.amazon.it/dp/B0C2C8YG8B?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 51,
+   "saving": 50,
    "discountPct": 18,
    "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-24T01:20:44.648Z",
+   "checkedAt": "2026-12-25T01:17:25.792Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
