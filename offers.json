@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-25T04:17:56+00:00",
+ "generatedAt": "2026-12-25T04:21:58+00:00",
  "offers": [
+  {
+   "asin": "B0FS7JG7WM",
+   "title": "SteelSeries Arctis Nova 7X Wireless Gen 2 - Xbox cuffie da gioco - Controllo app in tempo reale - Oltre 50 h -Driver magnetici al neodimio - Mixabile 2,4 GHz/Bluetooth -Xbox, PS5,PC,Switch 1/2, Mobile",
+   "url": "https://www.amazon.it/dp/B0FS7JG7WM?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 24,
+   "discountPct": 14,
+   "publishedAt": "2026-12-25T04:21:20.832Z",
+   "checkedAt": "2026-12-25T04:21:20.832Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Xbox Series X e S"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0FS7JG7WM.jpg"
+  },
+  {
+   "asin": "B0H26V48FQ",
+   "title": "Xiaomi TV FX Mini LED 75\" QD Mini LED Smart TV, 4K UHD, Fire TV, HDR10+, 60Hz with 120Hz Game Boost Mode, MEMC, DTS:X, AirPlay 2, HDMI, Filmmaker Mode, Voice Control with Alexa",
+   "url": "https://www.amazon.it/dp/B0H26V48FQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 173,
+   "discountPct": 22,
+   "publishedAt": "2026-12-25T04:18:53.768Z",
+   "checkedAt": "2026-12-25T04:18:53.768Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0H26V48FQ.jpg"
+  },
   {
    "asin": "B0FGYDGJ3H",
    "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Grigio Chiaro di Luna - Edizione limitata",
@@ -1000,7 +1036,7 @@
    "saving": 5.65,
    "discountPct": 22,
    "publishedAt": "2026-12-23T09:05:00.063Z",
-   "checkedAt": "2026-12-24T05:20:15.463Z",
+   "checkedAt": "2026-12-25T04:20:33.429Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1018,7 +1054,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-24T05:19:28.856Z",
+   "checkedAt": "2026-12-25T04:19:44.829Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1026,24 +1062,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-23",
    "image": "img/B0HJK1DX4W.jpg"
-  },
-  {
-   "asin": "B0H26V48FQ",
-   "title": "Xiaomi TV FX Mini LED 75\" QD Mini LED Smart TV, 4K UHD, Fire TV, HDR10+, 60Hz with 120Hz Game Boost Mode, MEMC, DTS:X, AirPlay 2, HDMI, Filmmaker Mode, Voice Control with Alexa",
-   "url": "https://www.amazon.it/dp/B0H26V48FQ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 107,
-   "discountPct": 13,
-   "publishedAt": "2026-12-23T08:43:29.760Z",
-   "checkedAt": "2026-12-24T05:18:34.739Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0H26V48FQ.jpg"
   },
   {
    "asin": "B0HJD8SPJD",
@@ -1386,24 +1404,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GQZQ9NZ4.jpg"
-  },
-  {
-   "asin": "B0FS7JG7WM",
-   "title": "SteelSeries Arctis Nova 7X Wireless Gen 2 - Xbox cuffie da gioco - Controllo app in tempo reale - Oltre 50 h -Driver magnetici al neodimio - Mixabile 2,4 GHz/Bluetooth -Xbox, PS5,PC,Switch 1/2, Mobile",
-   "url": "https://www.amazon.it/dp/B0FS7JG7WM?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 10,
-   "publishedAt": "2026-12-22T12:59:51.930Z",
-   "checkedAt": "2026-12-24T05:21:08.750Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Xbox Series X e S"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0FS7JG7WM.jpg"
   },
   {
    "asin": "B0GXWBMC8T",
@@ -3214,7 +3214,7 @@
    "saving": 36,
    "discountPct": 17,
    "publishedAt": "2026-12-15T15:36:15.302Z",
-   "checkedAt": "2026-12-24T05:17:34.472Z",
+   "checkedAt": "2026-12-25T04:18:03.513Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
