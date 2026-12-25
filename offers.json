@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:16:09+00:00",
+ "generatedAt": "2026-12-25T21:20:21+00:00",
  "offers": [
   {
    "asin": "B09MDGKCWF",
@@ -434,24 +434,6 @@
    "image": "img/B07MLYZ5LP.jpg"
   },
   {
-   "asin": "B0G81WDB33",
-   "title": "Gigabyte G27U Monitor da gioco 27” 4K UHD - Modalità doppia (4K 160Hz o FHD 320Hz), 3840 x 2160, 1ms, 350 cd/m², FreeSync Premium, DisplayHDR400, HDMI 2.1, DisplayPort 1.4",
-   "url": "https://www.amazon.it/dp/B0G81WDB33?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 95,
-   "discountPct": 32,
-   "publishedAt": "2026-12-24T15:51:00.084Z",
-   "checkedAt": "2026-12-24T20:33:07.593Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-24",
-   "image": "img/B0G81WDB33.jpg"
-  },
-  {
    "asin": "B0H3P7HMSP",
    "title": "UGREEN Uno 45W Power Bank 10000mAh Caricatore Portatile PC Ricarica Rapida",
    "url": "https://www.amazon.it/dp/B0H3P7HMSP?tag=dealland02-21",
@@ -529,10 +511,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 367,
-   "discountPct": 30,
+   "saving": 362,
+   "discountPct": 29,
    "publishedAt": "2026-12-24T14:41:57.974Z",
-   "checkedAt": "2026-12-24T20:31:26.001Z",
+   "checkedAt": "2026-12-25T21:16:15.703Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -584,9 +566,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 35,
-   "discountPct": 31,
+   "discountPct": 30,
    "publishedAt": "2026-12-24T13:18:11.549Z",
-   "checkedAt": "2026-12-24T20:34:59.202Z",
+   "checkedAt": "2026-12-25T21:19:36.407Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -636,11 +618,11 @@
    "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
    "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 395,
-   "discountPct": 25,
+   "referenceSource": "min30",
+   "saving": 150,
+   "discountPct": 10,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-24T20:32:19.511Z",
+   "checkedAt": "2026-12-25T21:17:11.463Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -781,10 +763,10 @@
    "url": "https://www.amazon.it/dp/B0HQ6CZQ2D?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 43,
-   "discountPct": 30,
+   "saving": 42,
+   "discountPct": 29,
    "publishedAt": "2026-12-24T07:09:58.911Z",
-   "checkedAt": "2026-12-24T20:34:07.170Z",
+   "checkedAt": "2026-12-25T21:18:45.440Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
