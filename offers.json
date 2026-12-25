@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:16:18+00:00",
+ "generatedAt": "2026-12-25T00:20:30+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -2131,10 +2131,10 @@
    "url": "https://www.amazon.it/dp/B0HN1TW9HP?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 68,
+   "saving": 67,
    "discountPct": 38,
    "publishedAt": "2026-12-20T14:32:23.799Z",
-   "checkedAt": "2026-12-24T00:18:14.626Z",
+   "checkedAt": "2026-12-25T00:16:29.587Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2347,10 +2347,10 @@
    "url": "https://www.amazon.it/dp/B0HBKJQGZL?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 15,
+   "saving": 14,
    "discountPct": 24,
    "publishedAt": "2026-12-18T20:37:49.548Z",
-   "checkedAt": "2026-12-24T00:19:08.462Z",
+   "checkedAt": "2026-12-25T00:17:19.547Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2530,7 +2530,7 @@
    "saving": 11,
    "discountPct": 10,
    "publishedAt": "2026-12-18T12:06:06.359Z",
-   "checkedAt": "2026-12-24T01:16:14.885Z",
+   "checkedAt": "2026-12-25T00:20:20.188Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -2923,10 +2923,10 @@
    "url": "https://www.amazon.it/dp/B0F1B3RHKW?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 8.99,
+   "saving": 8.8,
    "discountPct": 17,
    "publishedAt": "2026-12-17T09:25:22.440Z",
-   "checkedAt": "2026-12-24T00:21:05.998Z",
+   "checkedAt": "2026-12-25T00:18:24.904Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -3175,10 +3175,10 @@
    "url": "https://www.amazon.it/dp/B0CX95S55W?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.98,
+   "saving": 9.82,
    "discountPct": 18,
    "publishedAt": "2026-12-16T13:23:58.994Z",
-   "checkedAt": "2026-12-24T01:15:28.722Z",
+   "checkedAt": "2026-12-25T00:19:25.979Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
