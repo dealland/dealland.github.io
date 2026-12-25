@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T15:19:01+00:00",
+ "generatedAt": "2026-12-25T15:23:12+00:00",
  "offers": [
+  {
+   "asin": "B00TQEX8BO",
+   "title": "TP-Link TL-WR802N Nano Router Wi-Fi N300Mbps Portatile",
+   "url": "https://www.amazon.it/dp/B00TQEX8BO?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 3,
+   "discountPct": 12,
+   "publishedAt": "2026-12-25T15:22:26.516Z",
+   "checkedAt": "2026-12-25T15:22:26.516Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-25",
+   "image": "img/B00TQEX8BO.jpg"
+  },
   {
    "asin": "B0CVBD37D9",
    "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
@@ -352,7 +370,7 @@
    "saving": 10,
    "discountPct": 15,
    "publishedAt": "2026-12-24T15:45:30.409Z",
-   "checkedAt": "2026-12-24T15:45:30.409Z",
+   "checkedAt": "2026-12-25T15:21:23.357Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -370,7 +388,7 @@
    "saving": 4.78,
    "discountPct": 19,
    "publishedAt": "2026-12-24T15:30:31.980Z",
-   "checkedAt": "2026-12-24T15:30:31.980Z",
+   "checkedAt": "2026-12-25T15:20:28.538Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -385,10 +403,10 @@
    "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 102,
+   "saving": 101,
    "discountPct": 12,
    "publishedAt": "2026-12-24T15:24:31.625Z",
-   "checkedAt": "2026-12-24T15:24:31.625Z",
+   "checkedAt": "2026-12-25T15:19:32.515Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
