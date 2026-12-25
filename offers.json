@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:22:01+00:00",
+ "generatedAt": "2026-12-25T13:26:17+00:00",
  "offers": [
   {
    "asin": "B0HC3C2TGC",
@@ -2329,10 +2329,10 @@
    "url": "https://www.amazon.it/dp/B0F2LCBKVN?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 37,
+   "saving": 36,
    "discountPct": 16,
    "publishedAt": "2026-12-18T18:25:10.206Z",
-   "checkedAt": "2026-12-24T14:16:54.568Z",
+   "checkedAt": "2026-12-25T13:22:18.453Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3330,24 +3330,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0FV3VX75R.jpg"
-  },
-  {
-   "asin": "B0DYV9NTG5",
-   "title": "Corsair VOID v2 Cuffie da Gioco Wireless con Bluetooth — Bianco",
-   "url": "https://www.amazon.it/dp/B0DYV9NTG5?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 15,
-   "discountPct": 14,
-   "publishedAt": "2026-12-11T12:47:16.616Z",
-   "checkedAt": "2026-12-24T14:17:53.678Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DYV9NTG5.jpg"
   },
   {
    "asin": "B0GQM1RCYY",
