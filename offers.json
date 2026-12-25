@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T16:25:48+00:00",
+ "generatedAt": "2026-12-25T17:16:02+00:00",
  "offers": [
+  {
+   "asin": "B0GXWBMC8T",
+   "title": "Samsung 77\" QE77S83HAEXZT OLED 4K AI Football Mode Smart TV Vision AI 2026",
+   "url": "https://www.amazon.it/dp/B0GXWBMC8T?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 433,
+   "discountPct": 22,
+   "publishedAt": "2026-12-25T17:15:17.636Z",
+   "checkedAt": "2026-12-25T17:15:17.636Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-22",
+   "image": "img/B0GXWBMC8T.jpg"
+  },
   {
    "asin": "B0DYF2N31V",
    "title": "Microsoft Tastiera Surface Pro 12'' con Slim Pen | Compatibile con Surface Pro 12'' | Oceano",
@@ -1530,24 +1548,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GQZQ9NZ4.jpg"
-  },
-  {
-   "asin": "B0GXWBMC8T",
-   "title": "Samsung 77\" QE77S83HAEXZT OLED 4K AI Football Mode Smart TV Vision AI 2026",
-   "url": "https://www.amazon.it/dp/B0GXWBMC8T?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 351,
-   "discountPct": 17,
-   "publishedAt": "2026-12-22T12:25:57.213Z",
-   "checkedAt": "2026-12-24T17:15:29.003Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0GXWBMC8T.jpg"
   },
   {
    "asin": "B0GZ3NDJ5M",
