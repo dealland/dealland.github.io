@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T06:23:21+00:00",
+ "generatedAt": "2026-12-25T06:57:02+00:00",
  "offers": [
+  {
+   "asin": "B0BHJFWB6L",
+   "title": "Tommy Hilfiger Jewelry Anello da Uomo in Acciaio Inossidabile",
+   "url": "https://www.amazon.it/dp/B0BHJFWB6L?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 17,
+   "publishedAt": "2026-12-25T06:55:47.726Z",
+   "checkedAt": "2026-12-25T06:55:47.726Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-25",
+   "image": "img/B0BHJFWB6L.jpg"
+  },
   {
    "asin": "B0FS7JG7WM",
    "title": "SteelSeries Arctis Nova 7X Wireless Gen 2 - Xbox cuffie da gioco - Controllo app in tempo reale - Oltre 50 h -Driver magnetici al neodimio - Mixabile 2,4 GHz/Bluetooth -Xbox, PS5,PC,Switch 1/2, Mobile",
