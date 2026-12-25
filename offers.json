@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:15:43+00:00",
+ "generatedAt": "2026-12-25T09:19:47+00:00",
  "offers": [
   {
    "asin": "B0CC2XKNZQ",
@@ -1288,7 +1288,7 @@
    "saving": 100,
    "discountPct": 10,
    "publishedAt": "2026-12-22T16:43:26.641Z",
-   "checkedAt": "2026-12-24T10:22:04.332Z",
+   "checkedAt": "2026-12-25T09:18:52.355Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1324,7 +1324,7 @@
    "saving": 50,
    "discountPct": 17,
    "publishedAt": "2026-12-22T16:23:48.560Z",
-   "checkedAt": "2026-12-24T10:21:11.412Z",
+   "checkedAt": "2026-12-25T09:18:06.828Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -2052,24 +2052,6 @@
    "photo": "stock",
    "photoDay": "2026-12-20",
    "image": "img/B0HCZW2PNY.jpg"
-  },
-  {
-   "asin": "B07W6J6TG5",
-   "title": "Logitech G G335, cuffia gaming cablata con microfono flip-to-mute",
-   "url": "https://www.amazon.it/dp/B07W6J6TG5?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 3.48,
-   "discountPct": 10,
-   "publishedAt": "2026-12-20T17:24:13.606Z",
-   "checkedAt": "2026-12-24T10:19:26.782Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B07W6J6TG5.jpg"
   },
   {
    "asin": "B099XLFW95",
@@ -3463,10 +3445,10 @@
    "url": "https://www.amazon.it/dp/B0HBZ4DSLC?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 36,
+   "saving": 35,
    "discountPct": 28,
    "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-24T10:20:20.695Z",
+   "checkedAt": "2026-12-25T09:17:05.100Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
