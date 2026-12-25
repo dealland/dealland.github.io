@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-12-25T11:24:31+00:00",
+ "generatedAt": "2026-12-25T11:49:22+00:00",
  "offers": [
+  {
+   "asin": "B0HJW8X5W3",
+   "title": "DMOAO Tablet Android 17 10 Pollici con 30 GB RAM, Gemini AI, Widevine L1",
+   "url": "https://www.amazon.it/dp/B0HJW8X5W3?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30+avg90",
+   "saving": 111,
+   "discountPct": 50,
+   "publishedAt": "2026-12-25T11:49:21.542Z",
+   "checkedAt": "2026-12-25T11:49:21.542Z",
+   "categoryPath": [
+    "Informatica"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-25",
+   "image": "img/B0HJW8X5W3.jpg"
+  },
   {
    "asin": "B0HPT2ZYW9",
    "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
