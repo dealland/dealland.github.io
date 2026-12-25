@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:17:52+00:00",
+ "generatedAt": "2026-12-25T18:22:01+00:00",
  "offers": [
   {
    "asin": "B0DBVGVVRL",
@@ -817,10 +817,10 @@
    "url": "https://www.amazon.it/dp/B0D9Q3N11P?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 28,
-   "discountPct": 27,
+   "saving": 20,
+   "discountPct": 20,
    "publishedAt": "2026-12-23T19:20:56.674Z",
-   "checkedAt": "2026-12-24T18:20:59.296Z",
+   "checkedAt": "2026-12-25T18:21:54.598Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2296,7 +2296,7 @@
    "saving": 255,
    "discountPct": 18,
    "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-24T18:19:13.404Z",
+   "checkedAt": "2026-12-25T18:19:58.612Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -2311,10 +2311,10 @@
    "url": "https://www.amazon.it/dp/B01L1IIF1A?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 40,
-   "discountPct": 29,
+   "saving": 39,
+   "discountPct": 28,
    "publishedAt": "2026-12-19T17:17:21.569Z",
-   "checkedAt": "2026-12-24T18:18:11.707Z",
+   "checkedAt": "2026-12-25T18:18:58.922Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2422,7 +2422,7 @@
    "saving": 43,
    "discountPct": 38,
    "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-24T18:20:01.095Z",
+   "checkedAt": "2026-12-25T18:21:00.840Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3319,10 +3319,10 @@
    "url": "https://www.amazon.it/dp/B0FV3QWBJN?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 12,
-   "discountPct": 16,
+   "saving": 9.4,
+   "discountPct": 13,
    "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-24T18:17:22.058Z",
+   "checkedAt": "2026-12-25T18:17:59.495Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
