@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:23:01+00:00",
+ "generatedAt": "2026-12-25T02:17:41+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -1123,10 +1123,10 @@
    "url": "https://www.amazon.it/dp/B0FLDBZMWP?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 25,
-   "discountPct": 22,
+   "saving": 24,
+   "discountPct": 21,
    "publishedAt": "2026-12-23T06:05:06.856Z",
-   "checkedAt": "2026-12-24T02:20:01.294Z",
+   "checkedAt": "2026-12-25T02:16:26.668Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1504,7 +1504,7 @@
    "saving": 17,
    "discountPct": 20,
    "publishedAt": "2026-12-22T10:24:23.888Z",
-   "checkedAt": "2026-12-24T02:21:01.941Z",
+   "checkedAt": "2026-12-25T02:17:23.820Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -3301,10 +3301,10 @@
    "url": "https://www.amazon.it/dp/B09X7DMBVF?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 17,
+   "saving": 16,
    "discountPct": 22,
    "publishedAt": "2026-12-15T11:09:38.878Z",
-   "checkedAt": "2026-12-24T02:19:11.641Z",
+   "checkedAt": "2026-12-25T02:15:29.538Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
