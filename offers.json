@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:19:47+00:00",
+ "generatedAt": "2026-12-25T09:24:01+00:00",
  "offers": [
   {
    "asin": "B0CC2XKNZQ",
@@ -1262,24 +1262,6 @@
    "image": "img/B09BZD8X6X.jpg"
   },
   {
-   "asin": "B0D49NN28D",
-   "title": "CORSAIR RS140 ARGB 140 mm PWM Ventole – Connessione a Margherita – Basso Rumore – Cuscinetto a Cupola Magnetica – Confezione Doppia – Nero",
-   "url": "https://www.amazon.it/dp/B0D49NN28D?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 8.4,
-   "discountPct": 22,
-   "publishedAt": "2026-12-22T17:16:18.760Z",
-   "checkedAt": "2026-12-24T11:16:15.154Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B0D49NN28D.jpg"
-  },
-  {
    "asin": "B0H2YWDJ1V",
    "title": "HP OmniBook X Flip 14-Kb0000slx, Convertibile 14\" Touch OLED, Windows 11",
    "url": "https://www.amazon.it/dp/B0H2YWDJ1V?tag=dealland02-21",
@@ -2180,24 +2162,6 @@
    "image": "img/B0HPT2ZYW9.jpg"
   },
   {
-   "asin": "B0H37KS2K1",
-   "title": "Call of Duty®: Modern Warfare® 4 - PlayStation® 5 | Disco fisico + richiede il download di contenuti",
-   "url": "https://www.amazon.it/dp/B0H37KS2K1?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 9.79,
-   "discountPct": 15,
-   "publishedAt": "2026-12-20T09:23:43.105Z",
-   "checkedAt": "2026-12-24T11:15:28.421Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-20",
-   "image": "img/B0H37KS2K1.jpg"
-  },
-  {
    "asin": "B0GQDDL8D7",
    "title": "Hisense 85E8S Smart TV 85\" ULED MiniLED Ultra HD 4K 144Hz HDR Dolby Vision",
    "url": "https://www.amazon.it/dp/B0GQDDL8D7?tag=dealland02-21",
@@ -2437,10 +2401,10 @@
    "url": "https://www.amazon.it/dp/B004X8R7HY?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 8.14,
+   "saving": 8.13,
    "discountPct": 39,
    "publishedAt": "2026-12-18T12:30:49.825Z",
-   "checkedAt": "2026-12-24T11:17:01.712Z",
+   "checkedAt": "2026-12-25T09:21:28.324Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
