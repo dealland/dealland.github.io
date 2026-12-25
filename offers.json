@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:05:32+00:00",
+ "generatedAt": "2026-12-25T18:17:52+00:00",
  "offers": [
   {
    "asin": "B0DBVGVVRL",
@@ -352,7 +352,7 @@
    "saving": 11,
    "discountPct": 25,
    "publishedAt": "2026-12-24T17:25:58.883Z",
-   "checkedAt": "2026-12-24T17:25:58.883Z",
+   "checkedAt": "2026-12-25T18:15:16.676Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -3031,10 +3031,10 @@
    "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 8.7,
+   "saving": 8.54,
    "discountPct": 24,
    "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-24T18:16:19.504Z",
+   "checkedAt": "2026-12-25T18:17:10.591Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -3078,24 +3078,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0HJH82P5X.jpg"
-  },
-  {
-   "asin": "B0GQB5KHWM",
-   "title": "HP 303 Nero, Cartuccia Inchiostro Originale",
-   "url": "https://www.amazon.it/dp/B0GQB5KHWM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 5.44,
-   "discountPct": 27,
-   "publishedAt": "2026-12-16T13:35:37.263Z",
-   "checkedAt": "2026-12-24T18:15:28.632Z",
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GQB5KHWM.jpg"
   },
   {
    "asin": "B0CX95S55W",
