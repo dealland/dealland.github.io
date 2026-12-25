@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:56:59+00:00",
+ "generatedAt": "2026-12-25T13:17:37+00:00",
  "offers": [
   {
    "asin": "B0HC3C2TGC",
@@ -848,33 +848,15 @@
    "image": "img/B0CX4TCLVX.jpg"
   },
   {
-   "asin": "B0BBMZR2QF",
-   "title": "Canon SELPHY CP1500 | Stampante Fotografica Mini Professionale",
-   "url": "https://www.amazon.it/dp/B0BBMZR2QF?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 20,
-   "discountPct": 17,
-   "publishedAt": "2026-12-23T15:28:29.299Z",
-   "checkedAt": "2026-12-24T13:21:01.407Z",
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-23",
-   "image": "img/B0BBMZR2QF.jpg"
-  },
-  {
    "asin": "B0H9S7R8QP",
    "title": "Meta Glasses, AI glasses Nova Standard, Arenaria, Lenti cioccolato",
    "url": "https://www.amazon.it/dp/B0H9S7R8QP?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 30,
+   "saving": 29,
    "discountPct": 10,
    "publishedAt": "2026-12-23T15:25:16.978Z",
-   "checkedAt": "2026-12-24T13:20:08.769Z",
+   "checkedAt": "2026-12-25T13:15:53.169Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
