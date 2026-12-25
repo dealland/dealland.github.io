@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-25T19:16:01+00:00",
+ "generatedAt": "2026-12-25T19:20:37+00:00",
  "offers": [
+  {
+   "asin": "B0DM1Y6JDB",
+   "title": "American Tourister Upventure - Backpack per laptop 15,6 pollici, 44 cm, 26,5 L, verde (foresta scura)",
+   "url": "https://www.amazon.it/dp/B0DM1Y6JDB?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 13,
+   "discountPct": 34,
+   "publishedAt": "2026-12-25T19:19:05.905Z",
+   "checkedAt": "2026-12-25T19:19:05.905Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-23",
+   "image": "img/B0DM1Y6JDB.jpg"
+  },
+  {
+   "asin": "B0FGL1VSPZ",
+   "title": "EA SPORTS FC 26 Standard Edition Switch 2 | Chiave elettronica con software I Videogiochi | Italiano",
+   "url": "https://www.amazon.it/dp/B0FGL1VSPZ?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 7.24,
+   "discountPct": 38,
+   "publishedAt": "2026-12-25T19:16:15.272Z",
+   "checkedAt": "2026-12-25T19:16:15.272Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-24",
+   "image": "img/B0FGL1VSPZ.jpg"
+  },
   {
    "asin": "B0DBVGVVRL",
    "title": "BIWIN SSD NV3500 M.2 NVMe PCIe Gen3x4 512GB 3500 MB/s per PC e laptop",
@@ -316,7 +352,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2026-12-24T18:34:18.273Z",
+   "checkedAt": "2026-12-25T19:17:17.836Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -324,24 +360,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-24",
    "image": "img/B0F1QNFXVN.jpg"
-  },
-  {
-   "asin": "B0FGL1VSPZ",
-   "title": "EA SPORTS FC 26 Standard Edition Switch 2 | Chiave elettronica con software I Videogiochi | Italiano",
-   "url": "https://www.amazon.it/dp/B0FGL1VSPZ?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 4.35,
-   "discountPct": 22,
-   "publishedAt": "2026-12-24T18:22:58.900Z",
-   "checkedAt": "2026-12-24T18:22:58.900Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch 2"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-24",
-   "image": "img/B0FGL1VSPZ.jpg"
   },
   {
    "asin": "B0FBMDBYFK",
@@ -792,24 +810,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-23",
    "image": "img/B0GP1TCQYP.jpg"
-  },
-  {
-   "asin": "B0DM1Y6JDB",
-   "title": "American Tourister Upventure - Backpack per laptop 15,6 pollici, 44 cm, 26,5 L, verde (foresta scura)",
-   "url": "https://www.amazon.it/dp/B0DM1Y6JDB?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 28,
-   "publishedAt": "2026-12-23T19:26:28.641Z",
-   "checkedAt": "2026-12-24T19:16:23.717Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0DM1Y6JDB.jpg"
   },
   {
    "asin": "B0D9Q3N11P",
@@ -2998,7 +2998,7 @@
    "saving": 48,
    "discountPct": 14,
    "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-24T19:18:13.598Z",
+   "checkedAt": "2026-12-25T19:20:03.270Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -3355,10 +3355,10 @@
    "url": "https://www.amazon.it/dp/B0FV3VX75R?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.89,
+   "saving": 9.71,
    "discountPct": 14,
    "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-24T19:15:28.634Z",
+   "checkedAt": "2026-12-25T19:18:16.486Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
