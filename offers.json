@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:34:53+00:00",
+ "generatedAt": "2026-12-25T20:39:01+00:00",
  "offers": [
   {
    "asin": "B09MDGKCWF",
@@ -46,7 +46,7 @@
    "saving": 13,
    "discountPct": 34,
    "publishedAt": "2026-12-25T19:19:05.905Z",
-   "checkedAt": "2026-12-25T19:19:05.905Z",
+   "checkedAt": "2026-12-25T20:37:03.850Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -64,7 +64,7 @@
    "saving": 7.24,
    "discountPct": 38,
    "publishedAt": "2026-12-25T19:16:15.272Z",
-   "checkedAt": "2026-12-25T19:16:15.272Z",
+   "checkedAt": "2026-12-25T20:38:59.890Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch 2"
@@ -154,7 +154,7 @@
    "saving": 43,
    "discountPct": 25,
    "publishedAt": "2026-12-25T15:11:17.625Z",
-   "checkedAt": "2026-12-25T15:11:17.625Z",
+   "checkedAt": "2026-12-25T20:35:19.360Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -244,7 +244,7 @@
    "saving": 18,
    "discountPct": 31,
    "publishedAt": "2026-12-25T10:20:07.942Z",
-   "checkedAt": "2026-12-25T10:20:07.942Z",
+   "checkedAt": "2026-12-25T20:36:13.621Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -262,7 +262,7 @@
    "saving": 19,
    "discountPct": 27,
    "publishedAt": "2026-12-25T09:37:52.071Z",
-   "checkedAt": "2026-12-25T09:37:52.071Z",
+   "checkedAt": "2026-12-25T20:38:01.199Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
