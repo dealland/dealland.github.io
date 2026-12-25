@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T16:17:33+00:00",
+ "generatedAt": "2026-12-25T16:21:35+00:00",
  "offers": [
+  {
+   "asin": "B0DYF2N31V",
+   "title": "Microsoft Tastiera Surface Pro 12'' con Slim Pen | Compatibile con Surface Pro 12'' | Oceano",
+   "url": "https://www.amazon.it/dp/B0DYF2N31V?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 45,
+   "discountPct": 16,
+   "publishedAt": "2026-12-25T16:17:54.097Z",
+   "checkedAt": "2026-12-25T16:17:54.097Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-25",
+   "image": "img/B0DYF2N31V.jpg"
+  },
   {
    "asin": "B00TQEX8BO",
    "title": "TP-Link TL-WR802N Nano Router Wi-Fi N300Mbps Portatile",
@@ -1393,10 +1411,10 @@
    "url": "https://www.amazon.it/dp/B09BZD8X6X?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 196,
+   "saving": 193,
    "discountPct": 27,
    "publishedAt": "2026-12-22T17:26:27.139Z",
-   "checkedAt": "2026-12-24T16:17:21.681Z",
+   "checkedAt": "2026-12-25T16:18:50.900Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1432,7 +1450,7 @@
    "saving": 5,
    "discountPct": 13,
    "publishedAt": "2026-12-22T16:25:31.881Z",
-   "checkedAt": "2026-12-24T16:20:42.048Z",
+   "checkedAt": "2026-12-25T16:20:59.316Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1576,7 +1594,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-24T16:19:52.236Z",
+   "checkedAt": "2026-12-25T16:19:57.046Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
