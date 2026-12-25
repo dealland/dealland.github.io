@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T17:24:19+00:00",
+ "generatedAt": "2026-12-25T18:05:32+00:00",
  "offers": [
+  {
+   "asin": "B0DBVGVVRL",
+   "title": "BIWIN SSD NV3500 M.2 NVMe PCIe Gen3x4 512GB 3500 MB/s per PC e laptop",
+   "url": "https://www.amazon.it/dp/B0DBVGVVRL?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 13,
+   "publishedAt": "2026-12-25T18:02:16.579Z",
+   "checkedAt": "2026-12-25T18:02:16.579Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-25",
+   "image": "img/B0DBVGVVRL.jpg"
+  },
   {
    "asin": "B0GXWBMC8T",
    "title": "Samsung 77\" QE77S83HAEXZT OLED 4K AI Football Mode Smart TV Vision AI 2026",
