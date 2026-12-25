@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T20:22:31+00:00",
+ "generatedAt": "2026-12-25T20:30:42+00:00",
  "offers": [
+  {
+   "asin": "B09MDGKCWF",
+   "title": "GLORIOUS GPBT Keycaps Profilo Cherry (Celestial Fire) - US QWERTY",
+   "url": "https://www.amazon.it/dp/B09MDGKCWF?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 9.31,
+   "discountPct": 13,
+   "publishedAt": "2026-12-25T20:27:17.626Z",
+   "checkedAt": "2026-12-25T20:27:17.626Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-25",
+   "image": "img/B09MDGKCWF.jpg"
+  },
   {
    "asin": "B01CU11IAW",
    "title": "Mars Gaming MPZE750, Alimentatore Modulare per PC 750W, 80Plus Silver, Bianco",
