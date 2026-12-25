@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:30:42+00:00",
+ "generatedAt": "2026-12-25T20:34:53+00:00",
  "offers": [
   {
    "asin": "B09MDGKCWF",
@@ -97,10 +97,10 @@
    "url": "https://www.amazon.it/dp/B0GXWBMC8T?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 433,
+   "saving": 432,
    "discountPct": 22,
    "publishedAt": "2026-12-25T17:15:17.636Z",
-   "checkedAt": "2026-12-25T17:15:17.636Z",
+   "checkedAt": "2026-12-25T20:33:33.366Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -205,10 +205,10 @@
    "url": "https://www.amazon.it/dp/B0HJW8X5W3?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 111,
+   "saving": 110,
    "discountPct": 50,
    "publishedAt": "2026-12-25T11:49:21.542Z",
-   "checkedAt": "2026-12-25T11:49:21.542Z",
+   "checkedAt": "2026-12-25T20:31:48.402Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -223,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30+avg90",
-   "saving": 71,
+   "saving": 70,
    "discountPct": 66,
    "publishedAt": "2026-12-25T10:23:04.832Z",
-   "checkedAt": "2026-12-25T10:23:04.832Z",
+   "checkedAt": "2026-12-25T20:30:45.297Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -280,7 +280,7 @@
    "saving": 37,
    "discountPct": 38,
    "publishedAt": "2026-12-25T09:36:47.129Z",
-   "checkedAt": "2026-12-25T09:36:47.129Z",
+   "checkedAt": "2026-12-25T20:32:34.887Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -349,10 +349,10 @@
    "url": "https://www.amazon.it/dp/B0H26V48FQ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 173,
+   "saving": 172,
    "discountPct": 22,
    "publishedAt": "2026-12-25T04:18:53.768Z",
-   "checkedAt": "2026-12-25T04:18:53.768Z",
+   "checkedAt": "2026-12-25T20:34:29.917Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
