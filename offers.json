@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:39:56+00:00",
+ "generatedAt": "2026-12-25T16:17:33+00:00",
  "offers": [
   {
    "asin": "B00TQEX8BO",
@@ -1627,10 +1627,10 @@
    "url": "https://www.amazon.it/dp/B0HJGHY593?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 112,
-   "discountPct": 53,
+   "saving": 110,
+   "discountPct": 52,
    "publishedAt": "2026-12-22T09:57:20.477Z",
-   "checkedAt": "2026-12-24T16:16:22.597Z",
+   "checkedAt": "2026-12-25T16:17:01.528Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -2833,10 +2833,10 @@
    "url": "https://www.amazon.it/dp/B0HM35C1RB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 163,
+   "saving": 160,
    "discountPct": 10,
    "publishedAt": "2026-12-17T13:53:05.993Z",
-   "checkedAt": "2026-12-24T15:52:00.723Z",
+   "checkedAt": "2026-12-25T16:15:18.063Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -3571,10 +3571,10 @@
    "url": "https://www.amazon.it/dp/B0GXLCJZWB?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 30,
+   "saving": 29,
    "discountPct": 10,
    "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-24T16:15:28.588Z",
+   "checkedAt": "2026-12-25T16:16:05.444Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
