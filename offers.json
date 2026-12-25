@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T08:54:42+00:00",
+ "generatedAt": "2026-12-25T08:58:48+00:00",
  "offers": [
+  {
+   "asin": "B0CC2XKNZQ",
+   "title": "Wacom One Small, Tavoletta grafica, incl. penna senza batteria",
+   "url": "https://www.amazon.it/dp/B0CC2XKNZQ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 23,
+   "discountPct": 25,
+   "publishedAt": "2026-12-25T08:57:46.893Z",
+   "checkedAt": "2026-12-25T08:57:46.893Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-25",
+   "image": "img/B0CC2XKNZQ.jpg"
+  },
   {
    "asin": "B0BHJFWB6L",
    "title": "Tommy Hilfiger Jewelry Anello da Uomo in Acciaio Inossidabile",
