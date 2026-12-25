@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T19:24:41+00:00",
+ "generatedAt": "2026-12-25T19:45:23+00:00",
  "offers": [
+  {
+   "asin": "B01CU11IAW",
+   "title": "Mars Gaming MPZE750, Alimentatore Modulare per PC 750W, 80Plus Silver, Bianco",
+   "url": "https://www.amazon.it/dp/B01CU11IAW?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 17,
+   "publishedAt": "2026-12-25T19:43:17.307Z",
+   "checkedAt": "2026-12-25T19:43:17.307Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-25",
+   "image": "img/B01CU11IAW.jpg"
+  },
   {
    "asin": "B0DM1Y6JDB",
    "title": "American Tourister Upventure - Backpack per laptop 15,6 pollici, 44 cm, 26,5 L, verde (foresta scura)",
