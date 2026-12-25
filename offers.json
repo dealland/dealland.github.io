@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:02:31+00:00",
+ "generatedAt": "2026-12-25T12:19:06+00:00",
  "offers": [
   {
    "asin": "B0HJW8X5W3",
@@ -442,7 +442,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-24T13:08:29.045Z",
+   "checkedAt": "2026-12-25T12:18:00.984Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1699,10 +1699,10 @@
    "url": "https://www.amazon.it/dp/B0F66TFJY3?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 15,
-   "discountPct": 18,
+   "saving": 14,
+   "discountPct": 17,
    "publishedAt": "2026-12-21T17:52:00.636Z",
-   "checkedAt": "2026-12-24T12:51:00.629Z",
+   "checkedAt": "2026-12-25T12:17:10.946Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1789,10 +1789,10 @@
    "url": "https://www.amazon.it/dp/B0DCHD7CWP?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 37,
-   "discountPct": 20,
+   "saving": 35,
+   "discountPct": 19,
    "publishedAt": "2026-12-21T15:53:07.929Z",
-   "checkedAt": "2026-12-24T13:15:31.268Z",
+   "checkedAt": "2026-12-25T12:18:56.218Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2790,42 +2790,6 @@
    "photo": "stock",
    "photoDay": "2026-12-17",
    "image": "img/B0HM35C1RB.jpg"
-  },
-  {
-   "asin": "B0F671CKSW",
-   "title": "Insta360 Flow 2 Grigio - Stabilizzatore Gimbal per iPhone/Android",
-   "url": "https://www.amazon.it/dp/B0F671CKSW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 17,
-   "publishedAt": "2026-12-17T11:37:33.098Z",
-   "checkedAt": "2026-12-24T12:36:20.458Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0F671CKSW.jpg"
-  },
-  {
-   "asin": "B0D3WLV9Q1",
-   "title": "Insta360 GO 3S Nero Notte 128GB - Cam 4K per vlog, action cam magnetica",
-   "url": "https://www.amazon.it/dp/B0D3WLV9Q1?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 38,
-   "discountPct": 13,
-   "publishedAt": "2026-12-17T11:36:35.918Z",
-   "checkedAt": "2026-12-24T12:35:20.060Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0D3WLV9Q1.jpg"
   },
   {
    "asin": "B0HL96DTLD",
