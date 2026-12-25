@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:16:21+00:00",
+ "generatedAt": "2026-12-25T11:20:30+00:00",
  "offers": [
   {
    "asin": "B0HPT2ZYW9",
@@ -853,10 +853,10 @@
    "url": "https://www.amazon.it/dp/B0CVBFPWF8?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 4.39,
+   "saving": 4.34,
    "discountPct": 13,
    "publishedAt": "2026-12-23T15:12:23.743Z",
-   "checkedAt": "2026-12-24T12:20:00.726Z",
+   "checkedAt": "2026-12-25T11:19:09.400Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -874,7 +874,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-24T12:19:02.649Z",
+   "checkedAt": "2026-12-25T11:18:12.805Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -889,10 +889,10 @@
    "url": "https://www.amazon.it/dp/B0FBH7YK3Y?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.25,
+   "saving": 4.23,
    "discountPct": 13,
    "publishedAt": "2026-12-23T14:27:59.609Z",
-   "checkedAt": "2026-12-24T12:18:12.654Z",
+   "checkedAt": "2026-12-25T11:17:15.113Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1970,9 +1970,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 21,
-   "discountPct": 30,
+   "discountPct": 29,
    "publishedAt": "2026-12-21T08:18:28.750Z",
-   "checkedAt": "2026-12-24T12:21:04.563Z",
+   "checkedAt": "2026-12-25T11:20:01.308Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
