@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-25T09:24:01+00:00",
+ "generatedAt": "2026-12-25T09:40:48+00:00",
  "offers": [
+  {
+   "asin": "B0F4NDNM5L",
+   "title": "GAMEMAX GM 700B Alimentatore PC 700W Full Modular, 80Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, Ventola 140mm Condensatori di alta qualità, 7 funzioni di protezione, 5 anni di garanzia",
+   "url": "https://www.amazon.it/dp/B0F4NDNM5L?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 27,
+   "publishedAt": "2026-12-25T09:37:52.071Z",
+   "checkedAt": "2026-12-25T09:37:52.071Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-25",
+   "image": "img/B0F4NDNM5L.jpg"
+  },
+  {
+   "asin": "B0FB53VPBY",
+   "title": "THE NORTH FACE CLYFFE DAYPACK Zaino sportivo",
+   "url": "https://www.amazon.it/dp/B0FB53VPBY?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 37,
+   "discountPct": 38,
+   "publishedAt": "2026-12-25T09:36:47.129Z",
+   "checkedAt": "2026-12-25T09:36:47.129Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-25",
+   "image": "img/B0FB53VPBY.jpg"
+  },
   {
    "asin": "B0CC2XKNZQ",
    "title": "Wacom One Small, Tavoletta grafica, incl. penna senza batteria",
