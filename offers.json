@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:20:30+00:00",
+ "generatedAt": "2026-12-25T00:24:33+00:00",
  "offers": [
   {
    "asin": "B0FGYDGJ3H",
@@ -1900,7 +1900,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-21T10:34:57.565Z",
-   "checkedAt": "2026-12-24T01:18:17.375Z",
+   "checkedAt": "2026-12-25T00:22:25.692Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch 2"
@@ -2952,24 +2952,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0FJFXT7TZ.jpg"
-  },
-  {
-   "asin": "B076GT6XJ9",
-   "title": "HyperX Cloud Alpha, Cuffie Gaming Cablate, Jack 3,5 mm, Nero/Rosso",
-   "url": "https://www.amazon.it/dp/B076GT6XJ9?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 19,
-   "publishedAt": "2026-12-16T20:13:07.733Z",
-   "checkedAt": "2026-12-24T01:17:11.916Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 4"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B076GT6XJ9.jpg"
   },
   {
    "asin": "B0DM6CD8NG",
