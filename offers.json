@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T05:16:02+00:00",
+ "generatedAt": "2026-12-25T05:20:12+00:00",
  "offers": [
   {
    "asin": "B0FS7JG7WM",
@@ -1712,24 +1712,6 @@
    "image": "img/B0H4HCWZVX.jpg"
   },
   {
-   "asin": "B0CG6LLQX3",
-   "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Navy",
-   "url": "https://www.amazon.it/dp/B0CG6LLQX3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 37,
-   "discountPct": 20,
-   "publishedAt": "2026-12-21T16:00:40.269Z",
-   "checkedAt": "2026-12-24T06:16:17.073Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0CG6LLQX3.jpg"
-  },
-  {
    "asin": "B0DCHD7CWP",
    "title": "GLORIOUS GMMK 3 Pro 75% Tastiera Meccanica - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DCHD7CWP?tag=dealland02-21",
@@ -2563,10 +2545,10 @@
    "url": "https://www.amazon.it/dp/B0DF2QL2GK?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 26,
-   "discountPct": 15,
+   "saving": 25,
+   "discountPct": 14,
    "publishedAt": "2026-12-18T05:19:44.356Z",
-   "checkedAt": "2026-12-24T05:35:28.553Z",
+   "checkedAt": "2026-12-25T05:16:03.077Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2635,10 +2617,10 @@
    "url": "https://www.amazon.it/dp/B08P24Q1TD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.36,
+   "saving": 6.24,
    "discountPct": 11,
    "publishedAt": "2026-12-17T18:39:29.626Z",
-   "checkedAt": "2026-12-24T06:18:11.112Z",
+   "checkedAt": "2026-12-25T05:19:47.474Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2652,11 +2634,11 @@
    "title": "Marvel's Wolverine PS5",
    "url": "https://www.amazon.it/dp/B0H3C3HWKD?tag=dealland02-21",
    "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 6.51,
-   "discountPct": 14,
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 32,
    "publishedAt": "2026-12-17T18:23:38.929Z",
-   "checkedAt": "2026-12-24T06:17:13.472Z",
+   "checkedAt": "2026-12-25T05:18:46.003Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -3193,10 +3175,10 @@
    "url": "https://www.amazon.it/dp/B0F74W8T7X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 55,
+   "saving": 54,
    "discountPct": 13,
    "publishedAt": "2026-12-16T10:12:25.573Z",
-   "checkedAt": "2026-12-24T06:15:28.771Z",
+   "checkedAt": "2026-12-25T05:16:53.529Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
