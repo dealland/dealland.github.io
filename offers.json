@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T10:22:22+00:00",
+ "generatedAt": "2026-12-25T10:26:34+00:00",
  "offers": [
+  {
+   "asin": "B0HPT2ZYW9",
+   "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
+   "url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30+avg90",
+   "saving": 71,
+   "discountPct": 66,
+   "publishedAt": "2026-12-25T10:23:04.832Z",
+   "checkedAt": "2026-12-25T10:23:04.832Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-20",
+   "image": "img/B0HPT2ZYW9.jpg"
+  },
   {
    "asin": "B0FVZHSVJT",
    "title": "SANDISK Crayola Unità flash USB-C 128 GB (fino a 300 MB/s, USB Type-C, USB 3.2 Gen 1, l'app SANDISK Memory Zone, per smartphone, tablet e computer USB-C da condividere) Cerulean Blue",
@@ -2196,24 +2214,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-20",
    "image": "img/B0GH9CYX4K.jpg"
-  },
-  {
-   "asin": "B0HPT2ZYW9",
-   "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
-   "url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30+avg90",
-   "saving": 69,
-   "discountPct": 63,
-   "publishedAt": "2026-12-20T10:52:13.551Z",
-   "checkedAt": "2026-12-24T12:00:58.284Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B0HPT2ZYW9.jpg"
   },
   {
    "asin": "B0GQDDL8D7",
