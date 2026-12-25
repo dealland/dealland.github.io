@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T14:33:01+00:00",
+ "generatedAt": "2026-12-25T15:15:02+00:00",
  "offers": [
+  {
+   "asin": "B0CVBD37D9",
+   "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
+   "url": "https://www.amazon.it/dp/B0CVBD37D9?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 43,
+   "discountPct": 25,
+   "publishedAt": "2026-12-25T15:11:17.625Z",
+   "checkedAt": "2026-12-25T15:11:17.625Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-25",
+   "image": "img/B0CVBD37D9.jpg"
+  },
   {
    "asin": "B0CFQ7ZHBL",
    "title": "Nintendo Switch Online + Expansion Pack (Individual Membership) - Standard | Nintendo Switch - Codice download",
