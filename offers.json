@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:03:57+00:00",
+ "generatedAt": "2026-12-25T14:16:21+00:00",
  "offers": [
   {
    "asin": "B0CFQ7ZHBL",
@@ -3085,10 +3085,10 @@
    "url": "https://www.amazon.it/dp/B0C6TRPB66?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.19,
+   "saving": 6.11,
    "discountPct": 12,
    "publishedAt": "2026-12-16T12:31:13.888Z",
-   "checkedAt": "2026-12-24T14:19:33.426Z",
+   "checkedAt": "2026-12-25T14:16:06.666Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -3499,10 +3499,10 @@
    "url": "https://www.amazon.it/dp/B0FMGSJN6H?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.84,
+   "saving": 9.6,
    "discountPct": 12,
    "publishedAt": "2026-12-07T07:46:46.328Z",
-   "checkedAt": "2026-12-24T14:18:40.900Z",
+   "checkedAt": "2026-12-25T14:15:17.404Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
