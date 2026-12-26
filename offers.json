@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:49:09+00:00",
+ "generatedAt": "2026-12-26T19:18:01+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -1316,42 +1316,6 @@
    "image": "img/B0DM6CD8NG.jpg"
   },
   {
-   "asin": "B0B155Q95X",
-   "title": "Fossil Orologio Raquel per donna, Movimento al quarzo a tre lancette con cinturino in acciaio inossidabile",
-   "url": "https://www.amazon.it/dp/B0B155Q95X?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 11,
-   "publishedAt": "2026-12-16T17:22:56.460Z",
-   "checkedAt": "2026-12-25T19:22:02.915Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0B155Q95X.jpg"
-  },
-  {
-   "asin": "B0GZL6KZ7J",
-   "title": "Samsung Smart TV 50\" UE50U8090HUXZT Crystal UHD 4K, 2026",
-   "url": "https://www.amazon.it/dp/B0GZL6KZ7J?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 48,
-   "discountPct": 14,
-   "publishedAt": "2026-12-16T14:32:27.842Z",
-   "checkedAt": "2026-12-25T19:20:03.270Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GZL6KZ7J.jpg"
-  },
-  {
    "asin": "B0DFYGDF2M",
    "title": "SanDisk Ultra Dual Drive Go 1TB Unità Flash (pendrive USB Type-C, per Android Smartphone, Tablet, Mac e Computer, fino a 400 MB/s, con connettori USB reversibili di Tipo C e Tipo A) Navagio Bay",
    "url": "https://www.amazon.it/dp/B0DFYGDF2M?tag=dealland02-21",
@@ -1386,24 +1350,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B09BZBR45Y.jpg"
-  },
-  {
-   "asin": "B0H5X7KKVH",
-   "title": "ASUS All-in-One VM670GA#B0H5X7KKVH display 27\" FHD, processore AMD Ryzen™AI 5 430, RAM 16GB, 512GB SSD, Win 11 Home, Tastiera e Mouse inclusi, Bianco",
-   "url": "https://www.amazon.it/dp/B0H5X7KKVH?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 328,
-   "discountPct": 29,
-   "publishedAt": "2026-12-06T18:01:48.221Z",
-   "checkedAt": "2026-12-25T19:21:06.826Z",
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H5X7KKVH.jpg"
   }
  ]
 }
