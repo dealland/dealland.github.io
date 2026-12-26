@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:16:11+00:00",
+ "generatedAt": "2026-12-26T20:20:24+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -200,24 +200,6 @@
    "image": "img/B0DBVGVVRL.jpg"
   },
   {
-   "asin": "B0GXWBMC8T",
-   "title": "Samsung 77\" QE77S83HAEXZT OLED 4K AI Football Mode Smart TV Vision AI 2026",
-   "url": "https://www.amazon.it/dp/B0GXWBMC8T?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 432,
-   "discountPct": 22,
-   "publishedAt": "2026-12-25T17:15:17.636Z",
-   "checkedAt": "2026-12-25T20:33:33.366Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0GXWBMC8T.jpg"
-  },
-  {
    "asin": "B00TQEX8BO",
    "title": "TP-Link TL-WR802N Nano Router Wi-Fi N300Mbps Portatile",
    "url": "https://www.amazon.it/dp/B00TQEX8BO?tag=dealland02-21",
@@ -234,24 +216,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-25",
    "image": "img/B00TQEX8BO.jpg"
-  },
-  {
-   "asin": "B0CVBD37D9",
-   "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
-   "url": "https://www.amazon.it/dp/B0CVBD37D9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 43,
-   "discountPct": 25,
-   "publishedAt": "2026-12-25T15:11:17.625Z",
-   "checkedAt": "2026-12-25T20:35:19.360Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-25",
-   "image": "img/B0CVBD37D9.jpg"
   },
   {
    "asin": "B0CFQ7ZHBL",
@@ -272,42 +236,6 @@
    "image": "img/B0CFQ7ZHBL.jpg"
   },
   {
-   "asin": "B0HJW8X5W3",
-   "title": "DMOAO Tablet Android 17 10 Pollici con 30 GB RAM, Gemini AI, Widevine L1",
-   "url": "https://www.amazon.it/dp/B0HJW8X5W3?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 110,
-   "discountPct": 50,
-   "publishedAt": "2026-12-25T11:49:21.542Z",
-   "checkedAt": "2026-12-25T20:31:48.402Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-25",
-   "image": "img/B0HJW8X5W3.jpg"
-  },
-  {
-   "asin": "B0FVZHSVJT",
-   "title": "SANDISK Crayola Unità flash USB-C 128 GB (fino a 300 MB/s, USB Type-C, USB 3.2 Gen 1, l'app SANDISK Memory Zone, per smartphone, tablet e computer USB-C da condividere) Cerulean Blue",
-   "url": "https://www.amazon.it/dp/B0FVZHSVJT?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 31,
-   "publishedAt": "2026-12-25T10:20:07.942Z",
-   "checkedAt": "2026-12-25T20:36:13.621Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-25",
-   "image": "img/B0FVZHSVJT.jpg"
-  },
-  {
    "asin": "B0F4NDNM5L",
    "title": "GAMEMAX GM 700B Alimentatore PC 700W Full Modular, 80Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, Ventola 140mm Condensatori di alta qualità, 7 funzioni di protezione, 5 anni di garanzia",
    "url": "https://www.amazon.it/dp/B0F4NDNM5L?tag=dealland02-21",
@@ -324,24 +252,6 @@
    "photo": "stock",
    "photoDay": "2026-12-25",
    "image": "img/B0F4NDNM5L.jpg"
-  },
-  {
-   "asin": "B0FB53VPBY",
-   "title": "THE NORTH FACE CLYFFE DAYPACK Zaino sportivo",
-   "url": "https://www.amazon.it/dp/B0FB53VPBY?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 37,
-   "discountPct": 38,
-   "publishedAt": "2026-12-25T09:36:47.129Z",
-   "checkedAt": "2026-12-25T20:32:34.887Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-25",
-   "image": "img/B0FB53VPBY.jpg"
   },
   {
    "asin": "B0F1QNFXVN",
