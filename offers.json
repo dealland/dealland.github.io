@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:16:21+00:00",
+ "generatedAt": "2026-12-26T23:20:28+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -712,7 +712,7 @@
    "saving": 130,
    "discountPct": 17,
    "publishedAt": "2026-12-21T12:44:38.242Z",
-   "checkedAt": "2026-12-26T03:15:53.166Z",
+   "checkedAt": "2026-12-26T23:18:18.677Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -730,7 +730,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-26T01:19:55.149Z",
+   "checkedAt": "2026-12-26T23:17:27.155Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -738,24 +738,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-21",
    "image": "img/B0FHQKC7Q9.jpg"
-  },
-  {
-   "asin": "B0HLMFTZ5S",
-   "title": "The Legend of Zelda: Ocarina of Time Standard | Nintendo Switch 2 - Codice download",
-   "url": "https://www.amazon.it/dp/B0HLMFTZ5S?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 12,
-   "discountPct": 20,
-   "publishedAt": "2026-12-21T10:34:57.565Z",
-   "checkedAt": "2026-12-26T01:18:56.161Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch 2"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B0HLMFTZ5S.jpg"
   },
   {
    "asin": "B0DCHKHZNS",
@@ -802,7 +784,7 @@
    "saving": 23,
    "discountPct": 15,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-26T04:17:48.485Z",
+   "checkedAt": "2026-12-26T23:20:10.679Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -838,7 +820,7 @@
    "saving": 31,
    "discountPct": 14,
    "publishedAt": "2026-12-17T17:26:53.422Z",
-   "checkedAt": "2026-12-26T03:18:46.257Z",
+   "checkedAt": "2026-12-26T23:19:10.668Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
