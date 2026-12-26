@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-26T01:21:41+00:00",
+ "generatedAt": "2026-12-26T01:25:59+00:00",
  "offers": [
+  {
+   "asin": "B0H49GX54W",
+   "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
+   "url": "https://www.amazon.it/dp/B0H49GX54W?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 94,
+   "discountPct": 27,
+   "publishedAt": "2026-12-26T01:22:29.697Z",
+   "checkedAt": "2026-12-26T01:22:29.697Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-16",
+   "image": "img/B0H49GX54W.jpg"
+  },
   {
    "asin": "B09MDGKCWF",
    "title": "GLORIOUS GPBT Keycaps Profilo Cherry (Celestial Fire) - US QWERTY",
@@ -3026,24 +3044,6 @@
    "image": "img/B0GQM1RCYY.jpg"
   },
   {
-   "asin": "B0H49GX54W",
-   "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
-   "url": "https://www.amazon.it/dp/B0H49GX54W?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 51,
-   "discountPct": 15,
-   "publishedAt": "2026-12-10T12:49:25.508Z",
-   "checkedAt": "2026-12-25T01:18:16.924Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Audio e Hi-Fi"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H49GX54W.jpg"
-  },
-  {
    "asin": "B0DF7HZ6SJ",
    "title": "OtterBox Cover Symmetry Clear MagSafe per iPhone 16, Blu",
    "url": "https://www.amazon.it/dp/B0DF7HZ6SJ?tag=dealland02-21",
@@ -3114,24 +3114,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0F9KDG3GG.jpg"
-  },
-  {
-   "asin": "B0C2C8YG8B",
-   "title": "Insta360 X3 - Videocamera 360, sensore da 1/2\", 360° 5.7K",
-   "url": "https://www.amazon.it/dp/B0C2C8YG8B?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 50,
-   "discountPct": 18,
-   "publishedAt": "2026-12-07T08:57:16.386Z",
-   "checkedAt": "2026-12-25T01:17:25.792Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0C2C8YG8B.jpg"
   },
   {
    "asin": "B0FMGSJN6H",
