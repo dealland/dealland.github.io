@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T15:18:03+00:00",
+ "generatedAt": "2026-12-26T15:22:11+00:00",
  "offers": [
   {
    "asin": "B0HN1SMCKM",
@@ -244,7 +244,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-25T15:22:26.516Z",
-   "checkedAt": "2026-12-25T15:22:26.516Z",
+   "checkedAt": "2026-12-26T15:20:02.534Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -460,7 +460,7 @@
    "saving": 10,
    "discountPct": 15,
    "publishedAt": "2026-12-24T15:45:30.409Z",
-   "checkedAt": "2026-12-25T15:21:23.357Z",
+   "checkedAt": "2026-12-26T15:19:15.264Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -478,7 +478,7 @@
    "saving": 4.78,
    "discountPct": 19,
    "publishedAt": "2026-12-24T15:30:31.980Z",
-   "checkedAt": "2026-12-25T15:20:28.538Z",
+   "checkedAt": "2026-12-26T15:18:10.249Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -640,7 +640,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-25T15:38:47.593Z",
+   "checkedAt": "2026-12-26T15:20:50.245Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1512,24 +1512,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0DJ336HC8.jpg"
-  },
-  {
-   "asin": "B0HM35C1RB",
-   "title": "vivo X500 Pro Max Smartphone 5G 12 GB + 512 GB Dual SIM Android 17",
-   "url": "https://www.amazon.it/dp/B0HM35C1RB?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 160,
-   "discountPct": 10,
-   "publishedAt": "2026-12-17T13:53:05.993Z",
-   "checkedAt": "2026-12-25T16:15:18.063Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0HM35C1RB.jpg"
   },
   {
    "asin": "B0HL96DTLD",
