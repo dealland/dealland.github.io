@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-26T13:22:30+00:00",
+ "generatedAt": "2026-12-26T13:26:35+00:00",
  "offers": [
+  {
+   "asin": "B0GFS7SZ6M",
+   "title": "KOORUI 27 Pollici Gaming Monitor 240Hz GTG 1ms Fast IPS HDR 400, G2711X",
+   "url": "https://www.amazon.it/dp/B0GFS7SZ6M?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 50,
+   "discountPct": 29,
+   "publishedAt": "2026-12-26T13:24:07.225Z",
+   "checkedAt": "2026-12-26T13:24:07.225Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-26",
+   "image": "img/B0GFS7SZ6M.jpg"
+  },
   {
    "asin": "B09MWLJFFX",
    "title": "OtterBox Cover Defender per iPad mini (A17 Pro) 7a/6a Generazione, Nero",
