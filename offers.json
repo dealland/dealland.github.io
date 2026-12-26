@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:19:23+00:00",
+ "generatedAt": "2026-12-26T10:23:56+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -1046,24 +1046,6 @@
    "image": "img/B0HM7FKNY2.jpg"
   },
   {
-   "asin": "B0CMWJSQMB",
-   "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
-   "url": "https://www.amazon.it/dp/B0CMWJSQMB?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 20,
-   "discountPct": 24,
-   "publishedAt": "2026-12-23T10:54:59.671Z",
-   "checkedAt": "2026-12-25T11:00:44.644Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0CMWJSQMB.jpg"
-  },
-  {
    "asin": "B0HC3G4JJD",
    "title": "Samsung Galaxy S26 FE, 256GB, Pistachio [Versione Italiana]",
    "url": "https://www.amazon.it/dp/B0HC3G4JJD?tag=dealland02-21",
@@ -1162,7 +1144,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-23T07:44:19.668Z",
-   "checkedAt": "2026-12-25T10:37:17.168Z",
+   "checkedAt": "2026-12-26T10:20:17.500Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1422,24 +1404,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GZLFC5ZL.jpg"
-  },
-  {
-   "asin": "B00CBNXWSQ",
-   "title": "DIGITUS Armadio di rete 19 pollici 7 U - non montato - montaggio a parete - profondità 400 mm - carico massimo 60 kg - porta in vetro - grigio",
-   "url": "https://www.amazon.it/dp/B00CBNXWSQ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 26,
-   "discountPct": 34,
-   "publishedAt": "2026-12-21T18:43:14.867Z",
-   "checkedAt": "2026-12-25T11:16:19.387Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B00CBNXWSQ.jpg"
   },
   {
    "asin": "B0F66TFJY3",
@@ -1926,24 +1890,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-17",
    "image": "img/B0DJ336HC8.jpg"
-  },
-  {
-   "asin": "B0CPNY59RJ",
-   "title": "Skullcandy Crusher ANC 2 Cuffie Wireless Over-Ear con Bluetooth, Bassi Multisensoriali, Cancellazione Attiva del Rumore, 60 Ore di Autonomia - Bianco",
-   "url": "https://www.amazon.it/dp/B0CPNY59RJ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 21,
-   "discountPct": 13,
-   "publishedAt": "2026-12-17T15:54:30.381Z",
-   "checkedAt": "2026-12-25T11:15:17.813Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0CPNY59RJ.jpg"
   },
   {
    "asin": "B0HM35C1RB",
