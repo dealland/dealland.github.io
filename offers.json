@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:07:36+00:00",
+ "generatedAt": "2026-12-26T18:15:52+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -1242,24 +1242,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-19",
    "image": "img/B0GQDDL8D7.jpg"
-  },
-  {
-   "asin": "B01L1IIF1A",
-   "title": "Sennheiser Cuffie posteriori chiuse HD 569 - nere",
-   "url": "https://www.amazon.it/dp/B01L1IIF1A?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 39,
-   "discountPct": 28,
-   "publishedAt": "2026-12-19T17:17:21.569Z",
-   "checkedAt": "2026-12-25T18:18:58.922Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-19",
-   "image": "img/B01L1IIF1A.jpg"
   },
   {
    "asin": "B0H292R8ZZ",
