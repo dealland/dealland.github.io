@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-26T09:24:58+00:00",
+ "generatedAt": "2026-12-26T09:41:43+00:00",
  "offers": [
+  {
+   "asin": "B09MWLJFFX",
+   "title": "OtterBox Cover Defender per iPad mini (A17 Pro) 7a/6a Generazione, Nero",
+   "url": "https://www.amazon.it/dp/B09MWLJFFX?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 6.8,
+   "discountPct": 13,
+   "publishedAt": "2026-12-26T09:38:04.727Z",
+   "checkedAt": "2026-12-26T09:38:04.727Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-26",
+   "image": "img/B09MWLJFFX.jpg"
+  },
   {
    "asin": "B0GPNT35B4",
    "title": "ASUS ROG STRIX OLED XG32UQDMS, Monitor Gaming da 31,5\" 4K QD-OLED, Nero",
