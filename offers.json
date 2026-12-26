@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:23:41+00:00",
+ "generatedAt": "2026-12-26T06:18:15+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -774,24 +774,6 @@
    "photo": "stock",
    "photoDay": "2026-12-24",
    "image": "img/B0HQ6CZQ2D.jpg"
-  },
-  {
-   "asin": "B07YQ9C7CM",
-   "title": "Mean Well HDR-100-24N - Alimentatore di rete per guida DIN-Rail, 24 V/DC, 4,2 A, 100,8 W, 1 x",
-   "url": "https://www.amazon.it/dp/B07YQ9C7CM?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 4.66,
-   "discountPct": 15,
-   "publishedAt": "2026-12-24T06:52:28.046Z",
-   "checkedAt": "2026-12-25T06:16:04.474Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-24",
-   "image": "img/B07YQ9C7CM.jpg"
   },
   {
    "asin": "B0GP1TCQYP",
@@ -1676,24 +1658,6 @@
    "image": "img/B0GXLP2TKQ.jpg"
   },
   {
-   "asin": "B0H4HCWZVX",
-   "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Sky Blue, Batteria da 8340 mAh",
-   "url": "https://www.amazon.it/dp/B0H4HCWZVX?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 53,
-   "discountPct": 13,
-   "publishedAt": "2026-12-21T16:44:29.145Z",
-   "checkedAt": "2026-12-25T06:18:49.946Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0H4HCWZVX.jpg"
-  },
-  {
    "asin": "B0DCHD7CWP",
    "title": "GLORIOUS GMMK 3 Pro 75% Tastiera Meccanica - US QWERTY",
    "url": "https://www.amazon.it/dp/B0DCHD7CWP?tag=dealland02-21",
@@ -2322,24 +2286,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-17",
    "image": "img/B0GHRK2RTC.jpg"
-  },
-  {
-   "asin": "B0FBH27WGW",
-   "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0FBH27WGW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 13,
-   "publishedAt": "2026-12-17T15:10:35.478Z",
-   "checkedAt": "2026-12-25T06:18:03.011Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-17",
-   "image": "img/B0FBH27WGW.jpg"
   },
   {
    "asin": "B0HM35C1RB",
