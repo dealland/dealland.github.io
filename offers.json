@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:20:02+00:00",
+ "generatedAt": "2026-12-26T18:24:01+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -370,7 +370,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2026-12-25T19:17:17.836Z",
+   "checkedAt": "2026-12-26T18:20:57.894Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -1226,24 +1226,6 @@
    "image": "img/B0DB9Y81C1.jpg"
   },
   {
-   "asin": "B0H62NRX69",
-   "title": "Google Pixel 11 - Smartphone Android sbloccato - Verde pistacchio, 256GB",
-   "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 158,
-   "discountPct": 20,
-   "publishedAt": "2026-12-18T11:30:49.502Z",
-   "checkedAt": "2026-12-25T19:15:18.267Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0H62NRX69.jpg"
-  },
-  {
    "asin": "B0GH5QMCJG",
    "title": "UGREEN Nexode Air 65W Caricatore USB C Ricarica Rapida 2 Porte AVS",
    "url": "https://www.amazon.it/dp/B0GH5QMCJG?tag=dealland02-21",
@@ -1386,24 +1368,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B09BZBR45Y.jpg"
-  },
-  {
-   "asin": "B0FV3VX75R",
-   "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Beige",
-   "url": "https://www.amazon.it/dp/B0FV3VX75R?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 9.71,
-   "discountPct": 14,
-   "publishedAt": "2026-12-12T12:21:14.113Z",
-   "checkedAt": "2026-12-25T19:18:16.486Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FV3VX75R.jpg"
   },
   {
    "asin": "B0H5X7KKVH",
