@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-26T06:26:31+00:00",
+ "generatedAt": "2026-12-26T06:55:22+00:00",
  "offers": [
+  {
+   "asin": "B0FJ2H25ZN",
+   "title": "Baseus Docking Station Supporto per Laptop, 12 in 1 HUB Triplo Display 4K HDMI/DP, Dati Veloci USB A/C 10 Gbps, PD 100W, Ethernet, TF/SD, Docking Station USB C con Supporto per Windows",
+   "url": "https://www.amazon.it/dp/B0FJ2H25ZN?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 16,
+   "discountPct": 16,
+   "publishedAt": "2026-12-26T06:54:05.495Z",
+   "checkedAt": "2026-12-26T06:54:05.495Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-26",
+   "image": "img/B0FJ2H25ZN.jpg"
+  },
   {
    "asin": "B0H49GX54W",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
