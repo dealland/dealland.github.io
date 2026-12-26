@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T03:18:01+00:00",
+ "generatedAt": "2026-12-26T03:22:17+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -1550,24 +1550,6 @@
    "image": "img/B0GQZQ9NZ4.jpg"
   },
   {
-   "asin": "B0GZ3NDJ5M",
-   "title": "Eastpak Out of Office Zaino 27L (44 x 29,5 x 22 cm), scomparto laptop 13–15”, zaino scuola e lavoro resistente e idrorepellente con spallacci imbottiti - PEBBLE GREY",
-   "url": "https://www.amazon.it/dp/B0GZ3NDJ5M?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 7.99,
-   "discountPct": 15,
-   "publishedAt": "2026-12-22T11:41:15.786Z",
-   "checkedAt": "2026-12-25T03:18:11.895Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B0GZ3NDJ5M.jpg"
-  },
-  {
    "asin": "B0DNDSP6ML",
    "title": "N4 Neo Mini PC Ryzen 7 6800H 24GB LPDDR5X 512GB SSD Radeon 680M",
    "url": "https://www.amazon.it/dp/B0DNDSP6ML?tag=dealland02-21",
@@ -1800,24 +1782,6 @@
    "photo": "stock",
    "photoDay": "2026-12-21",
    "image": "img/B0HK87PDH7.jpg"
-  },
-  {
-   "asin": "B0GLSPPZJ4",
-   "title": "Marshall Cuffie sovraurali wireless Milton ANC con cancellazione attiva del rumore adattiva e fino a 80 ore di riproduzione, Nero",
-   "url": "https://www.amazon.it/dp/B0GLSPPZJ4?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 22,
-   "discountPct": 12,
-   "publishedAt": "2026-12-21T14:14:54.149Z",
-   "checkedAt": "2026-12-25T03:17:10.650Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GLSPPZJ4.jpg"
   },
   {
    "asin": "B0HMCJ587H",
@@ -2144,24 +2108,6 @@
    "image": "img/B01L1IIF1A.jpg"
   },
   {
-   "asin": "B0GTQWMVJF",
-   "title": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Verde",
-   "url": "https://www.amazon.it/dp/B0GTQWMVJF?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 18,
-   "publishedAt": "2026-12-19T09:14:22.639Z",
-   "checkedAt": "2026-12-25T03:16:06.792Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GTQWMVJF.jpg"
-  },
-  {
    "asin": "B0F2LCBKVN",
    "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Rosa floreale - Edizione limitata",
    "url": "https://www.amazon.it/dp/B0F2LCBKVN?tag=dealland02-21",
@@ -2458,7 +2404,7 @@
    "saving": 31,
    "discountPct": 14,
    "publishedAt": "2026-12-17T17:26:53.422Z",
-   "checkedAt": "2026-12-25T03:15:16.704Z",
+   "checkedAt": "2026-12-26T03:18:46.257Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
