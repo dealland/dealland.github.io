@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:18:01+00:00",
+ "generatedAt": "2026-12-26T19:22:13+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -162,24 +162,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-25",
    "image": "img/B09MDGKCWF.jpg"
-  },
-  {
-   "asin": "B01CU11IAW",
-   "title": "Mars Gaming MPZE750, Alimentatore Modulare per PC 750W, 80Plus Silver, Bianco",
-   "url": "https://www.amazon.it/dp/B01CU11IAW?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 17,
-   "publishedAt": "2026-12-25T19:43:17.307Z",
-   "checkedAt": "2026-12-25T19:43:17.307Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-25",
-   "image": "img/B01CU11IAW.jpg"
   },
   {
    "asin": "B0DM1Y6JDB",
@@ -830,24 +812,6 @@
    "image": "img/B0F5QVCHDF.jpg"
   },
   {
-   "asin": "B0HM7FKNY2",
-   "title": "ZIOVO Tablet 10 Pollici Android 17 con Smart Gemini AI,Wi-Fi 6 Tablet,30GB RAM+64GB ROM (TF 4TB),Octa-Core/8000mAh/Widevine L1/BT 5.1/Bubble Mode/Screen Record,2 in 1 Tablet con Tastiera e Mouse-Nero",
-   "url": "https://www.amazon.it/dp/B0HM7FKNY2?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 72,
-   "discountPct": 37,
-   "publishedAt": "2026-12-23T11:23:16.447Z",
-   "checkedAt": "2026-12-25T20:20:58.628Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0HM7FKNY2.jpg"
-  },
-  {
    "asin": "B0D63F3P5G",
    "title": "NOBIS Power Bank 35W Powerbank 10000mAh",
    "url": "https://www.amazon.it/dp/B0D63F3P5G?tag=dealland02-21",
@@ -882,24 +846,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-23",
    "image": "img/B0HJK1DX4W.jpg"
-  },
-  {
-   "asin": "B0HJD8SPJD",
-   "title": "Tablet Android 17 10 Pollici con 30 GB RAM, A537 Octa-Core, Widevine L1",
-   "url": "https://www.amazon.it/dp/B0HJD8SPJD?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 109,
-   "discountPct": 50,
-   "publishedAt": "2026-12-23T08:38:29.884Z",
-   "checkedAt": "2026-12-25T20:19:55.577Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0HJD8SPJD.jpg"
   },
   {
    "asin": "B0GT6VTZV4",
@@ -1298,24 +1244,6 @@
    "image": "img/B0HL96DTLD.jpg"
   },
   {
-   "asin": "B0DM6CD8NG",
-   "title": "Acer Nitro XV272UW2bmiiprfx Monitor Gaming 27\" WQHD IPS 240 Hz",
-   "url": "https://www.amazon.it/dp/B0DM6CD8NG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 21,
-   "discountPct": 10,
-   "publishedAt": "2026-12-16T18:45:37.415Z",
-   "checkedAt": "2026-12-25T20:19:05.820Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DM6CD8NG.jpg"
-  },
-  {
    "asin": "B0DFYGDF2M",
    "title": "SanDisk Ultra Dual Drive Go 1TB Unità Flash (pendrive USB Type-C, per Android Smartphone, Tablet, Mac e Computer, fino a 400 MB/s, con connettori USB reversibili di Tipo C e Tipo A) Navagio Bay",
    "url": "https://www.amazon.it/dp/B0DFYGDF2M?tag=dealland02-21",
@@ -1332,24 +1260,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0DFYGDF2M.jpg"
-  },
-  {
-   "asin": "B09BZBR45Y",
-   "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
-   "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 228,
-   "discountPct": 28,
-   "publishedAt": "2026-12-14T08:05:57.490Z",
-   "checkedAt": "2026-12-25T20:15:16.370Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B09BZBR45Y.jpg"
   }
  ]
 }
