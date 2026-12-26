@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:16:36+00:00",
+ "generatedAt": "2026-12-26T09:20:41+00:00",
  "offers": [
   {
    "asin": "B0GPNT35B4",
@@ -1306,7 +1306,7 @@
    "saving": 100,
    "discountPct": 10,
    "publishedAt": "2026-12-22T16:43:26.641Z",
-   "checkedAt": "2026-12-25T09:18:52.355Z",
+   "checkedAt": "2026-12-26T09:19:27.571Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1342,7 +1342,7 @@
    "saving": 50,
    "discountPct": 17,
    "publishedAt": "2026-12-22T16:23:48.560Z",
-   "checkedAt": "2026-12-25T09:18:06.828Z",
+   "checkedAt": "2026-12-26T09:18:35.763Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1910,24 +1910,6 @@
    "image": "img/B0DB9Y81C1.jpg"
   },
   {
-   "asin": "B004X8R7HY",
-   "title": "D-Link DWA-121 Adattatore USB, Wireless N 150 Micro, Nero/Antracite",
-   "url": "https://www.amazon.it/dp/B004X8R7HY?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 8.13,
-   "discountPct": 39,
-   "publishedAt": "2026-12-18T12:30:49.825Z",
-   "checkedAt": "2026-12-25T09:21:28.324Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B004X8R7HY.jpg"
-  },
-  {
    "asin": "B0H62NRX69",
    "title": "Google Pixel 11 - Smartphone Android sbloccato - Verde pistacchio, 256GB",
    "url": "https://www.amazon.it/dp/B0H62NRX69?tag=dealland02-21",
@@ -2286,24 +2268,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0GQM1RCYY.jpg"
-  },
-  {
-   "asin": "B0HBZ4DSLC",
-   "title": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming - Nero",
-   "url": "https://www.amazon.it/dp/B0HBZ4DSLC?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 35,
-   "discountPct": 28,
-   "publishedAt": "2026-12-09T12:26:13.474Z",
-   "checkedAt": "2026-12-25T09:17:05.100Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HBZ4DSLC.jpg"
   },
   {
    "asin": "B0FMGSJN6H",
