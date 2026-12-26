@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:19:34+00:00",
+ "generatedAt": "2026-12-26T16:23:46+00:00",
  "offers": [
   {
    "asin": "B0HN1SMCKM",
@@ -414,24 +414,6 @@
    "photo": "stock",
    "photoDay": "2026-12-24",
    "image": "img/B0HQCJ5D88.jpg"
-  },
-  {
-   "asin": "B07MLYZ5LP",
-   "title": "SEYMAC Custodia Per iPad da 9,7 Pollici 2018, 2017, Cavalletto Girevole a 360 Gradi [cinghia da polso e tracolla]Custodia Integrale Antiurto Per iPad 2017/2018 Nero/Rosa",
-   "url": "https://www.amazon.it/dp/B07MLYZ5LP?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 7.73,
-   "discountPct": 20,
-   "publishedAt": "2026-12-24T16:30:59.267Z",
-   "checkedAt": "2026-12-25T16:22:36.793Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-24",
-   "image": "img/B07MLYZ5LP.jpg"
   },
   {
    "asin": "B0H3P7HMSP",
@@ -1046,24 +1028,6 @@
    "image": "img/B0H2YWDJ1V.jpg"
   },
   {
-   "asin": "B0DLVWB25N",
-   "title": "LOVEVOOK Zaino per donne con grande capacità, ideale per laptop da 15,6 pollici. Perfetto per viaggio, lavoro, affari, college e insegnanti grazie alla sua impermeabilità.",
-   "url": "https://www.amazon.it/dp/B0DLVWB25N?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 5,
-   "discountPct": 13,
-   "publishedAt": "2026-12-22T16:25:31.881Z",
-   "checkedAt": "2026-12-25T16:20:59.316Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B0DLVWB25N.jpg"
-  },
-  {
    "asin": "B0HC7JV5DX",
    "title": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e collegamento HDMI-ARC, dialoghi nitidi, Dolby Atmos, bassi profondi, telecomando incluso per una configurazione semplice, nero",
    "url": "https://www.amazon.it/dp/B0HC7JV5DX?tag=dealland02-21",
@@ -1080,24 +1044,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-22",
    "image": "img/B0HC7JV5DX.jpg"
-  },
-  {
-   "asin": "B0CG6NR413",
-   "title": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Black",
-   "url": "https://www.amazon.it/dp/B0CG6NR413?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 39,
-   "discountPct": 21,
-   "publishedAt": "2026-12-22T14:41:58.410Z",
-   "checkedAt": "2026-12-25T17:17:19.564Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0CG6NR413.jpg"
   },
   {
    "asin": "B0F1RB87RR",
