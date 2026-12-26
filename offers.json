@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:18:21+00:00",
+ "generatedAt": "2026-12-26T13:22:30+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -1478,24 +1478,6 @@
    "image": "img/B0DYJYHNGQ.jpg"
   },
   {
-   "asin": "B0GH9CYX4K",
-   "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
-   "url": "https://www.amazon.it/dp/B0GH9CYX4K?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 25,
-   "discountPct": 34,
-   "publishedAt": "2026-12-20T11:03:44.490Z",
-   "checkedAt": "2026-12-25T14:17:58.662Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-20",
-   "image": "img/B0GH9CYX4K.jpg"
-  },
-  {
    "asin": "B0GQDDL8D7",
    "title": "Hisense 85E8S Smart TV 85\" ULED MiniLED Ultra HD 4K 144Hz HDR Dolby Vision",
    "url": "https://www.amazon.it/dp/B0GQDDL8D7?tag=dealland02-21",
@@ -1748,24 +1730,6 @@
    "image": "img/B0DZ31B4HR.jpg"
   },
   {
-   "asin": "B0C6TRPB66",
-   "title": "Alimentatore Mars Gaming MPIII650 ATX 650W, 80 Plus Bronze, Nero",
-   "url": "https://www.amazon.it/dp/B0C6TRPB66?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.11,
-   "discountPct": 12,
-   "publishedAt": "2026-12-16T12:31:13.888Z",
-   "checkedAt": "2026-12-25T14:16:06.666Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0C6TRPB66.jpg"
-  },
-  {
    "asin": "B0DFYGDF2M",
    "title": "SanDisk Ultra Dual Drive Go 1TB Unità Flash (pendrive USB Type-C, per Android Smartphone, Tablet, Mac e Computer, fino a 400 MB/s, con connettori USB reversibili di Tipo C e Tipo A) Navagio Bay",
    "url": "https://www.amazon.it/dp/B0DFYGDF2M?tag=dealland02-21",
@@ -1854,42 +1818,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-16",
    "image": "img/B0FV3VX75R.jpg"
-  },
-  {
-   "asin": "B0GQM1RCYY",
-   "title": "XIAOMI Redmi Headphones Neo, Cuffie Sovrauricolari Wireless, ANC, Bianco",
-   "url": "https://www.amazon.it/dp/B0GQM1RCYY?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 21,
-   "publishedAt": "2026-12-10T17:31:55.357Z",
-   "checkedAt": "2026-12-25T14:17:08.104Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GQM1RCYY.jpg"
-  },
-  {
-   "asin": "B0FMGSJN6H",
-   "title": "JBL Grip, Speaker Bluetooth Compatto, Mimetico",
-   "url": "https://www.amazon.it/dp/B0FMGSJN6H?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 9.6,
-   "discountPct": 12,
-   "publishedAt": "2026-12-07T07:46:46.328Z",
-   "checkedAt": "2026-12-25T14:15:17.404Z",
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FMGSJN6H.jpg"
   },
   {
    "asin": "B0H5X7KKVH",
