@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T08:59:51+00:00",
+ "generatedAt": "2026-12-26T09:16:36+00:00",
  "offers": [
   {
    "asin": "B0GPNT35B4",
@@ -1010,24 +1010,6 @@
    "image": "img/B0HRFW2Z8X.jpg"
   },
   {
-   "asin": "B0GVG68LQK",
-   "title": "Sony INZONE H6 Air Cuffie gaming open-back, 360 Spatial Sound, 199g",
-   "url": "https://www.amazon.it/dp/B0GVG68LQK?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 17,
-   "publishedAt": "2026-12-23T13:06:00.838Z",
-   "checkedAt": "2026-12-25T09:15:18.771Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0GVG68LQK.jpg"
-  },
-  {
    "asin": "B0HR1CJFYK",
    "title": "Blackview Smartwatch Uomo, Smartwatch Militare Uomo Fitness con Chiamate Bluetooth Orologio Intelligente 120+ Modalità Sportive/900 mAh/Sonno/Cardiofrequenzimetro/Torcia/Bussola per Android IOS",
    "url": "https://www.amazon.it/dp/B0HR1CJFYK?tag=dealland02-21",
@@ -1134,24 +1116,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-23",
    "image": "img/B0HC3G4JJD.jpg"
-  },
-  {
-   "asin": "B0HLFPDHP9",
-   "title": "11 pollici Android Tablet, 24 GB RAM/256 GB ROM, 8000 mAh, BT 5.0, Grigio",
-   "url": "https://www.amazon.it/dp/B0HLFPDHP9?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 90,
-   "discountPct": 47,
-   "publishedAt": "2026-12-23T09:24:36.293Z",
-   "checkedAt": "2026-12-25T09:04:07.132Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0HLFPDHP9.jpg"
   },
   {
    "asin": "B0D63F3P5G",
