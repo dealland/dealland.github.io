@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T08:17:52+00:00",
+ "generatedAt": "2026-12-26T08:22:01+00:00",
  "offers": [
   {
    "asin": "B0FJ2H25ZN",
@@ -324,24 +324,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-25",
    "image": "img/B0FB53VPBY.jpg"
-  },
-  {
-   "asin": "B0CC2XKNZQ",
-   "title": "Wacom One Small, Tavoletta grafica, incl. penna senza batteria",
-   "url": "https://www.amazon.it/dp/B0CC2XKNZQ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 23,
-   "discountPct": 25,
-   "publishedAt": "2026-12-25T08:57:46.893Z",
-   "checkedAt": "2026-12-25T08:57:46.893Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-25",
-   "image": "img/B0CC2XKNZQ.jpg"
   },
   {
    "asin": "B0H26V48FQ",
@@ -1036,7 +1018,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-23T12:27:57.768Z",
-   "checkedAt": "2026-12-25T08:22:02.363Z",
+   "checkedAt": "2026-12-26T08:19:01.345Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2098,7 +2080,7 @@
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-17T11:26:09.574Z",
-   "checkedAt": "2026-12-25T08:51:47.551Z",
+   "checkedAt": "2026-12-26T08:19:49.786Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2178,42 +2160,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0DZ31B4HR.jpg"
-  },
-  {
-   "asin": "B0H62MZ69L",
-   "title": "Google Pixel 11 - Smartphone Android sbloccato - Viola glicine, 256GB",
-   "url": "https://www.amazon.it/dp/B0H62MZ69L?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 152,
-   "discountPct": 20,
-   "publishedAt": "2026-12-16T14:04:29.603Z",
-   "checkedAt": "2026-12-25T08:21:02.438Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-16",
-   "image": "img/B0H62MZ69L.jpg"
-  },
-  {
-   "asin": "B0HJH82P5X",
-   "title": "DMOAO Android 17 Tablet 10,1 Pollici, 30 GB RAM (TF 2 TB), Controllo Parentale, Octa-Core, Bluetooth 5.1, Widevine L1, WiFi 6, Tablet con Custodia + Anello Girevole 360°, Rosa",
-   "url": "https://www.amazon.it/dp/B0HJH82P5X?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 90,
-   "discountPct": 45,
-   "publishedAt": "2026-12-16T13:41:34.537Z",
-   "checkedAt": "2026-12-25T09:03:18.930Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0HJH82P5X.jpg"
   },
   {
    "asin": "B0C6TRPB66",
