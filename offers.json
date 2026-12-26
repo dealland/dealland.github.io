@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T15:22:11+00:00",
+ "generatedAt": "2026-12-26T16:19:34+00:00",
  "offers": [
   {
    "asin": "B0HN1SMCKM",
@@ -216,24 +216,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GXWBMC8T.jpg"
-  },
-  {
-   "asin": "B0DYF2N31V",
-   "title": "Microsoft Tastiera Surface Pro 12'' con Slim Pen | Compatibile con Surface Pro 12'' | Oceano",
-   "url": "https://www.amazon.it/dp/B0DYF2N31V?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 45,
-   "discountPct": 16,
-   "publishedAt": "2026-12-25T16:17:54.097Z",
-   "checkedAt": "2026-12-25T16:17:54.097Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-25",
-   "image": "img/B0DYF2N31V.jpg"
   },
   {
    "asin": "B00TQEX8BO",
@@ -1046,24 +1028,6 @@
    "image": "img/B09S9PMN5T.jpg"
   },
   {
-   "asin": "B09BZD8X6X",
-   "title": "ASUS Vivobook 15 M1502UA#B09BZD8X6X |Notebook con display 15.6\" FHD IPS 60Hz | AMD Ryzen™ 5 125 | RAM 8GB | 256GB SSD| WIN11 HOME| BLUE",
-   "url": "https://www.amazon.it/dp/B09BZD8X6X?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 193,
-   "discountPct": 27,
-   "publishedAt": "2026-12-22T17:26:27.139Z",
-   "checkedAt": "2026-12-25T16:18:50.900Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B09BZD8X6X.jpg"
-  },
-  {
    "asin": "B0H2YWDJ1V",
    "title": "HP OmniBook X Flip 14-Kb0000slx, Convertibile 14\" Touch OLED, Windows 11",
    "url": "https://www.amazon.it/dp/B0H2YWDJ1V?tag=dealland02-21",
@@ -1180,7 +1144,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-25T16:19:57.046Z",
+   "checkedAt": "2026-12-26T16:19:18.768Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -1188,24 +1152,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-22",
    "image": "img/B0DNDSP6ML.jpg"
-  },
-  {
-   "asin": "B0HJGHY593",
-   "title": "Tablet 10 Pollici Android 15 con 30 GB RAM+2TB ROM Espansione, Widevine L1",
-   "url": "https://www.amazon.it/dp/B0HJGHY593?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 110,
-   "discountPct": 52,
-   "publishedAt": "2026-12-22T09:57:20.477Z",
-   "checkedAt": "2026-12-25T16:17:01.528Z",
-   "categoryPath": [
-    "Informatica",
-    "Tablet PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0HJGHY593.jpg"
   },
   {
    "asin": "B0GZLFC5ZL",
@@ -1692,24 +1638,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0H5X7KKVH.jpg"
-  },
-  {
-   "asin": "B0GXLCJZWB",
-   "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
-   "url": "https://www.amazon.it/dp/B0GXLCJZWB?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 29,
-   "discountPct": 10,
-   "publishedAt": "2026-12-05T13:26:48.907Z",
-   "checkedAt": "2026-12-25T16:16:05.444Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GXLCJZWB.jpg"
   }
  ]
 }
