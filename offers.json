@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:41:45+00:00",
+ "generatedAt": "2026-12-26T21:19:25+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -146,24 +146,6 @@
    "image": "img/B0FJ2H25ZN.jpg"
   },
   {
-   "asin": "B0FGL1VSPZ",
-   "title": "EA SPORTS FC 26 Standard Edition Switch 2 | Chiave elettronica con software I Videogiochi | Italiano",
-   "url": "https://www.amazon.it/dp/B0FGL1VSPZ?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 7.24,
-   "discountPct": 38,
-   "publishedAt": "2026-12-25T19:16:15.272Z",
-   "checkedAt": "2026-12-25T20:38:59.890Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch 2"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-24",
-   "image": "img/B0FGL1VSPZ.jpg"
-  },
-  {
    "asin": "B0DBVGVVRL",
    "title": "BIWIN SSD NV3500 M.2 NVMe PCIe Gen3x4 512GB 3500 MB/s per PC e laptop",
    "url": "https://www.amazon.it/dp/B0DBVGVVRL?tag=dealland02-21",
@@ -236,24 +218,6 @@
    "image": "img/B0F1QNFXVN.jpg"
   },
   {
-   "asin": "B0HQCJ5D88",
-   "title": "Pc Portatile 14 Pollici Celeron N5095 Upto 2,9 GHz Notebook 8GB+256GB SSD",
-   "url": "https://www.amazon.it/dp/B0HQCJ5D88?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30+avg90",
-   "saving": 495,
-   "discountPct": 65,
-   "publishedAt": "2026-12-24T16:36:29.293Z",
-   "checkedAt": "2026-12-25T21:15:16.727Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-24",
-   "image": "img/B0HQCJ5D88.jpg"
-  },
-  {
    "asin": "B0H3P7HMSP",
    "title": "UGREEN Uno 45W Power Bank 10000mAh Caricatore Portatile PC Ricarica Rapida",
    "url": "https://www.amazon.it/dp/B0H3P7HMSP?tag=dealland02-21",
@@ -288,24 +252,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-24",
    "image": "img/B0FCDNWDGK.jpg"
-  },
-  {
-   "asin": "B0H264DD2N",
-   "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
-   "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 362,
-   "discountPct": 29,
-   "publishedAt": "2026-12-24T14:41:57.974Z",
-   "checkedAt": "2026-12-25T21:16:15.703Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-24",
-   "image": "img/B0H264DD2N.jpg"
   },
   {
    "asin": "B0DLTXRFJ6",
@@ -388,7 +334,7 @@
    "saving": 150,
    "discountPct": 10,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-25T21:17:11.463Z",
+   "checkedAt": "2026-12-26T21:18:25.671Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
