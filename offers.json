@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T06:18:15+00:00",
+ "generatedAt": "2026-12-26T06:22:21+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -324,24 +324,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-25",
    "image": "img/B0CC2XKNZQ.jpg"
-  },
-  {
-   "asin": "B0BHJFWB6L",
-   "title": "Tommy Hilfiger Jewelry Anello da Uomo in Acciaio Inossidabile",
-   "url": "https://www.amazon.it/dp/B0BHJFWB6L?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 17,
-   "publishedAt": "2026-12-25T06:55:47.726Z",
-   "checkedAt": "2026-12-25T06:55:47.726Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-25",
-   "image": "img/B0BHJFWB6L.jpg"
   },
   {
    "asin": "B0H26V48FQ",
@@ -1468,7 +1450,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-25T06:21:24.793Z",
+   "checkedAt": "2026-12-26T06:20:44.908Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -1638,24 +1620,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-21",
    "image": "img/B0GRCBQLM7.jpg"
-  },
-  {
-   "asin": "B0GXLP2TKQ",
-   "title": "Meta Glasses, AI glasses Fury, Racing Green, Lenti Light Blue",
-   "url": "https://www.amazon.it/dp/B0GXLP2TKQ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 10,
-   "publishedAt": "2026-12-21T17:22:45.719Z",
-   "checkedAt": "2026-12-25T06:20:37.010Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GXLP2TKQ.jpg"
   },
   {
    "asin": "B0DCHD7CWP",
@@ -2088,24 +2052,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-18",
    "image": "img/B0D362TD16.jpg"
-  },
-  {
-   "asin": "B0FRV2D8QG",
-   "title": "Turtle Beach Afterglow Wave Controller con cavo RGB, Nintendo Switch 2",
-   "url": "https://www.amazon.it/dp/B0FRV2D8QG?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 5.73,
-   "discountPct": 19,
-   "publishedAt": "2026-12-18T15:59:08.580Z",
-   "checkedAt": "2026-12-25T06:19:40.343Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-18",
-   "image": "img/B0FRV2D8QG.jpg"
   },
   {
    "asin": "B0DB9Y81C1",
