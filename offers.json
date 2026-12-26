@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:21:35+00:00",
+ "generatedAt": "2026-12-26T17:25:35+00:00",
  "offers": [
   {
    "asin": "B0HP13MS1Q",
@@ -1458,24 +1458,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B09BZBR45Y.jpg"
-  },
-  {
-   "asin": "B0FV3QWBJN",
-   "title": "JBL Tune 680NC Cuffie On-Ear Wireless con Bluetooth, Bianco",
-   "url": "https://www.amazon.it/dp/B0FV3QWBJN?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 9.4,
-   "discountPct": 13,
-   "publishedAt": "2026-12-12T16:05:00.285Z",
-   "checkedAt": "2026-12-25T18:17:59.495Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-16",
-   "image": "img/B0FV3QWBJN.jpg"
   },
   {
    "asin": "B0FV3VX75R",
