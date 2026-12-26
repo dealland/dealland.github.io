@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:17:42+00:00",
+ "generatedAt": "2026-12-26T11:21:42+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -586,7 +586,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-25T12:18:00.984Z",
+   "checkedAt": "2026-12-26T11:20:52.094Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -964,7 +964,7 @@
    "saving": 4,
    "discountPct": 17,
    "publishedAt": "2026-12-23T11:24:03.627Z",
-   "checkedAt": "2026-12-25T12:00:17.319Z",
+   "checkedAt": "2026-12-26T11:19:17.873Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1352,24 +1352,6 @@
    "image": "img/B0GZLFC5ZL.jpg"
   },
   {
-   "asin": "B0F66TFJY3",
-   "title": "CMF Watch 3 Pro – Smartwatch con Display AMOLED da 1,43\", 13 giorni di autonomia, Dual-band GPS integrato, chiamate Bluetooth e monitoraggio della frequenza cardiaca – Arancione",
-   "url": "https://www.amazon.it/dp/B0F66TFJY3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 14,
-   "discountPct": 17,
-   "publishedAt": "2026-12-21T17:52:00.636Z",
-   "checkedAt": "2026-12-25T12:17:10.946Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B0F66TFJY3.jpg"
-  },
-  {
    "asin": "B0GRCBQLM7",
    "title": "Pokémon Pokopia Standard | Nintendo Switch 2 - Codice download",
    "url": "https://www.amazon.it/dp/B0GRCBQLM7?tag=dealland02-21",
@@ -1522,7 +1504,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2026-12-25T11:20:50.555Z",
+   "checkedAt": "2026-12-26T11:18:17.371Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
