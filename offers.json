@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:16:01+00:00",
+ "generatedAt": "2026-12-26T14:20:16+00:00",
  "offers": [
   {
    "asin": "B0HN1SMCKM",
@@ -506,24 +506,6 @@
    "image": "img/B0FNRFF7XL.jpg"
   },
   {
-   "asin": "B0FBH25WV3",
-   "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0FBH25WV3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 13,
-   "publishedAt": "2026-12-24T14:48:24.314Z",
-   "checkedAt": "2026-12-25T14:20:58.387Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-24",
-   "image": "img/B0FBH25WV3.jpg"
-  },
-  {
    "asin": "B0H264DD2N",
    "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
@@ -550,7 +532,7 @@
    "saving": 65,
    "discountPct": 15,
    "publishedAt": "2026-12-24T14:23:38.203Z",
-   "checkedAt": "2026-12-25T14:19:56.238Z",
+   "checkedAt": "2026-12-26T14:16:35.953Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -1090,7 +1072,7 @@
    "saving": 28,
    "discountPct": 37,
    "publishedAt": "2026-12-22T18:48:57.855Z",
-   "checkedAt": "2026-12-25T14:32:47.636Z",
+   "checkedAt": "2026-12-26T14:19:17.593Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -1764,24 +1746,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0DFYGDF2M.jpg"
-  },
-  {
-   "asin": "B0GXLJ9N66",
-   "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti trasparenti",
-   "url": "https://www.amazon.it/dp/B0GXLJ9N66?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 34,
-   "discountPct": 11,
-   "publishedAt": "2026-12-15T12:24:33.196Z",
-   "checkedAt": "2026-12-25T14:21:42.674Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GXLJ9N66.jpg"
   },
   {
    "asin": "B09BZBR45Y",
