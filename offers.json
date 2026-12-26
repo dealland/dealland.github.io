@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:24:11+00:00",
+ "generatedAt": "2026-12-26T13:18:21+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -244,7 +244,7 @@
    "saving": 8,
    "discountPct": 20,
    "publishedAt": "2026-12-25T13:59:46.389Z",
-   "checkedAt": "2026-12-25T13:59:46.389Z",
+   "checkedAt": "2026-12-26T13:18:20.331Z",
    "categoryPath": [
     "Videogiochi",
     "Abbonamenti e carte prepagate"
@@ -1234,7 +1234,7 @@
    "saving": 71,
    "discountPct": 14,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-25T13:49:47.257Z",
+   "checkedAt": "2026-12-26T13:17:32.716Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1530,42 +1530,6 @@
    "photo": "stock",
    "photoDay": "2026-12-19",
    "image": "img/B01L1IIF1A.jpg"
-  },
-  {
-   "asin": "B0F2LCBKVN",
-   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Rosa floreale - Edizione limitata",
-   "url": "https://www.amazon.it/dp/B0F2LCBKVN?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 36,
-   "discountPct": 16,
-   "publishedAt": "2026-12-18T18:25:10.206Z",
-   "checkedAt": "2026-12-25T13:22:18.453Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0F2LCBKVN.jpg"
-  },
-  {
-   "asin": "B0CCZ26B5V",
-   "title": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless e Bluetooth 5.1 Over-ear con Durata della Batteria Fino a 24 Ore, Nero",
-   "url": "https://www.amazon.it/dp/B0CCZ26B5V?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 24,
-   "discountPct": 12,
-   "publishedAt": "2026-12-18T18:23:31.640Z",
-   "checkedAt": "2026-12-25T13:21:26.697Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0CCZ26B5V.jpg"
   },
   {
    "asin": "B0H292R8ZZ",
