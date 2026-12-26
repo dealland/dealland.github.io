@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:16:02+00:00",
+ "generatedAt": "2026-12-26T12:20:02+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -252,24 +252,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-25",
    "image": "img/B0CFQ7ZHBL.jpg"
-  },
-  {
-   "asin": "B0HC3C2TGC",
-   "title": "Samsung Galaxy S26 FE, 256GB, Graphite [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0HC3C2TGC?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 65,
-   "discountPct": 10,
-   "publishedAt": "2026-12-25T12:55:47.936Z",
-   "checkedAt": "2026-12-25T12:55:47.936Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-25",
-   "image": "img/B0HC3C2TGC.jpg"
   },
   {
    "asin": "B0HJW8X5W3",
@@ -866,24 +848,6 @@
    "image": "img/B0CX4TCLVX.jpg"
   },
   {
-   "asin": "B0H9S7R8QP",
-   "title": "Meta Glasses, AI glasses Nova Standard, Arenaria, Lenti cioccolato",
-   "url": "https://www.amazon.it/dp/B0H9S7R8QP?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 29,
-   "discountPct": 10,
-   "publishedAt": "2026-12-23T15:25:16.978Z",
-   "checkedAt": "2026-12-25T13:15:53.169Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0H9S7R8QP.jpg"
-  },
-  {
    "asin": "B0H33F2KQ2",
    "title": "Energizer Alkaline Power",
    "url": "https://www.amazon.it/dp/B0H33F2KQ2?tag=dealland02-21",
@@ -1134,24 +1098,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-22",
    "image": "img/B09S9PMN5T.jpg"
-  },
-  {
-   "asin": "B08LQDHQ38",
-   "title": "Moleskine Zaino a Ribalta Collezione Metro, Borsa Porta Pc Verticale, Zaino Porta Pc Per Laptop, Notebook, Ipad, Computer Fino a 15\", Dimensioni 50 x 32 x 13 Cm, Colore Nero",
-   "url": "https://www.amazon.it/dp/B08LQDHQ38?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 22,
-   "discountPct": 19,
-   "publishedAt": "2026-12-22T18:37:26.802Z",
-   "checkedAt": "2026-12-25T12:20:59.245Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B08LQDHQ38.jpg"
   },
   {
    "asin": "B09BZD8X6X",
@@ -1926,24 +1872,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-16",
    "image": "img/B0GXLJ9N66.jpg"
-  },
-  {
-   "asin": "B0GXLL6PLY",
-   "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti marroni",
-   "url": "https://www.amazon.it/dp/B0GXLL6PLY?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 31,
-   "discountPct": 11,
-   "publishedAt": "2026-12-15T10:22:23.506Z",
-   "checkedAt": "2026-12-25T12:22:00.314Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0GXLL6PLY.jpg"
   },
   {
    "asin": "B09BZBR45Y",
