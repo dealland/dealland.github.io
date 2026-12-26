@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:06:41+00:00",
+ "generatedAt": "2026-12-26T10:19:23+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -666,42 +666,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-24",
    "image": "img/B0H2YQSYX6.jpg"
-  },
-  {
-   "asin": "B082KLQBD5",
-   "title": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Transparente",
-   "url": "https://www.amazon.it/dp/B082KLQBD5?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 46,
-   "discountPct": 15,
-   "publishedAt": "2026-12-24T11:23:27.819Z",
-   "checkedAt": "2026-12-25T10:22:02.170Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B082KLQBD5.jpg"
-  },
-  {
-   "asin": "B0DMTG5G88",
-   "title": "Thermaltake Versa H16 TG ARGB | Micro Tower | Nero",
-   "url": "https://www.amazon.it/dp/B0DMTG5G88?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 19,
-   "discountPct": 28,
-   "publishedAt": "2026-12-24T11:19:40.726Z",
-   "checkedAt": "2026-12-25T10:17:31.605Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0DMTG5G88.jpg"
   },
   {
    "asin": "B0GP24SCNN",
@@ -1874,24 +1838,6 @@
    "image": "img/B0H292R8ZZ.jpg"
   },
   {
-   "asin": "B0DYR945FD",
-   "title": "Jabra Evolve2 50 USB C-A UC Stereo",
-   "url": "https://www.amazon.it/dp/B0DYR945FD?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 13,
-   "discountPct": 10,
-   "publishedAt": "2026-12-18T17:57:09.630Z",
-   "checkedAt": "2026-12-25T10:19:20.615Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-18",
-   "image": "img/B0DYR945FD.jpg"
-  },
-  {
    "asin": "B0DB9Y81C1",
    "title": "Turtle Beach Stealth 700 Cuffie wireless per PC e PS5",
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
@@ -1998,24 +1944,6 @@
    "photo": "stock",
    "photoDay": "2026-12-17",
    "image": "img/B0CPNY59RJ.jpg"
-  },
-  {
-   "asin": "B0GHRK2RTC",
-   "title": "Samsung HW-Q800H/XC - Wireless Dolby Atmos, Sound, Q-Symphony, SpaceFit Sound Pro",
-   "url": "https://www.amazon.it/dp/B0GHRK2RTC?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 119,
-   "discountPct": 28,
-   "publishedAt": "2026-12-17T15:53:34.756Z",
-   "checkedAt": "2026-12-25T10:20:56.660Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Audio e Hi-Fi"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-17",
-   "image": "img/B0GHRK2RTC.jpg"
   },
   {
    "asin": "B0HM35C1RB",
