@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T03:26:31+00:00",
+ "generatedAt": "2026-12-26T04:16:48+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -2016,42 +2016,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-20",
    "image": "img/B0DYJYHNGQ.jpg"
-  },
-  {
-   "asin": "B09T9629T5",
-   "title": "ASUS ZENWIFI BT8, Per Modem Operatore e ONT, WiFi 7, Bianco, 2 Pezzi",
-   "url": "https://www.amazon.it/dp/B09T9629T5?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 90,
-   "discountPct": 22,
-   "publishedAt": "2026-12-20T13:04:13.567Z",
-   "checkedAt": "2026-12-25T03:22:03.592Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-20",
-   "image": "img/B09T9629T5.jpg"
-  },
-  {
-   "asin": "B0H83KCKKY",
-   "title": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
-   "url": "https://www.amazon.it/dp/B0H83KCKKY?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 340,
-   "discountPct": 10,
-   "publishedAt": "2026-12-20T12:59:35.306Z",
-   "checkedAt": "2026-12-25T03:21:15.706Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-20",
-   "image": "img/B0H83KCKKY.jpg"
   },
   {
    "asin": "B0GH9CYX4K",
