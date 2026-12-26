@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:15:52+00:00",
+ "generatedAt": "2026-12-26T18:20:02+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -632,24 +632,6 @@
    "image": "img/B0GP1TCQYP.jpg"
   },
   {
-   "asin": "B0D9Q3N11P",
-   "title": "Moleskine Borsa per Dispositivi Verticale Collezione Classic, Zaino Porta PC Compatibile con Laptop, Notebook, iPad, Computer fino a 15'', Dimensioni 29 x 39 x 6 cm, Colore Blu Zaffiro",
-   "url": "https://www.amazon.it/dp/B0D9Q3N11P?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 20,
-   "discountPct": 20,
-   "publishedAt": "2026-12-23T19:20:56.674Z",
-   "checkedAt": "2026-12-25T18:21:54.598Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0D9Q3N11P.jpg"
-  },
-  {
    "asin": "B0GY3Z2ZXC",
    "title": "NEWFAST Ripetitore WiFi Potente per Casa, 1200Mbps WiFi Extender Dual Band",
    "url": "https://www.amazon.it/dp/B0GY3Z2ZXC?tag=dealland02-21",
@@ -748,7 +730,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-25T18:24:17.931Z",
+   "checkedAt": "2026-12-26T18:19:12.810Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -1224,42 +1206,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-21",
    "image": "img/B01H6KXGDY.jpg"
-  },
-  {
-   "asin": "B0GQDDL8D7",
-   "title": "Hisense 85E8S Smart TV 85\" ULED MiniLED Ultra HD 4K 144Hz HDR Dolby Vision",
-   "url": "https://www.amazon.it/dp/B0GQDDL8D7?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 255,
-   "discountPct": 18,
-   "publishedAt": "2026-12-19T17:57:09.526Z",
-   "checkedAt": "2026-12-25T18:19:58.612Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-19",
-   "image": "img/B0GQDDL8D7.jpg"
-  },
-  {
-   "asin": "B0H292R8ZZ",
-   "title": "Caricabatterie GaN da 140 W DJI Power (senza cavo), ricarica rapida",
-   "url": "https://www.amazon.it/dp/B0H292R8ZZ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 43,
-   "discountPct": 38,
-   "publishedAt": "2026-12-18T17:58:04.878Z",
-   "checkedAt": "2026-12-25T18:21:00.840Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-18",
-   "image": "img/B0H292R8ZZ.jpg"
   },
   {
    "asin": "B0DB9Y81C1",
