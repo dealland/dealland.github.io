@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:17:20+00:00",
+ "generatedAt": "2026-12-26T17:21:35+00:00",
  "offers": [
   {
    "asin": "B0HP13MS1Q",
@@ -208,7 +208,7 @@
    "saving": 10,
    "discountPct": 13,
    "publishedAt": "2026-12-25T18:02:16.579Z",
-   "checkedAt": "2026-12-25T18:02:16.579Z",
+   "checkedAt": "2026-12-26T17:19:37.410Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -378,24 +378,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-24",
    "image": "img/B0F1QNFXVN.jpg"
-  },
-  {
-   "asin": "B0FBMDBYFK",
-   "title": "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
-   "url": "https://www.amazon.it/dp/B0FBMDBYFK?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 25,
-   "publishedAt": "2026-12-24T17:25:58.883Z",
-   "checkedAt": "2026-12-25T18:15:16.676Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-24",
-   "image": "img/B0FBMDBYFK.jpg"
   },
   {
    "asin": "B0HQCJ5D88",
@@ -676,7 +658,7 @@
    "saving": 8.55,
    "discountPct": 15,
    "publishedAt": "2026-12-23T18:54:51.688Z",
-   "checkedAt": "2026-12-25T17:21:12.684Z",
+   "checkedAt": "2026-12-26T17:18:00.804Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -928,7 +910,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-25T17:21:59.279Z",
+   "checkedAt": "2026-12-26T17:18:46.775Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1440,24 +1422,6 @@
    "photo": "stock",
    "photoDay": "2026-12-16",
    "image": "img/B0GZL6KZ7J.jpg"
-  },
-  {
-   "asin": "B0DZ31B4HR",
-   "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
-   "url": "https://www.amazon.it/dp/B0DZ31B4HR?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 8.54,
-   "discountPct": 24,
-   "publishedAt": "2026-12-16T14:14:06.646Z",
-   "checkedAt": "2026-12-25T18:17:10.591Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-16",
-   "image": "img/B0DZ31B4HR.jpg"
   },
   {
    "asin": "B0DFYGDF2M",
