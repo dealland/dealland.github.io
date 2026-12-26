@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:49:11+00:00",
+ "generatedAt": "2026-12-26T15:18:03+00:00",
  "offers": [
   {
    "asin": "B0HN1SMCKM",
@@ -486,24 +486,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-24",
    "image": "img/B0FCDNWDGK.jpg"
-  },
-  {
-   "asin": "B0FNRFF7XL",
-   "title": "Xiaomi TV S Pro Mini LED 65, Smart TV, 4K QLED, 144Hz Google TV, 1700 nits",
-   "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 101,
-   "discountPct": 12,
-   "publishedAt": "2026-12-24T15:24:31.625Z",
-   "checkedAt": "2026-12-25T15:19:32.515Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-24",
-   "image": "img/B0FNRFF7XL.jpg"
   },
   {
    "asin": "B0H264DD2N",
@@ -1406,24 +1388,6 @@
    "image": "img/B01H6KXGDY.jpg"
   },
   {
-   "asin": "B0H73Z4Y65",
-   "title": "100W GaN Adattatore Presa Universale con 3 USB-C(C1 Porta PD Ricarica Rapida) e 2 USB-A Adattatore Universale, Adattatore Universale da Viaggio per Europa USA UK Australia Cina Giappone Thailandia",
-   "url": "https://www.amazon.it/dp/B0H73Z4Y65?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 9.71,
-   "discountPct": 33,
-   "publishedAt": "2026-12-20T19:50:40.693Z",
-   "checkedAt": "2026-12-25T15:17:47.428Z",
-   "categoryPath": [
-    "Elettronica",
-    "Accessori di alimentazione elettrica"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-20",
-   "image": "img/B0H73Z4Y65.jpg"
-  },
-  {
    "asin": "B0GQDDL8D7",
    "title": "Hisense 85E8S Smart TV 85\" ULED MiniLED Ultra HD 4K 144Hz HDR Dolby Vision",
    "url": "https://www.amazon.it/dp/B0GQDDL8D7?tag=dealland02-21",
@@ -1530,24 +1494,6 @@
    "photo": "stock",
    "photoDay": "2026-12-17",
    "image": "img/B0GH5QMCJG.jpg"
-  },
-  {
-   "asin": "B09BZBCKZ1",
-   "title": "ASUS Vivobook 15 M1502UA#B09BZBCKZ1 |Notebook con display 15.6\" FHD IPS 60Hz | AMD Ryzen™ 5 125 | RAM 16GB | 512GB SSD | WIN11 HOME| BLUE",
-   "url": "https://www.amazon.it/dp/B09BZBCKZ1?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 267,
-   "discountPct": 32,
-   "publishedAt": "2026-12-17T18:44:05.899Z",
-   "checkedAt": "2026-12-25T15:18:42.687Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B09BZBCKZ1.jpg"
   },
   {
    "asin": "B0DJ336HC8",
