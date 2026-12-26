@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:21:42+00:00",
+ "generatedAt": "2026-12-26T11:26:01+00:00",
  "offers": [
   {
    "asin": "B09MWLJFFX",
@@ -1368,24 +1368,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-21",
    "image": "img/B0GRCBQLM7.jpg"
-  },
-  {
-   "asin": "B0DCHD7CWP",
-   "title": "GLORIOUS GMMK 3 Pro 75% Tastiera Meccanica - US QWERTY",
-   "url": "https://www.amazon.it/dp/B0DCHD7CWP?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 35,
-   "discountPct": 19,
-   "publishedAt": "2026-12-21T15:53:07.929Z",
-   "checkedAt": "2026-12-25T12:18:56.218Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-21",
-   "image": "img/B0DCHD7CWP.jpg"
   },
   {
    "asin": "B0FS1RLBRR",
