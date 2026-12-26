@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-26T08:22:01+00:00",
+ "generatedAt": "2026-12-26T08:59:51+00:00",
  "offers": [
+  {
+   "asin": "B0GPNT35B4",
+   "title": "ASUS ROG STRIX OLED XG32UQDMS, Monitor Gaming da 31,5\" 4K QD-OLED, Nero",
+   "url": "https://www.amazon.it/dp/B0GPNT35B4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 110,
+   "discountPct": 14,
+   "publishedAt": "2026-12-26T08:59:04.734Z",
+   "checkedAt": "2026-12-26T08:59:04.734Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-26",
+   "image": "img/B0GPNT35B4.jpg"
+  },
   {
    "asin": "B0FJ2H25ZN",
    "title": "Baseus Docking Station Supporto per Laptop, 12 in 1 HUB Triplo Display 4K HDMI/DP, Dati Veloci USB A/C 10 Gbps, PD 100W, Ethernet, TF/SD, Docking Station USB C con Supporto per Windows",
