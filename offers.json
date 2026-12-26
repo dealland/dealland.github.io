@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T04:20:48+00:00",
+ "generatedAt": "2026-12-26T04:25:01+00:00",
  "offers": [
   {
    "asin": "B0H49GX54W",
@@ -342,24 +342,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-25",
    "image": "img/B0BHJFWB6L.jpg"
-  },
-  {
-   "asin": "B0FS7JG7WM",
-   "title": "SteelSeries Arctis Nova 7X Wireless Gen 2 - Xbox cuffie da gioco - Controllo app in tempo reale - Oltre 50 h -Driver magnetici al neodimio - Mixabile 2,4 GHz/Bluetooth -Xbox, PS5,PC,Switch 1/2, Mobile",
-   "url": "https://www.amazon.it/dp/B0FS7JG7WM?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 24,
-   "discountPct": 14,
-   "publishedAt": "2026-12-25T04:21:20.832Z",
-   "checkedAt": "2026-12-25T04:21:20.832Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Xbox Series X e S"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-22",
-   "image": "img/B0FS7JG7WM.jpg"
   },
   {
    "asin": "B0H26V48FQ",
@@ -1270,7 +1252,7 @@
    "saving": 5.65,
    "discountPct": 22,
    "publishedAt": "2026-12-23T09:05:00.063Z",
-   "checkedAt": "2026-12-25T04:20:33.429Z",
+   "checkedAt": "2026-12-26T04:21:55.654Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1288,7 +1270,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-25T04:19:44.829Z",
+   "checkedAt": "2026-12-26T04:20:51.577Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
