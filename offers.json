@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-26T16:27:49+00:00",
+ "generatedAt": "2026-12-26T16:48:34+00:00",
  "offers": [
+  {
+   "asin": "B0HP13MS1Q",
+   "title": "TP-Link Archer TX10U Nano Adattatore USB Wi-Fi 6 AX900Mbps Dual-Band PC",
+   "url": "https://www.amazon.it/dp/B0HP13MS1Q?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 4,
+   "discountPct": 27,
+   "publishedAt": "2026-12-26T16:46:34.914Z",
+   "checkedAt": "2026-12-26T16:46:34.914Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-26",
+   "image": "img/B0HP13MS1Q.jpg"
+  },
   {
    "asin": "B0HN1SMCKM",
    "title": "Blackview Smartwatch Donna, Effettua e Rispondi alle Chiamate, 1.26' HD Orologio Smartwatch Fitness con 120+ Sportive/SpO2/Monitoraggio del Sonno/Cardiofrequenzimetro per Android IOS",
