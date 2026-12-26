@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:33:10+00:00",
+ "generatedAt": "2026-12-26T20:37:25+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -10,7 +10,7 @@
    "saving": 9.8,
    "discountPct": 15,
    "publishedAt": "2026-12-26T18:48:04.282Z",
-   "checkedAt": "2026-12-26T18:48:04.282Z",
+   "checkedAt": "2026-12-26T20:36:53.419Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -46,7 +46,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-26T16:46:34.914Z",
+   "checkedAt": "2026-12-26T20:35:58.226Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -64,7 +64,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-26T13:39:33.204Z",
-   "checkedAt": "2026-12-26T13:39:33.204Z",
+   "checkedAt": "2026-12-26T20:33:10.922Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -118,7 +118,7 @@
    "saving": 110,
    "discountPct": 14,
    "publishedAt": "2026-12-26T08:59:04.734Z",
-   "checkedAt": "2026-12-26T08:59:04.734Z",
+   "checkedAt": "2026-12-26T20:34:09.709Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -136,7 +136,7 @@
    "saving": 16,
    "discountPct": 16,
    "publishedAt": "2026-12-26T06:54:05.495Z",
-   "checkedAt": "2026-12-26T06:54:05.495Z",
+   "checkedAt": "2026-12-26T20:35:12.666Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
