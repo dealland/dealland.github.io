@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:48:34+00:00",
+ "generatedAt": "2026-12-26T17:17:20+00:00",
  "offers": [
   {
    "asin": "B0HP13MS1Q",
@@ -686,24 +686,6 @@
    "image": "img/B0GY3Z2ZXC.jpg"
   },
   {
-   "asin": "B0BBH51ZB1",
-   "title": "OtterBox Cover Defender per iPad (A16) 11a/10a Generazione, Nero",
-   "url": "https://www.amazon.it/dp/B0BBH51ZB1?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 17,
-   "discountPct": 21,
-   "publishedAt": "2026-12-23T18:35:29.567Z",
-   "checkedAt": "2026-12-25T17:19:10.722Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0BBH51ZB1.jpg"
-  },
-  {
    "asin": "B0HRBQ4XCT",
    "title": "MERCUSYS MB525-5G Router 5G con SIM, Wi-Fi 6 AX3000Mbps Dual Band",
    "url": "https://www.amazon.it/dp/B0HRBQ4XCT?tag=dealland02-21",
@@ -1188,24 +1170,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-21",
    "image": "img/B0HMCJ587H.jpg"
-  },
-  {
-   "asin": "B0GQVFJN6B",
-   "title": "Lenovo Duet Chromebook 11” Touch IPS, Memoria 64GB, RAM 4GB, Chrome OS, Folio Stand e Tastiera inclusi, Notebook e Tablet Convertibile per Studio e Lavoro, MediaTek Kompanio 838",
-   "url": "https://www.amazon.it/dp/B0GQVFJN6B?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 72,
-   "discountPct": 22,
-   "publishedAt": "2026-12-21T11:52:04.424Z",
-   "checkedAt": "2026-12-25T17:18:22.153Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GQVFJN6B.jpg"
   },
   {
    "asin": "B0FHQKC7Q9",
