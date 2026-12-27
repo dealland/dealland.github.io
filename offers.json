@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:24:21+00:00",
+ "generatedAt": "2026-12-27T23:18:51+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -748,7 +748,7 @@
    "saving": 100,
    "discountPct": 33,
    "publishedAt": "2026-12-23T16:50:59.234Z",
-   "checkedAt": "2026-12-27T14:17:45.391Z",
+   "checkedAt": "2026-12-27T23:17:14.582Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -802,7 +802,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-23T12:27:57.768Z",
-   "checkedAt": "2026-12-27T14:18:33.265Z",
+   "checkedAt": "2026-12-27T23:18:11.268Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1176,11 +1176,11 @@
    "title": "UGREEN Nexode Air 65W Caricatore USB C Ricarica Rapida 2 Porte AVS",
    "url": "https://www.amazon.it/dp/B0GH5QMCJG?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 25,
+   "referenceSource": "avg90",
+   "saving": 3.87,
+   "discountPct": 11,
    "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2026-12-27T14:16:45.992Z",
+   "checkedAt": "2026-12-27T23:15:07.585Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
