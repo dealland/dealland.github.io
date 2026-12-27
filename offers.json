@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-27T09:22:49+00:00",
+ "generatedAt": "2026-12-27T10:04:30+00:00",
  "offers": [
+  {
+   "asin": "B0H4H2DC7H",
+   "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Purple, Batteria da 8340 mAh",
+   "url": "https://www.amazon.it/dp/B0H4H2DC7H?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 50,
+   "discountPct": 13,
+   "publishedAt": "2026-12-27T10:01:49.777Z",
+   "checkedAt": "2026-12-27T10:01:49.777Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-27",
+   "image": "img/B0H4H2DC7H.jpg"
+  },
   {
    "asin": "B0DP2LPL7H",
    "title": "INIU Power Bank, Piccolo 45W Ricarica Rapida 10000mAh Caricatore Portatile",
