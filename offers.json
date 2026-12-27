@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T11:19:04+00:00",
+ "generatedAt": "2026-12-27T11:23:15+00:00",
  "offers": [
   {
    "asin": "B0CMWJSQMB",
@@ -442,7 +442,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-27T04:20:10.662Z",
+   "checkedAt": "2026-12-27T11:19:46.746Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -618,11 +618,11 @@
    "title": "HP HyperX OMEN 16-ap1000slx Gaming Laptop, 165Hz, RTX 5060 8GB, Win11",
    "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 150,
-   "discountPct": 10,
+   "referenceSource": "avg90",
+   "saving": 262,
+   "discountPct": 17,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-27T04:20:58.334Z",
+   "checkedAt": "2026-12-27T11:20:47.629Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
