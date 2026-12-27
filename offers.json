@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-27T15:26:01+00:00",
+ "generatedAt": "2026-12-27T16:03:43+00:00",
  "offers": [
+  {
+   "asin": "B0F2GL5LQN",
+   "title": "BenQ PD2730S 27\" 5K Monitor Creator per Mac, ideale per professionisti",
+   "url": "https://www.amazon.it/dp/B0F2GL5LQN?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 168,
+   "discountPct": 17,
+   "publishedAt": "2026-12-27T16:02:38.714Z",
+   "checkedAt": "2026-12-27T16:02:38.714Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-27",
+   "image": "img/B0F2GL5LQN.jpg"
+  },
   {
    "asin": "B0GXLJ9N66",
    "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Lenti trasparenti",
