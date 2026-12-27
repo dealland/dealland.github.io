@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T20:35:38+00:00",
+ "generatedAt": "2026-12-27T20:39:55+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -28,7 +28,7 @@
    "saving": 168,
    "discountPct": 17,
    "publishedAt": "2026-12-27T16:02:38.714Z",
-   "checkedAt": "2026-12-27T16:02:38.714Z",
+   "checkedAt": "2026-12-27T20:38:04.570Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -208,7 +208,7 @@
    "saving": 152,
    "discountPct": 17,
    "publishedAt": "2026-12-27T10:26:04.980Z",
-   "checkedAt": "2026-12-27T19:18:10.204Z",
+   "checkedAt": "2026-12-27T20:38:58.360Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -262,7 +262,7 @@
    "saving": 21,
    "discountPct": 26,
    "publishedAt": "2026-12-27T10:15:52.140Z",
-   "checkedAt": "2026-12-27T18:15:37.508Z",
+   "checkedAt": "2026-12-27T20:39:42.598Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -316,7 +316,7 @@
    "saving": 13,
    "discountPct": 37,
    "publishedAt": "2026-12-27T10:12:25.072Z",
-   "checkedAt": "2026-12-27T17:19:35.684Z",
+   "checkedAt": "2026-12-27T20:37:07.608Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -386,9 +386,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 113,
-   "discountPct": 29,
+   "discountPct": 28,
    "publishedAt": "2026-12-27T10:07:13.318Z",
-   "checkedAt": "2026-12-27T17:16:04.654Z",
+   "checkedAt": "2026-12-27T20:36:04.066Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
