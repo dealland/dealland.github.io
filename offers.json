@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-27T10:08:41+00:00",
+ "generatedAt": "2026-12-27T10:12:42+00:00",
  "offers": [
+  {
+   "asin": "B0GP1TCQYP",
+   "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist",
+   "url": "https://www.amazon.it/dp/B0GP1TCQYP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 37,
+   "publishedAt": "2026-12-27T10:12:25.072Z",
+   "checkedAt": "2026-12-27T10:12:25.072Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-27",
+   "image": "img/B0GP1TCQYP.jpg"
+  },
+  {
+   "asin": "B0CX4TCLVX",
+   "title": "Emporio Armani Bracciale da uomo in acciaio inossidabile o con perline con chiusura a moschettone",
+   "url": "https://www.amazon.it/dp/B0CX4TCLVX?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 18,
+   "discountPct": 20,
+   "publishedAt": "2026-12-27T10:11:24.408Z",
+   "checkedAt": "2026-12-27T10:11:24.408Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0CX4TCLVX.jpg"
+  },
+  {
+   "asin": "B0G4H1SHNG",
+   "title": "Thermalright TR AXP90-X47 Radiatore ad aria CPU a basso profilo,47mm di altezza,ventola TL-9015 Slim PWM,tecnologia AGHP per AMD AM4/AM5 Intel 1700/115X/1200/1851",
+   "url": "https://www.amazon.it/dp/B0G4H1SHNG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 3.72,
+   "discountPct": 15,
+   "publishedAt": "2026-12-27T10:08:46.332Z",
+   "checkedAt": "2026-12-27T10:08:46.332Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0G4H1SHNG.jpg"
+  },
   {
    "asin": "B0HQCJ5D88",
    "title": "Pc Portatile 14 Pollici Celeron N5095 Upto 2,9 GHz Notebook 8GB+256GB SSD",
