@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T04:17:19+00:00",
+ "generatedAt": "2026-12-27T04:21:19+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -10,7 +10,7 @@
    "saving": 9.8,
    "discountPct": 15,
    "publishedAt": "2026-12-26T18:48:04.282Z",
-   "checkedAt": "2026-12-26T20:36:53.419Z",
+   "checkedAt": "2026-12-27T04:19:09.112Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -46,7 +46,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-26T20:35:58.226Z",
+   "checkedAt": "2026-12-27T04:18:14.508Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -100,7 +100,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-26T20:37:44.563Z",
+   "checkedAt": "2026-12-27T04:20:10.662Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -136,7 +136,7 @@
    "saving": 16,
    "discountPct": 16,
    "publishedAt": "2026-12-26T06:54:05.495Z",
-   "checkedAt": "2026-12-26T20:35:12.666Z",
+   "checkedAt": "2026-12-27T04:17:28.754Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -280,7 +280,7 @@
    "saving": 150,
    "discountPct": 10,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-26T21:18:25.671Z",
+   "checkedAt": "2026-12-27T04:20:58.334Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
