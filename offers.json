@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-27T12:17:28+00:00",
+ "generatedAt": "2026-12-27T12:59:29+00:00",
  "offers": [
+  {
+   "asin": "B0CYFSQPJH",
+   "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Nero",
+   "url": "https://www.amazon.it/dp/B0CYFSQPJH?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 26,
+   "discountPct": 20,
+   "publishedAt": "2026-12-27T12:56:37.753Z",
+   "checkedAt": "2026-12-27T12:56:37.753Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0CYFSQPJH.jpg"
+  },
   {
    "asin": "B0GDWJV1TG",
    "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
