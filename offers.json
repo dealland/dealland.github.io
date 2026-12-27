@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-27T13:20:29+00:00",
+ "generatedAt": "2026-12-27T13:24:46+00:00",
  "offers": [
+  {
+   "asin": "B0F6CBMRBH",
+   "title": "Insta360 Flow 2 Plus Pack Tracker IA Bianco - Gimbal per iPhone/Android",
+   "url": "https://www.amazon.it/dp/B0F6CBMRBH?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 14,
+   "publishedAt": "2026-12-27T13:24:08.537Z",
+   "checkedAt": "2026-12-27T13:24:08.537Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0F6CBMRBH.jpg"
+  },
   {
    "asin": "B0GXLCNKDP",
    "title": "Meta Glasses, AI glasses Fury, Nero, Lenti marrone sfumato",
@@ -378,24 +396,6 @@
    "photo": "stock",
    "photoDay": "2026-12-27",
    "image": "img/B0H4H2DC7H.jpg"
-  },
-  {
-   "asin": "B0DP2LPL7H",
-   "title": "INIU Power Bank, Piccolo 45W Ricarica Rapida 10000mAh Caricatore Portatile",
-   "url": "https://www.amazon.it/dp/B0DP2LPL7H?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 8.14,
-   "discountPct": 30,
-   "publishedAt": "2026-12-27T07:02:03.579Z",
-   "checkedAt": "2026-12-27T07:02:03.579Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0DP2LPL7H.jpg"
   },
   {
    "asin": "B0H37J7426",
@@ -838,7 +838,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-27T06:20:13.865Z",
+   "checkedAt": "2026-12-27T13:21:06.598Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -892,7 +892,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2026-12-27T06:21:06.777Z",
+   "checkedAt": "2026-12-27T13:22:00.386Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
