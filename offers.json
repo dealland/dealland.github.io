@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T20:39:55+00:00",
+ "generatedAt": "2026-12-27T20:44:01+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -136,7 +136,7 @@
    "saving": 20,
    "discountPct": 24,
    "publishedAt": "2026-12-27T11:06:07.566Z",
-   "checkedAt": "2026-12-27T20:15:07.703Z",
+   "checkedAt": "2026-12-27T20:40:32.724Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -234,24 +234,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-27",
    "image": "img/B0BXLJN2QC.jpg"
-  },
-  {
-   "asin": "B098182J4K",
-   "title": "Samsonite Zaino da uomo Spectrolite 3.0 per computer portatile 17.3″ (confezione da 1), Nero (Black), m, Business",
-   "url": "https://www.amazon.it/dp/B098182J4K?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 32,
-   "discountPct": 19,
-   "publishedAt": "2026-12-27T10:22:18.327Z",
-   "checkedAt": "2026-12-27T18:22:14.494Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B098182J4K.jpg"
   },
   {
    "asin": "B0H754TLQG",
