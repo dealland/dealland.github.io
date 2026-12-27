@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:16:01+00:00",
+ "generatedAt": "2026-12-27T19:20:14+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -208,7 +208,7 @@
    "saving": 70,
    "discountPct": 33,
    "publishedAt": "2026-12-27T10:27:05.003Z",
-   "checkedAt": "2026-12-27T10:27:05.003Z",
+   "checkedAt": "2026-12-27T19:19:11.096Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -223,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 153,
-   "discountPct": 18,
+   "saving": 152,
+   "discountPct": 17,
    "publishedAt": "2026-12-27T10:26:04.980Z",
-   "checkedAt": "2026-12-27T10:26:04.980Z",
+   "checkedAt": "2026-12-27T19:18:10.204Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -244,7 +244,7 @@
    "saving": 24,
    "discountPct": 11,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2026-12-27T10:25:06.279Z",
+   "checkedAt": "2026-12-27T19:17:07.678Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -532,7 +532,7 @@
    "saving": 50,
    "discountPct": 29,
    "publishedAt": "2026-12-26T13:24:07.225Z",
-   "checkedAt": "2026-12-27T10:24:06.824Z",
+   "checkedAt": "2026-12-27T19:16:21.439Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
