@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-27T10:21:01+00:00",
+ "generatedAt": "2026-12-27T10:25:25+00:00",
  "offers": [
+  {
+   "asin": "B0BXLJN2QC",
+   "title": "Sonos Era 100 | Smart speaker con Wi-Fi, Bluetooth, Amazon Alexa - Bianco",
+   "url": "https://www.amazon.it/dp/B0BXLJN2QC?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 24,
+   "discountPct": 11,
+   "publishedAt": "2026-12-27T10:25:06.279Z",
+   "checkedAt": "2026-12-27T10:25:06.279Z",
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0BXLJN2QC.jpg"
+  },
+  {
+   "asin": "B098182J4K",
+   "title": "Samsonite Zaino da uomo Spectrolite 3.0 per computer portatile 17.3″ (confezione da 1), Nero (Black), m, Business",
+   "url": "https://www.amazon.it/dp/B098182J4K?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 32,
+   "discountPct": 19,
+   "publishedAt": "2026-12-27T10:22:18.327Z",
+   "checkedAt": "2026-12-27T10:22:18.327Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B098182J4K.jpg"
+  },
   {
    "asin": "B0H754TLQG",
    "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
@@ -226,7 +262,7 @@
    "saving": 108,
    "discountPct": 31,
    "publishedAt": "2026-12-26T18:04:04.642Z",
-   "checkedAt": "2026-12-27T03:21:57.938Z",
+   "checkedAt": "2026-12-27T10:23:10.262Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -280,7 +316,7 @@
    "saving": 50,
    "discountPct": 29,
    "publishedAt": "2026-12-26T13:24:07.225Z",
-   "checkedAt": "2026-12-27T03:22:42.883Z",
+   "checkedAt": "2026-12-27T10:24:06.824Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -388,7 +424,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2026-12-27T03:20:51.776Z",
+   "checkedAt": "2026-12-27T10:21:13.981Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
