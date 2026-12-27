@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:16:03+00:00",
+ "generatedAt": "2026-12-27T16:20:29+00:00",
  "offers": [
   {
    "asin": "B0F2GL5LQN",
@@ -604,7 +604,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-25T15:22:26.516Z",
-   "checkedAt": "2026-12-27T09:20:13.181Z",
+   "checkedAt": "2026-12-27T16:19:36.495Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -640,7 +640,7 @@
    "saving": 10,
    "discountPct": 15,
    "publishedAt": "2026-12-24T15:45:30.409Z",
-   "checkedAt": "2026-12-27T09:19:13.038Z",
+   "checkedAt": "2026-12-27T16:18:41.426Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -658,7 +658,7 @@
    "saving": 4.78,
    "discountPct": 19,
    "publishedAt": "2026-12-24T15:30:31.980Z",
-   "checkedAt": "2026-12-27T09:18:18.743Z",
+   "checkedAt": "2026-12-27T16:17:40.346Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1054,7 +1054,7 @@
    "saving": 71,
    "discountPct": 14,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-27T09:17:18.963Z",
+   "checkedAt": "2026-12-27T16:16:41.402Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
