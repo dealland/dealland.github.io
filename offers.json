@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-27T10:29:26+00:00",
+ "generatedAt": "2026-12-27T11:02:42+00:00",
  "offers": [
+  {
+   "asin": "B000U1OOH4",
+   "title": "Thrustmaster T.Flight Stick X - Joystick con timone per PC",
+   "url": "https://www.amazon.it/dp/B000U1OOH4?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 20,
+   "publishedAt": "2026-12-27T11:01:07.207Z",
+   "checkedAt": "2026-12-27T11:01:07.207Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B000U1OOH4.jpg"
+  },
   {
    "asin": "B0H264DD2N",
    "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
