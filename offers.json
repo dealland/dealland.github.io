@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:20:29+00:00",
+ "generatedAt": "2026-12-27T16:24:40+00:00",
  "offers": [
   {
    "asin": "B0F2GL5LQN",
@@ -422,9 +422,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 50,
-   "discountPct": 13,
+   "discountPct": 12,
    "publishedAt": "2026-12-27T10:01:49.777Z",
-   "checkedAt": "2026-12-27T10:01:49.777Z",
+   "checkedAt": "2026-12-27T16:21:37.823Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -730,7 +730,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-27T09:21:00.492Z",
+   "checkedAt": "2026-12-27T16:20:37.479Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
