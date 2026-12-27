@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:20:14+00:00",
+ "generatedAt": "2026-12-27T19:24:21+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -154,7 +154,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-27T11:01:07.207Z",
-   "checkedAt": "2026-12-27T11:01:07.207Z",
+   "checkedAt": "2026-12-27T19:21:57.445Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -169,10 +169,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 442,
+   "saving": 440,
    "discountPct": 36,
    "publishedAt": "2026-12-27T10:28:41.434Z",
-   "checkedAt": "2026-12-27T10:28:41.434Z",
+   "checkedAt": "2026-12-27T19:21:04.062Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -180,24 +180,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-27",
    "image": "img/B0H264DD2N.jpg"
-  },
-  {
-   "asin": "B0DZ81TM6Y",
-   "title": "CMF by Nothing Buds 2 Auricolari Wireless con ANC Ibrido da 48 dB, Autonomia di 55 Ore, Driver PMI da 11mm, 6 Microfoni HD e Audio Spaziale, resistente ad acqua IP55 – Grigio Scuro",
-   "url": "https://www.amazon.it/dp/B0DZ81TM6Y?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 18,
-   "discountPct": 37,
-   "publishedAt": "2026-12-27T10:27:51.574Z",
-   "checkedAt": "2026-12-27T10:27:51.574Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0DZ81TM6Y.jpg"
   },
   {
    "asin": "B0HJ68JST2",
