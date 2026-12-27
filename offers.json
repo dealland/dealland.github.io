@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T17:10:49+00:00",
+ "generatedAt": "2026-12-27T17:19:01+00:00",
  "offers": [
   {
    "asin": "B0F2GL5LQN",
@@ -334,7 +334,7 @@
    "saving": 18,
    "discountPct": 20,
    "publishedAt": "2026-12-27T10:11:24.408Z",
-   "checkedAt": "2026-12-27T10:11:24.408Z",
+   "checkedAt": "2026-12-27T17:18:46.672Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -349,10 +349,10 @@
    "url": "https://www.amazon.it/dp/B0G4H1SHNG?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 3.72,
+   "saving": 3.7,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:08:46.332Z",
-   "checkedAt": "2026-12-27T10:08:46.332Z",
+   "checkedAt": "2026-12-27T17:18:00.352Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -367,10 +367,10 @@
    "url": "https://www.amazon.it/dp/B0HQCJ5D88?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 472,
-   "discountPct": 64,
+   "saving": 468,
+   "discountPct": 63,
    "publishedAt": "2026-12-27T10:08:01.533Z",
-   "checkedAt": "2026-12-27T10:08:01.533Z",
+   "checkedAt": "2026-12-27T17:16:55.635Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 114,
+   "saving": 113,
    "discountPct": 29,
    "publishedAt": "2026-12-27T10:07:13.318Z",
-   "checkedAt": "2026-12-27T10:07:13.318Z",
+   "checkedAt": "2026-12-27T17:16:04.654Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -403,10 +403,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.92,
+   "saving": 5.89,
    "discountPct": 16,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2026-12-27T10:06:11.690Z",
+   "checkedAt": "2026-12-27T17:15:07.916Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
