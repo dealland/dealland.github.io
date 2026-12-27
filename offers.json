@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-27T10:12:42+00:00",
+ "generatedAt": "2026-12-27T10:16:52+00:00",
  "offers": [
+  {
+   "asin": "B0H754TLQG",
+   "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
+   "url": "https://www.amazon.it/dp/B0H754TLQG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 21,
+   "discountPct": 26,
+   "publishedAt": "2026-12-27T10:15:52.140Z",
+   "checkedAt": "2026-12-27T10:15:52.140Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0H754TLQG.jpg"
+  },
+  {
+   "asin": "B0FGPDXKP6",
+   "title": "JVC Nearphones HA-NP1T cuffie wireless stile earcuff, archetto lucido, vestibilità confortevole, connessione multipoint, Bluetooth 5.3, 24 h batteria, Pearl Edition Salty Olive",
+   "url": "https://www.amazon.it/dp/B0FGPDXKP6?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 16,
+   "discountPct": 13,
+   "publishedAt": "2026-12-27T10:13:59.156Z",
+   "checkedAt": "2026-12-27T10:13:59.156Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-27",
+   "image": "img/B0FGPDXKP6.jpg"
+  },
+  {
+   "asin": "B0CJ9NZZ54",
+   "title": "NZXT C750 Bronze - Alimentatore ATX 750W, 80+ Bronze - Nero",
+   "url": "https://www.amazon.it/dp/B0CJ9NZZ54?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 36,
+   "discountPct": 31,
+   "publishedAt": "2026-12-27T10:13:13.789Z",
+   "checkedAt": "2026-12-27T10:13:13.789Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-27",
+   "image": "img/B0CJ9NZZ54.jpg"
+  },
   {
    "asin": "B0GP1TCQYP",
    "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist",
