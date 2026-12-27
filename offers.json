@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T10:16:52+00:00",
+ "generatedAt": "2026-12-27T10:21:01+00:00",
  "offers": [
   {
    "asin": "B0H754TLQG",
@@ -352,7 +352,7 @@
    "saving": 10,
    "discountPct": 13,
    "publishedAt": "2026-12-25T18:02:16.579Z",
-   "checkedAt": "2026-12-27T03:18:50.340Z",
+   "checkedAt": "2026-12-27T10:19:26.384Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -514,7 +514,7 @@
    "saving": 8.55,
    "discountPct": 15,
    "publishedAt": "2026-12-23T18:54:51.688Z",
-   "checkedAt": "2026-12-27T03:16:22.614Z",
+   "checkedAt": "2026-12-27T10:17:46.117Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -550,7 +550,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-27T03:19:50.073Z",
+   "checkedAt": "2026-12-27T10:20:27.775Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -658,7 +658,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-27T03:17:12.920Z",
+   "checkedAt": "2026-12-27T10:18:34.825Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -802,7 +802,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-27T03:15:33.452Z",
+   "checkedAt": "2026-12-27T10:16:55.142Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
