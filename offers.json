@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-27T12:59:29+00:00",
+ "generatedAt": "2026-12-27T13:03:48+00:00",
  "offers": [
+  {
+   "asin": "B0GXLCNKDP",
+   "title": "Meta Glasses, AI glasses Fury, Nero, Lenti marrone sfumato",
+   "url": "https://www.amazon.it/dp/B0GXLCNKDP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 28,
+   "discountPct": 10,
+   "publishedAt": "2026-12-27T13:02:37.710Z",
+   "checkedAt": "2026-12-27T13:02:37.710Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-27",
+   "image": "img/B0GXLCNKDP.jpg"
+  },
   {
    "asin": "B0CYFSQPJH",
    "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Nero",
