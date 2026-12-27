@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:41:43+00:00",
+ "generatedAt": "2026-12-27T00:19:01+00:00",
  "offers": [
   {
    "asin": "B0H37J7426",
@@ -352,7 +352,7 @@
    "saving": 100,
    "discountPct": 33,
    "publishedAt": "2026-12-23T16:50:59.234Z",
-   "checkedAt": "2026-12-26T08:09:33.852Z",
+   "checkedAt": "2026-12-27T00:18:59.765Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -442,7 +442,7 @@
    "saving": 5.65,
    "discountPct": 22,
    "publishedAt": "2026-12-23T09:05:00.063Z",
-   "checkedAt": "2026-12-26T04:21:55.654Z",
+   "checkedAt": "2026-12-27T00:15:29.831Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -586,7 +586,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-26T06:20:44.908Z",
+   "checkedAt": "2026-12-27T00:16:33.016Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -648,24 +648,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GZLFC5ZL.jpg"
-  },
-  {
-   "asin": "B0GRCBQLM7",
-   "title": "Pokémon Pokopia Standard | Nintendo Switch 2 - Codice download",
-   "url": "https://www.amazon.it/dp/B0GRCBQLM7?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 14,
-   "discountPct": 20,
-   "publishedAt": "2026-12-21T17:50:12.509Z",
-   "checkedAt": "2026-12-26T06:22:35.800Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Nintendo Switch 2"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B0GRCBQLM7.jpg"
   },
   {
    "asin": "B0FS1RLBRR",
@@ -802,7 +784,7 @@
    "saving": 10,
    "discountPct": 25,
    "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2026-12-26T07:19:26.110Z",
+   "checkedAt": "2026-12-27T00:18:14.917Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
