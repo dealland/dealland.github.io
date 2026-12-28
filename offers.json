@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T12:23:19+00:00",
+ "generatedAt": "2026-12-28T12:48:26+00:00",
  "offers": [
+  {
+   "asin": "B0D6NBYJLV",
+   "title": "DRAGON BALL: Sparking! ZERO PS5",
+   "url": "https://www.amazon.it/dp/B0D6NBYJLV?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 35,
+   "publishedAt": "2026-12-28T12:45:25.768Z",
+   "checkedAt": "2026-12-28T12:45:25.768Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-28",
+   "image": "img/B0D6NBYJLV.jpg"
+  },
   {
    "asin": "B07W6HKCX4",
    "title": "Logitech MX Anywhere 3S Mouse Wireless Compatto (Pale Grey)",
