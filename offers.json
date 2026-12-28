@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:17:49+00:00",
+ "generatedAt": "2026-12-28T15:22:00+00:00",
  "offers": [
   {
    "asin": "B0FJGC5MYD",
@@ -262,7 +262,7 @@
    "saving": 39,
    "discountPct": 28,
    "publishedAt": "2026-12-28T07:20:33.676Z",
-   "checkedAt": "2026-12-28T07:20:33.676Z",
+   "checkedAt": "2026-12-28T15:20:41.802Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -910,7 +910,7 @@
    "saving": 100,
    "discountPct": 33,
    "publishedAt": "2026-12-23T16:50:59.234Z",
-   "checkedAt": "2026-12-28T07:21:37.691Z",
+   "checkedAt": "2026-12-28T15:21:30.473Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1000,7 +1000,7 @@
    "saving": 5.65,
    "discountPct": 22,
    "publishedAt": "2026-12-23T09:05:00.063Z",
-   "checkedAt": "2026-12-28T07:17:33.478Z",
+   "checkedAt": "2026-12-28T15:18:13.667Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1144,7 +1144,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-28T07:18:37.019Z",
+   "checkedAt": "2026-12-28T15:18:58.678Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -1321,10 +1321,10 @@
    "url": "https://www.amazon.it/dp/B0GH5QMCJG?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 3.83,
+   "saving": 3.8,
    "discountPct": 11,
    "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2026-12-28T07:19:31.307Z",
+   "checkedAt": "2026-12-28T15:19:54.185Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
