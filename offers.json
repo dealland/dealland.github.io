@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:18:01+00:00",
+ "generatedAt": "2026-12-28T02:22:11+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -560,24 +560,6 @@
    "image": "img/B0FJ2H25ZN.jpg"
   },
   {
-   "asin": "B0DBVGVVRL",
-   "title": "BIWIN SSD NV3500 M.2 NVMe PCIe Gen3x4 512GB 3500 MB/s per PC e laptop",
-   "url": "https://www.amazon.it/dp/B0DBVGVVRL?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 13,
-   "publishedAt": "2026-12-25T18:02:16.579Z",
-   "checkedAt": "2026-12-27T18:19:34.617Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-25",
-   "image": "img/B0DBVGVVRL.jpg"
-  },
-  {
    "asin": "B00TQEX8BO",
    "title": "TP-Link TL-WR802N Nano Router Wi-Fi N300Mbps Portatile",
    "url": "https://www.amazon.it/dp/B00TQEX8BO?tag=dealland02-21",
@@ -604,7 +586,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2026-12-27T18:21:09.122Z",
+   "checkedAt": "2026-12-28T02:21:53.441Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -730,7 +712,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-27T18:20:24.524Z",
+   "checkedAt": "2026-12-28T02:20:50.200Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -838,7 +820,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-27T18:18:29.505Z",
+   "checkedAt": "2026-12-28T02:18:51.301Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
