@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T15:22:00+00:00",
+ "generatedAt": "2026-12-28T15:46:46+00:00",
  "offers": [
+  {
+   "asin": "B08JCGMG1M",
+   "title": "Green Cell AGM 6V 7,2h VRLA Batteria al Piombo per Casse e Bilance",
+   "url": "https://www.amazon.it/dp/B08JCGMG1M?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 5.17,
+   "discountPct": 22,
+   "publishedAt": "2026-12-28T15:44:35.543Z",
+   "checkedAt": "2026-12-28T15:44:35.543Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-28",
+   "image": "img/B08JCGMG1M.jpg"
+  },
   {
    "asin": "B0FJGC5MYD",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Viola ametista",
