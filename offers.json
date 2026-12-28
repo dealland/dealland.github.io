@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T13:25:49+00:00",
+ "generatedAt": "2026-12-28T13:42:52+00:00",
  "offers": [
+  {
+   "asin": "B08B7Y3Q8J",
+   "title": "Acer Chromebook 315 | 15.6\" | Kompanio 540 | 4GB | 64GB | ChromeOS",
+   "url": "https://www.amazon.it/dp/B08B7Y3Q8J?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 114,
+   "discountPct": 36,
+   "publishedAt": "2026-12-28T13:42:33.943Z",
+   "checkedAt": "2026-12-28T13:42:33.943Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-28",
+   "image": "img/B08B7Y3Q8J.jpg"
+  },
   {
    "asin": "B0GH5XKPHJ",
    "title": "Mibro GS Explorer S Smartwatch GPS Outdoor, Dual Band, 10 ATM, MIL-STD-810H",
