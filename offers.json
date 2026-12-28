@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T14:24:14+00:00",
+ "generatedAt": "2026-12-28T14:28:20+00:00",
  "offers": [
+  {
+   "asin": "B087DJZ5TK",
+   "title": "HP 3YM60AE Originali, Multicolore, Normal",
+   "url": "https://www.amazon.it/dp/B087DJZ5TK?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 3.38,
+   "discountPct": 24,
+   "publishedAt": "2026-12-28T14:24:54.145Z",
+   "checkedAt": "2026-12-28T14:24:54.145Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-28",
+   "image": "img/B087DJZ5TK.jpg"
+  },
   {
    "asin": "B08B7Y3Q8J",
    "title": "Acer Chromebook 315 | 15.6\" | Kompanio 540 | 4GB | 64GB | ChromeOS",
