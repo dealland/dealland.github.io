@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-28T08:20:02+00:00",
+ "generatedAt": "2026-12-28T08:58:51+00:00",
  "offers": [
+  {
+   "asin": "B0HFXMYKBX",
+   "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
+   "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 200,
+   "discountPct": 31,
+   "publishedAt": "2026-12-28T08:55:51.441Z",
+   "checkedAt": "2026-12-28T08:55:51.441Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-28",
+   "image": "img/B0HFXMYKBX.jpg"
+  },
+  {
+   "asin": "B093QG1Y8C",
+   "title": "Canon PIXMA G650 Stampante fotografica MegaTank ricaricabile Wi-Fi AirPrint",
+   "url": "https://www.amazon.it/dp/B093QG1Y8C?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 33,
+   "discountPct": 15,
+   "publishedAt": "2026-12-28T08:55:11.515Z",
+   "checkedAt": "2026-12-28T08:55:11.515Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-28",
+   "image": "img/B093QG1Y8C.jpg"
+  },
   {
    "asin": "B0FK9RXQRS",
    "title": "Confezione da 5 schede di memoria da 64 GB con adattatore, scheda di memoria ad alta velocità, scheda TF UHS-I C10 A1 per tablet/telefono cellulare/fotocamera/audio per auto/console di gioco (TF295 64",
@@ -676,7 +712,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-28T00:17:26.082Z",
+   "checkedAt": "2026-12-28T08:22:03.988Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -802,7 +838,7 @@
    "saving": 4,
    "discountPct": 17,
    "publishedAt": "2026-12-23T11:24:03.627Z",
-   "checkedAt": "2026-12-28T00:16:36.567Z",
+   "checkedAt": "2026-12-28T08:21:00.291Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
