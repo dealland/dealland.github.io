@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:24:01+00:00",
+ "generatedAt": "2026-12-28T02:18:01+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -10,7 +10,7 @@
    "saving": 16,
    "discountPct": 10,
    "publishedAt": "2026-12-27T17:20:26.380Z",
-   "checkedAt": "2026-12-27T17:20:26.380Z",
+   "checkedAt": "2026-12-28T02:15:06.813Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -262,7 +262,7 @@
    "saving": 16,
    "discountPct": 13,
    "publishedAt": "2026-12-27T10:13:59.156Z",
-   "checkedAt": "2026-12-27T17:22:17.494Z",
+   "checkedAt": "2026-12-28T02:17:08.889Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -277,10 +277,10 @@
    "url": "https://www.amazon.it/dp/B0CJ9NZZ54?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 17,
+   "saving": 16,
    "discountPct": 14,
    "publishedAt": "2026-12-27T10:13:13.789Z",
-   "checkedAt": "2026-12-27T17:21:25.487Z",
+   "checkedAt": "2026-12-28T02:16:06.057Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -702,24 +702,6 @@
    "photo": "stock",
    "photoDay": "2026-12-24",
    "image": "img/B0HRFF435F.jpg"
-  },
-  {
-   "asin": "B0GY3Z2ZXC",
-   "title": "NEWFAST Ripetitore WiFi Potente per Casa, 1200Mbps WiFi Extender Dual Band",
-   "url": "https://www.amazon.it/dp/B0GY3Z2ZXC?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 8.55,
-   "discountPct": 15,
-   "publishedAt": "2026-12-23T18:54:51.688Z",
-   "checkedAt": "2026-12-27T18:17:43.660Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-23",
-   "image": "img/B0GY3Z2ZXC.jpg"
   },
   {
    "asin": "B0HRBQ4XCT",
