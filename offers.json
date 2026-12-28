@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T08:15:59+00:00",
+ "generatedAt": "2026-12-28T08:20:02+00:00",
  "offers": [
   {
    "asin": "B0FK9RXQRS",
@@ -874,7 +874,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-23T07:44:19.668Z",
-   "checkedAt": "2026-12-27T23:22:36.831Z",
+   "checkedAt": "2026-12-28T08:17:59.923Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -928,7 +928,7 @@
    "saving": 100,
    "discountPct": 10,
    "publishedAt": "2026-12-22T16:43:26.641Z",
-   "checkedAt": "2026-12-27T23:21:40.525Z",
+   "checkedAt": "2026-12-28T08:17:00.769Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -982,7 +982,7 @@
    "saving": 169,
    "discountPct": 19,
    "publishedAt": "2026-12-22T13:03:26.390Z",
-   "checkedAt": "2026-12-27T23:20:41.729Z",
+   "checkedAt": "2026-12-28T08:16:07.550Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1054,7 +1054,7 @@
    "saving": 10,
    "discountPct": 11,
    "publishedAt": "2026-12-21T14:41:38.602Z",
-   "checkedAt": "2026-12-27T23:43:06.711Z",
+   "checkedAt": "2026-12-28T08:18:55.162Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1108,7 +1108,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2026-12-28T00:15:54.922Z",
+   "checkedAt": "2026-12-28T08:19:56.395Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
