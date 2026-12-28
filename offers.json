@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:19:39+00:00",
+ "generatedAt": "2026-12-28T19:23:49+00:00",
  "offers": [
   {
    "asin": "B0H76B1STZ",
@@ -223,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0H83D9JC5?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 607,
+   "saving": 601,
    "discountPct": 14,
    "publishedAt": "2026-12-28T10:40:06.021Z",
-   "checkedAt": "2026-12-28T10:40:06.021Z",
+   "checkedAt": "2026-12-28T19:20:43.848Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -586,7 +586,7 @@
    "saving": 15,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:13:59.156Z",
-   "checkedAt": "2026-12-28T10:20:44.797Z",
+   "checkedAt": "2026-12-28T19:19:52.866Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1072,7 +1072,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-28T11:01:35.025Z",
+   "checkedAt": "2026-12-28T19:21:41.838Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
