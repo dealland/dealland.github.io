@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T03:25:18+00:00",
+ "generatedAt": "2026-12-28T04:19:18+00:00",
  "offers": [
   {
    "asin": "B0F4NDNM5L",
@@ -349,10 +349,10 @@
    "url": "https://www.amazon.it/dp/B0HQCJ5D88?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30+avg90",
-   "saving": 466,
+   "saving": 462,
    "discountPct": 63,
    "publishedAt": "2026-12-27T10:08:01.533Z",
-   "checkedAt": "2026-12-27T20:30:39.771Z",
+   "checkedAt": "2026-12-28T04:18:45.438Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -420,11 +420,11 @@
    "title": "Call of Duty®: Modern Warfare® 4 - XBOX Series X | Disco fisico + richiede il download di contenuti",
    "url": "https://www.amazon.it/dp/B0H37J7426?tag=dealland02-21",
    "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 9.8,
-   "discountPct": 15,
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 27,
    "publishedAt": "2026-12-26T18:48:04.282Z",
-   "checkedAt": "2026-12-27T20:19:36.167Z",
+   "checkedAt": "2026-12-28T04:16:02.270Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -460,7 +460,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-27T20:18:36.592Z",
+   "checkedAt": "2026-12-28T04:15:07.786Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -514,7 +514,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-27T20:20:26.843Z",
+   "checkedAt": "2026-12-28T04:17:02.315Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -640,7 +640,7 @@
    "saving": 261,
    "discountPct": 17,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-27T20:21:14.903Z",
+   "checkedAt": "2026-12-28T04:17:47.860Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
