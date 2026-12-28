@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T16:24:16+00:00",
+ "generatedAt": "2026-12-28T16:36:40+00:00",
  "offers": [
+  {
+   "asin": "B0GNB4X26W",
+   "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Lavanda",
+   "url": "https://www.amazon.it/dp/B0GNB4X26W?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 18,
+   "publishedAt": "2026-12-28T16:34:03.510Z",
+   "checkedAt": "2026-12-28T16:34:03.510Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-28",
+   "image": "img/B0GNB4X26W.jpg"
+  },
   {
    "asin": "B08JCGMG1M",
    "title": "Green Cell AGM 6V 7,2h VRLA Batteria al Piombo per Casse e Bilance",
