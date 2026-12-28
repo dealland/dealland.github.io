@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T03:21:01+00:00",
+ "generatedAt": "2026-12-28T03:25:18+00:00",
  "offers": [
+  {
+   "asin": "B0F4NDNM5L",
+   "title": "GAMEMAX GM 700B Alimentatore PC 700W Full Modular, 80Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, Ventola 140mm Condensatori di alta qualità, 7 funzioni di protezione, 5 anni di garanzia",
+   "url": "https://www.amazon.it/dp/B0F4NDNM5L?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 27,
+   "publishedAt": "2026-12-28T03:21:42.818Z",
+   "checkedAt": "2026-12-28T03:21:42.818Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-28",
+   "image": "img/B0F4NDNM5L.jpg"
+  },
   {
    "asin": "B0DZ76ZRJ4",
    "title": "Sony ULT FIELD 5 Speaker Bluetooth portatile wireless",
@@ -522,24 +540,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-26",
    "image": "img/B0GPNT35B4.jpg"
-  },
-  {
-   "asin": "B0FJ2H25ZN",
-   "title": "Baseus Docking Station Supporto per Laptop, 12 in 1 HUB Triplo Display 4K HDMI/DP, Dati Veloci USB A/C 10 Gbps, PD 100W, Ethernet, TF/SD, Docking Station USB C con Supporto per Windows",
-   "url": "https://www.amazon.it/dp/B0FJ2H25ZN?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 16,
-   "discountPct": 16,
-   "publishedAt": "2026-12-26T06:54:05.495Z",
-   "checkedAt": "2026-12-27T20:17:44.142Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-26",
-   "image": "img/B0FJ2H25ZN.jpg"
   },
   {
    "asin": "B00TQEX8BO",
