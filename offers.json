@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:35:25+00:00",
+ "generatedAt": "2026-12-28T20:39:36+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -28,7 +28,7 @@
    "saving": 24,
    "discountPct": 29,
    "publishedAt": "2026-12-28T18:01:36.384Z",
-   "checkedAt": "2026-12-28T18:01:36.384Z",
+   "checkedAt": "2026-12-28T20:35:58.156Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -164,24 +164,6 @@
    "image": "img/B0GH5XKPHJ.jpg"
   },
   {
-   "asin": "B0D6NBYJLV",
-   "title": "DRAGON BALL: Sparking! ZERO PS5",
-   "url": "https://www.amazon.it/dp/B0D6NBYJLV?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 35,
-   "publishedAt": "2026-12-28T12:45:25.768Z",
-   "checkedAt": "2026-12-28T12:45:25.768Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 5"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-28",
-   "image": "img/B0D6NBYJLV.jpg"
-  },
-  {
    "asin": "B07W6HKCX4",
    "title": "Logitech MX Anywhere 3S Mouse Wireless Compatto (Pale Grey)",
    "url": "https://www.amazon.it/dp/B07W6HKCX4?tag=dealland02-21",
@@ -241,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0H83D9JC5?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 601,
+   "saving": 600,
    "discountPct": 14,
    "publishedAt": "2026-12-28T10:40:06.021Z",
-   "checkedAt": "2026-12-28T19:20:43.848Z",
+   "checkedAt": "2026-12-28T20:36:43.477Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -388,7 +370,7 @@
    "saving": 19,
    "discountPct": 27,
    "publishedAt": "2026-12-28T03:21:42.818Z",
-   "checkedAt": "2026-12-28T12:15:34.476Z",
+   "checkedAt": "2026-12-28T20:38:27.495Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
