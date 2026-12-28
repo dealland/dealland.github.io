@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:18:39+00:00",
+ "generatedAt": "2026-12-28T20:22:50+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -586,7 +586,7 @@
    "saving": 24,
    "discountPct": 11,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2026-12-28T11:19:53.034Z",
+   "checkedAt": "2026-12-28T20:20:00.412Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -784,7 +784,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-26T13:39:33.204Z",
-   "checkedAt": "2026-12-28T11:21:31.291Z",
+   "checkedAt": "2026-12-28T20:21:54.190Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -802,7 +802,7 @@
    "saving": 50,
    "discountPct": 29,
    "publishedAt": "2026-12-26T13:24:07.225Z",
-   "checkedAt": "2026-12-28T11:18:15.939Z",
+   "checkedAt": "2026-12-28T20:19:08.723Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1234,7 +1234,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-28T11:20:41.611Z",
+   "checkedAt": "2026-12-28T20:20:56.729Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
