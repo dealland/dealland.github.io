@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T13:17:39+00:00",
+ "generatedAt": "2026-12-28T13:21:48+00:00",
  "offers": [
+  {
+   "asin": "B0GH5XKPHJ",
+   "title": "Mibro GS Explorer S Smartwatch GPS Outdoor, Dual Band, 10 ATM, MIL-STD-810H",
+   "url": "https://www.amazon.it/dp/B0GH5XKPHJ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 21,
+   "discountPct": 12,
+   "publishedAt": "2026-12-28T13:21:06.222Z",
+   "checkedAt": "2026-12-28T13:21:06.222Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-28",
+   "image": "img/B0GH5XKPHJ.jpg"
+  },
   {
    "asin": "B0D6NBYJLV",
    "title": "DRAGON BALL: Sparking! ZERO PS5",
@@ -370,7 +388,7 @@
    "saving": 10,
    "discountPct": 10,
    "publishedAt": "2026-12-27T11:50:38.917Z",
-   "checkedAt": "2026-12-28T05:20:06.679Z",
+   "checkedAt": "2026-12-28T13:21:47.108Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -388,7 +406,7 @@
    "saving": 20,
    "discountPct": 24,
    "publishedAt": "2026-12-27T11:06:07.566Z",
-   "checkedAt": "2026-12-28T05:18:59.909Z",
+   "checkedAt": "2026-12-28T13:19:48.905Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -424,7 +442,7 @@
    "saving": 151,
    "discountPct": 17,
    "publishedAt": "2026-12-27T10:26:04.980Z",
-   "checkedAt": "2026-12-28T05:17:30.694Z",
+   "checkedAt": "2026-12-28T13:17:51.919Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -450,24 +468,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-27",
    "image": "img/B0BXLJN2QC.jpg"
-  },
-  {
-   "asin": "B0H754TLQG",
-   "title": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
-   "url": "https://www.amazon.it/dp/B0H754TLQG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 21,
-   "discountPct": 26,
-   "publishedAt": "2026-12-27T10:15:52.140Z",
-   "checkedAt": "2026-12-28T05:18:15.862Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B0H754TLQG.jpg"
   },
   {
    "asin": "B0FGPDXKP6",
