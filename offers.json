@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:15:39+00:00",
+ "generatedAt": "2026-12-28T22:19:39+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -154,7 +154,7 @@
    "saving": 21,
    "discountPct": 12,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2026-12-28T13:21:06.222Z",
+   "checkedAt": "2026-12-28T22:18:15.231Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -488,33 +488,15 @@
    "image": "img/B0CYFSQPJH.jpg"
   },
   {
-   "asin": "B0GDWJV1TG",
-   "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
-   "url": "https://www.amazon.it/dp/B0GDWJV1TG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 10,
-   "discountPct": 10,
-   "publishedAt": "2026-12-27T11:50:38.917Z",
-   "checkedAt": "2026-12-28T13:21:47.108Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B0GDWJV1TG.jpg"
-  },
-  {
    "asin": "B0CMWJSQMB",
    "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
    "url": "https://www.amazon.it/dp/B0CMWJSQMB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 20,
+   "saving": 19,
    "discountPct": 24,
    "publishedAt": "2026-12-27T11:06:07.566Z",
-   "checkedAt": "2026-12-28T13:19:48.905Z",
+   "checkedAt": "2026-12-28T22:17:23.572Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -547,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 151,
+   "saving": 150,
    "discountPct": 17,
    "publishedAt": "2026-12-27T10:26:04.980Z",
-   "checkedAt": "2026-12-28T13:17:51.919Z",
+   "checkedAt": "2026-12-28T22:16:31.095Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
