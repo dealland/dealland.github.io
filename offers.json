@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T03:16:52+00:00",
+ "generatedAt": "2026-12-28T03:21:01+00:00",
  "offers": [
   {
    "asin": "B0DZ76ZRJ4",
@@ -146,24 +146,6 @@
    "image": "img/B0CMWJSQMB.jpg"
   },
   {
-   "asin": "B000U1OOH4",
-   "title": "Thrustmaster T.Flight Stick X - Joystick con timone per PC",
-   "url": "https://www.amazon.it/dp/B000U1OOH4?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 20,
-   "publishedAt": "2026-12-27T11:01:07.207Z",
-   "checkedAt": "2026-12-27T19:21:57.445Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B000U1OOH4.jpg"
-  },
-  {
    "asin": "B0H264DD2N",
    "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
@@ -226,7 +208,7 @@
    "saving": 24,
    "discountPct": 11,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2026-12-27T19:17:07.678Z",
+   "checkedAt": "2026-12-28T03:17:21.250Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -478,7 +460,7 @@
    "saving": 20,
    "discountPct": 33,
    "publishedAt": "2026-12-26T13:39:33.204Z",
-   "checkedAt": "2026-12-27T20:15:56.816Z",
+   "checkedAt": "2026-12-28T03:19:56.589Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -532,7 +514,7 @@
    "saving": 110,
    "discountPct": 14,
    "publishedAt": "2026-12-26T08:59:04.734Z",
-   "checkedAt": "2026-12-27T20:16:43.126Z",
+   "checkedAt": "2026-12-28T03:20:48.514Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -964,7 +946,7 @@
    "saving": 70,
    "discountPct": 13,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-27T19:25:36.438Z",
+   "checkedAt": "2026-12-28T03:18:59.081Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
