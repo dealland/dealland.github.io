@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:18:25+00:00",
+ "generatedAt": "2026-12-28T23:22:39+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -108,24 +108,6 @@
    "photo": "stock",
    "photoDay": "2026-12-28",
    "image": "img/B0FJGC5MYD.jpg"
-  },
-  {
-   "asin": "B087DJZ5TK",
-   "title": "HP 3YM60AE Originali, Multicolore, Normal",
-   "url": "https://www.amazon.it/dp/B087DJZ5TK?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 3.38,
-   "discountPct": 24,
-   "publishedAt": "2026-12-28T14:24:54.145Z",
-   "checkedAt": "2026-12-28T14:24:54.145Z",
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-28",
-   "image": "img/B087DJZ5TK.jpg"
   },
   {
    "asin": "B08B7Y3Q8J",
@@ -1036,7 +1018,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-28T14:21:00.641Z",
+   "checkedAt": "2026-12-28T23:20:24.698Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1090,7 +1072,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2026-12-28T14:21:50.419Z",
+   "checkedAt": "2026-12-28T23:21:18.750Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1234,7 +1216,7 @@
    "saving": 13,
    "discountPct": 20,
    "publishedAt": "2026-12-21T14:48:01.017Z",
-   "checkedAt": "2026-12-28T14:20:06.659Z",
+   "checkedAt": "2026-12-28T23:19:27.412Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1320,11 +1302,11 @@
    "title": "Turtle Beach Stealth 700 Cuffie wireless per PC e PS5",
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
    "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 23,
-   "discountPct": 15,
+   "referenceSource": "avg90",
+   "saving": 21,
+   "discountPct": 12,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-28T14:19:04.247Z",
+   "checkedAt": "2026-12-28T23:18:32.342Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
