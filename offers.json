@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T09:23:11+00:00",
+ "generatedAt": "2026-12-28T09:57:04+00:00",
  "offers": [
+  {
+   "asin": "B0CVBD37D9",
+   "title": "Samsung Memorie EVO Select Scheda MicroSD da 512GB, UHS-I U3, fino a 160 MB/s, compatibile con Smartphone, Tablet, Console Gaming, GoPro",
+   "url": "https://www.amazon.it/dp/B0CVBD37D9?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 42,
+   "discountPct": 25,
+   "publishedAt": "2026-12-28T09:56:05.010Z",
+   "checkedAt": "2026-12-28T09:56:05.010Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-28",
+   "image": "img/B0CVBD37D9.jpg"
+  },
   {
    "asin": "B07W4DGC27",
    "title": "Logitech Lift Mouse Ergonomico Verticale",
