@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:39:36+00:00",
+ "generatedAt": "2026-12-28T21:16:39+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -187,10 +187,10 @@
    "url": "https://www.amazon.it/dp/B0BHT4PTX2?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.82,
+   "saving": 5.81,
    "discountPct": 36,
    "publishedAt": "2026-12-28T11:40:34.894Z",
-   "checkedAt": "2026-12-28T11:40:34.894Z",
+   "checkedAt": "2026-12-28T21:16:39.386Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -820,7 +820,7 @@
    "saving": 110,
    "discountPct": 14,
    "publishedAt": "2026-12-26T08:59:04.734Z",
-   "checkedAt": "2026-12-28T11:22:27.145Z",
+   "checkedAt": "2026-12-28T21:15:35.712Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
