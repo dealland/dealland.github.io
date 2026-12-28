@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:19:19+00:00",
+ "generatedAt": "2026-12-28T12:23:19+00:00",
  "offers": [
   {
    "asin": "B07W6HKCX4",
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 438,
+   "saving": 436,
    "discountPct": 36,
    "publishedAt": "2026-12-27T10:28:41.434Z",
-   "checkedAt": "2026-12-28T04:19:42.361Z",
+   "checkedAt": "2026-12-28T12:20:04.366Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -396,24 +396,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-27",
    "image": "img/B0H264DD2N.jpg"
-  },
-  {
-   "asin": "B0HJ68JST2",
-   "title": "Fitbit Edge di Google: cassa pirite satinata/cinturino Spec. Ed. S. Curry",
-   "url": "https://www.amazon.it/dp/B0HJ68JST2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 69,
-   "discountPct": 32,
-   "publishedAt": "2026-12-27T10:27:05.003Z",
-   "checkedAt": "2026-12-28T04:20:34.656Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0HJ68JST2.jpg"
   },
   {
    "asin": "B0FNRFF7XL",
@@ -565,10 +547,10 @@
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 112,
+   "saving": 111,
    "discountPct": 28,
    "publishedAt": "2026-12-27T10:07:13.318Z",
-   "checkedAt": "2026-12-28T04:21:39.319Z",
+   "checkedAt": "2026-12-28T12:21:54.545Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
