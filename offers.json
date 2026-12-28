@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:10:26+00:00",
+ "generatedAt": "2026-12-28T17:18:39+00:00",
  "offers": [
   {
    "asin": "B0DX1GYB73",
@@ -270,24 +270,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-28",
    "image": "img/B0HFXMYKBX.jpg"
-  },
-  {
-   "asin": "B093QG1Y8C",
-   "title": "Canon PIXMA G650 Stampante fotografica MegaTank ricaricabile Wi-Fi AirPrint",
-   "url": "https://www.amazon.it/dp/B093QG1Y8C?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 33,
-   "discountPct": 15,
-   "publishedAt": "2026-12-28T08:55:11.515Z",
-   "checkedAt": "2026-12-28T08:55:11.515Z",
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-28",
-   "image": "img/B093QG1Y8C.jpg"
   },
   {
    "asin": "B0FK9RXQRS",
@@ -910,7 +892,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-28T08:22:03.988Z",
+   "checkedAt": "2026-12-28T17:17:26.682Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1018,7 +1000,7 @@
    "saving": 4,
    "discountPct": 17,
    "publishedAt": "2026-12-23T11:24:03.627Z",
-   "checkedAt": "2026-12-28T08:21:00.291Z",
+   "checkedAt": "2026-12-28T17:16:36.534Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1324,7 +1306,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2026-12-28T08:19:56.395Z",
+   "checkedAt": "2026-12-28T17:15:37.647Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
