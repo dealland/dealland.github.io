@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:02:40+00:00",
+ "generatedAt": "2026-12-28T12:19:19+00:00",
  "offers": [
   {
    "asin": "B07W6HKCX4",
@@ -226,7 +226,7 @@
    "saving": 19,
    "discountPct": 27,
    "publishedAt": "2026-12-28T03:21:42.818Z",
-   "checkedAt": "2026-12-28T03:21:42.818Z",
+   "checkedAt": "2026-12-28T12:15:34.476Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -614,24 +614,6 @@
    "image": "img/B0H4H2DC7H.jpg"
   },
   {
-   "asin": "B0H37J7426",
-   "title": "Call of Duty®: Modern Warfare® 4 - XBOX Series X | Disco fisico + richiede il download di contenuti",
-   "url": "https://www.amazon.it/dp/B0H37J7426?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 20,
-   "discountPct": 27,
-   "publishedAt": "2026-12-26T18:48:04.282Z",
-   "checkedAt": "2026-12-28T04:16:02.270Z",
-   "categoryPath": [
-    "Videogiochi",
-    "Xbox Series X e S"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-26",
-   "image": "img/B0H37J7426.jpg"
-  },
-  {
    "asin": "B0H49GX54W",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
    "url": "https://www.amazon.it/dp/B0H49GX54W?tag=dealland02-21",
@@ -658,7 +640,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-28T04:15:07.786Z",
+   "checkedAt": "2026-12-28T12:16:27.201Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -712,7 +694,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-28T04:17:02.315Z",
+   "checkedAt": "2026-12-28T12:18:14.684Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -835,10 +817,10 @@
    "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 261,
+   "saving": 260,
    "discountPct": 17,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-28T04:17:47.860Z",
+   "checkedAt": "2026-12-28T12:19:16.715Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
