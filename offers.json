@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:23:49+00:00",
+ "generatedAt": "2026-12-28T23:18:25+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -1270,7 +1270,7 @@
    "saving": 130,
    "discountPct": 17,
    "publishedAt": "2026-12-21T12:44:38.242Z",
-   "checkedAt": "2026-12-28T14:17:16.621Z",
+   "checkedAt": "2026-12-28T23:16:27.845Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -1288,7 +1288,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-28T14:16:24.249Z",
+   "checkedAt": "2026-12-28T23:15:23.621Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1350,24 +1350,6 @@
    "photo": "stock",
    "photoDay": "2026-12-17",
    "image": "img/B0GH5QMCJG.jpg"
-  },
-  {
-   "asin": "B0DJ336HC8",
-   "title": "SanDisk Ultra Fit USB 3.2 1TB Small Form Fact - USB-Stick (SDCZ430-1T00-G46)",
-   "url": "https://www.amazon.it/dp/B0DJ336HC8?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 31,
-   "discountPct": 14,
-   "publishedAt": "2026-12-17T17:26:53.422Z",
-   "checkedAt": "2026-12-28T14:18:13.914Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0DJ336HC8.jpg"
   },
   {
    "asin": "B0HL96DTLD",
