@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T06:23:06+00:00",
+ "generatedAt": "2026-12-28T06:39:37+00:00",
  "offers": [
+  {
+   "asin": "B01M0QR22B",
+   "title": "Unità micro USB SanDisk Ultra Dual m3.0, memoria smartphone da 128 GB (archiviazione mobile, USB m3.0, doppia porta retrattile, velocità di trasferimento 150 MB/s, chiavetta USB 3.0)",
+   "url": "https://www.amazon.it/dp/B01M0QR22B?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 8.67,
+   "discountPct": 28,
+   "publishedAt": "2026-12-28T06:35:36.800Z",
+   "checkedAt": "2026-12-28T06:35:36.800Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-28",
+   "image": "img/B01M0QR22B.jpg"
+  },
   {
    "asin": "B0FSH42VZW",
    "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Nero",
