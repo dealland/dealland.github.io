@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T05:17:01+00:00",
+ "generatedAt": "2026-12-28T05:21:34+00:00",
  "offers": [
   {
    "asin": "B0F4NDNM5L",
@@ -136,7 +136,7 @@
    "saving": 10,
    "discountPct": 10,
    "publishedAt": "2026-12-27T11:50:38.917Z",
-   "checkedAt": "2026-12-27T21:15:40.112Z",
+   "checkedAt": "2026-12-28T05:20:06.679Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -154,7 +154,7 @@
    "saving": 20,
    "discountPct": 24,
    "publishedAt": "2026-12-27T11:06:07.566Z",
-   "checkedAt": "2026-12-27T20:40:32.724Z",
+   "checkedAt": "2026-12-28T05:18:59.909Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -205,10 +205,10 @@
    "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 152,
+   "saving": 151,
    "discountPct": 17,
    "publishedAt": "2026-12-27T10:26:04.980Z",
-   "checkedAt": "2026-12-27T20:38:58.360Z",
+   "checkedAt": "2026-12-28T05:17:30.694Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -244,7 +244,7 @@
    "saving": 21,
    "discountPct": 26,
    "publishedAt": "2026-12-27T10:15:52.140Z",
-   "checkedAt": "2026-12-27T20:39:42.598Z",
+   "checkedAt": "2026-12-28T05:18:15.862Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1062,24 +1062,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-21",
    "image": "img/B0DCHKHZNS.jpg"
-  },
-  {
-   "asin": "B01H6KXGDY",
-   "title": "Thrustmaster T16000M FCS HOTAS - Bundle Leva di Comando e Manetta - PC",
-   "url": "https://www.amazon.it/dp/B01H6KXGDY?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 21,
-   "discountPct": 15,
-   "publishedAt": "2026-12-21T06:55:09.315Z",
-   "checkedAt": "2026-12-27T21:16:28.198Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B01H6KXGDY.jpg"
   },
   {
    "asin": "B0DB9Y81C1",
