@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-28T09:19:10+00:00",
+ "generatedAt": "2026-12-28T09:23:11+00:00",
  "offers": [
+  {
+   "asin": "B07W4DGC27",
+   "title": "Logitech Lift Mouse Ergonomico Verticale",
+   "url": "https://www.amazon.it/dp/B07W4DGC27?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 9.86,
+   "discountPct": 22,
+   "publishedAt": "2026-12-28T09:22:58.936Z",
+   "checkedAt": "2026-12-28T09:22:58.936Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-28",
+   "image": "img/B07W4DGC27.jpg"
+  },
   {
    "asin": "B0HFXMYKBX",
    "title": "Haier S85 Smart TV QLED 65'', 4K, Dolby Vision, Google TV",
@@ -493,10 +511,10 @@
    "url": "https://www.amazon.it/dp/B0H4H2DC7H?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 49,
+   "saving": 48,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:01:49.777Z",
-   "checkedAt": "2026-12-28T01:17:42.887Z",
+   "checkedAt": "2026-12-28T09:22:03.943Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -640,7 +658,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-25T15:22:26.516Z",
-   "checkedAt": "2026-12-28T01:16:08.853Z",
+   "checkedAt": "2026-12-28T09:20:15.323Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -676,7 +694,7 @@
    "saving": 4.78,
    "discountPct": 19,
    "publishedAt": "2026-12-24T15:30:31.980Z",
-   "checkedAt": "2026-12-28T00:21:39.103Z",
+   "checkedAt": "2026-12-28T09:19:15.520Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -748,7 +766,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-28T01:16:59.277Z",
+   "checkedAt": "2026-12-28T09:21:35.654Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
