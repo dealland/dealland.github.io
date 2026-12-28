@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:57:04+00:00",
+ "generatedAt": "2026-12-28T10:17:39+00:00",
  "offers": [
   {
    "asin": "B0CVBD37D9",
@@ -475,10 +475,10 @@
    "url": "https://www.amazon.it/dp/B0G4H1SHNG?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 3.68,
+   "saving": 3.66,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:08:46.332Z",
-   "checkedAt": "2026-12-28T01:20:19.955Z",
+   "checkedAt": "2026-12-28T10:17:07.760Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -511,10 +511,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.85,
+   "saving": 5.8,
    "discountPct": 16,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2026-12-28T01:19:27.886Z",
+   "checkedAt": "2026-12-28T10:16:20.413Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1090,7 +1090,7 @@
    "saving": 71,
    "discountPct": 14,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-28T01:18:35.330Z",
+   "checkedAt": "2026-12-28T10:15:34.641Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
