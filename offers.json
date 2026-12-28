@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:16:39+00:00",
+ "generatedAt": "2026-12-28T21:21:22+00:00",
  "offers": [
   {
    "asin": "B0FRGHTKJL",
@@ -529,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 436,
+   "saving": 434,
    "discountPct": 36,
    "publishedAt": "2026-12-27T10:28:41.434Z",
-   "checkedAt": "2026-12-28T12:20:04.366Z",
+   "checkedAt": "2026-12-28T21:20:20.116Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -673,10 +673,10 @@
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 111,
+   "saving": 110,
    "discountPct": 28,
    "publishedAt": "2026-12-27T10:07:13.318Z",
-   "checkedAt": "2026-12-28T12:21:54.545Z",
+   "checkedAt": "2026-12-28T21:21:08.565Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -748,7 +748,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-28T12:16:27.201Z",
+   "checkedAt": "2026-12-28T21:17:41.332Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -802,7 +802,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-28T12:18:14.684Z",
+   "checkedAt": "2026-12-28T21:18:38.845Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -928,7 +928,7 @@
    "saving": 260,
    "discountPct": 17,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-28T12:19:16.715Z",
+   "checkedAt": "2026-12-28T21:19:25.564Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
