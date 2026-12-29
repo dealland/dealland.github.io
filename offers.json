@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:17:39+00:00",
+ "generatedAt": "2026-12-29T10:21:49+00:00",
  "offers": [
   {
    "asin": "B0GQLMGTTS",
@@ -223,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0HHHVFYKH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 121,
+   "saving": 120,
    "discountPct": 16,
    "publishedAt": "2026-12-29T00:59:53.387Z",
-   "checkedAt": "2026-12-29T00:59:53.387Z",
+   "checkedAt": "2026-12-29T10:19:33.248Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -295,10 +295,10 @@
    "url": "https://www.amazon.it/dp/B08JCGMG1M?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.13,
+   "saving": 5.09,
    "discountPct": 22,
    "publishedAt": "2026-12-28T15:44:35.543Z",
-   "checkedAt": "2026-12-29T01:15:54.142Z",
+   "checkedAt": "2026-12-29T10:20:26.905Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1090,7 +1090,7 @@
    "saving": 100,
    "discountPct": 33,
    "publishedAt": "2026-12-23T16:50:59.234Z",
-   "checkedAt": "2026-12-29T00:22:21.740Z",
+   "checkedAt": "2026-12-29T10:18:45.757Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1465,10 +1465,10 @@
    "url": "https://www.amazon.it/dp/B0GH5QMCJG?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 3.75,
+   "saving": 3.71,
    "discountPct": 10,
    "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2026-12-29T00:21:18.297Z",
+   "checkedAt": "2026-12-29T10:17:48.718Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1482,11 +1482,11 @@
    "title": "Blackview Smartwatch Uomo Donna,Orologio Fitness Cardiofrequenzimetro 110+ Sportive/SpO2/Sonno/Contapassi, Notifiche Smart Watch Activity Tracker per iOS Android",
    "url": "https://www.amazon.it/dp/B0HL96DTLD?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 35,
+   "referenceSource": "min30",
+   "saving": 3,
+   "discountPct": 13,
    "publishedAt": "2026-12-17T11:26:09.574Z",
-   "checkedAt": "2026-12-29T01:16:57.889Z",
+   "checkedAt": "2026-12-29T10:21:30.665Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
