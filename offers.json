@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-29T12:22:09+00:00",
+ "generatedAt": "2026-12-29T12:26:12+00:00",
  "offers": [
+  {
+   "asin": "B09YHR8TKF",
+   "title": "Corsair HS65 SURROUND Cuffie Gaming Cablate 7.1 Multipiattaforma – Bianco",
+   "url": "https://www.amazon.it/dp/B09YHR8TKF?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 18,
+   "publishedAt": "2026-12-29T12:25:13.608Z",
+   "checkedAt": "2026-12-29T12:25:13.608Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 4"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B09YHR8TKF.jpg"
+  },
+  {
+   "asin": "B0H1N6KJST",
+   "title": "OPPO Reno16 5G Telefono 8+256GB 6000mAh 120Hz 50MP, Pop White",
+   "url": "https://www.amazon.it/dp/B0H1N6KJST?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 94,
+   "discountPct": 15,
+   "publishedAt": "2026-12-29T12:24:20.789Z",
+   "checkedAt": "2026-12-29T12:24:20.789Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B0H1N6KJST.jpg"
+  },
   {
    "asin": "B0H264DD2N",
    "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
@@ -1446,11 +1482,11 @@
    "title": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026",
    "url": "https://www.amazon.it/dp/B0GZLFC5ZL?tag=dealland02-21",
    "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 71,
-   "discountPct": 14,
+   "referenceSource": "avg90",
+   "saving": 62,
+   "discountPct": 11,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-29T03:20:57.398Z",
+   "checkedAt": "2026-12-29T12:22:24.640Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
