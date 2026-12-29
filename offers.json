@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:24:21+00:00",
+ "generatedAt": "2026-12-29T19:18:39+00:00",
  "offers": [
   {
    "asin": "B0GN3MDYY6",
@@ -640,7 +640,7 @@
    "saving": 17,
    "discountPct": 15,
    "publishedAt": "2026-12-28T15:00:35.506Z",
-   "checkedAt": "2026-12-29T09:19:49.640Z",
+   "checkedAt": "2026-12-29T19:16:09.800Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -838,7 +838,7 @@
    "saving": 8.67,
    "discountPct": 28,
    "publishedAt": "2026-12-28T06:35:36.800Z",
-   "checkedAt": "2026-12-29T09:20:53.567Z",
+   "checkedAt": "2026-12-29T19:16:58.597Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -946,7 +946,7 @@
    "saving": 15,
    "discountPct": 13,
    "publishedAt": "2026-12-27T13:24:08.537Z",
-   "checkedAt": "2026-12-29T09:21:42.848Z",
+   "checkedAt": "2026-12-29T19:17:52.021Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1123,10 +1123,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.69,
+   "saving": 5.64,
    "discountPct": 16,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2026-12-29T09:18:50.769Z",
+   "checkedAt": "2026-12-29T19:15:12.967Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
