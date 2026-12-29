@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T06:24:09+00:00",
+ "generatedAt": "2026-12-29T06:57:10+00:00",
  "offers": [
+  {
+   "asin": "B0F21ZCWVG",
+   "title": "SANDISK Phone Drive Chiavetta USB-C, 1 TB, lettura fino a 150 MB/s",
+   "url": "https://www.amazon.it/dp/B0F21ZCWVG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 49,
+   "discountPct": 26,
+   "publishedAt": "2026-12-29T06:54:37.329Z",
+   "checkedAt": "2026-12-29T06:54:37.329Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0F21ZCWVG.jpg"
+  },
   {
    "asin": "B0GKHGCPCJ",
    "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
