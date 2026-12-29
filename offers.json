@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:24:09+00:00",
+ "generatedAt": "2026-12-29T05:18:09+00:00",
  "offers": [
   {
    "asin": "B0GSW1631D",
@@ -532,7 +532,7 @@
    "saving": 24,
    "discountPct": 11,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2026-12-28T20:20:00.412Z",
+   "checkedAt": "2026-12-29T05:16:26.097Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -748,7 +748,7 @@
    "saving": 50,
    "discountPct": 29,
    "publishedAt": "2026-12-26T13:24:07.225Z",
-   "checkedAt": "2026-12-28T20:19:08.723Z",
+   "checkedAt": "2026-12-29T05:15:40.637Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1176,11 +1176,11 @@
    "title": "N4 Neo Mini PC Ryzen 7 6800H 24GB LPDDR5X 512GB SSD Radeon 680M",
    "url": "https://www.amazon.it/dp/B0DNDSP6ML?tag=dealland02-21",
    "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 70,
-   "discountPct": 13,
+   "referenceSource": "avg90",
+   "saving": 98,
+   "discountPct": 18,
    "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-28T20:20:56.729Z",
+   "checkedAt": "2026-12-29T05:17:22.458Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
