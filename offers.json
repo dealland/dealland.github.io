@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:16:13+00:00",
+ "generatedAt": "2026-12-29T18:20:18+00:00",
  "offers": [
   {
    "asin": "B0GN3MDYY6",
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0F4KVCDCW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 517,
-   "discountPct": 38,
+   "saving": 515,
+   "discountPct": 37,
    "publishedAt": "2026-12-29T08:32:38.052Z",
-   "checkedAt": "2026-12-29T08:32:38.052Z",
+   "checkedAt": "2026-12-29T18:18:59.608Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1087,10 +1087,10 @@
    "url": "https://www.amazon.it/dp/B0G4H1SHNG?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 3.6,
+   "saving": 3.58,
    "discountPct": 14,
    "publishedAt": "2026-12-27T10:08:46.332Z",
-   "checkedAt": "2026-12-29T09:16:06.298Z",
+   "checkedAt": "2026-12-29T18:19:45.826Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1342,7 +1342,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-29T08:27:05.890Z",
+   "checkedAt": "2026-12-29T18:17:54.488Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1486,7 +1486,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-29T08:25:18.177Z",
+   "checkedAt": "2026-12-29T18:17:04.343Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
