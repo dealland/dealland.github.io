@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T13:37:28+00:00",
+ "generatedAt": "2026-12-29T13:45:43+00:00",
  "offers": [
+  {
+   "asin": "B07H4SFG4G",
+   "title": "Canon RF 35mm F1.8 Macro IS STM",
+   "url": "https://www.amazon.it/dp/B07H4SFG4G?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 139,
+   "discountPct": 27,
+   "publishedAt": "2026-12-29T13:43:34.365Z",
+   "checkedAt": "2026-12-29T13:43:34.365Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-29",
+   "image": "img/B07H4SFG4G.jpg"
+  },
   {
    "asin": "B0GDQWP2HB",
    "title": "SANDISK Extreme PRO scheda microSD 64 GB, UHS-I + SD Adapter (velocità di lettura fino a 200 MB/s e velocità di scrittura fino a 90 MB/s, 5K, 3K, 4K UHD, C10, V30, U3, A2)",
