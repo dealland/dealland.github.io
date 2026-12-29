@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T00:25:56+00:00",
+ "generatedAt": "2026-12-29T01:03:27+00:00",
  "offers": [
+  {
+   "asin": "B0HHHVFYKH",
+   "title": "OPPO Pad 5 Pro tablet 13,2 Pollici 3,4K, 8+256 GB, 13380 mAh, Mocha Brown",
+   "url": "https://www.amazon.it/dp/B0HHHVFYKH?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 121,
+   "discountPct": 16,
+   "publishedAt": "2026-12-29T00:59:53.387Z",
+   "checkedAt": "2026-12-29T00:59:53.387Z",
+   "categoryPath": [
+    "Informatica",
+    "Tablet PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0HHHVFYKH.jpg"
+  },
   {
    "asin": "B0FRGHTKJL",
    "title": "Garmin Instinct 3, 50mm, Smartwatch GPS Ultra Resistente, Black & Bolt Blue",
