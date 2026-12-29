@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:17:49+00:00",
+ "generatedAt": "2026-12-29T07:22:19+00:00",
  "offers": [
   {
    "asin": "B0F21ZCWVG",
@@ -190,7 +190,7 @@
    "saving": 21,
    "discountPct": 12,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2026-12-28T22:18:15.231Z",
+   "checkedAt": "2026-12-29T07:22:14.727Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -424,7 +424,7 @@
    "saving": 168,
    "discountPct": 17,
    "publishedAt": "2026-12-27T16:02:38.714Z",
-   "checkedAt": "2026-12-28T22:15:36.621Z",
+   "checkedAt": "2026-12-29T07:19:30.801Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -514,7 +514,7 @@
    "saving": 19,
    "discountPct": 24,
    "publishedAt": "2026-12-27T11:06:07.566Z",
-   "checkedAt": "2026-12-28T22:17:23.572Z",
+   "checkedAt": "2026-12-29T07:21:18.638Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -540,24 +540,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-27",
    "image": "img/B0H264DD2N.jpg"
-  },
-  {
-   "asin": "B0FNRFF7XL",
-   "title": "Xiaomi TV S Pro Mini LED 65, Smart TV, 4K QLED, 144Hz Google TV, 1700 nits",
-   "url": "https://www.amazon.it/dp/B0FNRFF7XL?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 150,
-   "discountPct": 17,
-   "publishedAt": "2026-12-27T10:26:04.980Z",
-   "checkedAt": "2026-12-28T22:16:31.095Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0FNRFF7XL.jpg"
   },
   {
    "asin": "B0BXLJN2QC",
@@ -619,10 +601,10 @@
    "url": "https://www.amazon.it/dp/B0GP1TCQYP?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 13,
-   "discountPct": 36,
+   "saving": 5.82,
+   "discountPct": 16,
    "publishedAt": "2026-12-27T10:12:25.072Z",
-   "checkedAt": "2026-12-28T21:21:58.354Z",
+   "checkedAt": "2026-12-29T07:18:25.590Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
