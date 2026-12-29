@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T11:24:19+00:00",
+ "generatedAt": "2026-12-29T11:40:43+00:00",
  "offers": [
+  {
+   "asin": "B09BD75Y21",
+   "title": "Razer BlackShark V2 X - Cuffie E-Sport cablate multipiattaforma (Cuffie cablate con driver da 50 mm, cancellazione del rumore per PC, Mac, PS4, Xbox One e Switch) Verde",
+   "url": "https://www.amazon.it/dp/B09BD75Y21?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 5.53,
+   "discountPct": 12,
+   "publishedAt": "2026-12-29T11:40:13.167Z",
+   "checkedAt": "2026-12-29T11:40:13.167Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PC"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B09BD75Y21.jpg"
+  },
   {
    "asin": "B0G4DV3618",
    "title": "Thermalright Magic Qube 360 ARGB White - Refrigeratore liquido per CPU, 360 Aio, tre ventole TL-M12QW PWM, testa di raffreddamento con display digitale, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
