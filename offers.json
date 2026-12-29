@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T17:51:03+00:00",
+ "generatedAt": "2026-12-29T18:07:45+00:00",
  "offers": [
+  {
+   "asin": "B0GN3MDYY6",
+   "title": "ASUS Zenbook A16 UX3607QA#B0GN3MDYY6, Notebook con display 16\" OLED, Glossy,60Hz,Snapdragon® X X1 26 100 Processor, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
+   "url": "https://www.amazon.it/dp/B0GN3MDYY6?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 270,
+   "discountPct": 24,
+   "publishedAt": "2026-12-29T18:05:12.307Z",
+   "checkedAt": "2026-12-29T18:05:12.307Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0GN3MDYY6.jpg"
+  },
   {
    "asin": "B0H4VLWLZ6",
    "title": "Samsung Galaxy Book4 Edge, Snapdragon X, 16GB RAM, 512GB SSD",
