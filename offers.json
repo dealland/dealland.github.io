@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-29T07:51:19+00:00",
+ "generatedAt": "2026-12-29T08:19:59+00:00",
  "offers": [
+  {
+   "asin": "B08151T2Q1",
+   "title": "Maclean MC-853 Supporto Braccio Staffa Per Monitor 17 \"-32\" MC-848 e MC-849 LED, LCD, TV OLED (Per 1 monitor)",
+   "url": "https://www.amazon.it/dp/B08151T2Q1?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 10,
+   "discountPct": 25,
+   "publishedAt": "2026-12-29T08:18:05.900Z",
+   "checkedAt": "2026-12-29T08:18:05.900Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B08151T2Q1.jpg"
+  },
+  {
+   "asin": "B0D8486YMZ",
+   "title": "Rapoo MT760M - Mouse wireless silenzioso, USB Wireless 2.4G e Bluetooth, fino a 4000 DPI, clic silenzioso, Multi Device, rotella di scorrimento con pollice, batteria, per PC, Mac, grigio/nero",
+   "url": "https://www.amazon.it/dp/B0D8486YMZ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 6.61,
+   "discountPct": 18,
+   "publishedAt": "2026-12-29T08:17:05.327Z",
+   "checkedAt": "2026-12-29T08:17:05.327Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0D8486YMZ.jpg"
+  },
   {
    "asin": "B0HKJTLVQZ",
    "title": "NEWFAST AX1800Mbps Chiavetta WiFi per PC Fisso, WiFi 6 Dual Band USB WiFi",
@@ -550,7 +586,7 @@
    "saving": 25,
    "discountPct": 20,
    "publishedAt": "2026-12-27T12:56:37.753Z",
-   "checkedAt": "2026-12-28T22:20:10.333Z",
+   "checkedAt": "2026-12-29T08:18:58.411Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
