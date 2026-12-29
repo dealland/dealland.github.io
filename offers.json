@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:26:12+00:00",
+ "generatedAt": "2026-12-29T13:20:39+00:00",
  "offers": [
   {
    "asin": "B09YHR8TKF",
@@ -835,10 +835,10 @@
    "url": "https://www.amazon.it/dp/B0FGPDXKP6?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 15,
+   "saving": 14,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:13:59.156Z",
-   "checkedAt": "2026-12-29T04:17:13.091Z",
+   "checkedAt": "2026-12-29T13:19:32.947Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -854,9 +854,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 15,
-   "discountPct": 14,
+   "discountPct": 13,
    "publishedAt": "2026-12-27T10:13:13.789Z",
-   "checkedAt": "2026-12-29T04:16:25.961Z",
+   "checkedAt": "2026-12-29T13:18:41.004Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -892,7 +892,7 @@
    "saving": 17,
    "discountPct": 20,
    "publishedAt": "2026-12-27T10:11:24.408Z",
-   "checkedAt": "2026-12-29T03:22:47.816Z",
+   "checkedAt": "2026-12-29T13:17:40.544Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -961,10 +961,10 @@
    "url": "https://www.amazon.it/dp/B0H4H2DC7H?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 47,
+   "saving": 46,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:01:49.777Z",
-   "checkedAt": "2026-12-29T03:21:58.851Z",
+   "checkedAt": "2026-12-29T13:16:46.287Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1324,7 +1324,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-29T04:18:03.414Z",
+   "checkedAt": "2026-12-29T13:20:22.539Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
