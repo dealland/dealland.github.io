@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T06:20:02+00:00",
+ "generatedAt": "2026-12-29T06:24:09+00:00",
  "offers": [
   {
    "asin": "B0GKHGCPCJ",
@@ -205,10 +205,10 @@
    "url": "https://www.amazon.it/dp/B0BHT4PTX2?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.81,
+   "saving": 5.79,
    "discountPct": 36,
    "publishedAt": "2026-12-28T11:40:34.894Z",
-   "checkedAt": "2026-12-28T21:16:39.386Z",
+   "checkedAt": "2026-12-29T06:20:39.283Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -730,7 +730,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-28T21:17:41.332Z",
+   "checkedAt": "2026-12-29T06:21:30.867Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
