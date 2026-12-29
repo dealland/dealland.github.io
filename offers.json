@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-29T11:40:43+00:00",
+ "generatedAt": "2026-12-29T11:49:02+00:00",
  "offers": [
+  {
+   "asin": "B0BJTKYLCB",
+   "title": "Resident Evil 4 for PlayStation 5",
+   "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 7.52,
+   "discountPct": 27,
+   "publishedAt": "2026-12-29T11:47:01.965Z",
+   "checkedAt": "2026-12-29T11:47:01.965Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B0BJTKYLCB.jpg"
+  },
+  {
+   "asin": "B08QWFP985",
+   "title": "Ci vogliono Due - Xbox SX & Xbox One",
+   "url": "https://www.amazon.it/dp/B08QWFP985?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 6.18,
+   "discountPct": 16,
+   "publishedAt": "2026-12-29T11:46:10.680Z",
+   "checkedAt": "2026-12-29T11:46:10.680Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B08QWFP985.jpg"
+  },
   {
    "asin": "B09BD75Y21",
    "title": "Razer BlackShark V2 X - Cuffie E-Sport cablate multipiattaforma (Cuffie cablate con driver da 50 mm, cancellazione del rumore per PC, Mac, PS4, Xbox One e Switch) Verde",
