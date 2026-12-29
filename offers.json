@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-29T07:34:40+00:00",
+ "generatedAt": "2026-12-29T07:47:05+00:00",
  "offers": [
+  {
+   "asin": "B0HKJTLVQZ",
+   "title": "NEWFAST AX1800Mbps Chiavetta WiFi per PC Fisso, WiFi 6 Dual Band USB WiFi",
+   "url": "https://www.amazon.it/dp/B0HKJTLVQZ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 4.95,
+   "discountPct": 16,
+   "publishedAt": "2026-12-29T07:46:15.844Z",
+   "checkedAt": "2026-12-29T07:46:15.844Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B0HKJTLVQZ.jpg"
+  },
+  {
+   "asin": "B0CNXDLJQ5",
+   "title": "UGREEN Supporto Verticale Orizzontale 2 in 1 per Laptop Grigio",
+   "url": "https://www.amazon.it/dp/B0CNXDLJQ5?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 8.75,
+   "discountPct": 25,
+   "publishedAt": "2026-12-29T07:45:30.283Z",
+   "checkedAt": "2026-12-29T07:45:30.283Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B0CNXDLJQ5.jpg"
+  },
   {
    "asin": "B0FC6KNK6X",
    "title": "Bose QuietComfort Earbuds Auricolari Wireless Bluetooth con Cancellazione del Rumore Attiva, Microfono, Durata della Batteria Fino a 8,5 Ore, Deep Bass, IPX4, Rosa floreale - Edizione limitata",
