@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T13:29:12+00:00",
+ "generatedAt": "2026-12-29T13:37:28+00:00",
  "offers": [
+  {
+   "asin": "B0GDQWP2HB",
+   "title": "SANDISK Extreme PRO scheda microSD 64 GB, UHS-I + SD Adapter (velocità di lettura fino a 200 MB/s e velocità di scrittura fino a 90 MB/s, 5K, 3K, 4K UHD, C10, V30, U3, A2)",
+   "url": "https://www.amazon.it/dp/B0GDQWP2HB?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 3.43,
+   "discountPct": 10,
+   "publishedAt": "2026-12-29T13:36:41.628Z",
+   "checkedAt": "2026-12-29T13:36:41.628Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0GDQWP2HB.jpg"
+  },
   {
    "asin": "B0DZ81TM6Y",
    "title": "CMF by Nothing Buds 2 Auricolari Wireless con ANC Ibrido da 48 dB, Autonomia di 55 Ore, Driver PMI da 11mm, 6 Microfoni HD e Audio Spaziale, resistente ad acqua IP55 – Grigio Scuro",
