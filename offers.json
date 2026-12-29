@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T17:26:12+00:00",
+ "generatedAt": "2026-12-29T17:51:03+00:00",
  "offers": [
+  {
+   "asin": "B0H4VLWLZ6",
+   "title": "Samsung Galaxy Book4 Edge, Snapdragon X, 16GB RAM, 512GB SSD",
+   "url": "https://www.amazon.it/dp/B0H4VLWLZ6?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 88,
+   "discountPct": 10,
+   "publishedAt": "2026-12-29T17:48:11.205Z",
+   "checkedAt": "2026-12-29T17:48:11.205Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0H4VLWLZ6.jpg"
+  },
   {
    "asin": "B0DJY2W5ZD",
    "title": "UGREEN Studio Pro Cuffie Bluetooth Over-ear ANC Adattiva 48dB Hi res",
