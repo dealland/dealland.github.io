@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T11:57:19+00:00",
+ "generatedAt": "2026-12-29T12:13:50+00:00",
  "offers": [
+  {
+   "asin": "B0H264DD2N",
+   "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
+   "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 481,
+   "discountPct": 40,
+   "publishedAt": "2026-12-29T12:13:10.666Z",
+   "checkedAt": "2026-12-29T12:13:10.666Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-27",
+   "image": "img/B0H264DD2N.jpg"
+  },
   {
    "asin": "B0GDWJV1TG",
    "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
@@ -756,24 +774,6 @@
    "photo": "stock",
    "photoDay": "2026-12-27",
    "image": "img/B0CMWJSQMB.jpg"
-  },
-  {
-   "asin": "B0H264DD2N",
-   "title": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Grigio",
-   "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 431,
-   "discountPct": 35,
-   "publishedAt": "2026-12-27T10:28:41.434Z",
-   "checkedAt": "2026-12-29T07:17:19.094Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-27",
-   "image": "img/B0H264DD2N.jpg"
   },
   {
    "asin": "B0BXLJN2QC",
