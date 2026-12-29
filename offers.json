@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:17:36+00:00",
+ "generatedAt": "2026-12-29T03:21:39+00:00",
  "offers": [
   {
    "asin": "B0GSW1631D",
@@ -270,24 +270,6 @@
    "photo": "stock",
    "photoDay": "2026-12-28",
    "image": "img/B0CVBD37D9.jpg"
-  },
-  {
-   "asin": "B07W4DGC27",
-   "title": "Logitech Lift Mouse Ergonomico Verticale",
-   "url": "https://www.amazon.it/dp/B07W4DGC27?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 9.81,
-   "discountPct": 22,
-   "publishedAt": "2026-12-28T09:22:58.936Z",
-   "checkedAt": "2026-12-28T18:20:18.432Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-28",
-   "image": "img/B07W4DGC27.jpg"
   },
   {
    "asin": "B0HFXMYKBX",
@@ -709,10 +691,10 @@
    "url": "https://www.amazon.it/dp/B0H4H2DC7H?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 48,
+   "saving": 47,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:01:49.777Z",
-   "checkedAt": "2026-12-28T18:19:15.390Z",
+   "checkedAt": "2026-12-29T03:19:00.698Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -946,7 +928,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-28T18:18:25.516Z",
+   "checkedAt": "2026-12-29T03:17:56.532Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1234,7 +1216,7 @@
    "saving": 71,
    "discountPct": 14,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-28T18:22:20.222Z",
+   "checkedAt": "2026-12-29T03:20:57.398Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
