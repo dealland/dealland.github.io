@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T16:19:59+00:00",
+ "generatedAt": "2026-12-29T16:24:01+00:00",
  "offers": [
+  {
+   "asin": "B0DJY2W5ZD",
+   "title": "UGREEN Studio Pro Cuffie Bluetooth Over-ear ANC Adattiva 48dB Hi res",
+   "url": "https://www.amazon.it/dp/B0DJY2W5ZD?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 12,
+   "discountPct": 20,
+   "publishedAt": "2026-12-29T16:23:32.855Z",
+   "checkedAt": "2026-12-29T16:23:32.855Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0DJY2W5ZD.jpg"
+  },
   {
    "asin": "B0DBYHVSLF",
    "title": "Panasonic HF630B Cuffie Bluetooth Wireless On Ear, 72 ore di autonomia",
@@ -406,7 +424,7 @@
    "saving": 8.75,
    "discountPct": 25,
    "publishedAt": "2026-12-29T07:45:30.283Z",
-   "checkedAt": "2026-12-29T07:45:30.283Z",
+   "checkedAt": "2026-12-29T16:22:35.407Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -421,10 +439,10 @@
    "url": "https://www.amazon.it/dp/B0FC6KNK6X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 33,
+   "saving": 32,
    "discountPct": 23,
    "publishedAt": "2026-12-29T07:33:07.719Z",
-   "checkedAt": "2026-12-29T07:33:07.719Z",
+   "checkedAt": "2026-12-29T16:21:41.069Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -622,7 +640,7 @@
    "saving": 21,
    "discountPct": 12,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2026-12-29T07:22:14.727Z",
+   "checkedAt": "2026-12-29T16:20:48.088Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -997,10 +1015,10 @@
    "url": "https://www.amazon.it/dp/B0GP1TCQYP?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.82,
+   "saving": 5.68,
    "discountPct": 16,
    "publishedAt": "2026-12-27T10:12:25.072Z",
-   "checkedAt": "2026-12-29T07:18:25.590Z",
+   "checkedAt": "2026-12-29T16:20:00.368Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
