@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:34:29+00:00",
+ "generatedAt": "2026-12-29T20:38:39+00:00",
  "offers": [
   {
    "asin": "B0FPWDXZDD",
@@ -28,7 +28,7 @@
    "saving": 72,
    "discountPct": 30,
    "publishedAt": "2026-12-29T20:02:12.874Z",
-   "checkedAt": "2026-12-29T20:02:12.874Z",
+   "checkedAt": "2026-12-29T20:37:48.748Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -79,10 +79,10 @@
    "url": "https://www.amazon.it/dp/B0GN3MDYY6?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 270,
+   "saving": 266,
    "discountPct": 24,
    "publishedAt": "2026-12-29T18:05:12.307Z",
-   "checkedAt": "2026-12-29T18:05:12.307Z",
+   "checkedAt": "2026-12-29T20:35:07.363Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -205,10 +205,10 @@
    "url": "https://www.amazon.it/dp/B07H4SFG4G?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 139,
+   "saving": 138,
    "discountPct": 27,
    "publishedAt": "2026-12-29T13:43:34.365Z",
-   "checkedAt": "2026-12-29T13:43:34.365Z",
+   "checkedAt": "2026-12-29T20:36:00.445Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
