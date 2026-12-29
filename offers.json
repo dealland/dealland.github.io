@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T19:23:00+00:00",
+ "generatedAt": "2026-12-29T19:56:59+00:00",
  "offers": [
+  {
+   "asin": "B0B1QJW8BR",
+   "title": "Corsair HS55 STEREO Cuffie da Gioco Cablate Leggere con Microfono — Bianco",
+   "url": "https://www.amazon.it/dp/B0B1QJW8BR?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 7.88,
+   "discountPct": 16,
+   "publishedAt": "2026-12-29T19:56:12.729Z",
+   "checkedAt": "2026-12-29T19:56:12.729Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 4"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0B1QJW8BR.jpg"
+  },
   {
    "asin": "B08JH89XLF",
    "title": "Corsair MM350 PRO Tappetino Mouse Gioco Esteso XL 93cm x 40cm – Nero/Grigio",
