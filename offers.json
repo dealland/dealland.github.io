@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T05:22:17+00:00",
+ "generatedAt": "2026-12-29T06:11:41+00:00",
  "offers": [
+  {
+   "asin": "B0GKHGCPCJ",
+   "title": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
+   "url": "https://www.amazon.it/dp/B0GKHGCPCJ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 12,
+   "publishedAt": "2026-12-29T06:11:06.714Z",
+   "checkedAt": "2026-12-29T06:11:06.714Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B0GKHGCPCJ.jpg"
+  },
   {
    "asin": "B0GSW1631D",
    "title": "Garmin Instinct 3, Smartwatch, 50mm, Display SOLAR, Lunetta in alluminio, GPS Multi-band, 10ATM, Torcia LED, 90+ App per lo Sport, Pay, Connect IQ, Autonomia 40 giorni, Sunburst",
