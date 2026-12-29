@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T01:19:57+00:00",
+ "generatedAt": "2026-12-29T01:24:20+00:00",
  "offers": [
   {
    "asin": "B0HHHVFYKH",
@@ -1072,7 +1072,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-23T07:44:19.668Z",
-   "checkedAt": "2026-12-28T16:21:07.439Z",
+   "checkedAt": "2026-12-29T01:21:41.664Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1126,7 +1126,7 @@
    "saving": 100,
    "discountPct": 10,
    "publishedAt": "2026-12-22T16:43:26.641Z",
-   "checkedAt": "2026-12-28T16:20:07.743Z",
+   "checkedAt": "2026-12-29T01:20:38.497Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1242,24 +1242,6 @@
    "photo": "stock",
    "photoDay": "2026-12-21",
    "image": "img/B0FS1RLBRR.jpg"
-  },
-  {
-   "asin": "B0HK87PDH7",
-   "title": "Lexar EQ790 SSD, M.2 2280 PCIe Gen4 NVMe SSD, EQ790 500GB",
-   "url": "https://www.amazon.it/dp/B0HK87PDH7?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 11,
-   "publishedAt": "2026-12-21T14:41:38.602Z",
-   "checkedAt": "2026-12-28T16:22:03.553Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0HK87PDH7.jpg"
   },
   {
    "asin": "B0HMCJ587H",
