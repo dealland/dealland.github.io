@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:18:08+00:00",
+ "generatedAt": "2026-12-29T23:22:20+00:00",
  "offers": [
   {
    "asin": "B0FPWDXZDD",
@@ -262,7 +262,7 @@
    "saving": 11,
    "discountPct": 18,
    "publishedAt": "2026-12-29T12:25:13.608Z",
-   "checkedAt": "2026-12-29T12:25:13.608Z",
+   "checkedAt": "2026-12-29T23:21:43.221Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -277,10 +277,10 @@
    "url": "https://www.amazon.it/dp/B0H1N6KJST?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 94,
+   "saving": 93,
    "discountPct": 15,
    "publishedAt": "2026-12-29T12:24:20.789Z",
-   "checkedAt": "2026-12-29T12:24:20.789Z",
+   "checkedAt": "2026-12-29T23:20:44.977Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1432,7 +1432,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-29T12:21:36.894Z",
+   "checkedAt": "2026-12-29T23:19:04.305Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1717,10 +1717,10 @@
    "url": "https://www.amazon.it/dp/B0GZLFC5ZL?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 62,
-   "discountPct": 11,
+   "saving": 110,
+   "discountPct": 20,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-29T12:22:24.640Z",
+   "checkedAt": "2026-12-29T23:19:54.185Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
