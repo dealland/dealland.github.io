@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:25:49+00:00",
+ "generatedAt": "2026-12-29T20:34:29+00:00",
  "offers": [
   {
    "asin": "B0FPWDXZDD",
@@ -295,10 +295,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 481,
-   "discountPct": 40,
+   "saving": 476,
+   "discountPct": 39,
    "publishedAt": "2026-12-29T12:13:10.666Z",
-   "checkedAt": "2026-12-29T12:13:10.666Z",
+   "checkedAt": "2026-12-29T20:33:07.434Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0F4KVCDCW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 515,
+   "saving": 514,
    "discountPct": 37,
    "publishedAt": "2026-12-29T08:32:38.052Z",
-   "checkedAt": "2026-12-29T18:18:59.608Z",
+   "checkedAt": "2026-12-29T20:34:08.888Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
