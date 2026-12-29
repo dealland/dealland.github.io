@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:15:49+00:00",
+ "generatedAt": "2026-12-29T04:20:01+00:00",
  "offers": [
   {
    "asin": "B0GSW1631D",
@@ -36,24 +36,6 @@
    "photo": "stock",
    "photoDay": "2026-12-29",
    "image": "img/B0HHHVFYKH.jpg"
-  },
-  {
-   "asin": "B0FRGHTKJL",
-   "title": "Garmin Instinct 3, 50mm, Smartwatch GPS Ultra Resistente, Black & Bolt Blue",
-   "url": "https://www.amazon.it/dp/B0FRGHTKJL?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 42,
-   "discountPct": 12,
-   "publishedAt": "2026-12-28T19:56:05.968Z",
-   "checkedAt": "2026-12-28T19:56:05.968Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-28",
-   "image": "img/B0FRGHTKJL.jpg"
   },
   {
    "asin": "B0H76B1STZ",
@@ -568,7 +550,7 @@
    "saving": 15,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:13:59.156Z",
-   "checkedAt": "2026-12-28T19:19:52.866Z",
+   "checkedAt": "2026-12-29T04:17:13.091Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -583,10 +565,10 @@
    "url": "https://www.amazon.it/dp/B0CJ9NZZ54?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 16,
+   "saving": 15,
    "discountPct": 14,
    "publishedAt": "2026-12-27T10:13:13.789Z",
-   "checkedAt": "2026-12-28T19:19:01.929Z",
+   "checkedAt": "2026-12-29T04:16:25.961Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -964,7 +946,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-28T20:16:22.028Z",
+   "checkedAt": "2026-12-29T04:19:51.012Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -1054,7 +1036,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-28T19:21:41.838Z",
+   "checkedAt": "2026-12-29T04:18:03.414Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
