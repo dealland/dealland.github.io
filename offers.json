@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T09:23:19+00:00",
+ "generatedAt": "2026-12-29T09:27:31+00:00",
  "offers": [
+  {
+   "asin": "B0HN1WC19Z",
+   "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
+   "url": "https://www.amazon.it/dp/B0HN1WC19Z?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 3,
+   "discountPct": 13,
+   "publishedAt": "2026-12-29T09:24:22.657Z",
+   "checkedAt": "2026-12-29T09:24:22.657Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0HN1WC19Z.jpg"
+  },
   {
    "asin": "B0F4KVCDCW",
    "title": "Sony BRAVIA 3 - Direct LED | Altoparlante X-Balanced | Dolby Vision/Atmos | IMAX Enhanced | Google TV (2025) | Google Cast | Apple AirPlay 2| Eco Dashboard 2 | Game Menu 2-85pollici",
@@ -550,7 +568,7 @@
    "saving": 32,
    "discountPct": 11,
    "publishedAt": "2026-12-27T13:36:02.658Z",
-   "checkedAt": "2026-12-29T00:18:18.635Z",
+   "checkedAt": "2026-12-29T09:23:34.451Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
