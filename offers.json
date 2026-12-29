@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T15:21:44+00:00",
+ "generatedAt": "2026-12-29T15:55:10+00:00",
  "offers": [
+  {
+   "asin": "B0DBYHVSLF",
+   "title": "Panasonic HF630B Cuffie Bluetooth Wireless On Ear, 72 ore di autonomia",
+   "url": "https://www.amazon.it/dp/B0DBYHVSLF?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 7.59,
+   "discountPct": 22,
+   "publishedAt": "2026-12-29T15:51:11.523Z",
+   "checkedAt": "2026-12-29T15:51:11.523Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0DBYHVSLF.jpg"
+  },
   {
    "asin": "B0FT1WW7HV",
    "title": "JBL Tour Pro 3 Auricolari True Wireless con Cancellazione del Rumore, Blu",
