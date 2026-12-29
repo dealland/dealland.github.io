@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T09:40:03+00:00",
+ "generatedAt": "2026-12-29T10:13:24+00:00",
  "offers": [
+  {
+   "asin": "B0GQLMGTTS",
+   "title": "Xiaomi Redmi Watch 6, Smartwatch Uomo Donna, Batteria 24 Giorno, Blu",
+   "url": "https://www.amazon.it/dp/B0GQLMGTTS?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 13,
+   "publishedAt": "2026-12-29T10:11:42.704Z",
+   "checkedAt": "2026-12-29T10:11:42.704Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0GQLMGTTS.jpg"
+  },
   {
    "asin": "B0H7JFNMDQ",
    "title": "HUAWEI WATCH GT 7 46mm Smartwatch, Fino a 21 giorni, EasyCross Strap,Grigio",
