@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T14:27:44+00:00",
+ "generatedAt": "2026-12-29T14:40:29+00:00",
  "offers": [
+  {
+   "asin": "B0FT1WW7HV",
+   "title": "JBL Tour Pro 3 Auricolari True Wireless con Cancellazione del Rumore, Blu",
+   "url": "https://www.amazon.it/dp/B0FT1WW7HV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 63,
+   "discountPct": 24,
+   "publishedAt": "2026-12-29T14:40:11.512Z",
+   "checkedAt": "2026-12-29T14:40:11.512Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-29",
+   "image": "img/B0FT1WW7HV.jpg"
+  },
   {
    "asin": "B0DHL7WWMQ",
    "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
