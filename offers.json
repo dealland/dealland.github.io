@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:24:10+00:00",
+ "generatedAt": "2026-12-29T08:28:21+00:00",
  "offers": [
   {
    "asin": "B08151T2Q1",
@@ -964,7 +964,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-29T02:19:27.894Z",
+   "checkedAt": "2026-12-29T08:27:05.890Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1108,7 +1108,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-28T23:20:24.698Z",
+   "checkedAt": "2026-12-29T08:25:18.177Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1306,7 +1306,7 @@
    "saving": 13,
    "discountPct": 20,
    "publishedAt": "2026-12-21T14:48:01.017Z",
-   "checkedAt": "2026-12-28T23:19:27.412Z",
+   "checkedAt": "2026-12-29T08:24:28.635Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
