@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T14:19:28+00:00",
+ "generatedAt": "2026-12-29T14:23:40+00:00",
  "offers": [
+  {
+   "asin": "B0D6K2ZC3Q",
+   "title": "PENTAX WG-8 Green fotocamera avventura per tutte le stagioni, con eccezionale impermeabile, antipolvere, resistente agli urti, luce ad anello multi-applicazione per fotografia macro e funzione webcam",
+   "url": "https://www.amazon.it/dp/B0D6K2ZC3Q?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 102,
+   "discountPct": 24,
+   "publishedAt": "2026-12-29T14:22:54.394Z",
+   "checkedAt": "2026-12-29T14:22:54.394Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B0D6K2ZC3Q.jpg"
+  },
   {
    "asin": "B07H4SFG4G",
    "title": "Canon RF 35mm F1.8 Macro IS STM",
@@ -565,10 +583,10 @@
    "url": "https://www.amazon.it/dp/B07W6HKCX4?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 8.87,
-   "discountPct": 13,
+   "saving": 8.82,
+   "discountPct": 12,
    "publishedAt": "2026-12-28T11:58:39.620Z",
-   "checkedAt": "2026-12-29T05:21:19.900Z",
+   "checkedAt": "2026-12-29T14:21:14.605Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -604,7 +622,7 @@
    "saving": 182,
    "discountPct": 23,
    "publishedAt": "2026-12-28T11:07:49.768Z",
-   "checkedAt": "2026-12-29T05:22:09.926Z",
+   "checkedAt": "2026-12-29T14:22:07.634Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -655,10 +673,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 197,
+   "saving": 196,
    "discountPct": 30,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2026-12-29T05:20:15.666Z",
+   "checkedAt": "2026-12-29T14:20:09.954Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
