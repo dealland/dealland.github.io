@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:19:59+00:00",
+ "generatedAt": "2026-12-29T08:24:10+00:00",
  "offers": [
   {
    "asin": "B08151T2Q1",
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0FSH42VZW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.75,
+   "saving": 5.73,
    "discountPct": 10,
    "publishedAt": "2026-12-28T06:09:08.846Z",
-   "checkedAt": "2026-12-28T22:21:06.277Z",
+   "checkedAt": "2026-12-29T08:20:02.326Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -558,24 +558,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-27",
    "image": "img/B0F6CBMRBH.jpg"
-  },
-  {
-   "asin": "B0GXLCNKDP",
-   "title": "Meta Glasses, AI glasses Fury, Nero, Lenti marrone sfumato",
-   "url": "https://www.amazon.it/dp/B0GXLCNKDP?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 28,
-   "discountPct": 10,
-   "publishedAt": "2026-12-27T13:02:37.710Z",
-   "checkedAt": "2026-12-28T22:22:06.427Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B0GXLCNKDP.jpg"
   },
   {
    "asin": "B0CYFSQPJH",
@@ -1342,7 +1324,7 @@
    "saving": 130,
    "discountPct": 17,
    "publishedAt": "2026-12-21T12:44:38.242Z",
-   "checkedAt": "2026-12-28T23:16:27.845Z",
+   "checkedAt": "2026-12-29T08:22:52.125Z",
    "categoryPath": [
     "Informatica",
     "Desktop"
@@ -1360,7 +1342,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-28T23:15:23.621Z",
+   "checkedAt": "2026-12-29T08:21:54.770Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1393,10 +1375,10 @@
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 21,
+   "saving": 20,
    "discountPct": 12,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-28T23:18:32.342Z",
+   "checkedAt": "2026-12-29T08:23:41.308Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
