@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T19:18:39+00:00",
+ "generatedAt": "2026-12-29T19:23:00+00:00",
  "offers": [
+  {
+   "asin": "B08JH89XLF",
+   "title": "Corsair MM350 PRO Tappetino Mouse Gioco Esteso XL 93cm x 40cm – Nero/Grigio",
+   "url": "https://www.amazon.it/dp/B08JH89XLF?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 5.52,
+   "discountPct": 17,
+   "publishedAt": "2026-12-29T19:22:01.163Z",
+   "checkedAt": "2026-12-29T19:22:01.163Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-29",
+   "image": "img/B08JH89XLF.jpg"
+  },
   {
    "asin": "B0GN3MDYY6",
    "title": "ASUS Zenbook A16 UX3607QA#B0GN3MDYY6, Notebook con display 16\" OLED, Glossy,60Hz,Snapdragon® X X1 26 100 Processor, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
@@ -332,9 +350,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 13,
+   "discountPct": 12,
    "publishedAt": "2026-12-29T10:11:42.704Z",
-   "checkedAt": "2026-12-29T10:11:42.704Z",
+   "checkedAt": "2026-12-29T19:21:09.928Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -349,10 +367,10 @@
    "url": "https://www.amazon.it/dp/B0H7JFNMDQ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 45,
-   "discountPct": 16,
+   "saving": 46,
+   "discountPct": 17,
    "publishedAt": "2026-12-29T09:38:38.297Z",
-   "checkedAt": "2026-12-29T09:38:38.297Z",
+   "checkedAt": "2026-12-29T19:20:23.670Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -363,14 +381,14 @@
   },
   {
    "asin": "B0HN1WC19Z",
-   "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android/iOS",
+   "title": "Blackview Smartwatch Uomo Donna,Orologio Fitness Cardiofrequenzimetro 110+ Sportive/SpO2/Sonno/Contapassi, Notifiche Smart Watch Activity Tracker per iOS Android",
    "url": "https://www.amazon.it/dp/B0HN1WC19Z?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "min30",
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-29T09:24:22.657Z",
-   "checkedAt": "2026-12-29T09:24:22.657Z",
+   "checkedAt": "2026-12-29T19:19:32.490Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -928,7 +946,7 @@
    "saving": 32,
    "discountPct": 11,
    "publishedAt": "2026-12-27T13:36:02.658Z",
-   "checkedAt": "2026-12-29T09:23:34.451Z",
+   "checkedAt": "2026-12-29T19:18:40.807Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
