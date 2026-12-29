@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T10:21:49+00:00",
+ "generatedAt": "2026-12-29T10:26:09+00:00",
  "offers": [
+  {
+   "asin": "B0G4DV3618",
+   "title": "Thermalright Magic Qube 360 ARGB White - Refrigeratore liquido per CPU, 360 Aio, tre ventole TL-M12QW PWM, testa di raffreddamento con display digitale, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
+   "url": "https://www.amazon.it/dp/B0G4DV3618?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 12,
+   "discountPct": 20,
+   "publishedAt": "2026-12-29T10:23:15.143Z",
+   "checkedAt": "2026-12-29T10:23:15.143Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-29",
+   "image": "img/B0G4DV3618.jpg"
+  },
   {
    "asin": "B0GQLMGTTS",
    "title": "Xiaomi Redmi Watch 6, Smartwatch Uomo Donna, Batteria 24 Giorno, Blu",
@@ -478,7 +496,7 @@
    "saving": 5,
    "discountPct": 11,
    "publishedAt": "2026-12-28T08:08:37.460Z",
-   "checkedAt": "2026-12-29T01:17:44.232Z",
+   "checkedAt": "2026-12-29T10:22:27.389Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
