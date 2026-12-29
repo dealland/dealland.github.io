@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-29T14:23:40+00:00",
+ "generatedAt": "2026-12-29T14:27:44+00:00",
  "offers": [
+  {
+   "asin": "B0DHL7WWMQ",
+   "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
+   "url": "https://www.amazon.it/dp/B0DHL7WWMQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 17,
+   "publishedAt": "2026-12-29T14:23:53.541Z",
+   "checkedAt": "2026-12-29T14:23:53.541Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-29",
+   "image": "img/B0DHL7WWMQ.jpg"
+  },
   {
    "asin": "B0D6K2ZC3Q",
    "title": "PENTAX WG-8 Green fotocamera avventura per tutte le stagioni, con eccezionale impermeabile, antipolvere, resistente agli urti, luce ad anello multi-applicazione per fotografia macro e funzione webcam",
