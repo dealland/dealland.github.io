@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T19:24:19+00:00",
+ "generatedAt": "2026-12-30T19:28:27+00:00",
  "offers": [
+  {
+   "asin": "B0HHDFWBB2",
+   "title": "FINX Tag Localizzatore Bluetooth per iOS e Android, Nero, 4 Pezzi",
+   "url": "https://www.amazon.it/dp/B0HHDFWBB2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 13,
+   "discountPct": 33,
+   "publishedAt": "2026-12-30T19:24:49.883Z",
+   "checkedAt": "2026-12-30T19:24:49.883Z",
+   "categoryPath": [
+    "Elettronica",
+    "GPS, Trova oggetti e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-30",
+   "image": "img/B0HHDFWBB2.jpg"
+  },
   {
    "asin": "B0FSHDBMG7",
    "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Blu",
