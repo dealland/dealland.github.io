@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T14:44:30+00:00",
+ "generatedAt": "2026-12-30T14:48:36+00:00",
  "offers": [
+  {
+   "asin": "B00DUGZFLK",
+   "title": "Amazon Basics Borsa Compatta a Tracolla per Laptop con Tasche Portaoggetti per Accessori, Tracolla Imbottita, per Lavoro e Viaggio, 14 Pollici (35,6 cm), Nero",
+   "url": "https://www.amazon.it/dp/B00DUGZFLK?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 3.62,
+   "discountPct": 16,
+   "publishedAt": "2026-12-30T14:46:55.742Z",
+   "checkedAt": "2026-12-30T14:46:55.742Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-30",
+   "image": "img/B00DUGZFLK.jpg"
+  },
   {
    "asin": "B0DQNHGGFN",
    "title": "GIGABYTE B860M GAMING X WIFI6E Scheda madre - CPU Intel Core Ultra, VRM a 8+1+2+2 fasi, fino a 9200MHz DDR5, 1xPCIe 5.0 + 1xPCIe 4.0 M.2, LAN 2,5 GbE, WIFI 6E, USB 4",
