@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T03:15:58+00:00",
+ "generatedAt": "2026-12-30T03:20:09+00:00",
  "offers": [
   {
    "asin": "B0DSG9VCRH",
@@ -151,10 +151,10 @@
    "url": "https://www.amazon.it/dp/B0DBYHVSLF?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 7.59,
+   "saving": 7.55,
    "discountPct": 22,
    "publishedAt": "2026-12-29T15:51:11.523Z",
-   "checkedAt": "2026-12-29T15:51:11.523Z",
+   "checkedAt": "2026-12-30T03:17:25.948Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -740,24 +740,6 @@
    "image": "img/B0GH5XKPHJ.jpg"
   },
   {
-   "asin": "B0BHT4PTX2",
-   "title": "Meliconi Easytel 2+, Telecomando Universale 2 in 1, Telecomando Compatibile con Samsung, LG e Sony e Altri Brand, Sostituisce Telecomandi per 2 Dispositivi, TV, Decoder Digitale e Satellitare",
-   "url": "https://www.amazon.it/dp/B0BHT4PTX2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 5.78,
-   "discountPct": 36,
-   "publishedAt": "2026-12-28T11:40:34.894Z",
-   "checkedAt": "2026-12-29T15:21:27.129Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-28",
-   "image": "img/B0BHT4PTX2.jpg"
-  },
-  {
    "asin": "B0HDDCG5WN",
    "title": "Bose Subwoofer Lifestyle Ultra, subwoofer wireless da casa, perfetto per sistemi home cinema, facile configurazione, compatto, bassi profondi, Nero",
    "url": "https://www.amazon.it/dp/B0HDDCG5WN?tag=dealland02-21",
@@ -1216,7 +1198,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-29T16:16:11.585Z",
+   "checkedAt": "2026-12-30T03:18:31.896Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1270,7 +1252,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-29T16:18:12.361Z",
+   "checkedAt": "2026-12-30T03:19:28.116Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
