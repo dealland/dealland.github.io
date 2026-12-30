@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:19:06+00:00",
+ "generatedAt": "2026-12-30T08:23:21+00:00",
  "offers": [
   {
    "asin": "B0B79CYF5G",
@@ -133,10 +133,10 @@
    "url": "https://www.amazon.it/dp/B0GN3MDYY6?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 266,
-   "discountPct": 24,
+   "saving": 264,
+   "discountPct": 23,
    "publishedAt": "2026-12-29T18:05:12.307Z",
-   "checkedAt": "2026-12-29T20:35:07.363Z",
+   "checkedAt": "2026-12-30T08:22:19.458Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -313,10 +313,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 476,
-   "discountPct": 39,
+   "saving": 463,
+   "discountPct": 38,
    "publishedAt": "2026-12-29T12:13:10.666Z",
-   "checkedAt": "2026-12-29T20:33:07.434Z",
+   "checkedAt": "2026-12-30T08:20:17.929Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0F4KVCDCW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 514,
+   "saving": 512,
    "discountPct": 37,
    "publishedAt": "2026-12-29T08:32:38.052Z",
-   "checkedAt": "2026-12-29T20:34:08.888Z",
+   "checkedAt": "2026-12-30T08:21:19.999Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -820,7 +820,7 @@
    "saving": 5,
    "discountPct": 11,
    "publishedAt": "2026-12-28T08:08:37.460Z",
-   "checkedAt": "2026-12-29T20:21:44.296Z",
+   "checkedAt": "2026-12-30T08:19:29.360Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
