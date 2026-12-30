@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T06:19:39+00:00",
+ "generatedAt": "2026-12-30T06:24:18+00:00",
  "offers": [
+  {
+   "asin": "B00KT0UH72",
+   "title": "Samyang SY12M-E-BK - Obiettivo ultra grandangolare F2.0 da 12 mm per fotocamere Sony E, nero",
+   "url": "https://www.amazon.it/dp/B00KT0UH72?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 89,
+   "discountPct": 32,
+   "publishedAt": "2026-12-30T06:23:06.085Z",
+   "checkedAt": "2026-12-30T06:23:06.085Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-30",
+   "image": "img/B00KT0UH72.jpg"
+  },
   {
    "asin": "B0BS43PVXB",
    "title": "BenQ PD2705UA da 27\" 4K Monitor con braccio ergonomico e 99% sRGB",
@@ -856,7 +874,7 @@
    "saving": 8.67,
    "discountPct": 28,
    "publishedAt": "2026-12-28T06:35:36.800Z",
-   "checkedAt": "2026-12-29T19:16:58.597Z",
+   "checkedAt": "2026-12-30T06:20:20.373Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -943,10 +961,10 @@
    "url": "https://www.amazon.it/dp/B0GXLJ9N66?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 32,
+   "saving": 31,
    "discountPct": 11,
    "publishedAt": "2026-12-27T13:36:02.658Z",
-   "checkedAt": "2026-12-29T19:18:40.807Z",
+   "checkedAt": "2026-12-30T06:22:13.774Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -964,7 +982,7 @@
    "saving": 15,
    "discountPct": 13,
    "publishedAt": "2026-12-27T13:24:08.537Z",
-   "checkedAt": "2026-12-29T19:17:52.021Z",
+   "checkedAt": "2026-12-30T06:21:25.769Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
