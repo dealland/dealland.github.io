@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:17:46+00:00",
+ "generatedAt": "2026-12-30T09:21:52+00:00",
  "offers": [
   {
    "asin": "B084S4JF2G",
@@ -223,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0FT1WW7HV?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 63,
-   "discountPct": 24,
+   "saving": 41,
+   "discountPct": 16,
    "publishedAt": "2026-12-29T14:40:11.512Z",
-   "checkedAt": "2026-12-29T20:41:28.324Z",
+   "checkedAt": "2026-12-30T09:20:11.395Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -296,9 +296,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 17,
-   "discountPct": 37,
+   "discountPct": 36,
    "publishedAt": "2026-12-29T13:25:59.814Z",
-   "checkedAt": "2026-12-29T20:39:38.838Z",
+   "checkedAt": "2026-12-30T09:18:21.257Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -602,9 +602,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 49,
-   "discountPct": 26,
+   "discountPct": 25,
    "publishedAt": "2026-12-29T06:54:37.329Z",
-   "checkedAt": "2026-12-29T20:40:35.758Z",
+   "checkedAt": "2026-12-30T09:19:07.794Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -640,7 +640,7 @@
    "saving": 69,
    "discountPct": 20,
    "publishedAt": "2026-12-29T01:48:40.506Z",
-   "checkedAt": "2026-12-29T20:42:28.440Z",
+   "checkedAt": "2026-12-30T09:21:13.828Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
