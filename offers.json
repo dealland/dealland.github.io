@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T14:27:36+00:00",
+ "generatedAt": "2026-12-30T14:39:59+00:00",
  "offers": [
+  {
+   "asin": "B08G8XQC4H",
+   "title": "Apc By Schneider Electric Back Ups 2200 Va – Bx2200Mi - Batteria di Backup e Protezione dagli Sbalzi di Tensione, Gruppo di Continuità con Avr, Protezione delle Linee Dati",
+   "url": "https://www.amazon.it/dp/B08G8XQC4H?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 61,
+   "discountPct": 21,
+   "publishedAt": "2026-12-30T14:39:03.581Z",
+   "checkedAt": "2026-12-30T14:39:03.581Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-30",
+   "image": "img/B08G8XQC4H.jpg"
+  },
   {
    "asin": "B0HFHZ21TT",
    "title": "vivo Smartphone X Fold6 5G 12+512 GB, fotocamera ZEISS da 200 MP",
@@ -334,7 +352,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-29T14:23:53.541Z",
-   "checkedAt": "2026-12-30T14:18:57.707Z",
+   "checkedAt": "2026-12-30T14:39:49.211Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
