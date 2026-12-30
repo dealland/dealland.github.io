@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T01:24:11+00:00",
+ "generatedAt": "2026-12-30T01:36:40+00:00",
  "offers": [
+  {
+   "asin": "B0DSG9VCRH",
+   "title": "Garmin Instinct 3 Solar, 45mm, Smartwatch GPS Ultra Resistente, Black",
+   "url": "https://www.amazon.it/dp/B0DSG9VCRH?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 28,
+   "discountPct": 10,
+   "publishedAt": "2026-12-30T01:32:51.770Z",
+   "checkedAt": "2026-12-30T01:32:51.770Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-30",
+   "image": "img/B0DSG9VCRH.jpg"
+  },
   {
    "asin": "B0FPWDXZDD",
    "title": "Trust Ferro Mouse Wireless con Rotellina Ultra Rapida Bluetooth + 2.4GHz",
