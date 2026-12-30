@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:18:46+00:00",
+ "generatedAt": "2026-12-30T23:22:54+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -578,33 +578,15 @@
    "image": "img/B0H264DD2N.jpg"
   },
   {
-   "asin": "B0GDWJV1TG",
-   "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
-   "url": "https://www.amazon.it/dp/B0GDWJV1TG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 10,
-   "discountPct": 10,
-   "publishedAt": "2026-12-29T11:57:14.595Z",
-   "checkedAt": "2026-12-30T11:18:54.811Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-29",
-   "image": "img/B0GDWJV1TG.jpg"
-  },
-  {
    "asin": "B0BJTKYLCB",
    "title": "Resident Evil 4 for PlayStation 5",
    "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.44,
+   "saving": 7.4,
    "discountPct": 27,
    "publishedAt": "2026-12-29T11:47:01.965Z",
-   "checkedAt": "2026-12-30T11:17:57.789Z",
+   "checkedAt": "2026-12-30T23:20:54.505Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -619,10 +601,10 @@
    "url": "https://www.amazon.it/dp/B08QWFP985?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.1,
+   "saving": 6.05,
    "discountPct": 15,
    "publishedAt": "2026-12-29T11:46:10.680Z",
-   "checkedAt": "2026-12-30T11:17:10.795Z",
+   "checkedAt": "2026-12-30T23:19:49.691Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -637,10 +619,10 @@
    "url": "https://www.amazon.it/dp/B09BD75Y21?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.42,
+   "saving": 5.36,
    "discountPct": 12,
    "publishedAt": "2026-12-29T11:40:13.167Z",
-   "checkedAt": "2026-12-30T11:16:24.186Z",
+   "checkedAt": "2026-12-30T23:19:00.552Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
