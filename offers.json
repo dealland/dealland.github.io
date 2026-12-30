@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:35:36+00:00",
+ "generatedAt": "2026-12-30T20:39:46+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -10,7 +10,7 @@
    "saving": 13,
    "discountPct": 33,
    "publishedAt": "2026-12-30T19:24:49.883Z",
-   "checkedAt": "2026-12-30T19:24:49.883Z",
+   "checkedAt": "2026-12-30T20:36:55.317Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -64,7 +64,7 @@
    "saving": 43,
    "discountPct": 19,
    "publishedAt": "2026-12-30T15:38:05.040Z",
-   "checkedAt": "2026-12-30T15:38:05.040Z",
+   "checkedAt": "2026-12-30T20:38:33.207Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -162,24 +162,6 @@
    "photo": "stock",
    "photoDay": "2026-12-30",
    "image": "img/B0HFJ3D8CD.jpg"
-  },
-  {
-   "asin": "B08G8XQC4H",
-   "title": "Apc By Schneider Electric Back Ups 2200 Va – Bx2200Mi - Batteria di Backup e Protezione dagli Sbalzi di Tensione, Gruppo di Continuità con Avr, Protezione delle Linee Dati",
-   "url": "https://www.amazon.it/dp/B08G8XQC4H?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 61,
-   "discountPct": 21,
-   "publishedAt": "2026-12-30T14:39:03.581Z",
-   "checkedAt": "2026-12-30T14:39:03.581Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-30",
-   "image": "img/B08G8XQC4H.jpg"
   },
   {
    "asin": "B0HFHZ21TT",
@@ -334,7 +316,7 @@
    "saving": 16,
    "discountPct": 39,
    "publishedAt": "2026-12-30T07:39:00.165Z",
-   "checkedAt": "2026-12-30T19:20:24.289Z",
+   "checkedAt": "2026-12-30T20:35:50.520Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
