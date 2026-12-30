@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-30T14:39:59+00:00",
+ "generatedAt": "2026-12-30T14:44:30+00:00",
  "offers": [
+  {
+   "asin": "B0DQNHGGFN",
+   "title": "GIGABYTE B860M GAMING X WIFI6E Scheda madre - CPU Intel Core Ultra, VRM a 8+1+2+2 fasi, fino a 9200MHz DDR5, 1xPCIe 5.0 + 1xPCIe 4.0 M.2, LAN 2,5 GbE, WIFI 6E, USB 4",
+   "url": "https://www.amazon.it/dp/B0DQNHGGFN?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 26,
+   "discountPct": 14,
+   "publishedAt": "2026-12-30T14:43:54.109Z",
+   "checkedAt": "2026-12-30T14:43:54.109Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-30",
+   "image": "img/B0DQNHGGFN.jpg"
+  },
+  {
+   "asin": "B0HFJ3D8CD",
+   "title": "vivo Smartphone X Fold6 5G 12+512 GB, fotocamera ZEISS da 200 MP",
+   "url": "https://www.amazon.it/dp/B0HFJ3D8CD?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 437,
+   "discountPct": 22,
+   "publishedAt": "2026-12-30T14:43:04.296Z",
+   "checkedAt": "2026-12-30T14:43:04.296Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-30",
+   "image": "img/B0HFJ3D8CD.jpg"
+  },
   {
    "asin": "B08G8XQC4H",
    "title": "Apc By Schneider Electric Back Ups 2200 Va – Bx2200Mi - Batteria di Backup e Protezione dagli Sbalzi di Tensione, Gruppo di Continuità con Avr, Protezione delle Linee Dati",
