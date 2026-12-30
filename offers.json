@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:19:02+00:00",
+ "generatedAt": "2026-12-30T17:23:06+00:00",
  "offers": [
   {
    "asin": "B0D2HKCMBP",
@@ -334,7 +334,7 @@
    "saving": 51,
    "discountPct": 12,
    "publishedAt": "2026-12-30T06:11:31.876Z",
-   "checkedAt": "2026-12-30T06:11:31.876Z",
+   "checkedAt": "2026-12-30T17:19:27.945Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1375,10 +1375,10 @@
    "url": "https://www.amazon.it/dp/B0G4H1SHNG?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 3.55,
+   "saving": 3.52,
    "discountPct": 14,
    "publishedAt": "2026-12-27T10:08:46.332Z",
-   "checkedAt": "2026-12-30T06:15:30.678Z",
+   "checkedAt": "2026-12-30T17:20:20.015Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1393,10 +1393,10 @@
    "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 105,
+   "saving": 104,
    "discountPct": 27,
    "publishedAt": "2026-12-27T10:07:13.318Z",
-   "checkedAt": "2026-12-30T06:17:31.110Z",
+   "checkedAt": "2026-12-30T17:22:14.229Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1792,7 +1792,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2026-12-30T06:16:25.644Z",
+   "checkedAt": "2026-12-30T17:21:12.088Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
