@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T19:16:04+00:00",
+ "generatedAt": "2026-12-30T19:20:18+00:00",
  "offers": [
   {
    "asin": "B0FSHDBMG7",
@@ -367,10 +367,10 @@
    "url": "https://www.amazon.it/dp/B0FPWDXZDD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.7,
-   "discountPct": 29,
+   "saving": 6.66,
+   "discountPct": 28,
    "publishedAt": "2026-12-29T20:13:13.062Z",
-   "checkedAt": "2026-12-30T07:19:51.282Z",
+   "checkedAt": "2026-12-30T19:16:39.047Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1101,14 +1101,14 @@
   },
   {
    "asin": "B0HQ6CZQ2D",
-   "title": "Sanorum Smartwatch Uomo Salute con ECG/𝐆𝐥𝐢𝐜𝐞𝐦𝐢𝐚, 1.97\" AMOLED, Nero",
+   "title": "Sanorum Smartwatch Uomo Salute con ECG/HRV/BMI, 1.97\" AMOLED, Nero",
    "url": "https://www.amazon.it/dp/B0HQ6CZQ2D?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 38,
+   "saving": 37,
    "discountPct": 27,
    "publishedAt": "2026-12-28T07:20:33.676Z",
-   "checkedAt": "2026-12-30T07:24:30.445Z",
+   "checkedAt": "2026-12-30T19:19:22.763Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1702,7 +1702,7 @@
    "saving": 5.65,
    "discountPct": 22,
    "publishedAt": "2026-12-23T09:05:00.063Z",
-   "checkedAt": "2026-12-30T07:20:54.431Z",
+   "checkedAt": "2026-12-30T19:17:37.315Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1846,7 +1846,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-30T07:21:42.661Z",
+   "checkedAt": "2026-12-30T19:18:32.806Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
