@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:14:37+00:00",
+ "generatedAt": "2026-12-30T11:18:46+00:00",
  "offers": [
   {
    "asin": "B0CMWK8YGY",
@@ -439,10 +439,10 @@
    "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.48,
+   "saving": 7.44,
    "discountPct": 27,
    "publishedAt": "2026-12-29T11:47:01.965Z",
-   "checkedAt": "2026-12-29T22:18:52.356Z",
+   "checkedAt": "2026-12-30T11:17:57.789Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B08QWFP985?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.15,
+   "saving": 6.1,
    "discountPct": 15,
    "publishedAt": "2026-12-29T11:46:10.680Z",
-   "checkedAt": "2026-12-29T22:17:58.452Z",
+   "checkedAt": "2026-12-30T11:17:10.795Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -475,10 +475,10 @@
    "url": "https://www.amazon.it/dp/B09BD75Y21?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.48,
+   "saving": 5.42,
    "discountPct": 12,
    "publishedAt": "2026-12-29T11:40:13.167Z",
-   "checkedAt": "2026-12-29T22:17:10.545Z",
+   "checkedAt": "2026-12-30T11:16:24.186Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1828,7 +1828,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2026-12-29T22:16:22.573Z",
+   "checkedAt": "2026-12-30T11:15:34.719Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
