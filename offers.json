@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T10:03:47+00:00",
+ "generatedAt": "2026-12-30T10:16:26+00:00",
  "offers": [
+  {
+   "asin": "B0DC625VRG",
+   "title": "Proiettore Galassia, Planetario Galassia Proiettore Cielo Stellato Luce Notturna con Effetto Meteora e Striscia Luminosa, Galaxy Star Projector per Bambini Adulti Camera Regalo Natale",
+   "url": "https://www.amazon.it/dp/B0DC625VRG?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 32,
+   "discountPct": 35,
+   "publishedAt": "2026-12-30T10:14:04.519Z",
+   "checkedAt": "2026-12-30T10:14:04.519Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-30",
+   "image": "img/B0DC625VRG.jpg"
+  },
   {
    "asin": "B0H6XZLZBH",
    "title": "Lenovo IdeaPad Slim 5 Notebook 13.3\" Snapdragon X2 Plus, 16GB RAM DDR5, 512GB SSD, Tastiera retroilluminata e chassis in alluminio, IPS, Laptop per Lavoro, Studio - Caricatore non incluso",
@@ -982,7 +1000,7 @@
    "saving": 168,
    "discountPct": 17,
    "publishedAt": "2026-12-27T16:02:38.714Z",
-   "checkedAt": "2026-12-29T21:16:06.885Z",
+   "checkedAt": "2026-12-30T10:15:47.573Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
