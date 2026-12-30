@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-12-30T05:25:39+00:00",
+ "generatedAt": "2026-12-30T06:11:33+00:00",
  "offers": [
+  {
+   "asin": "B0BS43PVXB",
+   "title": "BenQ PD2705UA da 27\" 4K Monitor con braccio ergonomico e 99% sRGB",
+   "url": "https://www.amazon.it/dp/B0BS43PVXB?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 51,
+   "discountPct": 12,
+   "publishedAt": "2026-12-30T06:11:31.876Z",
+   "checkedAt": "2026-12-30T06:11:31.876Z",
+   "categoryPath": [
+    "Informatica"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-30",
+   "image": "img/B0BS43PVXB.jpg"
+  },
   {
    "asin": "B0DSG9VCRH",
    "title": "Garmin Instinct 3 Solar, 45mm, Smartwatch GPS Ultra Resistente, Black",
