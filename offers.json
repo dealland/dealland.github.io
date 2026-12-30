@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:17:59+00:00",
+ "generatedAt": "2026-12-30T07:22:03+00:00",
  "offers": [
   {
    "asin": "B00KT0UH72",
@@ -61,10 +61,10 @@
    "url": "https://www.amazon.it/dp/B0FPWDXZDD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.73,
+   "saving": 6.7,
    "discountPct": 29,
    "publishedAt": "2026-12-29T20:13:13.062Z",
-   "checkedAt": "2026-12-29T20:13:13.062Z",
+   "checkedAt": "2026-12-30T07:19:51.282Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -97,10 +97,10 @@
    "url": "https://www.amazon.it/dp/B0B1QJW8BR?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.88,
+   "saving": 7.81,
    "discountPct": 16,
    "publishedAt": "2026-12-29T19:56:12.729Z",
-   "checkedAt": "2026-12-29T19:56:12.729Z",
+   "checkedAt": "2026-12-30T07:18:54.774Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 4"
@@ -108,24 +108,6 @@
    "photo": "stock",
    "photoDay": "2026-12-29",
    "image": "img/B0B1QJW8BR.jpg"
-  },
-  {
-   "asin": "B08JH89XLF",
-   "title": "Corsair MM350 PRO Tappetino Mouse Gioco Esteso XL 93cm x 40cm – Nero/Grigio",
-   "url": "https://www.amazon.it/dp/B08JH89XLF?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 5.52,
-   "discountPct": 17,
-   "publishedAt": "2026-12-29T19:22:01.163Z",
-   "checkedAt": "2026-12-29T19:22:01.163Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-29",
-   "image": "img/B08JH89XLF.jpg"
   },
   {
    "asin": "B0GN3MDYY6",
@@ -1468,7 +1450,7 @@
    "saving": 5.65,
    "discountPct": 22,
    "publishedAt": "2026-12-23T09:05:00.063Z",
-   "checkedAt": "2026-12-29T20:15:12.350Z",
+   "checkedAt": "2026-12-30T07:20:54.431Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1612,7 +1594,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2026-12-29T20:16:11.110Z",
+   "checkedAt": "2026-12-30T07:21:42.661Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
