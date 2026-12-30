@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T13:24:46+00:00",
+ "generatedAt": "2026-12-30T13:38:07+00:00",
  "offers": [
+  {
+   "asin": "B0HFHZ21TT",
+   "title": "vivo Smartphone X Fold6 5G 12+512 GB, fotocamera ZEISS da 200 MP",
+   "url": "https://www.amazon.it/dp/B0HFHZ21TT?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 414,
+   "discountPct": 21,
+   "publishedAt": "2026-12-30T13:37:51.822Z",
+   "checkedAt": "2026-12-30T13:37:51.822Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-30",
+   "image": "img/B0HFHZ21TT.jpg"
+  },
   {
    "asin": "B0GZYYKS41",
    "title": "Soundcore di Anker P42i Cuffie Bluetooth ANC adattiva, Audio Hi-Res LDAC",
@@ -925,10 +943,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 194,
+   "saving": 193,
    "discountPct": 30,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2026-12-30T01:21:17.190Z",
+   "checkedAt": "2026-12-30T13:37:04.770Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
