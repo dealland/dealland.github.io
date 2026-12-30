@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:06:20+00:00",
+ "generatedAt": "2026-12-30T20:18:46+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -601,10 +601,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 463,
+   "saving": 459,
    "discountPct": 38,
    "publishedAt": "2026-12-29T12:13:10.666Z",
-   "checkedAt": "2026-12-30T08:20:17.929Z",
+   "checkedAt": "2026-12-30T20:18:26.129Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -907,10 +907,10 @@
    "url": "https://www.amazon.it/dp/B0HHHVFYKH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 118,
+   "saving": 117,
    "discountPct": 16,
    "publishedAt": "2026-12-29T00:59:53.387Z",
-   "checkedAt": "2026-12-30T08:17:36.329Z",
+   "checkedAt": "2026-12-30T20:15:34.874Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1108,7 +1108,7 @@
    "saving": 5,
    "discountPct": 11,
    "publishedAt": "2026-12-28T08:08:37.460Z",
-   "checkedAt": "2026-12-30T08:19:29.360Z",
+   "checkedAt": "2026-12-30T20:17:23.567Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2034,24 +2034,6 @@
    "photo": "stock",
    "photoDay": "2026-12-17",
    "image": "img/B0GH5QMCJG.jpg"
-  },
-  {
-   "asin": "B0HL96DTLD",
-   "title": "Blackview Smartwatch Uomo Donna,Orologio Fitness Cardiofrequenzimetro 110+ Sportive/SpO2/Sonno/Contapassi, Notifiche Smart Watch Activity Tracker per iOS Android",
-   "url": "https://www.amazon.it/dp/B0HL96DTLD?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 3,
-   "discountPct": 13,
-   "publishedAt": "2026-12-17T11:26:09.574Z",
-   "checkedAt": "2026-12-30T08:18:41.604Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-17",
-   "image": "img/B0HL96DTLD.jpg"
   }
  ]
 }
