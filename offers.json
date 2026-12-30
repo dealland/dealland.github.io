@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T17:23:06+00:00",
+ "generatedAt": "2026-12-30T17:27:18+00:00",
  "offers": [
+  {
+   "asin": "B0FSHDBMG7",
+   "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Blu",
+   "url": "https://www.amazon.it/dp/B0FSHDBMG7?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 9.3,
+   "discountPct": 16,
+   "publishedAt": "2026-12-30T17:23:06.840Z",
+   "checkedAt": "2026-12-30T17:23:06.840Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-30",
+   "image": "img/B0FSHDBMG7.jpg"
+  },
   {
    "asin": "B0D2HKCMBP",
    "title": "SHOKZ OpenRun Pro 2 cuffie a conduzione ossea, IP55 - Nero",
