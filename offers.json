@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:19:59+00:00",
+ "generatedAt": "2026-12-30T01:24:11+00:00",
  "offers": [
   {
    "asin": "B0FPWDXZDD",
@@ -691,10 +691,10 @@
    "url": "https://www.amazon.it/dp/B08B7Y3Q8J?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 112,
+   "saving": 111,
    "discountPct": 36,
    "publishedAt": "2026-12-28T13:42:33.943Z",
-   "checkedAt": "2026-12-29T14:19:13.965Z",
+   "checkedAt": "2026-12-30T01:20:15.644Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -720,24 +720,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-28",
    "image": "img/B0GH5XKPHJ.jpg"
-  },
-  {
-   "asin": "B07W6HKCX4",
-   "title": "Logitech MX Anywhere 3S Mouse Wireless Compatto (Pale Grey)",
-   "url": "https://www.amazon.it/dp/B07W6HKCX4?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 8.82,
-   "discountPct": 12,
-   "publishedAt": "2026-12-28T11:58:39.620Z",
-   "checkedAt": "2026-12-29T14:21:14.605Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-28",
-   "image": "img/B07W6HKCX4.jpg"
   },
   {
    "asin": "B0BHT4PTX2",
@@ -817,10 +799,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 196,
+   "saving": 194,
    "discountPct": 30,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2026-12-29T14:20:09.954Z",
+   "checkedAt": "2026-12-30T01:21:17.190Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
