@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:16:40+00:00",
+ "generatedAt": "2026-12-30T16:20:46+00:00",
  "offers": [
   {
    "asin": "B093QG1Y8C",
@@ -730,7 +730,7 @@
    "saving": 10,
    "discountPct": 25,
    "publishedAt": "2026-12-29T08:18:05.900Z",
-   "checkedAt": "2026-12-30T04:20:58.658Z",
+   "checkedAt": "2026-12-30T16:19:52.282Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -745,10 +745,10 @@
    "url": "https://www.amazon.it/dp/B0D8486YMZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.54,
+   "saving": 6.49,
    "discountPct": 17,
    "publishedAt": "2026-12-29T08:17:05.327Z",
-   "checkedAt": "2026-12-30T04:20:10.301Z",
+   "checkedAt": "2026-12-30T16:18:57.982Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -766,7 +766,7 @@
    "saving": 4.95,
    "discountPct": 16,
    "publishedAt": "2026-12-29T07:46:15.844Z",
-   "checkedAt": "2026-12-30T04:18:22.321Z",
+   "checkedAt": "2026-12-30T16:17:16.914Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1162,7 +1162,7 @@
    "saving": 16,
    "discountPct": 10,
    "publishedAt": "2026-12-27T17:20:26.380Z",
-   "checkedAt": "2026-12-30T04:19:17.504Z",
+   "checkedAt": "2026-12-30T16:18:12.787Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
