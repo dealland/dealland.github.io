@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:16:40+00:00",
+ "generatedAt": "2026-12-30T00:21:10+00:00",
  "offers": [
   {
    "asin": "B0FPWDXZDD",
@@ -1070,9 +1070,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 14,
-   "discountPct": 12,
+   "discountPct": 11,
    "publishedAt": "2026-12-27T10:13:59.156Z",
-   "checkedAt": "2026-12-29T13:19:32.947Z",
+   "checkedAt": "2026-12-30T00:18:11.198Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1090,7 +1090,7 @@
    "saving": 15,
    "discountPct": 13,
    "publishedAt": "2026-12-27T10:13:13.789Z",
-   "checkedAt": "2026-12-29T13:18:41.004Z",
+   "checkedAt": "2026-12-30T00:17:08.187Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1342,7 +1342,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2026-12-29T13:22:10.575Z",
+   "checkedAt": "2026-12-30T00:21:00.514Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -1468,7 +1468,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-29T13:21:10.346Z",
+   "checkedAt": "2026-12-30T00:20:12.810Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
@@ -1558,7 +1558,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2026-12-29T13:20:22.539Z",
+   "checkedAt": "2026-12-30T00:19:07.442Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
