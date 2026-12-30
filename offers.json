@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:17:16+00:00",
+ "generatedAt": "2026-12-30T21:21:22+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0GVK9DCZJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 72,
-   "discountPct": 30,
+   "saving": 30,
+   "discountPct": 13,
    "publishedAt": "2026-12-29T20:02:12.874Z",
-   "checkedAt": "2026-12-30T09:16:28.756Z",
+   "checkedAt": "2026-12-30T21:18:08.242Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -496,7 +496,7 @@
    "saving": 100,
    "discountPct": 24,
    "publishedAt": "2026-12-29T14:22:54.394Z",
-   "checkedAt": "2026-12-30T09:17:30.418Z",
+   "checkedAt": "2026-12-30T21:19:05.740Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -504,24 +504,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-29",
    "image": "img/B0D6K2ZC3Q.jpg"
-  },
-  {
-   "asin": "B07H4SFG4G",
-   "title": "Canon RF 35mm F1.8 Macro IS STM",
-   "url": "https://www.amazon.it/dp/B07H4SFG4G?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 136,
-   "discountPct": 26,
-   "publishedAt": "2026-12-29T13:43:34.365Z",
-   "checkedAt": "2026-12-30T09:15:34.820Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-29",
-   "image": "img/B07H4SFG4G.jpg"
   },
   {
    "asin": "B0DZ81TM6Y",
@@ -532,7 +514,7 @@
    "saving": 17,
    "discountPct": 36,
    "publishedAt": "2026-12-29T13:25:59.814Z",
-   "checkedAt": "2026-12-30T09:18:21.257Z",
+   "checkedAt": "2026-12-30T21:20:10.121Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -838,7 +820,7 @@
    "saving": 49,
    "discountPct": 25,
    "publishedAt": "2026-12-29T06:54:37.329Z",
-   "checkedAt": "2026-12-30T09:19:07.794Z",
+   "checkedAt": "2026-12-30T21:20:57.121Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
