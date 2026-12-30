@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:31:26+00:00",
+ "generatedAt": "2026-12-30T20:35:36+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -151,10 +151,10 @@
    "url": "https://www.amazon.it/dp/B0HFJ3D8CD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 437,
+   "saving": 436,
    "discountPct": 22,
    "publishedAt": "2026-12-30T14:43:04.296Z",
-   "checkedAt": "2026-12-30T14:43:04.296Z",
+   "checkedAt": "2026-12-30T20:32:31.095Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -187,10 +187,10 @@
    "url": "https://www.amazon.it/dp/B0HFHZ21TT?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 414,
+   "saving": 412,
    "discountPct": 21,
    "publishedAt": "2026-12-30T13:37:51.822Z",
-   "checkedAt": "2026-12-30T13:37:51.822Z",
+   "checkedAt": "2026-12-30T20:33:17.688Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -262,7 +262,7 @@
    "saving": 32,
    "discountPct": 35,
    "publishedAt": "2026-12-30T10:14:04.519Z",
-   "checkedAt": "2026-12-30T10:14:04.519Z",
+   "checkedAt": "2026-12-30T20:34:03.687Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -316,7 +316,7 @@
    "saving": 23,
    "discountPct": 37,
    "publishedAt": "2026-12-30T08:27:04.347Z",
-   "checkedAt": "2026-12-30T20:21:13.246Z",
+   "checkedAt": "2026-12-30T20:34:57.287Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -352,7 +352,7 @@
    "saving": 88,
    "discountPct": 32,
    "publishedAt": "2026-12-30T06:23:06.085Z",
-   "checkedAt": "2026-12-30T18:19:50.789Z",
+   "checkedAt": "2026-12-30T20:31:29.973Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
