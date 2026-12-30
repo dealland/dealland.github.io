@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T15:30:43+00:00",
+ "generatedAt": "2026-12-30T15:38:47+00:00",
  "offers": [
+  {
+   "asin": "B093QG1Y8C",
+   "title": "Canon PIXMA G650 Stampante fotografica MegaTank ricaricabile Wi-Fi AirPrint",
+   "url": "https://www.amazon.it/dp/B093QG1Y8C?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 43,
+   "discountPct": 19,
+   "publishedAt": "2026-12-30T15:38:05.040Z",
+   "checkedAt": "2026-12-30T15:38:05.040Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-30",
+   "image": "img/B093QG1Y8C.jpg"
+  },
   {
    "asin": "B09BZBR45Y",
    "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
