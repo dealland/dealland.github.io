@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T15:26:16+00:00",
+ "generatedAt": "2026-12-30T15:30:43+00:00",
  "offers": [
+  {
+   "asin": "B09BZBR45Y",
+   "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
+   "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 223,
+   "discountPct": 27,
+   "publishedAt": "2026-12-30T15:27:43.519Z",
+   "checkedAt": "2026-12-30T15:27:43.519Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-30",
+   "image": "img/B09BZBR45Y.jpg"
+  },
   {
    "asin": "B0HGGPWB33",
    "title": "Fitbit Cinturino sportivo perforato Edge di Google - Nero ossidiana, L",
