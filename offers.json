@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:15:46+00:00",
+ "generatedAt": "2026-12-30T22:19:46+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -259,10 +259,10 @@
    "url": "https://www.amazon.it/dp/B0H6XZLZBH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 126,
+   "saving": 125,
    "discountPct": 13,
    "publishedAt": "2026-12-30T10:03:05.287Z",
-   "checkedAt": "2026-12-30T10:03:05.287Z",
+   "checkedAt": "2026-12-30T22:17:29.846Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -658,7 +658,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-29T10:23:15.143Z",
-   "checkedAt": "2026-12-30T09:22:16.252Z",
+   "checkedAt": "2026-12-30T22:16:39.350Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1162,7 +1162,7 @@
    "saving": 168,
    "discountPct": 17,
    "publishedAt": "2026-12-27T16:02:38.714Z",
-   "checkedAt": "2026-12-30T10:15:47.573Z",
+   "checkedAt": "2026-12-30T22:18:22.335Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1807,10 +1807,10 @@
    "url": "https://www.amazon.it/dp/B0HC7JV5DX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 37,
+   "saving": 36,
    "discountPct": 13,
    "publishedAt": "2026-12-22T16:23:48.560Z",
-   "checkedAt": "2026-12-30T10:17:25.146Z",
+   "checkedAt": "2026-12-30T22:19:08.220Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
