@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-30T12:17:46+00:00",
+ "generatedAt": "2026-12-30T12:21:56+00:00",
  "offers": [
+  {
+   "asin": "B0F4NF3MVH",
+   "title": "GAMEMAX GM 600B Alimentatore PC 600W Full Modular, 80Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, Ventola 140mm Condensatori di alta qualità, 7 funzioni di protezione, 3 anni di garanzia",
+   "url": "https://www.amazon.it/dp/B0F4NF3MVH?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 13,
+   "discountPct": 22,
+   "publishedAt": "2026-12-30T12:21:24.020Z",
+   "checkedAt": "2026-12-30T12:21:24.020Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-30",
+   "image": "img/B0F4NF3MVH.jpg"
+  },
   {
    "asin": "B0CMWK8YGY",
    "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
@@ -1360,7 +1378,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-25T15:22:26.516Z",
-   "checkedAt": "2026-12-29T23:18:02.187Z",
+   "checkedAt": "2026-12-30T12:17:57.651Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1468,7 +1486,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-29T23:19:04.305Z",
+   "checkedAt": "2026-12-30T12:18:57.207Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1753,10 +1771,10 @@
    "url": "https://www.amazon.it/dp/B0GZLFC5ZL?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 110,
-   "discountPct": 20,
+   "saving": 108,
+   "discountPct": 19,
    "publishedAt": "2026-12-22T09:04:57.286Z",
-   "checkedAt": "2026-12-29T23:19:54.185Z",
+   "checkedAt": "2026-12-30T12:19:44.894Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
