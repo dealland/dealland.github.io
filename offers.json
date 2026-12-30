@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:25:29+00:00",
+ "generatedAt": "2026-12-30T01:15:49+00:00",
  "offers": [
   {
    "asin": "B0FPWDXZDD",
@@ -216,24 +216,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-29",
    "image": "img/B07H4SFG4G.jpg"
-  },
-  {
-   "asin": "B0GDQWP2HB",
-   "title": "SANDISK Extreme PRO scheda microSD 64 GB, UHS-I + SD Adapter (velocità di lettura fino a 200 MB/s e velocità di scrittura fino a 90 MB/s, 5K, 3K, 4K UHD, C10, V30, U3, A2)",
-   "url": "https://www.amazon.it/dp/B0GDQWP2HB?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 3.43,
-   "discountPct": 10,
-   "publishedAt": "2026-12-29T13:36:41.628Z",
-   "checkedAt": "2026-12-29T13:36:41.628Z",
-   "categoryPath": [
-    "Informatica",
-    "Dispositivi archiviazione dati"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-29",
-   "image": "img/B0GDQWP2HB.jpg"
   },
   {
    "asin": "B0DZ81TM6Y",
