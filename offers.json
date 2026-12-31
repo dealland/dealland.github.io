@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T23:23:12+00:00",
+ "generatedAt": "2026-12-31T23:35:46+00:00",
  "offers": [
+  {
+   "asin": "B0HPT4PGN6",
+   "title": "Smartwatch Uomo, GPS a Doppia Frequenza, Mappe Offline, 5ATM, Nero",
+   "url": "https://www.amazon.it/dp/B0HPT4PGN6?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 70,
+   "discountPct": 35,
+   "publishedAt": "2026-12-31T23:33:33.368Z",
+   "checkedAt": "2026-12-31T23:33:33.368Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0HPT4PGN6.jpg"
+  },
   {
    "asin": "B0H4H1TD7F",
    "title": "REDMI Note 17 Pro 5G, Smartphone 8+512GB, Sky Blue, Batteria da 8340 mAh",
