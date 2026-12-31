@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T09:16:00+00:00",
+ "generatedAt": "2026-12-31T09:20:07+00:00",
  "offers": [
+  {
+   "asin": "B0BH8YZ8RV",
+   "title": "ASUS Scheda madre Intel® H610 (LGA 1700) mic-ATX con DDR4, PCIe 4.0, slot M.2, Realtek 1 Gb Ethernet, HDMI®, D-Sub, porte USB 3.2 Gen 1, SATA 6 Gbps, intestazione COM, intestazione RGB",
+   "url": "https://www.amazon.it/dp/B0BH8YZ8RV?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 27,
+   "discountPct": 28,
+   "publishedAt": "2026-12-31T09:16:18.822Z",
+   "checkedAt": "2026-12-31T09:16:18.822Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-31",
+   "image": "img/B0BH8YZ8RV.jpg"
+  },
   {
    "asin": "B0FS23TS7L",
    "title": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2",
@@ -524,24 +542,6 @@
    "image": "img/B0GVK9DCZJ.jpg"
   },
   {
-   "asin": "B0GN3MDYY6",
-   "title": "ASUS Zenbook A16 UX3607QA#B0GN3MDYY6, Notebook con display 16\" OLED, Glossy,60Hz,Snapdragon® X X1 26 100 Processor, RAM 16GB, 1TB SSD, WIN11 Home, Grigio",
-   "url": "https://www.amazon.it/dp/B0GN3MDYY6?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 253,
-   "discountPct": 23,
-   "publishedAt": "2026-12-29T18:05:12.307Z",
-   "checkedAt": "2026-12-30T20:20:13.735Z",
-   "categoryPath": [
-    "Informatica",
-    "Portatili"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-29",
-   "image": "img/B0GN3MDYY6.jpg"
-  },
-  {
    "asin": "B0DJY2W5ZD",
    "title": "UGREEN Studio Pro Cuffie Bluetooth Over-ear ANC Adattiva 48dB Hi res",
    "url": "https://www.amazon.it/dp/B0DJY2W5ZD?tag=dealland02-21",
@@ -810,24 +810,6 @@
    "photo": "stock",
    "photoDay": "2026-12-29",
    "image": "img/B0HN1WC19Z.jpg"
-  },
-  {
-   "asin": "B0F4KVCDCW",
-   "title": "Sony BRAVIA 3 - Direct LED | Altoparlante X-Balanced | Dolby Vision/Atmos | IMAX Enhanced | Google TV (2025) | Google Cast | Apple AirPlay 2| Eco Dashboard 2 | Game Menu 2-85pollici",
-   "url": "https://www.amazon.it/dp/B0F4KVCDCW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 510,
-   "discountPct": 37,
-   "publishedAt": "2026-12-29T08:32:38.052Z",
-   "checkedAt": "2026-12-30T20:19:22.761Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Cinema, TV e video"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-29",
-   "image": "img/B0F4KVCDCW.jpg"
   },
   {
    "asin": "B08151T2Q1",
@@ -1720,7 +1702,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-30T20:22:04.053Z",
+   "checkedAt": "2026-12-31T09:19:15.054Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
