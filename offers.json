@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T14:00:41+00:00",
+ "generatedAt": "2026-12-31T14:08:59+00:00",
  "offers": [
+  {
+   "asin": "B0HHRCVCB2",
+   "title": "Amazfit T-Rex Dual Solar Smartwatch, 51mm, AMOLED, Mappe Offline",
+   "url": "https://www.amazon.it/dp/B0HHRCVCB2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 171,
+   "discountPct": 27,
+   "publishedAt": "2026-12-31T14:06:00.854Z",
+   "checkedAt": "2026-12-31T14:06:00.854Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HHRCVCB2.jpg"
+  },
   {
    "asin": "B0HC76L4BQ",
    "title": "HUAWEI WATCH GT 7 46mm Smart Watch, Fino a 21 Giorni di Autonomia, Giallo",
