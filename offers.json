@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T15:23:36+00:00",
+ "generatedAt": "2026-12-31T15:27:45+00:00",
  "offers": [
+  {
+   "asin": "B07TNQXQ6N",
+   "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
+   "url": "https://www.amazon.it/dp/B07TNQXQ6N?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 15,
+   "discountPct": 35,
+   "publishedAt": "2026-12-31T15:25:04.904Z",
+   "checkedAt": "2026-12-31T15:25:04.904Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B07TNQXQ6N.jpg"
+  },
   {
    "asin": "B0HJ8LFQY2",
    "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
