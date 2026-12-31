@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T22:17:01+00:00",
+ "generatedAt": "2026-12-31T22:21:08+00:00",
  "offers": [
   {
    "asin": "B08LK8ZYJ1",
@@ -403,10 +403,10 @@
    "url": "https://www.amazon.it/dp/B0FS23TS7L?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 8.25,
+   "saving": 8.17,
    "discountPct": 14,
    "publishedAt": "2026-12-31T08:38:00.570Z",
-   "checkedAt": "2026-12-31T08:38:00.570Z",
+   "checkedAt": "2026-12-31T22:18:14.225Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -979,10 +979,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 430,
+   "saving": 426,
    "discountPct": 36,
    "publishedAt": "2026-12-29T12:13:10.666Z",
-   "checkedAt": "2026-12-31T09:15:30.046Z",
+   "checkedAt": "2026-12-31T22:20:02.221Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1432,7 +1432,7 @@
    "saving": 5,
    "discountPct": 11,
    "publishedAt": "2026-12-28T08:08:37.460Z",
-   "checkedAt": "2026-12-31T08:22:20.511Z",
+   "checkedAt": "2026-12-31T22:17:23.723Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1954,7 +1954,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-31T09:19:15.054Z",
+   "checkedAt": "2026-12-31T22:20:49.987Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2044,7 +2044,7 @@
    "saving": 100,
    "discountPct": 10,
    "publishedAt": "2026-12-22T16:43:26.641Z",
-   "checkedAt": "2026-12-31T08:43:30.281Z",
+   "checkedAt": "2026-12-31T22:19:06.084Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
