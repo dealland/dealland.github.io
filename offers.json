@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T10:56:09+00:00",
+ "generatedAt": "2026-12-31T11:16:49+00:00",
  "offers": [
+  {
+   "asin": "B0FW3Y2H8K",
+   "title": "TZMRIT TK1 Coloured Light Aio Water Cooling CPU Cooler 800-1800RPM PWM Fan for LGA115X/1200/1700/1366/2011/2066, for FM2/FM2+/AM3+/AM4/AM5 (240BK)",
+   "url": "https://www.amazon.it/dp/B0FW3Y2H8K?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 8,
+   "discountPct": 20,
+   "publishedAt": "2026-12-31T11:13:02.719Z",
+   "checkedAt": "2026-12-31T11:13:02.719Z",
+   "categoryPath": [
+    "Informatica",
+    "Componenti e pezzi di ricambio"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B0FW3Y2H8K.jpg"
+  },
   {
    "asin": "B0HGGQKDX8",
    "title": "Fitbit Cinturino magnetico Edge di Google - Mogano, argento satinato, L",
@@ -691,10 +709,10 @@
    "url": "https://www.amazon.it/dp/B0D6K2ZC3Q?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 100,
-   "discountPct": 24,
+   "saving": 84,
+   "discountPct": 20,
    "publishedAt": "2026-12-29T14:22:54.394Z",
-   "checkedAt": "2026-12-30T21:19:05.740Z",
+   "checkedAt": "2026-12-31T11:15:30.293Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -712,7 +730,7 @@
    "saving": 17,
    "discountPct": 36,
    "publishedAt": "2026-12-29T13:25:59.814Z",
-   "checkedAt": "2026-12-30T21:20:10.121Z",
+   "checkedAt": "2026-12-31T11:16:24.873Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
