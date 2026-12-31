@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T11:54:28+00:00",
+ "generatedAt": "2026-12-31T11:58:39+00:00",
  "offers": [
+  {
+   "asin": "B0D5QTQTV1",
+   "title": "UGREEN Webcam 2K 30FPS Full HD Camera USB A PC Due Micro Autofocus",
+   "url": "https://www.amazon.it/dp/B0D5QTQTV1?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 6,
+   "discountPct": 20,
+   "publishedAt": "2026-12-31T11:57:31.423Z",
+   "checkedAt": "2026-12-31T11:57:31.423Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0D5QTQTV1.jpg"
+  },
   {
    "asin": "B0GDWJV1TG",
    "title": "UPERFECT Monitor Portatile con Supporto Pieghevole 15.6\" 125% sRGB 2000:1",
