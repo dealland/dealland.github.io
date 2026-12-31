@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T13:22:46+00:00",
+ "generatedAt": "2026-12-31T13:35:31+00:00",
  "offers": [
+  {
+   "asin": "B0D8T5W7T4",
+   "title": "Manette sans fil à piles PowerA Mario Joy pour Nintendo Switch",
+   "url": "https://www.amazon.it/dp/B0D8T5W7T4?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 12,
+   "discountPct": 23,
+   "publishedAt": "2026-12-31T13:33:00.462Z",
+   "checkedAt": "2026-12-31T13:33:00.462Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0D8T5W7T4.jpg"
+  },
   {
    "asin": "B0GR9LPTP2",
    "title": "HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali",
