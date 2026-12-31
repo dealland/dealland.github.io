@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-31T10:47:53+00:00",
+ "generatedAt": "2026-12-31T10:56:09+00:00",
  "offers": [
+  {
+   "asin": "B0HGGQKDX8",
+   "title": "Fitbit Cinturino magnetico Edge di Google - Mogano, argento satinato, L",
+   "url": "https://www.amazon.it/dp/B0HGGQKDX8?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 6.98,
+   "discountPct": 10,
+   "publishedAt": "2026-12-31T10:53:46.131Z",
+   "checkedAt": "2026-12-31T10:53:46.131Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGQKDX8.jpg"
+  },
+  {
+   "asin": "B0HGGNCKT3",
+   "title": "Fitbit Cint. magnetico Edge di Google - Nero ossidiana, anse nero opaco, L",
+   "url": "https://www.amazon.it/dp/B0HGGNCKT3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 6.99,
+   "discountPct": 10,
+   "publishedAt": "2026-12-31T10:52:48.838Z",
+   "checkedAt": "2026-12-31T10:52:48.838Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGNCKT3.jpg"
+  },
   {
    "asin": "B0FKCJ6C5K",
    "title": "Tappetino per mouse da gioco Sony INZONE Mat-F- Superficie di scorrimento precisa per FPS, grandi dimensioni 480 x 400 mm, sviluppato con Fnatic, base antiscivolo, bordi cuciti – Nero",
