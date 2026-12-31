@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T11:58:39+00:00",
+ "generatedAt": "2026-12-31T12:07:02+00:00",
  "offers": [
+  {
+   "asin": "B0BS1PB2TC",
+   "title": "Jabra Evolve2 55 Cuffie Wireless Stereo con base di ricarica, USB-A dongle, Tutte le piattaforme, Stereo, Supporto incluso",
+   "url": "https://www.amazon.it/dp/B0BS1PB2TC?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 19,
+   "discountPct": 12,
+   "publishedAt": "2026-12-31T12:03:00.290Z",
+   "checkedAt": "2026-12-31T12:03:00.290Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-31",
+   "image": "img/B0BS1PB2TC.jpg"
+  },
   {
    "asin": "B0D5QTQTV1",
    "title": "UGREEN Webcam 2K 30FPS Full HD Camera USB A PC Due Micro Autofocus",
