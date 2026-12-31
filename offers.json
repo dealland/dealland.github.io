@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T15:31:46+00:00",
+ "generatedAt": "2026-12-31T16:04:47+00:00",
  "offers": [
+  {
+   "asin": "B0HDDRNQMT",
+   "title": "HP 305XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
+   "url": "https://www.amazon.it/dp/B0HDDRNQMT?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 7.11,
+   "discountPct": 23,
+   "publishedAt": "2026-12-31T16:02:30.660Z",
+   "checkedAt": "2026-12-31T16:02:30.660Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HDDRNQMT.jpg"
+  },
   {
    "asin": "B07TNQXQ6N",
    "title": "Lexar NS100 SSD 2,5\" SATA III 256GB",
