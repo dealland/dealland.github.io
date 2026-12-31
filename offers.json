@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:39:51+00:00",
+ "generatedAt": "2026-12-31T20:43:56+00:00",
  "offers": [
   {
    "asin": "B08LK8ZYJ1",
@@ -64,7 +64,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-31T16:35:00.843Z",
-   "checkedAt": "2026-12-31T16:35:00.843Z",
+   "checkedAt": "2026-12-31T20:42:57.681Z",
    "categoryPath": [
     "Videogiochi",
     "Sistemi legacy"
@@ -154,7 +154,7 @@
    "saving": 45,
    "discountPct": 16,
    "publishedAt": "2026-12-31T13:56:19.344Z",
-   "checkedAt": "2026-12-31T13:56:19.344Z",
+   "checkedAt": "2026-12-31T20:39:54.339Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -172,7 +172,7 @@
    "saving": 12,
    "discountPct": 23,
    "publishedAt": "2026-12-31T13:33:00.462Z",
-   "checkedAt": "2026-12-31T13:33:00.462Z",
+   "checkedAt": "2026-12-31T20:40:55.741Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -334,7 +334,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-31T10:02:23.914Z",
-   "checkedAt": "2026-12-31T10:02:23.914Z",
+   "checkedAt": "2026-12-31T20:41:57.064Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
