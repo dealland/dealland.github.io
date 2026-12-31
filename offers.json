@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:58:36+00:00",
+ "generatedAt": "2026-12-31T20:19:06+00:00",
  "offers": [
   {
    "asin": "B08LK8ZYJ1",
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0HGGNNR39?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.93,
+   "saving": 4.9,
    "discountPct": 11,
    "publishedAt": "2026-12-31T07:16:30.803Z",
-   "checkedAt": "2026-12-31T07:16:30.803Z",
+   "checkedAt": "2026-12-31T20:17:03.203Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -511,10 +511,10 @@
    "url": "https://www.amazon.it/dp/B0FSHDBMG7?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.23,
+   "saving": 9.16,
    "discountPct": 16,
    "publishedAt": "2026-12-30T17:23:06.840Z",
-   "checkedAt": "2026-12-31T07:18:22.261Z",
+   "checkedAt": "2026-12-31T20:17:50.127Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1681,10 +1681,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.46,
+   "saving": 5.4,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2026-12-31T07:19:11.630Z",
+   "checkedAt": "2026-12-31T20:18:49.857Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1828,7 +1828,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-31T06:20:56.870Z",
+   "checkedAt": "2026-12-31T20:16:18.053Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2203,10 +2203,10 @@
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 20,
+   "saving": 19,
    "discountPct": 11,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-31T06:19:53.054Z",
+   "checkedAt": "2026-12-31T20:15:31.142Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
