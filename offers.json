@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:14:47+00:00",
+ "generatedAt": "2026-12-31T23:18:46+00:00",
  "offers": [
   {
    "asin": "B0H4H1TD7F",
@@ -619,10 +619,10 @@
    "url": "https://www.amazon.it/dp/B0HFJ3D8CD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 352,
+   "saving": 348,
    "discountPct": 18,
    "publishedAt": "2026-12-30T14:43:04.296Z",
-   "checkedAt": "2026-12-31T09:23:10.187Z",
+   "checkedAt": "2026-12-31T23:16:21.469Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -637,10 +637,10 @@
    "url": "https://www.amazon.it/dp/B0HFHZ21TT?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 328,
+   "saving": 324,
    "discountPct": 17,
    "publishedAt": "2026-12-30T13:37:51.822Z",
-   "checkedAt": "2026-12-31T09:24:00.544Z",
+   "checkedAt": "2026-12-31T23:17:13.636Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -712,7 +712,7 @@
    "saving": 32,
    "discountPct": 35,
    "publishedAt": "2026-12-30T10:14:04.519Z",
-   "checkedAt": "2026-12-31T10:15:30.012Z",
+   "checkedAt": "2026-12-31T23:18:07.831Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -792,24 +792,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-30",
    "image": "img/B0B79CYF5G.jpg"
-  },
-  {
-   "asin": "B00KT0UH72",
-   "title": "Samyang SY12M-E-BK - Obiettivo ultra grandangolare F2.0 da 12 mm per fotocamere Sony E, nero",
-   "url": "https://www.amazon.it/dp/B00KT0UH72?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 88,
-   "discountPct": 32,
-   "publishedAt": "2026-12-30T06:23:06.085Z",
-   "checkedAt": "2026-12-31T09:21:14.867Z",
-   "categoryPath": [
-    "Elettronica",
-    "Foto e videocamere"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-30",
-   "image": "img/B00KT0UH72.jpg"
   },
   {
    "asin": "B0BS43PVXB",
