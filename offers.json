@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T19:25:16+00:00",
+ "generatedAt": "2026-12-31T19:58:36+00:00",
  "offers": [
+  {
+   "asin": "B08LK8ZYJ1",
+   "title": "Patriot Memory SSD Unità a Stato Solido SATA 3 2.5\" Interno 240GB BURST ELITE 6 Gbps",
+   "url": "https://www.amazon.it/dp/B08LK8ZYJ1?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 5.11,
+   "discountPct": 13,
+   "publishedAt": "2026-12-31T19:58:30.325Z",
+   "checkedAt": "2026-12-31T19:58:30.325Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B08LK8ZYJ1.jpg"
+  },
   {
    "asin": "B0HBW5ZR39",
    "title": "Smartphone TCL P80 Ultra 5G Teleobiettivo 50MP 3x Display NXTPAPER 128GB Blu",
