@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:19:12+00:00",
+ "generatedAt": "2026-12-31T01:23:16+00:00",
  "offers": [
   {
    "asin": "B0HHDFWBB2",
@@ -1268,9 +1268,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 14,
-   "discountPct": 13,
+   "discountPct": 12,
    "publishedAt": "2026-12-27T10:13:13.789Z",
-   "checkedAt": "2026-12-30T13:16:35.331Z",
+   "checkedAt": "2026-12-31T01:21:49.441Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1306,7 +1306,7 @@
    "saving": 17,
    "discountPct": 19,
    "publishedAt": "2026-12-27T10:11:24.408Z",
-   "checkedAt": "2026-12-30T13:15:33.785Z",
+   "checkedAt": "2026-12-31T01:20:54.432Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1494,24 +1494,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-24",
    "image": "img/B0F1QNFXVN.jpg"
-  },
-  {
-   "asin": "B0DLTXRFJ6",
-   "title": "BOSGAME P4 Plus Dual 2.5G LAN Mini PC da gioco, processore Ryzen 7 5825U (fino a 4,5 GHz), Windows 11 Pro Mini Computer da 16 GB DDR4 RAM, SSD da 512 GB PCIe 3.0, Mini PC da gioco",
-   "url": "https://www.amazon.it/dp/B0DLTXRFJ6?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 65,
-   "discountPct": 15,
-   "publishedAt": "2026-12-24T14:23:38.203Z",
-   "checkedAt": "2026-12-30T12:53:34.699Z",
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-24",
-   "image": "img/B0DLTXRFJ6.jpg"
   },
   {
    "asin": "B0G6CZ9MFT",
