@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T12:23:46+00:00",
+ "generatedAt": "2026-12-31T13:18:41+00:00",
  "offers": [
+  {
+   "asin": "B0GR9LPTP2",
+   "title": "HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali",
+   "url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 4.7,
+   "discountPct": 10,
+   "publishedAt": "2026-12-31T13:14:18.979Z",
+   "checkedAt": "2026-12-31T13:14:18.979Z",
+   "categoryPath": [
+    "Informatica",
+    "Stampanti e accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-31",
+   "image": "img/B0GR9LPTP2.jpg"
+  },
   {
    "asin": "B0BS1PB2TC",
    "title": "Jabra Evolve2 55 Cuffie Wireless Stereo con base di ricarica, USB-A dongle, Tutte le piattaforme, Stereo, Supporto incluso",
@@ -871,10 +889,10 @@
    "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.4,
+   "saving": 7.35,
    "discountPct": 27,
    "publishedAt": "2026-12-29T11:47:01.965Z",
-   "checkedAt": "2026-12-30T23:20:54.505Z",
+   "checkedAt": "2026-12-31T13:15:29.712Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1550,24 +1568,6 @@
    "image": "img/B0CX4TCLVX.jpg"
   },
   {
-   "asin": "B0G4H1SHNG",
-   "title": "Thermalright TR AXP90-X47 Radiatore ad aria CPU a basso profilo,47mm di altezza,ventola TL-9015 Slim PWM,tecnologia AGHP per AMD AM4/AM5 Intel 1700/115X/1200/1851",
-   "url": "https://www.amazon.it/dp/B0G4H1SHNG?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 3.5,
-   "discountPct": 14,
-   "publishedAt": "2026-12-27T10:08:46.332Z",
-   "checkedAt": "2026-12-30T23:46:59.326Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B0G4H1SHNG.jpg"
-  },
-  {
    "asin": "B0D2BJTX1L",
    "title": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB, Nero",
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
@@ -1828,7 +1828,7 @@
    "saving": 4,
    "discountPct": 17,
    "publishedAt": "2026-12-23T11:24:03.627Z",
-   "checkedAt": "2026-12-31T00:15:31.265Z",
+   "checkedAt": "2026-12-31T13:18:39.322Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1918,7 +1918,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2026-12-30T23:45:01.581Z",
+   "checkedAt": "2026-12-31T13:16:27.272Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
