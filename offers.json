@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T07:27:14+00:00",
+ "generatedAt": "2026-12-31T07:56:33+00:00",
  "offers": [
+  {
+   "asin": "B0CKTYFCJV",
+   "title": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore - Cuffie Bluetooth - Grigio creta",
+   "url": "https://www.amazon.it/dp/B0CKTYFCJV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 23,
+   "discountPct": 12,
+   "publishedAt": "2026-12-31T07:53:31.896Z",
+   "checkedAt": "2026-12-31T07:53:31.896Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B0CKTYFCJV.jpg"
+  },
   {
    "asin": "B0HGGNNR39",
    "title": "Fitbit Cinturino sportivo Edge di Google - Rosa opaco, L",
