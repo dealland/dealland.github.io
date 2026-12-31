@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:56:16+00:00",
+ "generatedAt": "2026-12-31T02:17:16+00:00",
  "offers": [
   {
    "asin": "B0HGGR3MWZ",
@@ -1262,24 +1262,6 @@
    "image": "img/B0BXLJN2QC.jpg"
   },
   {
-   "asin": "B0FGPDXKP6",
-   "title": "JVC Nearphones HA-NP1T cuffie wireless stile earcuff, archetto lucido, vestibilità confortevole, connessione multipoint, Bluetooth 5.3, 24 h batteria, Pearl Edition Salty Olive",
-   "url": "https://www.amazon.it/dp/B0FGPDXKP6?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 13,
-   "discountPct": 11,
-   "publishedAt": "2026-12-27T10:13:59.156Z",
-   "checkedAt": "2026-12-30T13:17:32.306Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0FGPDXKP6.jpg"
-  },
-  {
    "asin": "B0CJ9NZZ54",
    "title": "NZXT C750 Bronze - Alimentatore ATX 750W, 80+ Bronze - Nero",
    "url": "https://www.amazon.it/dp/B0CJ9NZZ54?tag=dealland02-21",
@@ -1594,7 +1576,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-30T13:18:37.175Z",
+   "checkedAt": "2026-12-31T02:16:50.498Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
