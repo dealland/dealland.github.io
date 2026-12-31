@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T17:23:46+00:00",
+ "generatedAt": "2026-12-31T18:05:45+00:00",
  "offers": [
+  {
+   "asin": "B0HBW5ZR39",
+   "title": "Smartphone TCL P80 Ultra 5G Teleobiettivo 50MP 3x Display NXTPAPER 128GB Blu",
+   "url": "https://www.amazon.it/dp/B0HBW5ZR39?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 52,
+   "discountPct": 18,
+   "publishedAt": "2026-12-31T18:04:03.707Z",
+   "checkedAt": "2026-12-31T18:04:03.707Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HBW5ZR39.jpg"
+  },
   {
    "asin": "B09GYPKTGM",
    "title": "Marshall Stanmore III Altoparlante Bluetooth Crema",
