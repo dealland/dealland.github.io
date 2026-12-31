@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:05:45+00:00",
+ "generatedAt": "2026-12-31T18:18:15+00:00",
  "offers": [
   {
    "asin": "B0HBW5ZR39",
@@ -468,24 +468,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-31",
    "image": "img/B00PS1JQFQ.jpg"
-  },
-  {
-   "asin": "B0H29JZ8NK",
-   "title": "Samsung Galaxy Z Fold8, 1TB, Lavender [Versione Italiana]",
-   "url": "https://www.amazon.it/dp/B0H29JZ8NK?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 232,
-   "discountPct": 10,
-   "publishedAt": "2026-12-31T05:01:01.715Z",
-   "checkedAt": "2026-12-31T05:01:01.715Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-31",
-   "image": "img/B0H29JZ8NK.jpg"
   },
   {
    "asin": "B0HGGR3MWZ",
@@ -1396,7 +1378,7 @@
    "saving": 21,
    "discountPct": 12,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2026-12-31T04:21:18.894Z",
+   "checkedAt": "2026-12-31T18:15:31.338Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1522,7 +1504,7 @@
    "saving": 18,
    "discountPct": 26,
    "publishedAt": "2026-12-28T03:21:42.818Z",
-   "checkedAt": "2026-12-31T05:15:59.518Z",
+   "checkedAt": "2026-12-31T18:18:08.066Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2152,7 +2134,7 @@
    "saving": 13,
    "discountPct": 20,
    "publishedAt": "2026-12-21T14:48:01.017Z",
-   "checkedAt": "2026-12-31T04:22:07.776Z",
+   "checkedAt": "2026-12-31T18:16:22.138Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
