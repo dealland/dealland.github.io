@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:18:46+00:00",
+ "generatedAt": "2026-12-31T23:23:12+00:00",
  "offers": [
   {
    "asin": "B0H4H1TD7F",
@@ -496,7 +496,7 @@
    "saving": 13,
    "discountPct": 33,
    "publishedAt": "2026-12-30T19:24:49.883Z",
-   "checkedAt": "2026-12-31T10:18:35.290Z",
+   "checkedAt": "2026-12-31T23:20:57.431Z",
    "categoryPath": [
     "Elettronica",
     "GPS, Trova oggetti e accessori"
@@ -763,10 +763,10 @@
    "url": "https://www.amazon.it/dp/B0GF6G5Q5N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 23,
-   "discountPct": 37,
+   "saving": 13,
+   "discountPct": 21,
    "publishedAt": "2026-12-30T08:27:04.347Z",
-   "checkedAt": "2026-12-31T10:16:31.406Z",
+   "checkedAt": "2026-12-31T23:19:09.637Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -784,7 +784,7 @@
    "saving": 16,
    "discountPct": 39,
    "publishedAt": "2026-12-30T07:39:00.165Z",
-   "checkedAt": "2026-12-31T10:17:32.528Z",
+   "checkedAt": "2026-12-31T23:19:58.319Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1738,7 +1738,7 @@
    "saving": 50,
    "discountPct": 29,
    "publishedAt": "2026-12-26T13:24:07.225Z",
-   "checkedAt": "2026-12-31T10:20:36.061Z",
+   "checkedAt": "2026-12-31T23:21:43.661Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
