@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T08:25:20+00:00",
+ "generatedAt": "2026-12-31T08:38:06+00:00",
  "offers": [
+  {
+   "asin": "B0FS23TS7L",
+   "title": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2",
+   "url": "https://www.amazon.it/dp/B0FS23TS7L?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 8.25,
+   "discountPct": 14,
+   "publishedAt": "2026-12-31T08:38:00.570Z",
+   "checkedAt": "2026-12-31T08:38:00.570Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0FS23TS7L.jpg"
+  },
   {
    "asin": "B0FBWGY5SZ",
    "title": "Lexar NQ100 SSD Interno 2,5\" SATA III 512GB",
