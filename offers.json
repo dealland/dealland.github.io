@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T04:23:00+00:00",
+ "generatedAt": "2026-12-31T05:04:46+00:00",
  "offers": [
+  {
+   "asin": "B0H29JZ8NK",
+   "title": "Samsung Galaxy Z Fold8, 1TB, Lavender [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0H29JZ8NK?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 232,
+   "discountPct": 10,
+   "publishedAt": "2026-12-31T05:01:01.715Z",
+   "checkedAt": "2026-12-31T05:01:01.715Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0H29JZ8NK.jpg"
+  },
   {
    "asin": "B0HGGR3MWZ",
    "title": "Fitbit Cint. magnetico Edge di Google - Grigio, anse argento satinato, L",
