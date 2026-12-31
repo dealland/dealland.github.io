@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T05:17:29+00:00",
+ "generatedAt": "2026-12-31T05:21:32+00:00",
  "offers": [
   {
    "asin": "B0H29JZ8NK",
@@ -460,7 +460,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-29T16:23:32.855Z",
-   "checkedAt": "2026-12-30T16:16:30.675Z",
+   "checkedAt": "2026-12-31T05:18:41.235Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -763,10 +763,10 @@
    "url": "https://www.amazon.it/dp/B0D8486YMZ?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.49,
+   "saving": 6.44,
    "discountPct": 17,
    "publishedAt": "2026-12-29T08:17:05.327Z",
-   "checkedAt": "2026-12-30T16:18:57.982Z",
+   "checkedAt": "2026-12-31T05:21:27.973Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -784,7 +784,7 @@
    "saving": 4.95,
    "discountPct": 16,
    "publishedAt": "2026-12-29T07:46:15.844Z",
-   "checkedAt": "2026-12-30T16:17:16.914Z",
+   "checkedAt": "2026-12-31T05:19:29.369Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -802,7 +802,7 @@
    "saving": 8.75,
    "discountPct": 25,
    "publishedAt": "2026-12-29T07:45:30.283Z",
-   "checkedAt": "2026-12-30T16:15:34.460Z",
+   "checkedAt": "2026-12-31T05:17:52.969Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1152,24 +1152,6 @@
    "photo": "stock",
    "photoDay": "2026-12-28",
    "image": "img/B0F4NDNM5L.jpg"
-  },
-  {
-   "asin": "B0DZ76ZRJ4",
-   "title": "Sony ULT FIELD 5 Speaker Bluetooth portatile wireless",
-   "url": "https://www.amazon.it/dp/B0DZ76ZRJ4?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 10,
-   "publishedAt": "2026-12-27T17:20:26.380Z",
-   "checkedAt": "2026-12-30T16:18:12.787Z",
-   "categoryPath": [
-    "Elettronica",
-    "Audio e video portatile"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-27",
-   "image": "img/B0DZ76ZRJ4.jpg"
   },
   {
    "asin": "B0F2GL5LQN",
