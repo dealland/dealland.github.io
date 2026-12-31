@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T06:24:26+00:00",
+ "generatedAt": "2026-12-31T07:18:47+00:00",
  "offers": [
+  {
+   "asin": "B0HGGNNR39",
+   "title": "Fitbit Cinturino sportivo Edge di Google - Rosa opaco, L",
+   "url": "https://www.amazon.it/dp/B0HGGNNR39?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 4.93,
+   "discountPct": 11,
+   "publishedAt": "2026-12-31T07:16:30.803Z",
+   "checkedAt": "2026-12-31T07:16:30.803Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGNNR39.jpg"
+  },
   {
    "asin": "B00PS1JQFQ",
    "title": "D-Link DGS-1250-28X/E, 28-porte Layer 2/3 Smart Managed Gigabit Switch (24x porte BASE-T, 4x 10G SFP+) - Solo cavo di alimentazione UE, Nero",
@@ -79,10 +97,10 @@
    "url": "https://www.amazon.it/dp/B0FSHDBMG7?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.3,
+   "saving": 9.23,
    "discountPct": 16,
    "publishedAt": "2026-12-30T17:23:06.840Z",
-   "checkedAt": "2026-12-30T17:23:06.840Z",
+   "checkedAt": "2026-12-31T07:18:22.261Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1350,24 +1368,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-27",
    "image": "img/B0G4H1SHNG.jpg"
-  },
-  {
-   "asin": "B0FJFXT7TZ",
-   "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con tracker per fitness e benessere, e assistente virtuale Gemini - Cassa in alluminio argento lucido - Cinturino sportivo grigio creta - LTE",
-   "url": "https://www.amazon.it/dp/B0FJFXT7TZ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 104,
-   "discountPct": 27,
-   "publishedAt": "2026-12-27T10:07:13.318Z",
-   "checkedAt": "2026-12-30T17:22:14.229Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B0FJFXT7TZ.jpg"
   },
   {
    "asin": "B0D2BJTX1L",
