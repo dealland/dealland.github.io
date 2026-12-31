@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T01:23:16+00:00",
+ "generatedAt": "2026-12-31T01:48:07+00:00",
  "offers": [
+  {
+   "asin": "B0HGGR3MWZ",
+   "title": "Fitbit Cint. magnetico Edge di Google - Grigio, anse argento satinato, L",
+   "url": "https://www.amazon.it/dp/B0HGGR3MWZ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 6.99,
+   "discountPct": 10,
+   "publishedAt": "2026-12-31T01:44:59.346Z",
+   "checkedAt": "2026-12-31T01:44:59.346Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGR3MWZ.jpg"
+  },
   {
    "asin": "B0HHDFWBB2",
    "title": "FINX Tag Localizzatore Bluetooth per iOS e Android, Nero, 4 Pezzi",
