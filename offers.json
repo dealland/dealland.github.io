@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T16:25:46+00:00",
+ "generatedAt": "2026-12-31T16:38:41+00:00",
  "offers": [
+  {
+   "asin": "B0DWWV5CY2",
+   "title": "Cuffie Gaming Wireless per PC, 2,4GHz Wireless+5.3 Bluetooth, mimetico",
+   "url": "https://www.amazon.it/dp/B0DWWV5CY2?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 20,
+   "publishedAt": "2026-12-31T16:35:00.843Z",
+   "checkedAt": "2026-12-31T16:35:00.843Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Sistemi legacy"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B0DWWV5CY2.jpg"
+  },
   {
    "asin": "B0HDDRNQMT",
    "title": "HP 305XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
