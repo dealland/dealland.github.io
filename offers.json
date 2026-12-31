@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T11:20:54+00:00",
+ "generatedAt": "2026-12-31T11:25:11+00:00",
  "offers": [
+  {
+   "asin": "B086RLM49L",
+   "title": "Dell MS3320W-BLK - Mouse wireless mobile, colore: nero, MS3320",
+   "url": "https://www.amazon.it/dp/B086RLM49L?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 4.12,
+   "discountPct": 16,
+   "publishedAt": "2026-12-31T11:22:54.807Z",
+   "checkedAt": "2026-12-31T11:22:54.807Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-31",
+   "image": "img/B086RLM49L.jpg"
+  },
   {
    "asin": "B0FW3Y2H8K",
    "title": "TZMRIT TK1 Coloured Light Aio Water Cooling CPU Cooler 800-1800RPM PWM Fan for LGA115X/1200/1700/1366/2011/2066, for FM2/FM2+/AM3+/AM4/AM5 (240BK)",
@@ -1324,7 +1342,7 @@
    "saving": 168,
    "discountPct": 17,
    "publishedAt": "2026-12-27T16:02:38.714Z",
-   "checkedAt": "2026-12-30T22:18:22.335Z",
+   "checkedAt": "2026-12-31T11:21:05.947Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1900,7 +1918,7 @@
    "saving": 36,
    "discountPct": 13,
    "publishedAt": "2026-12-22T16:23:48.560Z",
-   "checkedAt": "2026-12-30T22:19:08.220Z",
+   "checkedAt": "2026-12-31T11:22:04.823Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
