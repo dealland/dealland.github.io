@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:17:26+00:00",
+ "generatedAt": "2026-12-31T14:21:26+00:00",
  "offers": [
   {
    "asin": "B0HHRCVCB2",
@@ -565,10 +565,10 @@
    "url": "https://www.amazon.it/dp/B0GZYYKS41?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.51,
+   "saving": 8.41,
    "discountPct": 14,
    "publishedAt": "2026-12-30T12:29:54.698Z",
-   "checkedAt": "2026-12-31T01:19:06.035Z",
+   "checkedAt": "2026-12-31T14:20:20.625Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -586,7 +586,7 @@
    "saving": 13,
    "discountPct": 22,
    "publishedAt": "2026-12-30T12:21:24.020Z",
-   "checkedAt": "2026-12-31T01:15:29.772Z",
+   "checkedAt": "2026-12-31T14:17:33.963Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -884,33 +884,15 @@
    "image": "img/B0DZ81TM6Y.jpg"
   },
   {
-   "asin": "B09YHR8TKF",
-   "title": "Corsair HS65 SURROUND Cuffie Gaming Cablate 7.1 Multipiattaforma – Bianco",
-   "url": "https://www.amazon.it/dp/B09YHR8TKF?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 11,
-   "discountPct": 17,
-   "publishedAt": "2026-12-29T12:25:13.608Z",
-   "checkedAt": "2026-12-31T01:17:17.303Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PlayStation 4"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-29",
-   "image": "img/B09YHR8TKF.jpg"
-  },
-  {
    "asin": "B0H1N6KJST",
    "title": "OPPO Reno16 5G Telefono 8+256GB 6000mAh 120Hz 50MP, Pop White",
    "url": "https://www.amazon.it/dp/B0H1N6KJST?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 90,
+   "saving": 88,
    "discountPct": 14,
    "publishedAt": "2026-12-29T12:24:20.789Z",
-   "checkedAt": "2026-12-31T01:16:19.535Z",
+   "checkedAt": "2026-12-31T14:18:35.532Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1612,7 +1594,7 @@
    "saving": 17,
    "discountPct": 19,
    "publishedAt": "2026-12-27T10:11:24.408Z",
-   "checkedAt": "2026-12-31T01:20:54.432Z",
+   "checkedAt": "2026-12-31T14:21:20.291Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
