@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:19:29+00:00",
+ "generatedAt": "2026-12-31T15:23:36+00:00",
  "offers": [
   {
    "asin": "B0HJ8LFQY2",
@@ -1375,10 +1375,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 192,
+   "saving": 191,
    "discountPct": 30,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2026-12-31T02:21:23.610Z",
+   "checkedAt": "2026-12-31T15:23:17.283Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1555,10 +1555,10 @@
    "url": "https://www.amazon.it/dp/B0BXLJN2QC?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 23,
+   "saving": 22,
    "discountPct": 11,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2026-12-31T02:19:36.658Z",
+   "checkedAt": "2026-12-31T15:21:15.679Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -1666,7 +1666,7 @@
    "saving": 93,
    "discountPct": 29,
    "publishedAt": "2026-12-26T18:04:04.642Z",
-   "checkedAt": "2026-12-31T02:18:37.555Z",
+   "checkedAt": "2026-12-31T15:20:09.986Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -2070,24 +2070,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GQZQ9NZ4.jpg"
-  },
-  {
-   "asin": "B0DNDSP6ML",
-   "title": "N4 Neo Mini PC Ryzen 7 6800H 24GB LPDDR5X 512GB SSD Radeon 680M",
-   "url": "https://www.amazon.it/dp/B0DNDSP6ML?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 95,
-   "discountPct": 17,
-   "publishedAt": "2026-12-22T11:23:56.870Z",
-   "checkedAt": "2026-12-31T02:20:31.332Z",
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-22",
-   "image": "img/B0DNDSP6ML.jpg"
   },
   {
    "asin": "B0FS1RLBRR",
