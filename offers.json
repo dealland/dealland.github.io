@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T14:46:18+00:00",
+ "generatedAt": "2026-12-31T15:15:27+00:00",
  "offers": [
+  {
+   "asin": "B0HJ8LFQY2",
+   "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
+   "url": "https://www.amazon.it/dp/B0HJ8LFQY2?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 17,
+   "publishedAt": "2026-12-31T15:14:01.022Z",
+   "checkedAt": "2026-12-31T15:14:01.022Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch 2"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HJ8LFQY2.jpg"
+  },
   {
    "asin": "B0HHRCVCB2",
    "title": "Amazfit T-Rex Dual Solar Smartwatch, 51mm, AMOLED, Mappe Offline",
