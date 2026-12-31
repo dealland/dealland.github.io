@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:17:03+00:00",
+ "generatedAt": "2026-12-31T19:21:05+00:00",
  "offers": [
   {
    "asin": "B0HBW5ZR39",
@@ -452,24 +452,6 @@
    "image": "img/B0HGGNNR39.jpg"
   },
   {
-   "asin": "B00PS1JQFQ",
-   "title": "D-Link DGS-1250-28X/E, 28-porte Layer 2/3 Smart Managed Gigabit Switch (24x porte BASE-T, 4x 10G SFP+) - Solo cavo di alimentazione UE, Nero",
-   "url": "https://www.amazon.it/dp/B00PS1JQFQ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 71,
-   "discountPct": 28,
-   "publishedAt": "2026-12-31T06:09:59.990Z",
-   "checkedAt": "2026-12-31T06:09:59.990Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-31",
-   "image": "img/B00PS1JQFQ.jpg"
-  },
-  {
    "asin": "B0HGGR3MWZ",
    "title": "Fitbit Cint. magnetico Edge di Google - Grigio, anse argento satinato, L",
    "url": "https://www.amazon.it/dp/B0HGGR3MWZ?tag=dealland02-21",
@@ -532,7 +514,7 @@
    "saving": 30,
    "discountPct": 17,
    "publishedAt": "2026-12-30T16:28:06.677Z",
-   "checkedAt": "2026-12-31T06:17:16.251Z",
+   "checkedAt": "2026-12-31T19:20:06.799Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1483,10 +1465,10 @@
    "url": "https://www.amazon.it/dp/B0FSH42VZW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.63,
+   "saving": 5.6,
    "discountPct": 10,
    "publishedAt": "2026-12-28T06:09:08.846Z",
-   "checkedAt": "2026-12-31T06:16:16.788Z",
+   "checkedAt": "2026-12-31T19:19:02.570Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1576,7 +1558,7 @@
    "saving": 24,
    "discountPct": 19,
    "publishedAt": "2026-12-27T12:56:37.753Z",
-   "checkedAt": "2026-12-31T06:15:31.322Z",
+   "checkedAt": "2026-12-31T19:18:02.242Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
