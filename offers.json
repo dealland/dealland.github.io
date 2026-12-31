@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T13:35:31+00:00",
+ "generatedAt": "2026-12-31T14:00:41+00:00",
  "offers": [
+  {
+   "asin": "B0HC76L4BQ",
+   "title": "HUAWEI WATCH GT 7 46mm Smart Watch, Fino a 21 Giorni di Autonomia, Giallo",
+   "url": "https://www.amazon.it/dp/B0HC76L4BQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 45,
+   "discountPct": 16,
+   "publishedAt": "2026-12-31T13:56:19.344Z",
+   "checkedAt": "2026-12-31T13:56:19.344Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HC76L4BQ.jpg"
+  },
   {
    "asin": "B0D8T5W7T4",
    "title": "Manette sans fil à piles PowerA Mario Joy pour Nintendo Switch",
