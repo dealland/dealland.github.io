@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:19:32+00:00",
+ "generatedAt": "2026-12-31T17:23:46+00:00",
  "offers": [
   {
    "asin": "B09GYPKTGM",
@@ -1645,10 +1645,10 @@
    "url": "https://www.amazon.it/dp/B0GP1TCQYP?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.26,
+   "saving": 5.13,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:12:25.072Z",
-   "checkedAt": "2026-12-31T04:20:23.385Z",
+   "checkedAt": "2026-12-31T17:22:00.787Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1774,7 +1774,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-31T04:18:27.885Z",
+   "checkedAt": "2026-12-31T17:20:10.320Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1844,9 +1844,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 257,
-   "discountPct": 17,
+   "discountPct": 16,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-31T04:19:20.066Z",
+   "checkedAt": "2026-12-31T17:20:58.107Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
