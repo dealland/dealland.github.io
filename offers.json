@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:31:36+00:00",
+ "generatedAt": "2026-12-31T20:35:46+00:00",
  "offers": [
   {
    "asin": "B08LK8ZYJ1",
@@ -28,7 +28,7 @@
    "saving": 52,
    "discountPct": 18,
    "publishedAt": "2026-12-31T18:04:03.707Z",
-   "checkedAt": "2026-12-31T18:04:03.707Z",
+   "checkedAt": "2026-12-31T20:34:54.876Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -97,10 +97,10 @@
    "url": "https://www.amazon.it/dp/B07TNQXQ6N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 15,
-   "discountPct": 35,
+   "saving": 4.61,
+   "discountPct": 10,
    "publishedAt": "2026-12-31T15:25:04.904Z",
-   "checkedAt": "2026-12-31T15:25:04.904Z",
+   "checkedAt": "2026-12-31T20:32:58.339Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -136,7 +136,7 @@
    "saving": 171,
    "discountPct": 27,
    "publishedAt": "2026-12-31T14:06:00.854Z",
-   "checkedAt": "2026-12-31T14:06:00.854Z",
+   "checkedAt": "2026-12-31T20:32:08.040Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -385,10 +385,10 @@
    "url": "https://www.amazon.it/dp/B0BH8YZ8RV?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 27,
-   "discountPct": 28,
+   "saving": 26,
+   "discountPct": 27,
    "publishedAt": "2026-12-31T09:16:18.822Z",
-   "checkedAt": "2026-12-31T09:16:18.822Z",
+   "checkedAt": "2026-12-31T20:33:50.628Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
