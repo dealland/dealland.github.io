@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:16:49+00:00",
+ "generatedAt": "2026-12-31T11:20:54+00:00",
  "offers": [
   {
    "asin": "B0FW3Y2H8K",
@@ -493,10 +493,10 @@
    "url": "https://www.amazon.it/dp/B0H6XZLZBH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 125,
+   "saving": 124,
    "discountPct": 13,
    "publishedAt": "2026-12-30T10:03:05.287Z",
-   "checkedAt": "2026-12-30T22:17:29.846Z",
+   "checkedAt": "2026-12-31T11:20:16.716Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -673,10 +673,10 @@
    "url": "https://www.amazon.it/dp/B0FT1WW7HV?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 44,
-   "discountPct": 17,
+   "saving": 41,
+   "discountPct": 16,
    "publishedAt": "2026-12-29T14:40:11.512Z",
-   "checkedAt": "2026-12-30T21:21:46.356Z",
+   "checkedAt": "2026-12-31T11:18:27.484Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -856,7 +856,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-29T10:23:15.143Z",
-   "checkedAt": "2026-12-30T22:16:39.350Z",
+   "checkedAt": "2026-12-31T11:19:14.739Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1000,7 +1000,7 @@
    "saving": 49,
    "discountPct": 25,
    "publishedAt": "2026-12-29T06:54:37.329Z",
-   "checkedAt": "2026-12-30T21:20:57.121Z",
+   "checkedAt": "2026-12-31T11:17:25.836Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
