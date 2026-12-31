@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T05:25:46+00:00",
+ "generatedAt": "2026-12-31T06:11:47+00:00",
  "offers": [
+  {
+   "asin": "B00PS1JQFQ",
+   "title": "D-Link DGS-1250-28X/E, 28-porte Layer 2/3 Smart Managed Gigabit Switch (24x porte BASE-T, 4x 10G SFP+) - Solo cavo di alimentazione UE, Nero",
+   "url": "https://www.amazon.it/dp/B00PS1JQFQ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 71,
+   "discountPct": 28,
+   "publishedAt": "2026-12-31T06:09:59.990Z",
+   "checkedAt": "2026-12-31T06:09:59.990Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "icecat",
+   "photoDay": "2026-12-31",
+   "image": "img/B00PS1JQFQ.jpg"
+  },
   {
    "asin": "B0H29JZ8NK",
    "title": "Samsung Galaxy Z Fold8, 1TB, Lavender [Versione Italiana]",
