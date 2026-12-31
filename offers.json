@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T09:20:07+00:00",
+ "generatedAt": "2026-12-31T09:24:26+00:00",
  "offers": [
+  {
+   "asin": "B0GXLBFLQP",
+   "title": "Meta Glasses, AI glasses Adventurer Standard, Nero, Transitions® grigie",
+   "url": "https://www.amazon.it/dp/B0GXLBFLQP?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 118,
+   "discountPct": 31,
+   "publishedAt": "2026-12-31T09:22:06.796Z",
+   "checkedAt": "2026-12-31T09:22:06.796Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0GXLBFLQP.jpg"
+  },
   {
    "asin": "B0BH8YZ8RV",
    "title": "ASUS Scheda madre Intel® H610 (LGA 1700) mic-ATX con DDR4, PCIe 4.0, slot M.2, Realtek 1 Gb Ethernet, HDMI®, D-Sub, porte USB 3.2 Gen 1, SATA 6 Gbps, intestazione COM, intestazione RGB",
@@ -223,10 +241,10 @@
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 222,
+   "saving": 221,
    "discountPct": 27,
    "publishedAt": "2026-12-30T15:27:43.519Z",
-   "checkedAt": "2026-12-30T20:30:33.851Z",
+   "checkedAt": "2026-12-31T09:20:13.970Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -295,10 +313,10 @@
    "url": "https://www.amazon.it/dp/B0HFJ3D8CD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 436,
-   "discountPct": 22,
+   "saving": 352,
+   "discountPct": 18,
    "publishedAt": "2026-12-30T14:43:04.296Z",
-   "checkedAt": "2026-12-30T20:32:31.095Z",
+   "checkedAt": "2026-12-31T09:23:10.187Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -313,10 +331,10 @@
    "url": "https://www.amazon.it/dp/B0HFHZ21TT?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 412,
-   "discountPct": 21,
+   "saving": 328,
+   "discountPct": 17,
    "publishedAt": "2026-12-30T13:37:51.822Z",
-   "checkedAt": "2026-12-30T20:33:17.688Z",
+   "checkedAt": "2026-12-31T09:24:00.544Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -478,7 +496,7 @@
    "saving": 88,
    "discountPct": 32,
    "publishedAt": "2026-12-30T06:23:06.085Z",
-   "checkedAt": "2026-12-30T20:31:29.973Z",
+   "checkedAt": "2026-12-31T09:21:14.867Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
