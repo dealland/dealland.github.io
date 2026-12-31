@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T16:38:41+00:00",
+ "generatedAt": "2026-12-31T16:46:47+00:00",
  "offers": [
+  {
+   "asin": "B09GYPKTGM",
+   "title": "Marshall Stanmore III Altoparlante Bluetooth Crema",
+   "url": "https://www.amazon.it/dp/B09GYPKTGM?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 39,
+   "discountPct": 13,
+   "publishedAt": "2026-12-31T16:46:00.363Z",
+   "checkedAt": "2026-12-31T16:46:00.363Z",
+   "categoryPath": [
+    "Elettronica",
+    "Audio e video portatile"
+   ],
+   "photo": "stock",
+   "photoDay": "2026-12-31",
+   "image": "img/B09GYPKTGM.jpg"
+  },
   {
    "asin": "B0DWWV5CY2",
    "title": "Cuffie Gaming Wireless per PC, 2,4GHz Wireless+5.3 Bluetooth, mimetico",
