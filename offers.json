@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-31T22:25:16+00:00",
+ "generatedAt": "2026-12-31T23:14:47+00:00",
  "offers": [
+  {
+   "asin": "B0H4H1TD7F",
+   "title": "REDMI Note 17 Pro 5G, Smartphone 8+512GB, Sky Blue, Batteria da 8340 mAh",
+   "url": "https://www.amazon.it/dp/B0H4H1TD7F?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 91,
+   "discountPct": 19,
+   "publishedAt": "2026-12-31T23:12:30.667Z",
+   "checkedAt": "2026-12-31T23:12:30.667Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0H4H1TD7F.jpg"
+  },
   {
    "asin": "B08LK8ZYJ1",
    "title": "Patriot Memory SSD Unità a Stato Solido SATA 3 2.5\" Interno 240GB BURST ELITE 6 Gbps",
