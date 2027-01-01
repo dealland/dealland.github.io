@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T03:25:45+00:00",
+ "generatedAt": "2027-01-01T04:19:41+00:00",
  "offers": [
   {
    "asin": "B0F24K6YDG",
@@ -722,24 +722,6 @@
    "image": "img/B0GZYYKS41.jpg"
   },
   {
-   "asin": "B0F4NF3MVH",
-   "title": "GAMEMAX GM 600B Alimentatore PC 600W Full Modular, 80Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, Ventola 140mm Condensatori di alta qualità, 7 funzioni di protezione, 3 anni di garanzia",
-   "url": "https://www.amazon.it/dp/B0F4NF3MVH?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 13,
-   "discountPct": 22,
-   "publishedAt": "2026-12-30T12:21:24.020Z",
-   "checkedAt": "2026-12-31T14:17:33.963Z",
-   "categoryPath": [
-    "Informatica",
-    "Componenti e pezzi di ricambio"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-30",
-   "image": "img/B0F4NF3MVH.jpg"
-  },
-  {
    "asin": "B0DC625VRG",
    "title": "Proiettore Galassia, Planetario Galassia Proiettore Cielo Stellato Luce Notturna con Effetto Meteora e Striscia Luminosa, Galaxy Star Projector per Bambini Adulti Camera Regalo Natale",
    "url": "https://www.amazon.it/dp/B0DC625VRG?tag=dealland02-21",
@@ -990,24 +972,6 @@
    "photo": "stock",
    "photoDay": "2026-12-29",
    "image": "img/B0DZ81TM6Y.jpg"
-  },
-  {
-   "asin": "B0H1N6KJST",
-   "title": "OPPO Reno16 5G Telefono 8+256GB 6000mAh 120Hz 50MP, Pop White",
-   "url": "https://www.amazon.it/dp/B0H1N6KJST?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 88,
-   "discountPct": 14,
-   "publishedAt": "2026-12-29T12:24:20.789Z",
-   "checkedAt": "2026-12-31T14:18:35.532Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-29",
-   "image": "img/B0H1N6KJST.jpg"
   },
   {
    "asin": "B0H264DD2N",
@@ -1267,10 +1231,10 @@
    "url": "https://www.amazon.it/dp/B0HHHVFYKH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 101,
+   "saving": 100,
    "discountPct": 14,
    "publishedAt": "2026-12-29T00:59:53.387Z",
-   "checkedAt": "2026-12-31T14:16:34.842Z",
+   "checkedAt": "2027-01-01T04:17:22.750Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1756,7 +1720,7 @@
    "saving": 3,
    "discountPct": 12,
    "publishedAt": "2026-12-25T15:22:26.516Z",
-   "checkedAt": "2026-12-31T13:21:53.494Z",
+   "checkedAt": "2027-01-01T04:15:45.617Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1828,7 +1792,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2026-12-31T14:15:30.617Z",
+   "checkedAt": "2027-01-01T04:16:32.289Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
