@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:15:46+00:00",
+ "generatedAt": "2027-01-01T19:20:06+00:00",
  "offers": [
   {
    "asin": "B0B466YTT3",
@@ -961,10 +961,10 @@
    "url": "https://www.amazon.it/dp/B0GZYYKS41?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.3,
-   "discountPct": 14,
+   "saving": 8.18,
+   "discountPct": 13,
    "publishedAt": "2026-12-30T12:29:54.698Z",
-   "checkedAt": "2027-01-01T04:20:05.210Z",
+   "checkedAt": "2027-01-01T19:18:02.255Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1429,10 +1429,10 @@
    "url": "https://www.amazon.it/dp/B0HHHVFYKH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 100,
-   "discountPct": 14,
+   "saving": 98,
+   "discountPct": 13,
    "publishedAt": "2026-12-29T00:59:53.387Z",
-   "checkedAt": "2027-01-01T04:17:22.750Z",
+   "checkedAt": "2027-01-01T19:17:04.253Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1699,10 +1699,10 @@
    "url": "https://www.amazon.it/dp/B0CJ9NZZ54?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 14,
+   "saving": 13,
    "discountPct": 12,
    "publishedAt": "2026-12-27T10:13:13.789Z",
-   "checkedAt": "2027-01-01T04:21:43.289Z",
+   "checkedAt": "2027-01-01T19:20:05.961Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -1717,10 +1717,10 @@
    "url": "https://www.amazon.it/dp/B0CX4TCLVX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 17,
+   "saving": 16,
    "discountPct": 19,
    "publishedAt": "2026-12-27T10:11:24.408Z",
-   "checkedAt": "2027-01-01T04:20:49.979Z",
+   "checkedAt": "2027-01-01T19:19:04.006Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1900,7 +1900,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-24T07:59:29.266Z",
-   "checkedAt": "2027-01-01T04:16:32.289Z",
+   "checkedAt": "2027-01-01T19:16:03.014Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
