@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:23:35+00:00",
+ "generatedAt": "2027-01-01T08:18:06+00:00",
  "offers": [
   {
    "asin": "B0DKTJLNSR",
@@ -1586,24 +1586,6 @@
    "image": "img/B0CJ9NZZ54.jpg"
   },
   {
-   "asin": "B0GP1TCQYP",
-   "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist",
-   "url": "https://www.amazon.it/dp/B0GP1TCQYP?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 5.13,
-   "discountPct": 15,
-   "publishedAt": "2026-12-27T10:12:25.072Z",
-   "checkedAt": "2026-12-31T17:22:00.787Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-27",
-   "image": "img/B0GP1TCQYP.jpg"
-  },
-  {
    "asin": "B0CX4TCLVX",
    "title": "Emporio Armani Bracciale da uomo in acciaio inossidabile o con perline con chiusura a moschettone",
    "url": "https://www.amazon.it/dp/B0CX4TCLVX?tag=dealland02-21",
@@ -1702,7 +1684,7 @@
    "saving": 6.8,
    "discountPct": 13,
    "publishedAt": "2026-12-26T09:38:04.727Z",
-   "checkedAt": "2026-12-31T17:20:10.320Z",
+   "checkedAt": "2027-01-01T08:15:46.094Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1771,10 +1753,10 @@
    "url": "https://www.amazon.it/dp/B0GQZG9LFD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 257,
+   "saving": 256,
    "discountPct": 16,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2026-12-31T17:20:58.107Z",
+   "checkedAt": "2027-01-01T08:16:46.010Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
