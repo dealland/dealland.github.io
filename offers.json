@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T03:17:30+00:00",
+ "generatedAt": "2027-01-01T03:21:36+00:00",
  "offers": [
   {
    "asin": "B0F24K6YDG",
@@ -1568,24 +1568,6 @@
    "image": "img/B0CYFSQPJH.jpg"
   },
   {
-   "asin": "B0CMWJSQMB",
-   "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
-   "url": "https://www.amazon.it/dp/B0CMWJSQMB?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 19,
-   "discountPct": 23,
-   "publishedAt": "2026-12-27T11:06:07.566Z",
-   "checkedAt": "2026-12-31T13:20:00.575Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0CMWJSQMB.jpg"
-  },
-  {
    "asin": "B0BXLJN2QC",
    "title": "Sonos Era 100 | Smart speaker con Wi-Fi, Bluetooth, Amazon Alexa - Bianco",
    "url": "https://www.amazon.it/dp/B0BXLJN2QC?tag=dealland02-21",
@@ -1900,7 +1882,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-23T13:12:49.667Z",
-   "checkedAt": "2026-12-31T13:18:58.289Z",
+   "checkedAt": "2027-01-01T03:19:34.727Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1918,7 +1900,7 @@
    "saving": 4,
    "discountPct": 17,
    "publishedAt": "2026-12-23T11:24:03.627Z",
-   "checkedAt": "2026-12-31T13:18:39.322Z",
+   "checkedAt": "2027-01-01T03:18:50.032Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2008,7 +1990,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2026-12-31T13:16:27.272Z",
+   "checkedAt": "2027-01-01T03:17:50.168Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
