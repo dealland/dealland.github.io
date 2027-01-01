@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T18:17:49+00:00",
+ "generatedAt": "2027-01-01T18:21:55+00:00",
  "offers": [
   {
    "asin": "B0GR5ZNHRZ",
@@ -1213,10 +1213,10 @@
    "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.3,
+   "saving": 7.25,
    "discountPct": 27,
    "publishedAt": "2026-12-29T11:47:01.965Z",
-   "checkedAt": "2027-01-01T03:17:02.598Z",
+   "checkedAt": "2027-01-01T18:18:31.807Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1936,7 +1936,7 @@
    "saving": 10,
    "discountPct": 17,
    "publishedAt": "2026-12-23T13:12:49.667Z",
-   "checkedAt": "2027-01-01T03:19:34.727Z",
+   "checkedAt": "2027-01-01T18:21:17.950Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1954,7 +1954,7 @@
    "saving": 4,
    "discountPct": 17,
    "publishedAt": "2026-12-23T11:24:03.627Z",
-   "checkedAt": "2027-01-01T03:18:50.032Z",
+   "checkedAt": "2027-01-01T18:20:27.953Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2026,7 +2026,7 @@
    "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2027-01-01T03:17:50.168Z",
+   "checkedAt": "2027-01-01T18:19:24.785Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
