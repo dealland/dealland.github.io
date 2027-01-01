@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T10:56:17+00:00",
+ "generatedAt": "2027-01-01T11:08:41+00:00",
  "offers": [
+  {
+   "asin": "B0DKTL79J5",
+   "title": "Lenovo Legion Y34wz-30 Monitor Gaming Curvo 34\" WQHD (3440x1440), VA, 1ms, 165Hz (Overclock 180Hz), Altoparlanti, Regolabile, AMD FreeSync Premium Pro, HDMI 2.1 + DP + USB-C",
+   "url": "https://www.amazon.it/dp/B0DKTL79J5?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 65,
+   "discountPct": 16,
+   "publishedAt": "2027-01-01T11:05:46.031Z",
+   "checkedAt": "2027-01-01T11:05:46.031Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0DKTL79J5.jpg"
+  },
   {
    "asin": "B0DY1P7DMT",
    "title": "Lenovo ThinkVision T24-40 Monitor 23,8” FHD IPS 48-120Hz, 99% sRGB, USB hub, USB-C 15W e USB-A, supporto ergonomico",
@@ -1954,7 +1972,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2027-01-01T02:18:58.444Z",
+   "checkedAt": "2027-01-01T11:06:31.375Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
