@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T21:17:08+00:00",
+ "generatedAt": "2027-01-01T21:21:16+00:00",
  "offers": [
   {
    "asin": "B0B466YTT3",
@@ -388,7 +388,7 @@
    "saving": 39,
    "discountPct": 13,
    "publishedAt": "2026-12-31T16:46:00.363Z",
-   "checkedAt": "2027-01-01T07:17:31.298Z",
+   "checkedAt": "2027-01-01T21:21:08.206Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -1136,24 +1136,6 @@
    "image": "img/B0FT1WW7HV.jpg"
   },
   {
-   "asin": "B0DHL7WWMQ",
-   "title": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless, Nero",
-   "url": "https://www.amazon.it/dp/B0DHL7WWMQ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 9.72,
-   "discountPct": 16,
-   "publishedAt": "2026-12-29T14:23:53.541Z",
-   "checkedAt": "2027-01-01T07:15:46.786Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-29",
-   "image": "img/B0DHL7WWMQ.jpg"
-  },
-  {
    "asin": "B0D6K2ZC3Q",
    "title": "PENTAX WG-8 Green fotocamera avventura per tutte le stagioni, con eccezionale impermeabile, antipolvere, resistente agli urti, luce ad anello multi-applicazione per fotografia macro e funzione webcam",
    "url": "https://www.amazon.it/dp/B0D6K2ZC3Q?tag=dealland02-21",
@@ -1378,7 +1360,7 @@
    "saving": 14,
    "discountPct": 12,
    "publishedAt": "2026-12-29T06:11:06.714Z",
-   "checkedAt": "2027-01-01T06:20:26.232Z",
+   "checkedAt": "2027-01-01T21:17:10.994Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1432,7 +1414,7 @@
    "saving": 22,
    "discountPct": 27,
    "publishedAt": "2026-12-28T18:01:36.384Z",
-   "checkedAt": "2027-01-01T06:21:26.551Z",
+   "checkedAt": "2027-01-01T21:18:07.865Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1537,10 +1519,10 @@
    "url": "https://www.amazon.it/dp/B0H83D9JC5?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 527,
-   "discountPct": 13,
+   "saving": 518,
+   "discountPct": 12,
    "publishedAt": "2026-12-28T10:40:06.021Z",
-   "checkedAt": "2027-01-01T06:22:25.307Z",
+   "checkedAt": "2027-01-01T21:19:13.364Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
