@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:19:00+00:00",
+ "generatedAt": "2027-01-01T20:23:07+00:00",
  "offers": [
   {
    "asin": "B0B466YTT3",
@@ -280,7 +280,7 @@
    "saving": 30,
    "discountPct": 20,
    "publishedAt": "2027-01-01T06:11:16.632Z",
-   "checkedAt": "2027-01-01T06:11:16.632Z",
+   "checkedAt": "2027-01-01T20:21:19.737Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1573,10 +1573,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 189,
-   "discountPct": 30,
+   "saving": 188,
+   "discountPct": 29,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2027-01-01T06:15:46.093Z",
+   "checkedAt": "2027-01-01T20:22:10.238Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1684,7 +1684,7 @@
    "saving": 22,
    "discountPct": 10,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2027-01-01T05:22:10.915Z",
+   "checkedAt": "2027-01-01T20:20:32.067Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -1754,9 +1754,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 92,
-   "discountPct": 29,
+   "discountPct": 28,
    "publishedAt": "2026-12-26T18:04:04.642Z",
-   "checkedAt": "2027-01-01T05:21:20.052Z",
+   "checkedAt": "2027-01-01T20:19:32.175Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
