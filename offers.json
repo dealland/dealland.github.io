@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:17:26+00:00",
+ "generatedAt": "2027-01-01T00:21:36+00:00",
  "offers": [
   {
    "asin": "B0HPT4PGN6",
@@ -316,7 +316,7 @@
    "saving": 8,
    "discountPct": 20,
    "publishedAt": "2026-12-31T11:13:02.719Z",
-   "checkedAt": "2026-12-31T11:13:02.719Z",
+   "checkedAt": "2027-01-01T00:19:52.452Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -331,10 +331,10 @@
    "url": "https://www.amazon.it/dp/B0HGGQKDX8?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 6.98,
+   "saving": 6.93,
    "discountPct": 10,
    "publishedAt": "2026-12-31T10:53:46.131Z",
-   "checkedAt": "2026-12-31T10:53:46.131Z",
+   "checkedAt": "2027-01-01T00:18:53.662Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -349,10 +349,10 @@
    "url": "https://www.amazon.it/dp/B0HGGNCKT3?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 6.99,
+   "saving": 6.94,
    "discountPct": 10,
    "publishedAt": "2026-12-31T10:52:48.838Z",
-   "checkedAt": "2026-12-31T10:52:48.838Z",
+   "checkedAt": "2027-01-01T00:17:55.583Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -943,10 +943,10 @@
    "url": "https://www.amazon.it/dp/B0D6K2ZC3Q?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 84,
+   "saving": 83,
    "discountPct": 20,
    "publishedAt": "2026-12-29T14:22:54.394Z",
-   "checkedAt": "2026-12-31T11:15:30.293Z",
+   "checkedAt": "2027-01-01T00:20:39.387Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
