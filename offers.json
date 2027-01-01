@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T22:23:09+00:00",
+ "generatedAt": "2027-01-01T23:09:26+00:00",
  "offers": [
+  {
+   "asin": "B08X19VZN8",
+   "title": "TP-Link RE330 Ripetitore Wi-Fi AC1200Mbps, Dual-Band, 2 Antenne Interne",
+   "url": "https://www.amazon.it/dp/B08X19VZN8?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 3,
+   "discountPct": 10,
+   "publishedAt": "2027-01-01T23:05:50.337Z",
+   "checkedAt": "2027-01-01T23:05:50.337Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-02",
+   "image": "img/B08X19VZN8.jpg"
+  },
   {
    "asin": "B0B466YTT3",
    "title": "Anker Power Bank MagSafe (MagGo) 622 5000mAh Magnetico Nero",
