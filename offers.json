@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T08:34:27+00:00",
+ "generatedAt": "2027-01-01T08:50:55+00:00",
  "offers": [
+  {
+   "asin": "B0GSZ2DQVC",
+   "title": "INIU per MagSafe Qi2.2 25W Power Bank, 10000mAh USB C 45W Ricarica Rapida",
+   "url": "https://www.amazon.it/dp/B0GSZ2DQVC?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 18,
+   "discountPct": 29,
+   "publishedAt": "2027-01-01T08:49:47.176Z",
+   "checkedAt": "2027-01-01T08:49:47.176Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0GSZ2DQVC.jpg"
+  },
   {
    "asin": "B0HGGLM9HY",
    "title": "Fitbit Cinturino sportivo perforato Edge di Google - Grigio creta, L",
