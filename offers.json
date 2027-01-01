@@ -1,6 +1,42 @@
 {
- "generatedAt": "2027-01-01T00:25:41+00:00",
+ "generatedAt": "2027-01-01T00:50:47+00:00",
  "offers": [
+  {
+   "asin": "B0F24K6YDG",
+   "title": "Sony BRAVIA Theatre Sub 7 Wireless Subwoofer - Suoni bassi e profondi da 100 W | Configurazione e controllo semplici | Compatto | Stile a 2 vie | Design abbinabile a soundbar e speaker posteriori",
+   "url": "https://www.amazon.it/dp/B0F24K6YDG?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 43,
+   "discountPct": 19,
+   "publishedAt": "2027-01-01T00:50:36.758Z",
+   "checkedAt": "2027-01-01T00:50:36.758Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Cinema, TV e video"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-01",
+   "image": "img/B0F24K6YDG.jpg"
+  },
+  {
+   "asin": "B0GT1L936M",
+   "title": "Sony BRAVIA Theatre Bar 5, 3.1ch Soundbar with Powerful Wireless Subwoofer, Surround Sound by Dolby Atmos®/DTS:X®, BRAVIA Connect app for Sony Smart TV, Bluetooth®, HT-B500, 2026 Model",
+   "url": "https://www.amazon.it/dp/B0GT1L936M?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 54,
+   "discountPct": 18,
+   "publishedAt": "2027-01-01T00:49:53.747Z",
+   "checkedAt": "2027-01-01T00:49:53.747Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-01",
+   "image": "img/B0GT1L936M.jpg"
+  },
   {
    "asin": "B0HPT4PGN6",
    "title": "Smartwatch Uomo, GPS a Doppia Frequenza, Mappe Offline, 5ATM, Nero",
