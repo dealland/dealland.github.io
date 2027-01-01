@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T14:03:46+00:00",
+ "generatedAt": "2027-01-01T14:12:23+00:00",
  "offers": [
+  {
+   "asin": "B0G6K4FF2G",
+   "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Rosso lampone",
+   "url": "https://www.amazon.it/dp/B0G6K4FF2G?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 28,
+   "discountPct": 22,
+   "publishedAt": "2027-01-01T14:11:15.535Z",
+   "checkedAt": "2027-01-01T14:11:15.535Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0G6K4FF2G.jpg"
+  },
   {
    "asin": "B0H5K4SFK4",
    "title": "Philips Evnia 6000 32M2N6901A/00 Monitor PC 80 cm [31.5] 3840 x 2160 Pixel 4K Ultra HD QD-OLED Bianco (PHILIPS 31.5 OLED MON SPK 32M2N6901A/00)",
