@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T05:22:26+00:00",
+ "generatedAt": "2027-01-01T06:12:45+00:00",
  "offers": [
+  {
+   "asin": "B0GJD2XM29",
+   "title": "Lenovo L27-45 Monitor IPS 27\" Full HD, 144Hz, 1ms, Altoparlanti integrati, HDMI e VGA, Ideale per Gaming, Studio e Home Office, VESA 100x100mm, AMD FreeSync, Inclinazione Regolabile",
+   "url": "https://www.amazon.it/dp/B0GJD2XM29?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 30,
+   "discountPct": 20,
+   "publishedAt": "2027-01-01T06:11:16.632Z",
+   "checkedAt": "2027-01-01T06:11:16.632Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-01",
+   "image": "img/B0GJD2XM29.jpg"
+  },
   {
    "asin": "B0F24K6YDG",
    "title": "Sony BRAVIA Theatre Sub 7 Wireless Subwoofer - Suoni bassi e profondi da 100 W | Configurazione e controllo semplici | Compatto | Stile a 2 vie | Design abbinabile a soundbar e speaker posteriori",
