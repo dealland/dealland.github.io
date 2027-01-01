@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T15:23:26+00:00",
+ "generatedAt": "2027-01-01T15:31:37+00:00",
  "offers": [
+  {
+   "asin": "B0GR5ZNHRZ",
+   "title": "Xbox Controller Wireless Forza Horizon 6 (Edizione limitata) Series X|S, One, PC e dispositivi abilitati per il cloud",
+   "url": "https://www.amazon.it/dp/B0GR5ZNHRZ?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 13,
+   "publishedAt": "2027-01-01T15:28:46.158Z",
+   "checkedAt": "2027-01-01T15:28:46.158Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Xbox Series X e S"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-01",
+   "image": "img/B0GR5ZNHRZ.jpg"
+  },
   {
    "asin": "B0G6K4FF2G",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Rosso lampone",
