@@ -1,6 +1,42 @@
 {
- "generatedAt": "2027-01-01T09:19:53+00:00",
+ "generatedAt": "2027-01-01T09:24:17+00:00",
  "offers": [
+  {
+   "asin": "B0H25S99YG",
+   "title": "ASUS Vivobook 14 M1407KA#B0H25S99YG, Notebook con display 14\" IPS, Anti-glare,60Hz, AMD Ryzen™ AI 5 330 Processor, RAM 16GB, 512GB SSD, WIN11 Home, Blu",
+   "url": "https://www.amazon.it/dp/B0H25S99YG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 110,
+   "discountPct": 15,
+   "publishedAt": "2027-01-01T09:24:13.079Z",
+   "checkedAt": "2027-01-01T09:24:13.079Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0H25S99YG.jpg"
+  },
+  {
+   "asin": "B0HJ68JST2",
+   "title": "Fitbit Edge di Google: cassa pirite satinata/cinturino Spec. Ed. S. Curry",
+   "url": "https://www.amazon.it/dp/B0HJ68JST2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 52,
+   "discountPct": 25,
+   "publishedAt": "2027-01-01T09:23:09.215Z",
+   "checkedAt": "2027-01-01T09:23:09.215Z",
+   "categoryPath": [
+    "Elettronica",
+    "Tecnologia indossabile"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-01",
+   "image": "img/B0HJ68JST2.jpg"
+  },
   {
    "asin": "B0GSZ2DQVC",
    "title": "INIU per MagSafe Qi2.2 25W Power Bank, 10000mAh USB C 45W Ricarica Rapida",
@@ -648,24 +684,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-30",
    "image": "img/B0FSHDBMG7.jpg"
-  },
-  {
-   "asin": "B0D2HKCMBP",
-   "title": "SHOKZ OpenRun Pro 2 cuffie a conduzione ossea, IP55 - Nero",
-   "url": "https://www.amazon.it/dp/B0D2HKCMBP?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 17,
-   "publishedAt": "2026-12-30T16:28:06.677Z",
-   "checkedAt": "2026-12-31T19:20:06.799Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-30",
-   "image": "img/B0D2HKCMBP.jpg"
   },
   {
    "asin": "B09BZBR45Y",
@@ -1483,10 +1501,10 @@
    "url": "https://www.amazon.it/dp/B0FSH42VZW?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 5.6,
+   "saving": 5.57,
    "discountPct": 10,
    "publishedAt": "2026-12-28T06:09:08.846Z",
-   "checkedAt": "2026-12-31T19:19:02.570Z",
+   "checkedAt": "2027-01-01T09:20:16.096Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2080,7 +2098,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2026-12-31T19:21:06.723Z",
+   "checkedAt": "2027-01-01T09:22:18.723Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
