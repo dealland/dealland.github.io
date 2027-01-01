@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T11:25:10+00:00",
+ "generatedAt": "2027-01-01T11:54:12+00:00",
  "offers": [
+  {
+   "asin": "B0G8LX3JFM",
+   "title": "SANDISK Extreme Scheda microSD 64 GB, lettura fino a 170 MB/s",
+   "url": "https://www.amazon.it/dp/B0G8LX3JFM?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 7.38,
+   "discountPct": 18,
+   "publishedAt": "2027-01-01T11:50:15.339Z",
+   "checkedAt": "2027-01-01T11:50:15.339Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0G8LX3JFM.jpg"
+  },
   {
    "asin": "B0DKTL79J5",
    "title": "Lenovo Legion Y34wz-30 Monitor Gaming Curvo 34\" WQHD (3440x1440), VA, 1ms, 165Hz (Overclock 180Hz), Altoparlanti, Regolabile, AMD FreeSync Premium Pro, HDMI 2.1 + DP + USB-C",
