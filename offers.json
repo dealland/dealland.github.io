@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T06:25:04+00:00",
+ "generatedAt": "2027-01-01T06:50:17+00:00",
  "offers": [
+  {
+   "asin": "B0DKTJLNSR",
+   "title": "Lenovo Legion R27i-30 Monitor Gaming 27\" FHD (1920x1080), IPS, 0.5ms, 165Hz (Overclock 180Hz), Altoparlanti, Regolabile, AMD FreeSync Premium, HDMI 2.1 + DP",
+   "url": "https://www.amazon.it/dp/B0DKTJLNSR?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 70,
+   "discountPct": 32,
+   "publishedAt": "2027-01-01T06:49:15.828Z",
+   "checkedAt": "2027-01-01T06:49:15.828Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0DKTJLNSR.jpg"
+  },
   {
    "asin": "B0GJD2XM29",
    "title": "Lenovo L27-45 Monitor IPS 27\" Full HD, 144Hz, 1ms, Altoparlanti integrati, HDMI e VGA, Ideale per Gaming, Studio e Home Office, VESA 100x100mm, AMD FreeSync, Inclinazione Regolabile",
