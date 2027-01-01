@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T09:24:17+00:00",
+ "generatedAt": "2027-01-01T10:18:36+00:00",
  "offers": [
   {
    "asin": "B0H25S99YG",
@@ -187,10 +187,10 @@
    "url": "https://www.amazon.it/dp/B08LK8ZYJ1?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.11,
+   "saving": 5.08,
    "discountPct": 13,
    "publishedAt": "2026-12-31T19:58:30.325Z",
-   "checkedAt": "2026-12-31T19:58:30.325Z",
+   "checkedAt": "2027-01-01T10:16:12.322Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -1756,7 +1756,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2026-12-31T20:16:18.053Z",
+   "checkedAt": "2027-01-01T10:18:05.306Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2072,24 +2072,6 @@
    "image": "img/B0FS1RLBRR.jpg"
   },
   {
-   "asin": "B0HMCJ587H",
-   "title": "GMKtec Mini PC AMD Ryzen 7 7735HS, 3 anni di supporto, 24GB LPDDR5 RAM, 1TB SSD, SSD 256GB, 3×M.2 fino a 17TB, PD 100W, LAN 2.5G, WiFi 6E, Radeon 680M, M10 Plus Mini Computer per Ufficio e Casa",
-   "url": "https://www.amazon.it/dp/B0HMCJ587H?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 130,
-   "discountPct": 17,
-   "publishedAt": "2026-12-21T12:44:38.242Z",
-   "checkedAt": "2026-12-31T19:22:39.950Z",
-   "categoryPath": [
-    "Informatica",
-    "Desktop"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-21",
-   "image": "img/B0HMCJ587H.jpg"
-  },
-  {
    "asin": "B0FHQKC7Q9",
    "title": "Xiaomi OpenWear Stereo Pro Open-Ear Auricolari, 45h Batteria,Grigio Titanio",
    "url": "https://www.amazon.it/dp/B0FHQKC7Q9?tag=dealland02-21",
@@ -2134,7 +2116,7 @@
    "saving": 19,
    "discountPct": 11,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2026-12-31T20:15:31.142Z",
+   "checkedAt": "2027-01-01T10:17:17.352Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
