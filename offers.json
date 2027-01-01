@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T12:23:30+00:00",
+ "generatedAt": "2027-01-01T12:31:47+00:00",
  "offers": [
+  {
+   "asin": "B0H1C4XT2Y",
+   "title": "DJI Osmo Nano Combo Viaggio (128 GB), vlog camera 4K indossabile",
+   "url": "https://www.amazon.it/dp/B0H1C4XT2Y?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 74,
+   "discountPct": 20,
+   "publishedAt": "2027-01-01T12:28:45.907Z",
+   "checkedAt": "2027-01-01T12:28:45.907Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-01",
+   "image": "img/B0H1C4XT2Y.jpg"
+  },
   {
    "asin": "B0G8LX3JFM",
    "title": "SANDISK Extreme Scheda microSD 64 GB, lettura fino a 170 MB/s",
