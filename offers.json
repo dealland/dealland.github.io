@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:39:37+00:00",
+ "generatedAt": "2027-01-01T21:17:08+00:00",
  "offers": [
   {
    "asin": "B0B466YTT3",
@@ -421,10 +421,10 @@
    "url": "https://www.amazon.it/dp/B0HDDRNQMT?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 7.01,
-   "discountPct": 23,
+   "saving": 6.91,
+   "discountPct": 22,
    "publishedAt": "2026-12-31T16:02:30.660Z",
-   "checkedAt": "2027-01-01T06:17:38.769Z",
+   "checkedAt": "2027-01-01T21:15:18.235Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -1519,10 +1519,10 @@
    "url": "https://www.amazon.it/dp/B0HDDCG5WN?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 200,
-   "discountPct": 24,
+   "saving": 162,
+   "discountPct": 19,
    "publishedAt": "2026-12-28T11:07:49.768Z",
-   "checkedAt": "2027-01-01T06:19:36.146Z",
+   "checkedAt": "2027-01-01T21:16:11.031Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
