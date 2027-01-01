@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T02:23:17+00:00",
+ "generatedAt": "2027-01-01T03:17:30+00:00",
  "offers": [
   {
    "asin": "B0F24K6YDG",
@@ -259,10 +259,10 @@
    "url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 4.7,
+   "saving": 4.64,
    "discountPct": 10,
    "publishedAt": "2026-12-31T13:14:18.979Z",
-   "checkedAt": "2026-12-31T13:14:18.979Z",
+   "checkedAt": "2027-01-01T03:16:13.843Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -1033,10 +1033,10 @@
    "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.35,
+   "saving": 7.3,
    "discountPct": 27,
    "publishedAt": "2026-12-29T11:47:01.965Z",
-   "checkedAt": "2026-12-31T13:15:29.712Z",
+   "checkedAt": "2027-01-01T03:17:02.598Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1044,24 +1044,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-29",
    "image": "img/B0BJTKYLCB.jpg"
-  },
-  {
-   "asin": "B08QWFP985",
-   "title": "Ci vogliono Due - Xbox SX & Xbox One",
-   "url": "https://www.amazon.it/dp/B08QWFP985?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.02,
-   "discountPct": 15,
-   "publishedAt": "2026-12-29T11:46:10.680Z",
-   "checkedAt": "2026-12-31T12:22:48.816Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-29",
-   "image": "img/B08QWFP985.jpg"
   },
   {
    "asin": "B09BD75Y21",
