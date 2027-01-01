@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:12:45+00:00",
+ "generatedAt": "2027-01-01T06:16:46+00:00",
  "offers": [
   {
    "asin": "B0GJD2XM29",
@@ -830,24 +830,6 @@
    "image": "img/B0B79CYF5G.jpg"
   },
   {
-   "asin": "B0BS43PVXB",
-   "title": "BenQ PD2705UA da 27\" 4K Monitor con braccio ergonomico e 99% sRGB",
-   "url": "https://www.amazon.it/dp/B0BS43PVXB?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 51,
-   "discountPct": 12,
-   "publishedAt": "2026-12-30T06:11:31.876Z",
-   "checkedAt": "2026-12-31T15:30:30.869Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-30",
-   "image": "img/B0BS43PVXB.jpg"
-  },
-  {
    "asin": "B0FPWDXZDD",
    "title": "Trust Ferro Mouse Wireless con Rotellina Ultra Rapida Bluetooth + 2.4GHz",
    "url": "https://www.amazon.it/dp/B0FPWDXZDD?tag=dealland02-21",
@@ -1411,10 +1393,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 191,
+   "saving": 189,
    "discountPct": 30,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2026-12-31T15:23:17.283Z",
+   "checkedAt": "2027-01-01T06:15:46.093Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
