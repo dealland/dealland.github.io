@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T08:26:16+00:00",
+ "generatedAt": "2027-01-01T08:34:27+00:00",
  "offers": [
+  {
+   "asin": "B0HGGLM9HY",
+   "title": "Fitbit Cinturino sportivo perforato Edge di Google - Grigio creta, L",
+   "url": "https://www.amazon.it/dp/B0HGGLM9HY?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 15,
+   "discountPct": 33,
+   "publishedAt": "2027-01-01T08:33:15.249Z",
+   "checkedAt": "2027-01-01T08:33:15.249Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-01",
+   "image": "img/B0HGGLM9HY.jpg"
+  },
   {
    "asin": "B0DKTJLNSR",
    "title": "Lenovo Legion R27i-30 Monitor Gaming 27\" FHD (1920x1080), IPS, 0.5ms, 165Hz (Overclock 180Hz), Altoparlanti, Regolabile, AMD FreeSync Premium, HDMI 2.1 + DP",
