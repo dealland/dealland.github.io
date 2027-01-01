@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T09:15:46+00:00",
+ "generatedAt": "2027-01-01T09:19:53+00:00",
  "offers": [
   {
    "asin": "B0GSZ2DQVC",
@@ -1144,7 +1144,7 @@
    "saving": 10,
    "discountPct": 25,
    "publishedAt": "2026-12-29T08:18:05.900Z",
-   "checkedAt": "2026-12-31T19:16:18.801Z",
+   "checkedAt": "2027-01-01T09:18:29.588Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1152,24 +1152,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-29",
    "image": "img/B08151T2Q1.jpg"
-  },
-  {
-   "asin": "B0D8486YMZ",
-   "title": "Rapoo MT760M - Mouse wireless silenzioso, USB Wireless 2.4G e Bluetooth, fino a 4000 DPI, clic silenzioso, Multi Device, rotella di scorrimento con pollice, batteria, per PC, Mac, grigio/nero",
-   "url": "https://www.amazon.it/dp/B0D8486YMZ?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.39,
-   "discountPct": 17,
-   "publishedAt": "2026-12-29T08:17:05.327Z",
-   "checkedAt": "2026-12-31T19:15:30.264Z",
-   "categoryPath": [
-    "Informatica",
-    "Accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-29",
-   "image": "img/B0D8486YMZ.jpg"
   },
   {
    "asin": "B0HKJTLVQZ",
@@ -1180,7 +1162,7 @@
    "saving": 4.95,
    "discountPct": 16,
    "publishedAt": "2026-12-29T07:46:15.844Z",
-   "checkedAt": "2026-12-31T18:21:40.831Z",
+   "checkedAt": "2027-01-01T09:16:39.945Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1566,24 +1548,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-27",
    "image": "img/B0F6CBMRBH.jpg"
-  },
-  {
-   "asin": "B0CYFSQPJH",
-   "title": "SHOKZ OpenRun cuffie a conduzione ossea, IP67 - Nero",
-   "url": "https://www.amazon.it/dp/B0CYFSQPJH?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 24,
-   "discountPct": 19,
-   "publishedAt": "2026-12-27T12:56:37.753Z",
-   "checkedAt": "2026-12-31T19:18:02.242Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-27",
-   "image": "img/B0CYFSQPJH.jpg"
   },
   {
    "asin": "B0BXLJN2QC",
