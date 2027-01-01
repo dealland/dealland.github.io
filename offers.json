@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:09:26+00:00",
+ "generatedAt": "2027-01-01T23:17:46+00:00",
  "offers": [
   {
    "asin": "B08X19VZN8",
@@ -1108,7 +1108,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-29T16:23:32.855Z",
-   "checkedAt": "2027-01-01T09:15:46.107Z",
+   "checkedAt": "2027-01-01T23:17:25.543Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1324,7 +1324,7 @@
    "saving": 8.75,
    "discountPct": 25,
    "publishedAt": "2026-12-29T07:45:30.283Z",
-   "checkedAt": "2027-01-01T08:22:28.487Z",
+   "checkedAt": "2027-01-01T23:16:37.486Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1332,24 +1332,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-29",
    "image": "img/B0CNXDLJQ5.jpg"
-  },
-  {
-   "asin": "B0FC6KNK6X",
-   "title": "Bose QuietComfort Earbuds Auricolari Wireless Bluetooth con Cancellazione del Rumore Attiva, Microfono, Durata della Batteria Fino a 8,5 Ore, Deep Bass, IPX4, Rosa floreale - Edizione limitata",
-   "url": "https://www.amazon.it/dp/B0FC6KNK6X?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 30,
-   "discountPct": 22,
-   "publishedAt": "2026-12-29T07:33:07.719Z",
-   "checkedAt": "2027-01-01T08:21:29.686Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-29",
-   "image": "img/B0FC6KNK6X.jpg"
   },
   {
    "asin": "B0F21ZCWVG",
