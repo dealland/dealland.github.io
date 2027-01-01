@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:18:06+00:00",
+ "generatedAt": "2027-01-01T08:22:06+00:00",
  "offers": [
   {
    "asin": "B0DKTJLNSR",
@@ -1177,10 +1177,10 @@
    "url": "https://www.amazon.it/dp/B0FC6KNK6X?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 31,
+   "saving": 30,
    "discountPct": 22,
    "publishedAt": "2026-12-29T07:33:07.719Z",
-   "checkedAt": "2026-12-31T18:18:59.891Z",
+   "checkedAt": "2027-01-01T08:21:29.686Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1360,7 +1360,7 @@
    "saving": 21,
    "discountPct": 12,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2026-12-31T18:15:31.338Z",
+   "checkedAt": "2027-01-01T08:18:39.285Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1486,7 +1486,7 @@
    "saving": 18,
    "discountPct": 26,
    "publishedAt": "2026-12-28T03:21:42.818Z",
-   "checkedAt": "2026-12-31T18:18:08.066Z",
+   "checkedAt": "2027-01-01T08:20:33.907Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2044,7 +2044,7 @@
    "saving": 13,
    "discountPct": 20,
    "publishedAt": "2026-12-21T14:48:01.017Z",
-   "checkedAt": "2026-12-31T18:16:22.138Z",
+   "checkedAt": "2027-01-01T08:19:43.873Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
