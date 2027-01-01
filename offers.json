@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T02:18:59+00:00",
+ "generatedAt": "2027-01-01T02:23:17+00:00",
  "offers": [
   {
    "asin": "B0F24K6YDG",
@@ -740,24 +740,6 @@
    "image": "img/B0F4NF3MVH.jpg"
   },
   {
-   "asin": "B0CMWK8YGY",
-   "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
-   "url": "https://www.amazon.it/dp/B0CMWK8YGY?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "avg90",
-   "saving": 19,
-   "discountPct": 23,
-   "publishedAt": "2026-12-30T11:14:34.532Z",
-   "checkedAt": "2026-12-31T12:19:52.781Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-30",
-   "image": "img/B0CMWK8YGY.jpg"
-  },
-  {
    "asin": "B0DC625VRG",
    "title": "Proiettore Galassia, Planetario Galassia Proiettore Cielo Stellato Luce Notturna con Effetto Meteora e Striscia Luminosa, Galaxy Star Projector per Bambini Adulti Camera Regalo Natale",
    "url": "https://www.amazon.it/dp/B0DC625VRG?tag=dealland02-21",
@@ -1087,10 +1069,10 @@
    "url": "https://www.amazon.it/dp/B09BD75Y21?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.2,
-   "discountPct": 12,
+   "saving": 5.12,
+   "discountPct": 11,
    "publishedAt": "2026-12-29T11:40:13.167Z",
-   "checkedAt": "2026-12-31T12:21:57.507Z",
+   "checkedAt": "2027-01-01T02:21:33.052Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -2206,7 +2188,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2026-12-31T12:20:53.712Z",
+   "checkedAt": "2027-01-01T02:20:41.860Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
