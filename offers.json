@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T12:36:04+00:00",
+ "generatedAt": "2027-01-01T12:44:27+00:00",
  "offers": [
+  {
+   "asin": "B0H5K4SFK4",
+   "title": "Philips Evnia 6000 32M2N6901A/00 Monitor PC 80 cm [31.5] 3840 x 2160 Pixel 4K Ultra HD QD-OLED Bianco (PHILIPS 31.5 OLED MON SPK 32M2N6901A/00)",
+   "url": "https://www.amazon.it/dp/B0H5K4SFK4?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 136,
+   "discountPct": 17,
+   "publishedAt": "2027-01-01T12:40:15.836Z",
+   "checkedAt": "2027-01-01T12:40:15.836Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0H5K4SFK4.jpg"
+  },
   {
    "asin": "B0H4H4JYH9",
    "title": "REDMI Note 17 Pro 5G, Smartphone 8+512GB, Purple, Batteria da 8340 mAh",
