@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:17:46+00:00",
+ "generatedAt": "2027-01-01T23:21:58+00:00",
  "offers": [
   {
    "asin": "B08X19VZN8",
@@ -1288,7 +1288,7 @@
    "saving": 10,
    "discountPct": 25,
    "publishedAt": "2026-12-29T08:18:05.900Z",
-   "checkedAt": "2027-01-01T09:18:29.588Z",
+   "checkedAt": "2027-01-01T23:19:13.663Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1306,7 +1306,7 @@
    "saving": 4.95,
    "discountPct": 16,
    "publishedAt": "2026-12-29T07:46:15.844Z",
-   "checkedAt": "2027-01-01T09:16:39.945Z",
+   "checkedAt": "2027-01-01T23:18:24.899Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1566,24 +1566,6 @@
    "photo": "stock",
    "photoDay": "2026-12-28",
    "image": "img/B0FK9RXQRS.jpg"
-  },
-  {
-   "asin": "B0FSH42VZW",
-   "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Nero",
-   "url": "https://www.amazon.it/dp/B0FSH42VZW?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 5.57,
-   "discountPct": 10,
-   "publishedAt": "2026-12-28T06:09:08.846Z",
-   "checkedAt": "2027-01-01T09:20:16.096Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-28",
-   "image": "img/B0FSH42VZW.jpg"
   },
   {
    "asin": "B0F4NDNM5L",
@@ -2116,7 +2098,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2027-01-01T09:22:18.723Z",
+   "checkedAt": "2027-01-01T23:21:20.976Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
