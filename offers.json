@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T05:18:17+00:00",
+ "generatedAt": "2027-01-01T05:22:26+00:00",
  "offers": [
   {
    "asin": "B0F24K6YDG",
@@ -1213,10 +1213,10 @@
    "url": "https://www.amazon.it/dp/B0GSW1631D?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 68,
+   "saving": 67,
    "discountPct": 20,
    "publishedAt": "2026-12-29T01:48:40.506Z",
-   "checkedAt": "2026-12-31T15:16:37.401Z",
+   "checkedAt": "2027-01-01T05:18:43.180Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1538,9 +1538,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 22,
-   "discountPct": 11,
+   "discountPct": 10,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2026-12-31T15:21:15.679Z",
+   "checkedAt": "2027-01-01T05:22:10.915Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
@@ -1645,10 +1645,10 @@
    "url": "https://www.amazon.it/dp/B0H49GX54W?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 93,
+   "saving": 92,
    "discountPct": 29,
    "publishedAt": "2026-12-26T18:04:04.642Z",
-   "checkedAt": "2026-12-31T15:20:09.986Z",
+   "checkedAt": "2027-01-01T05:21:20.052Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1738,7 +1738,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2026-12-31T15:18:28.268Z",
+   "checkedAt": "2027-01-01T05:20:28.195Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -1828,7 +1828,7 @@
    "saving": 11,
    "discountPct": 28,
    "publishedAt": "2026-12-23T14:35:00.021Z",
-   "checkedAt": "2026-12-31T15:17:34.008Z",
+   "checkedAt": "2027-01-01T05:19:38.998Z",
    "categoryPath": [
     "Elettronica",
     "Pile e caricabatterie"
