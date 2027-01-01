@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:31:22+00:00",
+ "generatedAt": "2027-01-01T20:35:26+00:00",
  "offers": [
   {
    "asin": "B0B466YTT3",
@@ -170,9 +170,9 @@
    "category": "Videogiochi",
    "referenceSource": "avg90",
    "saving": 17,
-   "discountPct": 32,
+   "discountPct": 31,
    "publishedAt": "2027-01-01T10:22:21.841Z",
-   "checkedAt": "2027-01-01T10:22:21.841Z",
+   "checkedAt": "2027-01-01T20:33:26.358Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -200,24 +200,6 @@
    "image": "img/B0H25S99YG.jpg"
   },
   {
-   "asin": "B0HJ68JST2",
-   "title": "Fitbit Edge di Google: cassa pirite satinata/cinturino Spec. Ed. S. Curry",
-   "url": "https://www.amazon.it/dp/B0HJ68JST2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 52,
-   "discountPct": 25,
-   "publishedAt": "2027-01-01T09:23:09.215Z",
-   "checkedAt": "2027-01-01T09:23:09.215Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "drawing",
-   "photoDay": "2027-01-01",
-   "image": "img/B0HJ68JST2.jpg"
-  },
-  {
    "asin": "B0GSZ2DQVC",
    "title": "INIU per MagSafe Qi2.2 25W Power Bank, 10000mAh USB C 45W Ricarica Rapida",
    "url": "https://www.amazon.it/dp/B0GSZ2DQVC?tag=dealland02-21",
@@ -241,10 +223,10 @@
    "url": "https://www.amazon.it/dp/B0HGGLM9HY?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 15,
+   "saving": 14,
    "discountPct": 33,
    "publishedAt": "2027-01-01T08:33:15.249Z",
-   "checkedAt": "2027-01-01T08:33:15.249Z",
+   "checkedAt": "2027-01-01T20:34:28.044Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -262,7 +244,7 @@
    "saving": 70,
    "discountPct": 32,
    "publishedAt": "2027-01-01T06:49:15.828Z",
-   "checkedAt": "2027-01-01T06:49:15.828Z",
+   "checkedAt": "2027-01-01T20:31:38.883Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
