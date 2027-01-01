@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:19:26+00:00",
+ "generatedAt": "2027-01-01T07:23:35+00:00",
  "offers": [
   {
    "asin": "B0DKTJLNSR",
@@ -658,7 +658,7 @@
    "saving": 11,
    "discountPct": 26,
    "publishedAt": "2026-12-30T15:16:20.978Z",
-   "checkedAt": "2026-12-31T17:18:21.800Z",
+   "checkedAt": "2027-01-01T07:21:26.602Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -907,10 +907,10 @@
    "url": "https://www.amazon.it/dp/B0DBYHVSLF?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 7.39,
+   "saving": 7.38,
    "discountPct": 22,
    "publishedAt": "2026-12-29T15:51:11.523Z",
-   "checkedAt": "2026-12-31T17:17:32.859Z",
+   "checkedAt": "2027-01-01T07:20:31.425Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1640,24 +1640,6 @@
    "image": "img/B0D2BJTX1L.jpg"
   },
   {
-   "asin": "B0H4H2DC7H",
-   "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Purple, Batteria da 8340 mAh",
-   "url": "https://www.amazon.it/dp/B0H4H2DC7H?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 43,
-   "discountPct": 11,
-   "publishedAt": "2026-12-27T10:01:49.777Z",
-   "checkedAt": "2026-12-31T17:16:31.333Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-27",
-   "image": "img/B0H4H2DC7H.jpg"
-  },
-  {
    "asin": "B0H49GX54W",
    "title": "Bose Diffusore Lifestyle Ultra, diffusore home wireless, audio TrueSpatial, CleanBass, AirPlay e Google Cast, Bianco fumo",
    "url": "https://www.amazon.it/dp/B0H49GX54W?tag=dealland02-21",
@@ -1684,7 +1666,7 @@
    "saving": 4,
    "discountPct": 27,
    "publishedAt": "2026-12-26T16:46:34.914Z",
-   "checkedAt": "2026-12-31T17:19:18.934Z",
+   "checkedAt": "2027-01-01T07:22:24.345Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
