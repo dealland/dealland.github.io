@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T10:18:36+00:00",
+ "generatedAt": "2027-01-01T10:22:47+00:00",
  "offers": [
+  {
+   "asin": "B09VPQY8KD",
+   "title": "Pokémon Scarlatto - Videogioco Nintendo - Ed. Italiana - Versione su scheda",
+   "url": "https://www.amazon.it/dp/B09VPQY8KD?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "avg90",
+   "saving": 17,
+   "discountPct": 32,
+   "publishedAt": "2027-01-01T10:22:21.841Z",
+   "checkedAt": "2027-01-01T10:22:21.841Z",
+   "categoryPath": [
+    "Videogiochi",
+    "Nintendo Switch"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-01",
+   "image": "img/B09VPQY8KD.jpg"
+  },
   {
    "asin": "B0H25S99YG",
    "title": "ASUS Vivobook 14 M1407KA#B0H25S99YG, Notebook con display 14\" IPS, Anti-glare,60Hz, AMD Ryzen™ AI 5 330 Processor, RAM 16GB, 512GB SSD, WIN11 Home, Blu",
@@ -619,10 +637,10 @@
    "url": "https://www.amazon.it/dp/B0HGGNNR39?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.9,
+   "saving": 4.86,
    "discountPct": 11,
    "publishedAt": "2026-12-31T07:16:30.803Z",
-   "checkedAt": "2026-12-31T20:17:03.203Z",
+   "checkedAt": "2027-01-01T10:18:57.043Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -673,10 +691,10 @@
    "url": "https://www.amazon.it/dp/B0FSHDBMG7?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 9.16,
-   "discountPct": 16,
+   "saving": 9.08,
+   "discountPct": 15,
    "publishedAt": "2026-12-30T17:23:06.840Z",
-   "checkedAt": "2026-12-31T20:17:50.127Z",
+   "checkedAt": "2027-01-01T10:19:51.785Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1360,7 +1378,7 @@
    "saving": 16,
    "discountPct": 14,
    "publishedAt": "2026-12-28T15:00:35.506Z",
-   "checkedAt": "2026-12-31T20:19:40.927Z",
+   "checkedAt": "2027-01-01T10:21:33.760Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1627,10 +1645,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.4,
+   "saving": 5.33,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2026-12-31T20:18:49.857Z",
+   "checkedAt": "2027-01-01T10:20:39.979Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
