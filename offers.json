@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:18:56+00:00",
+ "generatedAt": "2027-01-01T22:23:09+00:00",
  "offers": [
   {
    "asin": "B0B466YTT3",
@@ -1486,7 +1486,7 @@
    "saving": 21,
    "discountPct": 12,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2027-01-01T08:18:39.285Z",
+   "checkedAt": "2027-01-01T22:19:44.602Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1594,7 +1594,7 @@
    "saving": 18,
    "discountPct": 26,
    "publishedAt": "2026-12-28T03:21:42.818Z",
-   "checkedAt": "2027-01-01T08:20:33.907Z",
+   "checkedAt": "2027-01-01T22:21:24.987Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -2098,7 +2098,7 @@
    "saving": 13,
    "discountPct": 20,
    "publishedAt": "2026-12-21T14:48:01.017Z",
-   "checkedAt": "2027-01-01T08:19:43.873Z",
+   "checkedAt": "2027-01-01T22:20:33.270Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
