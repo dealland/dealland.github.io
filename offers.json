@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T12:31:47+00:00",
+ "generatedAt": "2027-01-01T12:36:04+00:00",
  "offers": [
+  {
+   "asin": "B0H4H4JYH9",
+   "title": "REDMI Note 17 Pro 5G, Smartphone 8+512GB, Purple, Batteria da 8340 mAh",
+   "url": "https://www.amazon.it/dp/B0H4H4JYH9?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 55,
+   "discountPct": 11,
+   "publishedAt": "2027-01-01T12:34:45.648Z",
+   "checkedAt": "2027-01-01T12:34:45.648Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0H4H4JYH9.jpg"
+  },
   {
    "asin": "B0H1C4XT2Y",
    "title": "DJI Osmo Nano Combo Viaggio (128 GB), vlog camera 4K indossabile",
