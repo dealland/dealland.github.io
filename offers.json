@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:16:26+00:00",
+ "generatedAt": "2027-01-01T14:20:44+00:00",
  "offers": [
   {
    "asin": "B0G6K4FF2G",
@@ -313,10 +313,10 @@
    "url": "https://www.amazon.it/dp/B0H4H1TD7F?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 91,
-   "discountPct": 19,
+   "saving": 90,
+   "discountPct": 18,
    "publishedAt": "2026-12-31T23:12:30.667Z",
-   "checkedAt": "2026-12-31T23:12:30.667Z",
+   "checkedAt": "2027-01-01T14:18:26.148Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -817,10 +817,10 @@
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 219,
+   "saving": 216,
    "discountPct": 27,
    "publishedAt": "2026-12-30T15:27:43.519Z",
-   "checkedAt": "2026-12-31T22:21:36.365Z",
+   "checkedAt": "2027-01-01T14:17:27.225Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -889,10 +889,10 @@
    "url": "https://www.amazon.it/dp/B0HFJ3D8CD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 348,
+   "saving": 344,
    "discountPct": 18,
    "publishedAt": "2026-12-30T14:43:04.296Z",
-   "checkedAt": "2026-12-31T23:16:21.469Z",
+   "checkedAt": "2027-01-01T14:19:31.729Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -907,10 +907,10 @@
    "url": "https://www.amazon.it/dp/B0HFHZ21TT?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 324,
+   "saving": 320,
    "discountPct": 17,
    "publishedAt": "2026-12-30T13:37:51.822Z",
-   "checkedAt": "2026-12-31T23:17:13.636Z",
+   "checkedAt": "2027-01-01T14:20:21.018Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1972,7 +1972,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2026-12-31T22:20:49.987Z",
+   "checkedAt": "2027-01-01T14:16:31.077Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
