@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-01T18:25:56+00:00",
+ "generatedAt": "2027-01-01T18:55:10+00:00",
  "offers": [
+  {
+   "asin": "B0B466YTT3",
+   "title": "Anker Power Bank MagSafe (MagGo) 622 5000mAh Magnetico Nero",
+   "url": "https://www.amazon.it/dp/B0B466YTT3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 4,
+   "discountPct": 15,
+   "publishedAt": "2027-01-01T18:53:17.109Z",
+   "checkedAt": "2027-01-01T18:53:17.109Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-01",
+   "image": "img/B0B466YTT3.jpg"
+  },
   {
    "asin": "B0GR5ZNHRZ",
    "title": "Xbox Controller Wireless Forza Horizon 6 (Edizione limitata) Series X|S, One, PC e dispositivi abilitati per il cloud",
