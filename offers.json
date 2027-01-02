@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T05:25:33+00:00",
+ "generatedAt": "2027-01-02T06:11:47+00:00",
  "offers": [
+  {
+   "asin": "B0G63TVCWV",
+   "title": "Victrola Tempo - Coppia di Altoparlanti Bluetooth da Libreria - Bianco",
+   "url": "https://www.amazon.it/dp/B0G63TVCWV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 56,
+   "discountPct": 24,
+   "publishedAt": "2027-01-02T06:09:57.887Z",
+   "checkedAt": "2027-01-02T06:09:57.887Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0G63TVCWV.jpg"
+  },
   {
    "asin": "B0H7SNM3CH",
    "title": "MSI MAG 346CQDF E20 Monitor Gaming Curvo 34\" UWQHD (3440x1440) 1500R",
