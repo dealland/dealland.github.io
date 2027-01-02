@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T13:23:10+00:00",
+ "generatedAt": "2027-01-02T13:35:56+00:00",
  "offers": [
+  {
+   "asin": "B01FNRWJNK",
+   "title": "HP Z3700 Mouse Wireless, Sensore Preciso, Tecnologia LED Blue, 1200 DPI, 3 Pulsanti, Rotella Scorrimento, Ricevitore USB Wireless 2.4 GHz Incluso, Design Pratico e Confortevole, Blu",
+   "url": "https://www.amazon.it/dp/B01FNRWJNK?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 3.06,
+   "discountPct": 17,
+   "publishedAt": "2027-01-02T13:35:22.655Z",
+   "checkedAt": "2027-01-02T13:35:22.655Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-02",
+   "image": "img/B01FNRWJNK.jpg"
+  },
   {
    "asin": "B0DS64QSFC",
    "title": "Lexar Play Scheda Micro SD 256GB, microSDXC UHS-I, fino a 205 MB/s lettura, 140 MB/s scrittura, C10, U3, V30, A2, video 4K, scheda ad alta velocità per Switch/dispositivi di giocoportatili/smartphone",
