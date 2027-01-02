@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T08:17:23+00:00",
+ "generatedAt": "2027-01-02T08:21:26+00:00",
  "offers": [
   {
    "asin": "B0DCW9C85P",
@@ -1249,10 +1249,10 @@
    "url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 7.25,
-   "discountPct": 27,
+   "saving": 7.2,
+   "discountPct": 26,
    "publishedAt": "2026-12-29T11:47:01.965Z",
-   "checkedAt": "2027-01-01T18:18:31.807Z",
+   "checkedAt": "2027-01-02T08:19:51.589Z",
    "categoryPath": [
     "Videogiochi",
     "PlayStation 5"
@@ -1267,10 +1267,10 @@
    "url": "https://www.amazon.it/dp/B09BD75Y21?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 5.03,
+   "saving": 4.95,
    "discountPct": 11,
    "publishedAt": "2026-12-29T11:40:13.167Z",
-   "checkedAt": "2027-01-01T18:17:34.277Z",
+   "checkedAt": "2027-01-02T08:19:02.952Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
@@ -1998,24 +1998,6 @@
    "photo": "stock",
    "photoDay": "2026-12-23",
    "image": "img/B0HRFSN2LD.jpg"
-  },
-  {
-   "asin": "B0CS3FD17C",
-   "title": "TP-Link TL-MR110 Router 4G con Sim Cat4 N300 fino a 300Mbps Antenne",
-   "url": "https://www.amazon.it/dp/B0CS3FD17C?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 10,
-   "discountPct": 20,
-   "publishedAt": "2026-12-22T23:34:06.761Z",
-   "checkedAt": "2027-01-01T18:19:24.785Z",
-   "categoryPath": [
-    "Informatica",
-    "Periferiche di rete"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-23",
-   "image": "img/B0CS3FD17C.jpg"
   },
   {
    "asin": "B09S9PMN5T",
