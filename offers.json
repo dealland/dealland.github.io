@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T15:24:59+00:00",
+ "generatedAt": "2027-01-02T15:29:11+00:00",
  "offers": [
+  {
+   "asin": "B0HMHQBNVQ",
+   "title": "UGREEN Nexode 65W Caricatore USB C Universale con AVS, EU/UK/US/AU",
+   "url": "https://www.amazon.it/dp/B0HMHQBNVQ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 10,
+   "discountPct": 20,
+   "publishedAt": "2027-01-02T15:27:42.230Z",
+   "checkedAt": "2027-01-02T15:27:42.230Z",
+   "categoryPath": [
+    "Elettronica",
+    "Accessori di alimentazione elettrica"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0HMHQBNVQ.jpg"
+  },
   {
    "asin": "B0HGGNNR39",
    "title": "Fitbit Cinturino sportivo Edge di Google - Rosa opaco, L",
