@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T10:13:36+00:00",
+ "generatedAt": "2027-01-02T10:17:47+00:00",
  "offers": [
+  {
+   "asin": "B07HNYKGMG",
+   "title": "1aTTack.de Cavo patch di rete Cat 7 2 m blu, 10 pezzi – LAN RJ45 10 Gbit/s",
+   "url": "https://www.amazon.it/dp/B07HNYKGMG?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 8.61,
+   "discountPct": 24,
+   "publishedAt": "2027-01-02T10:17:29.954Z",
+   "checkedAt": "2027-01-02T10:17:29.954Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-02",
+   "image": "img/B07HNYKGMG.jpg"
+  },
   {
    "asin": "B07HYWRVN3",
    "title": "Case Logic Reflect 14\" Laptop Sleeve - Dark Blue",
@@ -1825,10 +1843,10 @@
    "url": "https://www.amazon.it/dp/B0H49GX54W?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 92,
+   "saving": 91,
    "discountPct": 28,
    "publishedAt": "2026-12-26T18:04:04.642Z",
-   "checkedAt": "2027-01-01T20:19:32.175Z",
+   "checkedAt": "2027-01-02T10:16:33.474Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1918,7 +1936,7 @@
    "saving": 4.07,
    "discountPct": 10,
    "publishedAt": "2026-12-24T18:34:18.273Z",
-   "checkedAt": "2027-01-01T20:18:29.034Z",
+   "checkedAt": "2027-01-02T10:15:28.284Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
