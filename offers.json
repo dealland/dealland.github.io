@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T00:24:42+00:00",
+ "generatedAt": "2027-01-02T00:53:59+00:00",
  "offers": [
+  {
+   "asin": "B0H7SNM3CH",
+   "title": "MSI MAG 346CQDF E20 Monitor Gaming Curvo 34\" UWQHD (3440x1440) 1500R",
+   "url": "https://www.amazon.it/dp/B0H7SNM3CH?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 94,
+   "discountPct": 24,
+   "publishedAt": "2027-01-02T00:53:18.237Z",
+   "checkedAt": "2027-01-02T00:53:18.237Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0H7SNM3CH.jpg"
+  },
   {
    "asin": "B08X19VZN8",
    "title": "TP-Link RE330 Ripetitore Wi-Fi AC1200Mbps, Dual-Band, 2 Antenne Interne",
