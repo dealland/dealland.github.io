@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T07:22:55+00:00",
+ "generatedAt": "2027-01-02T08:08:47+00:00",
  "offers": [
+  {
+   "asin": "B0DCW9C85P",
+   "title": "SanDisk 64GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
+   "url": "https://www.amazon.it/dp/B0DCW9C85P?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 9.53,
+   "discountPct": 31,
+   "publishedAt": "2027-01-02T08:05:58.043Z",
+   "checkedAt": "2027-01-02T08:05:58.043Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0DCW9C85P.jpg"
+  },
   {
    "asin": "B0G6BMWHYN",
    "title": "Tapo C545D 3MP+3MP Telecamera WiFi Esterno Doppio Obiettivo 360° PTZ",
