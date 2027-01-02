@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:57:47+00:00",
+ "generatedAt": "2027-01-02T07:18:46+00:00",
  "offers": [
   {
    "asin": "B0G6BMWHYN",
@@ -676,7 +676,7 @@
    "saving": 4.12,
    "discountPct": 16,
    "publishedAt": "2026-12-31T11:22:54.807Z",
-   "checkedAt": "2027-01-01T17:17:34.945Z",
+   "checkedAt": "2027-01-02T07:18:17.760Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1015,10 +1015,10 @@
    "url": "https://www.amazon.it/dp/B0H6XZLZBH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 122,
+   "saving": 121,
    "discountPct": 13,
    "publishedAt": "2026-12-30T10:03:05.287Z",
-   "checkedAt": "2027-01-01T17:15:47.278Z",
+   "checkedAt": "2027-01-02T07:17:19.577Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1159,10 +1159,10 @@
    "url": "https://www.amazon.it/dp/B0FT1WW7HV?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 38,
-   "discountPct": 15,
+   "saving": 37,
+   "discountPct": 14,
    "publishedAt": "2026-12-29T14:40:11.512Z",
-   "checkedAt": "2027-01-01T16:20:38.554Z",
+   "checkedAt": "2027-01-02T07:15:29.880Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1263,14 +1263,14 @@
   },
   {
    "asin": "B0G4DV3618",
-   "title": "Thermalright Magic Qube 360 ARGB White - Refrigeratore liquido per CPU, 360 Aio, tre ventole TL-M12QW PWM, testa di raffreddamento con display digitale, per AM4/AM5, Intel LGA1851/1700/1150/1151/1200",
+   "title": "Thermalright Magic Qube 360 ARGB White Dissipatore a liquido per CPU 360 AIO, Dissipatore CPU con tre ventole TL-M12QW PWM, Testata di raffreddamento con display digitale per AM4/AM5 Intel LGA1851",
    "url": "https://www.amazon.it/dp/B0G4DV3618?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "min30",
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-29T10:23:15.143Z",
-   "checkedAt": "2027-01-01T16:21:38.820Z",
+   "checkedAt": "2027-01-02T07:16:32.465Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
