@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:20:35+00:00",
+ "generatedAt": "2027-01-02T00:24:42+00:00",
  "offers": [
   {
    "asin": "B08X19VZN8",
@@ -144,24 +144,6 @@
    "photo": "stock",
    "photoDay": "2027-01-01",
    "image": "img/B0G8LX3JFM.jpg"
-  },
-  {
-   "asin": "B0DKTL79J5",
-   "title": "Lenovo Legion Y34wz-30 Monitor Gaming Curvo 34\" WQHD (3440x1440), VA, 1ms, 165Hz (Overclock 180Hz), Altoparlanti, Regolabile, AMD FreeSync Premium Pro, HDMI 2.1 + DP + USB-C",
-   "url": "https://www.amazon.it/dp/B0DKTL79J5?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "min30",
-   "saving": 65,
-   "discountPct": 16,
-   "publishedAt": "2027-01-01T11:05:46.031Z",
-   "checkedAt": "2027-01-01T11:05:46.031Z",
-   "categoryPath": [
-    "Informatica",
-    "Monitor"
-   ],
-   "photo": "stock",
-   "photoDay": "2027-01-01",
-   "image": "img/B0DKTL79J5.jpg"
   },
   {
    "asin": "B0DY1P7DMT",
@@ -1429,10 +1411,10 @@
    "url": "https://www.amazon.it/dp/B0FJGC5MYD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 16,
-   "discountPct": 14,
+   "saving": 15,
+   "discountPct": 13,
    "publishedAt": "2026-12-28T15:00:35.506Z",
-   "checkedAt": "2027-01-01T10:21:33.760Z",
+   "checkedAt": "2027-01-02T00:21:06.403Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
