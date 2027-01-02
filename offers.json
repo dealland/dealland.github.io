@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:35:56+00:00",
+ "generatedAt": "2027-01-02T14:17:53+00:00",
  "offers": [
   {
    "asin": "B01FNRWJNK",
@@ -1682,9 +1682,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 21,
-   "discountPct": 12,
+   "discountPct": 11,
    "publishedAt": "2026-12-28T13:21:06.222Z",
-   "checkedAt": "2027-01-01T22:19:44.602Z",
+   "checkedAt": "2027-01-02T14:16:45.967Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -2026,7 +2026,7 @@
    "saving": 255,
    "discountPct": 16,
    "publishedAt": "2026-12-24T12:06:57.811Z",
-   "checkedAt": "2027-01-01T22:18:53.040Z",
+   "checkedAt": "2027-01-02T14:15:50.896Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2250,24 +2250,6 @@
    "photo": "stock",
    "photoDay": "2026-12-22",
    "image": "img/B0GQZQ9NZ4.jpg"
-  },
-  {
-   "asin": "B0FS1RLBRR",
-   "title": "YUNZII B87 TKL Tastiera Meccanica Wireless (Matcha Cuore, Milk V2)",
-   "url": "https://www.amazon.it/dp/B0FS1RLBRR?tag=dealland02-21",
-   "category": "Videogiochi",
-   "referenceSource": "min30",
-   "saving": 13,
-   "discountPct": 20,
-   "publishedAt": "2026-12-21T14:48:01.017Z",
-   "checkedAt": "2027-01-01T22:20:33.270Z",
-   "categoryPath": [
-    "Videogiochi",
-    "PC"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-21",
-   "image": "img/B0FS1RLBRR.jpg"
   },
   {
    "asin": "B0FHQKC7Q9",
