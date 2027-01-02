@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T20:33:24+00:00",
+ "generatedAt": "2027-01-02T20:37:33+00:00",
  "offers": [
   {
    "asin": "B0G63TVCWV",
@@ -61,10 +61,10 @@
    "url": "https://www.amazon.it/dp/B0GWN631SQ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 395,
+   "saving": 394,
    "discountPct": 16,
    "publishedAt": "2027-01-02T17:21:54.550Z",
-   "checkedAt": "2027-01-02T17:21:54.550Z",
+   "checkedAt": "2027-01-02T20:34:13.387Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -352,7 +352,7 @@
    "saving": 11,
    "discountPct": 25,
    "publishedAt": "2027-01-02T08:58:48.109Z",
-   "checkedAt": "2027-01-02T08:58:48.109Z",
+   "checkedAt": "2027-01-02T20:37:29.575Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -386,9 +386,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 26,
+   "discountPct": 25,
    "publishedAt": "2027-01-02T08:56:48.735Z",
-   "checkedAt": "2027-01-02T08:56:48.735Z",
+   "checkedAt": "2027-01-02T20:35:56.851Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -421,10 +421,10 @@
    "url": "https://www.amazon.it/dp/B0DCW9C85P?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 9.53,
+   "saving": 9.52,
    "discountPct": 31,
    "publishedAt": "2027-01-02T08:05:58.043Z",
-   "checkedAt": "2027-01-02T08:05:58.043Z",
+   "checkedAt": "2027-01-02T20:35:10.096Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -457,10 +457,10 @@
    "url": "https://www.amazon.it/dp/B0CMXKV1V4?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 8.13,
-   "discountPct": 29,
+   "saving": 7.84,
+   "discountPct": 28,
    "publishedAt": "2027-01-02T06:37:58.490Z",
-   "checkedAt": "2027-01-02T06:37:58.490Z",
+   "checkedAt": "2027-01-02T20:36:43.123Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
