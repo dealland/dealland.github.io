@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:16:16+00:00",
+ "generatedAt": "2027-01-02T00:20:35+00:00",
  "offers": [
   {
    "asin": "B08X19VZN8",
@@ -781,10 +781,10 @@
    "url": "https://www.amazon.it/dp/B0HGGNNR39?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.86,
+   "saving": 4.83,
    "discountPct": 11,
    "publishedAt": "2026-12-31T07:16:30.803Z",
-   "checkedAt": "2027-01-01T10:18:57.043Z",
+   "checkedAt": "2027-01-02T00:18:29.822Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -828,24 +828,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-30",
    "image": "img/B0HHDFWBB2.jpg"
-  },
-  {
-   "asin": "B0FSHDBMG7",
-   "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Blu",
-   "url": "https://www.amazon.it/dp/B0FSHDBMG7?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 9.08,
-   "discountPct": 15,
-   "publishedAt": "2026-12-30T17:23:06.840Z",
-   "checkedAt": "2027-01-01T10:19:51.785Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-30",
-   "image": "img/B0FSHDBMG7.jpg"
   },
   {
    "asin": "B09BZBR45Y",
@@ -1681,10 +1663,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.33,
+   "saving": 5.26,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2027-01-01T10:20:39.979Z",
+   "checkedAt": "2027-01-02T00:20:05.006Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1810,7 +1792,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2027-01-01T10:18:05.306Z",
+   "checkedAt": "2027-01-02T00:17:27.745Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2134,7 +2116,7 @@
    "saving": 19,
    "discountPct": 11,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2027-01-01T10:17:17.352Z",
+   "checkedAt": "2027-01-02T00:16:37.354Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
