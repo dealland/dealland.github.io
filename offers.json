@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T14:17:53+00:00",
+ "generatedAt": "2027-01-02T14:22:07+00:00",
  "offers": [
   {
    "asin": "B01FNRWJNK",
@@ -388,7 +388,7 @@
    "saving": 3,
    "discountPct": 10,
    "publishedAt": "2027-01-01T23:05:50.337Z",
-   "checkedAt": "2027-01-01T23:05:50.337Z",
+   "checkedAt": "2027-01-02T14:19:11.801Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1324,7 +1324,7 @@
    "saving": 12,
    "discountPct": 20,
    "publishedAt": "2026-12-29T16:23:32.855Z",
-   "checkedAt": "2027-01-01T23:17:25.543Z",
+   "checkedAt": "2027-01-02T14:21:01.131Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1522,7 +1522,7 @@
    "saving": 4.95,
    "discountPct": 16,
    "publishedAt": "2026-12-29T07:46:15.844Z",
-   "checkedAt": "2027-01-01T23:18:24.899Z",
+   "checkedAt": "2027-01-02T14:21:52.334Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -1540,7 +1540,7 @@
    "saving": 8.75,
    "discountPct": 25,
    "publishedAt": "2026-12-29T07:45:30.283Z",
-   "checkedAt": "2027-01-01T23:16:37.486Z",
+   "checkedAt": "2027-01-02T14:19:57.789Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1774,7 +1774,7 @@
    "saving": 18,
    "discountPct": 26,
    "publishedAt": "2026-12-28T03:21:42.818Z",
-   "checkedAt": "2027-01-01T22:21:24.987Z",
+   "checkedAt": "2027-01-02T14:18:18.856Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
