@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T12:24:38+00:00",
+ "generatedAt": "2027-01-02T12:29:09+00:00",
  "offers": [
+  {
+   "asin": "B0HGGNCKT3",
+   "title": "Fitbit Cint. magnetico Edge di Google - Nero ossidiana, anse nero opaco, L",
+   "url": "https://www.amazon.it/dp/B0HGGNCKT3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 13,
+   "discountPct": 19,
+   "publishedAt": "2027-01-02T12:28:50.327Z",
+   "checkedAt": "2027-01-02T12:28:50.327Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGNCKT3.jpg"
+  },
   {
    "asin": "B0G6KMGPL2",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio nebbia",
@@ -900,24 +918,6 @@
    "photo": "stock",
    "photoDay": "2026-12-31",
    "image": "img/B0FW3Y2H8K.jpg"
-  },
-  {
-   "asin": "B0HGGNCKT3",
-   "title": "Fitbit Cint. magnetico Edge di Google - Nero ossidiana, anse nero opaco, L",
-   "url": "https://www.amazon.it/dp/B0HGGNCKT3?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 6.83,
-   "discountPct": 10,
-   "publishedAt": "2026-12-31T10:52:48.838Z",
-   "checkedAt": "2027-01-02T06:15:28.787Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-31",
-   "image": "img/B0HGGNCKT3.jpg"
   },
   {
    "asin": "B0FKCJ6C5K",
