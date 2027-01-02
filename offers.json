@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T08:12:46+00:00",
+ "generatedAt": "2027-01-02T08:17:23+00:00",
  "offers": [
   {
    "asin": "B0DCW9C85P",
@@ -1460,24 +1460,6 @@
    "image": "img/B0H76B1STZ.jpg"
   },
   {
-   "asin": "B0GNB4X26W",
-   "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Lavanda",
-   "url": "https://www.amazon.it/dp/B0GNB4X26W?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 10,
-   "discountPct": 17,
-   "publishedAt": "2026-12-28T16:34:03.510Z",
-   "checkedAt": "2027-01-01T17:22:11.739Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cuffie, auricolari e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-28",
-   "image": "img/B0GNB4X26W.jpg"
-  },
-  {
    "asin": "B0FJGC5MYD",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Viola ametista",
    "url": "https://www.amazon.it/dp/B0FJGC5MYD?tag=dealland02-21",
@@ -2152,7 +2134,7 @@
    "saving": 38,
    "discountPct": 26,
    "publishedAt": "2026-12-21T08:19:23.585Z",
-   "checkedAt": "2027-01-01T18:16:39.255Z",
+   "checkedAt": "2027-01-02T08:16:22.761Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
