@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:15:46+00:00",
+ "generatedAt": "2027-01-02T06:20:12+00:00",
  "offers": [
   {
    "asin": "B0G63TVCWV",
@@ -82,7 +82,7 @@
    "saving": 11,
    "discountPct": 13,
    "publishedAt": "2027-01-01T15:28:46.158Z",
-   "checkedAt": "2027-01-01T15:28:46.158Z",
+   "checkedAt": "2027-01-02T06:16:26.317Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
@@ -640,7 +640,7 @@
    "saving": 8,
    "discountPct": 20,
    "publishedAt": "2026-12-31T11:13:02.719Z",
-   "checkedAt": "2027-01-01T16:16:09.763Z",
+   "checkedAt": "2027-01-02T06:18:20.892Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -655,10 +655,10 @@
    "url": "https://www.amazon.it/dp/B0HGGQKDX8?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 6.87,
+   "saving": 6.82,
    "discountPct": 10,
    "publishedAt": "2026-12-31T10:53:46.131Z",
-   "checkedAt": "2027-01-01T16:15:14.634Z",
+   "checkedAt": "2027-01-02T06:17:27.760Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1124,9 +1124,9 @@
    "category": "Elettronica",
    "referenceSource": "avg90",
    "saving": 82,
-   "discountPct": 20,
+   "discountPct": 19,
    "publishedAt": "2026-12-29T14:22:54.394Z",
-   "checkedAt": "2027-01-01T16:16:53.690Z",
+   "checkedAt": "2027-01-02T06:19:16.148Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
