@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T20:25:03+00:00",
+ "generatedAt": "2027-01-02T20:33:24+00:00",
  "offers": [
+  {
+   "asin": "B0G63TVCWV",
+   "title": "Victrola Tempo - Coppia di Altoparlanti Bluetooth da Libreria - Bianco",
+   "url": "https://www.amazon.it/dp/B0G63TVCWV?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 73,
+   "discountPct": 32,
+   "publishedAt": "2027-01-02T20:33:15.706Z",
+   "checkedAt": "2027-01-02T20:33:15.706Z",
+   "categoryPath": [
+    "Elettronica",
+    "Home Audio e Hi-Fi"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0G63TVCWV.jpg"
+  },
   {
    "asin": "B0DJ19HCR8",
    "title": "Cellularline Power Bank 20000 mAh con USB-C In/Out + 2 Porte USB-A - Ricarica Multipla e LED Indicatore - Nero",
@@ -61,10 +79,10 @@
    "url": "https://www.amazon.it/dp/B096MMR8DT?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 81,
+   "saving": 80,
    "discountPct": 30,
    "publishedAt": "2027-01-02T16:43:50.397Z",
-   "checkedAt": "2027-01-02T16:43:50.397Z",
+   "checkedAt": "2027-01-02T20:30:20.169Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -460,7 +478,7 @@
    "saving": 300,
    "discountPct": 18,
    "publishedAt": "2027-01-02T06:23:03.355Z",
-   "checkedAt": "2027-01-02T06:23:03.355Z",
+   "checkedAt": "2027-01-02T20:32:18.112Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -468,24 +486,6 @@
    "photo": "stock",
    "photoDay": "2027-01-02",
    "image": "img/B0HH96RPXJ.jpg"
-  },
-  {
-   "asin": "B0G63TVCWV",
-   "title": "Victrola Tempo - Coppia di Altoparlanti Bluetooth da Libreria - Bianco",
-   "url": "https://www.amazon.it/dp/B0G63TVCWV?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 56,
-   "discountPct": 24,
-   "publishedAt": "2027-01-02T06:09:57.887Z",
-   "checkedAt": "2027-01-02T06:09:57.887Z",
-   "categoryPath": [
-    "Elettronica",
-    "Home Audio e Hi-Fi"
-   ],
-   "photo": "stock",
-   "photoDay": "2027-01-02",
-   "image": "img/B0G63TVCWV.jpg"
   },
   {
    "asin": "B0H7SNM3CH",
@@ -496,7 +496,7 @@
    "saving": 94,
    "discountPct": 24,
    "publishedAt": "2027-01-02T00:53:18.237Z",
-   "checkedAt": "2027-01-02T16:15:50.718Z",
+   "checkedAt": "2027-01-02T20:31:20.012Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
