@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T20:21:03+00:00",
+ "generatedAt": "2027-01-02T20:25:03+00:00",
  "offers": [
   {
    "asin": "B0DJ19HCR8",
@@ -1393,10 +1393,10 @@
    "url": "https://www.amazon.it/dp/B0FPWDXZDD?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 6.48,
+   "saving": 6.43,
    "discountPct": 28,
    "publishedAt": "2026-12-29T20:13:13.062Z",
-   "checkedAt": "2027-01-02T05:21:58.334Z",
+   "checkedAt": "2027-01-02T20:21:46.443Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
