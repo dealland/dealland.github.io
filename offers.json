@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T12:16:22+00:00",
+ "generatedAt": "2027-01-02T12:20:23+00:00",
  "offers": [
   {
    "asin": "B0G6KMGPL2",
@@ -403,10 +403,10 @@
    "url": "https://www.amazon.it/dp/B0H5K4SFK4?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 135,
+   "saving": 133,
    "discountPct": 17,
    "publishedAt": "2027-01-01T12:40:15.836Z",
-   "checkedAt": "2027-01-01T20:38:16.139Z",
+   "checkedAt": "2027-01-02T12:18:22.499Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -532,7 +532,7 @@
    "saving": 18,
    "discountPct": 29,
    "publishedAt": "2027-01-01T08:49:47.176Z",
-   "checkedAt": "2027-01-01T20:37:23.824Z",
+   "checkedAt": "2027-01-02T12:17:19.195Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -650,24 +650,6 @@
    "image": "img/B0HPT4PGN6.jpg"
   },
   {
-   "asin": "B0H4H1TD7F",
-   "title": "REDMI Note 17 Pro 5G, Smartphone 8+512GB, Sky Blue, Batteria da 8340 mAh",
-   "url": "https://www.amazon.it/dp/B0H4H1TD7F?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 89,
-   "discountPct": 18,
-   "publishedAt": "2026-12-31T23:12:30.667Z",
-   "checkedAt": "2027-01-01T20:39:02.765Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2027-01-01",
-   "image": "img/B0H4H1TD7F.jpg"
-  },
-  {
    "asin": "B08LK8ZYJ1",
    "title": "Patriot Memory SSD Unità a Stato Solido SATA 3 2.5\" Interno 240GB BURST ELITE 6 Gbps",
    "url": "https://www.amazon.it/dp/B08LK8ZYJ1?tag=dealland02-21",
@@ -738,24 +720,6 @@
    "photo": "stock",
    "photoDay": "2026-12-31",
    "image": "img/B0DWWV5CY2.jpg"
-  },
-  {
-   "asin": "B0HDDRNQMT",
-   "title": "HP 305XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
-   "url": "https://www.amazon.it/dp/B0HDDRNQMT?tag=dealland02-21",
-   "category": "Informatica",
-   "referenceSource": "avg90",
-   "saving": 6.91,
-   "discountPct": 22,
-   "publishedAt": "2026-12-31T16:02:30.660Z",
-   "checkedAt": "2027-01-01T21:15:18.235Z",
-   "categoryPath": [
-    "Informatica",
-    "Stampanti e accessori"
-   ],
-   "photo": "icecat",
-   "photoDay": "2026-12-31",
-   "image": "img/B0HDDRNQMT.jpg"
   },
   {
    "asin": "B07TNQXQ6N",
