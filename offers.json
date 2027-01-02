@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T19:19:03+00:00",
+ "generatedAt": "2027-01-02T19:23:17+00:00",
  "offers": [
   {
    "asin": "B0DJ19HCR8",
@@ -1177,10 +1177,10 @@
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 214,
-   "discountPct": 27,
+   "saving": 212,
+   "discountPct": 26,
    "publishedAt": "2026-12-30T15:27:43.519Z",
-   "checkedAt": "2027-01-02T04:19:16.363Z",
+   "checkedAt": "2027-01-02T19:19:50.050Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -1249,10 +1249,10 @@
    "url": "https://www.amazon.it/dp/B0HFJ3D8CD?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 340,
-   "discountPct": 18,
+   "saving": 336,
+   "discountPct": 17,
    "publishedAt": "2026-12-30T14:43:04.296Z",
-   "checkedAt": "2027-01-02T04:20:18.766Z",
+   "checkedAt": "2027-01-02T19:20:41.363Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1267,10 +1267,10 @@
    "url": "https://www.amazon.it/dp/B0HFHZ21TT?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 316,
-   "discountPct": 17,
+   "saving": 312,
+   "discountPct": 16,
    "publishedAt": "2026-12-30T13:37:51.822Z",
-   "checkedAt": "2027-01-02T04:21:17.053Z",
+   "checkedAt": "2027-01-02T19:21:34.391Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2242,7 +2242,7 @@
    "saving": 5,
    "discountPct": 10,
    "publishedAt": "2026-12-23T08:59:59.646Z",
-   "checkedAt": "2027-01-02T04:18:22.361Z",
+   "checkedAt": "2027-01-02T19:19:04.032Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
