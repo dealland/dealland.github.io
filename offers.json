@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T06:20:12+00:00",
+ "generatedAt": "2027-01-02T06:24:25+00:00",
  "offers": [
+  {
+   "asin": "B0HH96RPXJ",
+   "title": "Lenovo LOQ 15AHP9 | Gaming Laptop | R7 | RTX 4050",
+   "url": "https://www.amazon.it/dp/B0HH96RPXJ?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "min30",
+   "saving": 300,
+   "discountPct": 18,
+   "publishedAt": "2027-01-02T06:23:03.355Z",
+   "checkedAt": "2027-01-02T06:23:03.355Z",
+   "categoryPath": [
+    "Informatica",
+    "Portatili"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0HH96RPXJ.jpg"
+  },
   {
    "asin": "B0G63TVCWV",
    "title": "Victrola Tempo - Coppia di Altoparlanti Bluetooth da Libreria - Bianco",
@@ -313,10 +331,10 @@
    "url": "https://www.amazon.it/dp/B0F24K6YDG?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 43,
-   "discountPct": 19,
+   "saving": 42,
+   "discountPct": 18,
    "publishedAt": "2027-01-01T00:50:36.758Z",
-   "checkedAt": "2027-01-01T16:19:45.717Z",
+   "checkedAt": "2027-01-02T06:22:09.931Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -331,10 +349,10 @@
    "url": "https://www.amazon.it/dp/B0GT1L936M?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 53,
+   "saving": 51,
    "discountPct": 17,
    "publishedAt": "2027-01-01T00:49:53.747Z",
-   "checkedAt": "2027-01-01T16:18:46.000Z",
+   "checkedAt": "2027-01-02T06:21:19.854Z",
    "categoryPath": [
     "Elettronica",
     "Home Audio e Hi-Fi"
@@ -1306,7 +1324,7 @@
    "saving": 48,
    "discountPct": 25,
    "publishedAt": "2026-12-29T06:54:37.329Z",
-   "checkedAt": "2027-01-01T16:17:45.871Z",
+   "checkedAt": "2027-01-02T06:20:16.991Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
