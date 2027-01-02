@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T05:17:18+00:00",
+ "generatedAt": "2027-01-02T05:21:26+00:00",
  "offers": [
   {
    "asin": "B0H7SNM3CH",
@@ -794,24 +794,6 @@
    "image": "img/B0HGGR3MWZ.jpg"
   },
   {
-   "asin": "B0HHDFWBB2",
-   "title": "FINX Tag Localizzatore Bluetooth per iOS e Android, Nero, 4 Pezzi",
-   "url": "https://www.amazon.it/dp/B0HHDFWBB2?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "min30",
-   "saving": 13,
-   "discountPct": 33,
-   "publishedAt": "2026-12-30T19:24:49.883Z",
-   "checkedAt": "2027-01-01T15:16:04.293Z",
-   "categoryPath": [
-    "Elettronica",
-    "GPS, Trova oggetti e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-30",
-   "image": "img/B0HHDFWBB2.jpg"
-  },
-  {
    "asin": "B09BZBR45Y",
    "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
@@ -979,10 +961,10 @@
    "url": "https://www.amazon.it/dp/B084S4JF2G?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 4.35,
+   "saving": 4.34,
    "discountPct": 19,
    "publishedAt": "2026-12-30T08:53:35.006Z",
-   "checkedAt": "2027-01-01T15:18:59.957Z",
+   "checkedAt": "2027-01-02T05:20:07.248Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -1018,7 +1000,7 @@
    "saving": 16,
    "discountPct": 39,
    "publishedAt": "2026-12-30T07:39:00.165Z",
-   "checkedAt": "2027-01-01T15:15:14.718Z",
+   "checkedAt": "2027-01-02T05:17:36.346Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -1051,10 +1033,10 @@
    "url": "https://www.amazon.it/dp/B0GVK9DCZJ?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 59,
+   "saving": 58,
    "discountPct": 25,
    "publishedAt": "2026-12-29T20:02:12.874Z",
-   "checkedAt": "2027-01-01T15:20:01.393Z",
+   "checkedAt": "2027-01-02T05:21:08.359Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1702,7 +1684,7 @@
    "saving": 50,
    "discountPct": 29,
    "publishedAt": "2026-12-26T13:24:07.225Z",
-   "checkedAt": "2027-01-01T15:17:00.325Z",
+   "checkedAt": "2027-01-02T05:19:19.606Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
