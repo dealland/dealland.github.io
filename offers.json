@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T16:07:04+00:00",
+ "generatedAt": "2027-01-02T16:19:28+00:00",
  "offers": [
   {
    "asin": "B0H8MPWJX6",
@@ -424,7 +424,7 @@
    "saving": 94,
    "discountPct": 24,
    "publishedAt": "2027-01-02T00:53:18.237Z",
-   "checkedAt": "2027-01-02T00:53:18.237Z",
+   "checkedAt": "2027-01-02T16:15:50.718Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -1645,10 +1645,10 @@
    "url": "https://www.amazon.it/dp/B0HHHVFYKH?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 98,
+   "saving": 97,
    "discountPct": 13,
    "publishedAt": "2026-12-29T00:59:53.387Z",
-   "checkedAt": "2027-01-02T01:09:48.126Z",
+   "checkedAt": "2027-01-02T16:16:47.335Z",
    "categoryPath": [
     "Informatica",
     "Tablet PC"
@@ -1846,7 +1846,7 @@
    "saving": 14,
    "discountPct": 12,
    "publishedAt": "2026-12-27T13:24:08.537Z",
-   "checkedAt": "2027-01-02T01:16:10.360Z",
+   "checkedAt": "2027-01-02T16:18:44.620Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -2188,7 +2188,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2027-01-02T01:15:18.045Z",
+   "checkedAt": "2027-01-02T16:17:46.061Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
