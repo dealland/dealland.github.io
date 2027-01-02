@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T02:17:46+00:00",
+ "generatedAt": "2027-01-02T02:21:56+00:00",
  "offers": [
   {
    "asin": "B0H7SNM3CH",
@@ -424,7 +424,7 @@
    "saving": 11,
    "discountPct": 20,
    "publishedAt": "2026-12-31T16:35:00.843Z",
-   "checkedAt": "2027-01-01T12:18:05.657Z",
+   "checkedAt": "2027-01-02T02:20:41.063Z",
    "categoryPath": [
     "Videogiochi",
     "Sistemi legacy"
@@ -506,24 +506,6 @@
    "image": "img/B0HHRCVCB2.jpg"
   },
   {
-   "asin": "B0HC76L4BQ",
-   "title": "HUAWEI WATCH GT 7 46mm Smart Watch, Fino a 21 Giorni di Autonomia, Giallo",
-   "url": "https://www.amazon.it/dp/B0HC76L4BQ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 44,
-   "discountPct": 16,
-   "publishedAt": "2026-12-31T13:56:19.344Z",
-   "checkedAt": "2027-01-01T12:15:15.450Z",
-   "categoryPath": [
-    "Elettronica",
-    "Tecnologia indossabile"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-31",
-   "image": "img/B0HC76L4BQ.jpg"
-  },
-  {
    "asin": "B0D8T5W7T4",
    "title": "Manette sans fil à piles PowerA Mario Joy pour Nintendo Switch",
    "url": "https://www.amazon.it/dp/B0D8T5W7T4?tag=dealland02-21",
@@ -532,7 +514,7 @@
    "saving": 12,
    "discountPct": 22,
    "publishedAt": "2026-12-31T13:33:00.462Z",
-   "checkedAt": "2027-01-01T12:16:16.739Z",
+   "checkedAt": "2027-01-02T02:18:54.324Z",
    "categoryPath": [
     "Videogiochi",
     "Nintendo Switch"
@@ -692,9 +674,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 11,
-   "discountPct": 20,
+   "discountPct": 21,
    "publishedAt": "2026-12-31T10:02:23.914Z",
-   "checkedAt": "2027-01-01T12:17:21.629Z",
+   "checkedAt": "2027-01-02T02:19:52.917Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -1252,7 +1234,7 @@
    "saving": 3,
    "discountPct": 13,
    "publishedAt": "2026-12-29T09:24:22.657Z",
-   "checkedAt": "2027-01-01T12:19:04.171Z",
+   "checkedAt": "2027-01-02T02:21:43.379Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
