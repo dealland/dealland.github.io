@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T18:17:12+00:00",
+ "generatedAt": "2027-01-02T18:21:22+00:00",
  "offers": [
   {
    "asin": "B0DJ19HCR8",
@@ -1864,7 +1864,7 @@
    "saving": 5,
    "discountPct": 11,
    "publishedAt": "2026-12-28T08:08:37.460Z",
-   "checkedAt": "2027-01-02T03:19:14.746Z",
+   "checkedAt": "2027-01-02T18:20:23.662Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2170,7 +2170,7 @@
    "saving": 100,
    "discountPct": 33,
    "publishedAt": "2026-12-23T16:50:59.234Z",
-   "checkedAt": "2027-01-02T03:17:24.079Z",
+   "checkedAt": "2027-01-02T18:18:21.997Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
@@ -2350,7 +2350,7 @@
    "saving": 169,
    "discountPct": 19,
    "publishedAt": "2026-12-22T13:03:26.390Z",
-   "checkedAt": "2027-01-02T03:18:20.886Z",
+   "checkedAt": "2027-01-02T18:19:23.044Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2412,24 +2412,6 @@
    "photo": "icecat",
    "photoDay": "2026-12-18",
    "image": "img/B0DB9Y81C1.jpg"
-  },
-  {
-   "asin": "B0GH5QMCJG",
-   "title": "UGREEN Nexode Air 65W Caricatore USB C Ricarica Rapida 2 Porte AVS",
-   "url": "https://www.amazon.it/dp/B0GH5QMCJG?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 3.36,
-   "discountPct": 10,
-   "publishedAt": "2026-12-17T19:25:37.479Z",
-   "checkedAt": "2027-01-02T03:16:38.817Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "stock",
-   "photoDay": "2026-12-17",
-   "image": "img/B0GH5QMCJG.jpg"
   }
  ]
 }
