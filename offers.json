@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T17:26:55+00:00",
+ "generatedAt": "2027-01-02T18:00:14+00:00",
  "offers": [
+  {
+   "asin": "B0HGGMDML3",
+   "title": "Fitbit Cinturino sportivo Edge di Google - Verde oliva, S",
+   "url": "https://www.amazon.it/dp/B0HGGMDML3?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 25,
+   "publishedAt": "2027-01-02T18:00:11.502Z",
+   "checkedAt": "2027-01-02T18:00:11.502Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-02",
+   "image": "img/B0HGGMDML3.jpg"
+  },
   {
    "asin": "B0GWN631SQ",
    "title": "LG QNED evo AI MiniLED 85 Pollici, QNED93B 2026 Smart TV 4K - 85QNED93B6A",
