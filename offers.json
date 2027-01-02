@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:20:26+00:00",
+ "generatedAt": "2027-01-02T03:24:45+00:00",
  "offers": [
   {
    "asin": "B0H7SNM3CH",
@@ -529,10 +529,10 @@
    "url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 4.6,
+   "saving": 4.54,
    "discountPct": 10,
    "publishedAt": "2026-12-31T13:14:18.979Z",
-   "checkedAt": "2027-01-01T13:55:42.001Z",
+   "checkedAt": "2027-01-02T03:22:11.970Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -1429,10 +1429,10 @@
    "url": "https://www.amazon.it/dp/B08B7Y3Q8J?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 107,
+   "saving": 106,
    "discountPct": 35,
    "publishedAt": "2026-12-28T13:42:33.943Z",
-   "checkedAt": "2027-01-01T13:54:45.310Z",
+   "checkedAt": "2027-01-02T03:21:16.005Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
