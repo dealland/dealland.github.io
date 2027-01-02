@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T18:25:23+00:00",
+ "generatedAt": "2027-01-02T19:19:03+00:00",
  "offers": [
   {
    "asin": "B0DJ19HCR8",
@@ -568,7 +568,7 @@
    "saving": 28,
    "discountPct": 22,
    "publishedAt": "2027-01-01T14:11:15.535Z",
-   "checkedAt": "2027-01-02T04:16:19.435Z",
+   "checkedAt": "2027-01-02T19:17:11.196Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -979,10 +979,10 @@
    "url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 4.54,
+   "saving": 4.47,
    "discountPct": 10,
    "publishedAt": "2026-12-31T13:14:18.979Z",
-   "checkedAt": "2027-01-02T03:22:11.970Z",
+   "checkedAt": "2027-01-02T19:15:21.926Z",
    "categoryPath": [
     "Informatica",
     "Stampanti e accessori"
@@ -1519,10 +1519,10 @@
    "url": "https://www.amazon.it/dp/B0H264DD2N?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 417,
+   "saving": 410,
    "discountPct": 35,
    "publishedAt": "2026-12-29T12:13:10.666Z",
-   "checkedAt": "2027-01-02T04:17:21.836Z",
+   "checkedAt": "2027-01-02T19:18:13.034Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -2332,7 +2332,7 @@
    "saving": 4.11,
    "discountPct": 11,
    "publishedAt": "2026-12-22T14:33:56.555Z",
-   "checkedAt": "2027-01-02T04:15:27.899Z",
+   "checkedAt": "2027-01-02T19:16:16.726Z",
    "categoryPath": [
     "Videogiochi",
     "Xbox Series X e S"
