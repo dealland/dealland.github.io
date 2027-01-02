@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T09:23:24+00:00",
+ "generatedAt": "2027-01-02T09:39:48+00:00",
  "offers": [
+  {
+   "asin": "B07HYWRVN3",
+   "title": "Case Logic Reflect 14\" Laptop Sleeve - Dark Blue",
+   "url": "https://www.amazon.it/dp/B07HYWRVN3?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 6.4,
+   "discountPct": 17,
+   "publishedAt": "2027-01-02T09:38:57.788Z",
+   "checkedAt": "2027-01-02T09:38:57.788Z",
+   "categoryPath": [
+    "Informatica",
+    "Accessori"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-02",
+   "image": "img/B07HYWRVN3.jpg"
+  },
   {
    "asin": "B095CLQ1PT",
    "title": "Tapo C210 2K 3MP Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
