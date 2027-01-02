@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T16:23:43+00:00",
+ "generatedAt": "2027-01-02T16:45:00+00:00",
  "offers": [
+  {
+   "asin": "B096MMR8DT",
+   "title": "Nilox Monitor Gaming 32\" 32Crvd IPS 2K Curvo Hdmi",
+   "url": "https://www.amazon.it/dp/B096MMR8DT?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 81,
+   "discountPct": 30,
+   "publishedAt": "2027-01-02T16:43:50.397Z",
+   "checkedAt": "2027-01-02T16:43:50.397Z",
+   "categoryPath": [
+    "Informatica",
+    "Monitor"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-02",
+   "image": "img/B096MMR8DT.jpg"
+  },
   {
    "asin": "B0H8MPWJX6",
    "title": "Occhiali con Telecamera 8MP, Smart Glasses Ai con Chiamate Bluetooth & WIFI, Occhiali Intelligenti con Traduzione AI in Tempo Reale/Riconoscimento di Oggetti, Lenti Fotocromatiche + Lenti Blu",
