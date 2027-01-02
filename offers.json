@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T17:22:24+00:00",
+ "generatedAt": "2027-01-02T17:26:55+00:00",
  "offers": [
   {
    "asin": "B0GWN631SQ",
@@ -853,10 +853,10 @@
    "url": "https://www.amazon.it/dp/B0DWWV5CY2?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 11,
+   "saving": 10,
    "discountPct": 20,
    "publishedAt": "2026-12-31T16:35:00.843Z",
-   "checkedAt": "2027-01-02T02:20:41.063Z",
+   "checkedAt": "2027-01-02T17:22:46.227Z",
    "categoryPath": [
     "Videogiochi",
     "Sistemi legacy"
