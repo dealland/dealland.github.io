@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T10:17:47+00:00",
+ "generatedAt": "2027-01-02T10:21:55+00:00",
  "offers": [
   {
    "asin": "B07HNYKGMG",
@@ -514,7 +514,7 @@
    "saving": 70,
    "discountPct": 32,
    "publishedAt": "2027-01-01T06:49:15.828Z",
-   "checkedAt": "2027-01-01T20:31:38.883Z",
+   "checkedAt": "2027-01-02T10:21:04.552Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
@@ -586,7 +586,7 @@
    "saving": 70,
    "discountPct": 35,
    "publishedAt": "2026-12-31T23:33:33.368Z",
-   "checkedAt": "2027-01-01T20:30:51.067Z",
+   "checkedAt": "2027-01-02T10:20:16.621Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1681,10 +1681,10 @@
    "url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 188,
+   "saving": 187,
    "discountPct": 29,
    "publishedAt": "2026-12-28T08:55:51.441Z",
-   "checkedAt": "2027-01-01T20:22:10.238Z",
+   "checkedAt": "2027-01-02T10:19:23.387Z",
    "categoryPath": [
     "Elettronica",
     "Home Cinema, TV e video"
@@ -1774,7 +1774,7 @@
    "saving": 22,
    "discountPct": 10,
    "publishedAt": "2026-12-27T10:25:06.279Z",
-   "checkedAt": "2027-01-01T20:20:32.067Z",
+   "checkedAt": "2027-01-02T10:18:23.339Z",
    "categoryPath": [
     "Elettronica",
     "Audio e video portatile"
