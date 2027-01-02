@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T04:23:17+00:00",
+ "generatedAt": "2027-01-02T05:17:18+00:00",
  "offers": [
   {
    "asin": "B0H7SNM3CH",
@@ -874,7 +874,7 @@
    "saving": 26,
    "discountPct": 14,
    "publishedAt": "2026-12-30T14:43:54.109Z",
-   "checkedAt": "2027-01-01T14:49:45.127Z",
+   "checkedAt": "2027-01-02T05:16:33.135Z",
    "categoryPath": [
     "Informatica",
     "Componenti e pezzi di ricambio"
@@ -998,9 +998,9 @@
    "category": "Informatica",
    "referenceSource": "avg90",
    "saving": 13,
-   "discountPct": 21,
+   "discountPct": 20,
    "publishedAt": "2026-12-30T08:27:04.347Z",
-   "checkedAt": "2027-01-01T14:22:09.568Z",
+   "checkedAt": "2027-01-02T05:15:28.133Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
