@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T20:41:43+00:00",
+ "generatedAt": "2027-01-02T20:45:49+00:00",
  "offers": [
+  {
+   "asin": "B0GT4W1WCZ",
+   "title": "ECHOES OF AINCRAD (SWORD ART ONLINE) PS5",
+   "url": "https://www.amazon.it/dp/B0GT4W1WCZ?tag=dealland02-21",
+   "category": "Videogiochi",
+   "referenceSource": "min30",
+   "saving": 9.79,
+   "discountPct": 18,
+   "publishedAt": "2027-01-02T20:42:00.236Z",
+   "checkedAt": "2027-01-02T20:42:00.236Z",
+   "categoryPath": [
+    "Videogiochi",
+    "PlayStation 5"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-02",
+   "image": "img/B0GT4W1WCZ.jpg"
+  },
   {
    "asin": "B0G63TVCWV",
    "title": "Victrola Tempo - Coppia di Altoparlanti Bluetooth da Libreria - Bianco",
