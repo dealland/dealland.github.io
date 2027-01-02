@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:43:14+00:00",
+ "generatedAt": "2027-01-02T11:55:51+00:00",
  "offers": [
   {
    "asin": "B0G6KMGPL2",
@@ -892,7 +892,7 @@
    "saving": 11,
    "discountPct": 10,
    "publishedAt": "2026-12-31T11:52:31.331Z",
-   "checkedAt": "2027-01-02T07:19:22.274Z",
+   "checkedAt": "2027-01-02T11:55:22.487Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
