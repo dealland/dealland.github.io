@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T09:02:39+00:00",
+ "generatedAt": "2027-01-02T09:11:02+00:00",
  "offers": [
+  {
+   "asin": "B095CLQ1PT",
+   "title": "Tapo C210 2K 3MP Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
+   "url": "https://www.amazon.it/dp/B095CLQ1PT?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "min30",
+   "saving": 3,
+   "discountPct": 12,
+   "publishedAt": "2027-01-02T09:09:40.784Z",
+   "checkedAt": "2027-01-02T09:09:40.784Z",
+   "categoryPath": [
+    "Elettronica",
+    "Foto e videocamere"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-02",
+   "image": "img/B095CLQ1PT.jpg"
+  },
   {
    "asin": "B0HGGR3MWZ",
    "title": "Fitbit Cint. magnetico Edge di Google - Grigio, anse argento satinato, L",
