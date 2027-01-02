@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T10:26:22+00:00",
+ "generatedAt": "2027-01-02T11:12:25+00:00",
  "offers": [
+  {
+   "asin": "B0H8D1VDKY",
+   "title": "Bose QuietComfort Ultra (2ª Gen) cuffie wireless over-ear con Bluetooth, audio spaziale, cancellazione del rumore, microfono, durata della batteria fino a 30 ore, cioccolato ciliegia",
+   "url": "https://www.amazon.it/dp/B0H8D1VDKY?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 63,
+   "discountPct": 14,
+   "publishedAt": "2027-01-02T11:11:29.851Z",
+   "checkedAt": "2027-01-02T11:11:29.851Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0H8D1VDKY.jpg"
+  },
   {
    "asin": "B07HNYKGMG",
    "title": "1aTTack.de Cavo patch di rete Cat 7 2 m blu, 10 pezzi – LAN RJ45 10 Gbit/s",
