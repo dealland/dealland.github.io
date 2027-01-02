@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T15:16:23+00:00",
+ "generatedAt": "2027-01-02T15:20:48+00:00",
  "offers": [
   {
    "asin": "B01FNRWJNK",
@@ -568,7 +568,7 @@
    "saving": 110,
    "discountPct": 15,
    "publishedAt": "2027-01-01T09:24:13.079Z",
-   "checkedAt": "2027-01-01T23:22:25.293Z",
+   "checkedAt": "2027-01-02T15:17:27.726Z",
    "categoryPath": [
     "Informatica",
     "Portatili"
@@ -709,10 +709,10 @@
    "url": "https://www.amazon.it/dp/B08LK8ZYJ1?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.05,
+   "saving": 5.01,
    "discountPct": 13,
    "publishedAt": "2026-12-31T19:58:30.325Z",
-   "checkedAt": "2027-01-02T00:15:48.833Z",
+   "checkedAt": "2027-01-02T15:18:15.052Z",
    "categoryPath": [
     "Informatica",
     "Dispositivi archiviazione dati"
@@ -2260,7 +2260,7 @@
    "saving": 27,
    "discountPct": 22,
    "publishedAt": "2026-12-21T10:35:33.470Z",
-   "checkedAt": "2027-01-01T23:21:20.976Z",
+   "checkedAt": "2027-01-02T15:16:41.869Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
@@ -2293,10 +2293,10 @@
    "url": "https://www.amazon.it/dp/B0DB9Y81C1?tag=dealland02-21",
    "category": "Videogiochi",
    "referenceSource": "avg90",
-   "saving": 19,
+   "saving": 18,
    "discountPct": 11,
    "publishedAt": "2026-12-18T13:46:50.445Z",
-   "checkedAt": "2027-01-02T00:16:37.354Z",
+   "checkedAt": "2027-01-02T15:19:05.437Z",
    "categoryPath": [
     "Videogiochi",
     "PC"
