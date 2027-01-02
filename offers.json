@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:55:51+00:00",
+ "generatedAt": "2027-01-02T12:16:22+00:00",
  "offers": [
   {
    "asin": "B0G6KMGPL2",
@@ -439,10 +439,10 @@
    "url": "https://www.amazon.it/dp/B0H1C4XT2Y?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 74,
+   "saving": 73,
    "discountPct": 20,
    "publishedAt": "2027-01-01T12:28:45.907Z",
-   "checkedAt": "2027-01-01T20:36:28.896Z",
+   "checkedAt": "2027-01-02T12:16:17.752Z",
    "categoryPath": [
     "Elettronica",
     "Foto e videocamere"
@@ -475,10 +475,10 @@
    "url": "https://www.amazon.it/dp/B0DY1P7DMT?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 36,
+   "saving": 35,
    "discountPct": 24,
    "publishedAt": "2027-01-01T10:54:46.073Z",
-   "checkedAt": "2027-01-01T20:35:31.890Z",
+   "checkedAt": "2027-01-02T12:15:21.539Z",
    "categoryPath": [
     "Informatica",
     "Monitor"
