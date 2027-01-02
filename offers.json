@@ -1,6 +1,60 @@
 {
- "generatedAt": "2027-01-02T08:58:28+00:00",
+ "generatedAt": "2027-01-02T09:02:39+00:00",
  "offers": [
+  {
+   "asin": "B0HGGR3MWZ",
+   "title": "Fitbit Cint. magnetico Edge di Google - Grigio, anse argento satinato, L",
+   "url": "https://www.amazon.it/dp/B0HGGR3MWZ?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 13,
+   "discountPct": 19,
+   "publishedAt": "2027-01-02T09:00:49.122Z",
+   "checkedAt": "2027-01-02T09:00:49.122Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGR3MWZ.jpg"
+  },
+  {
+   "asin": "B0HGGQKDX8",
+   "title": "Fitbit Cinturino magnetico Edge di Google - Mogano, argento satinato, L",
+   "url": "https://www.amazon.it/dp/B0HGGQKDX8?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 13,
+   "discountPct": 19,
+   "publishedAt": "2027-01-02T08:59:47.953Z",
+   "checkedAt": "2027-01-02T08:59:47.953Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGQKDX8.jpg"
+  },
+  {
+   "asin": "B0HGH2TP8P",
+   "title": "Fitbit Cinturino sportivo Edge di Google - Grigio nebbia, L",
+   "url": "https://www.amazon.it/dp/B0HGH2TP8P?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 11,
+   "discountPct": 25,
+   "publishedAt": "2027-01-02T08:58:48.109Z",
+   "checkedAt": "2027-01-02T08:58:48.109Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-02",
+   "image": "img/B0HGH2TP8P.jpg"
+  },
   {
    "asin": "B0HGGK1NWP",
    "title": "Fitbit Cinturino sportivo Edge di Google - Verde oliva, L",
@@ -776,24 +830,6 @@
    "image": "img/B0FW3Y2H8K.jpg"
   },
   {
-   "asin": "B0HGGQKDX8",
-   "title": "Fitbit Cinturino magnetico Edge di Google - Mogano, argento satinato, L",
-   "url": "https://www.amazon.it/dp/B0HGGQKDX8?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 6.82,
-   "discountPct": 10,
-   "publishedAt": "2026-12-31T10:53:46.131Z",
-   "checkedAt": "2027-01-02T06:17:27.760Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-31",
-   "image": "img/B0HGGQKDX8.jpg"
-  },
-  {
    "asin": "B0HGGNCKT3",
    "title": "Fitbit Cint. magnetico Edge di Google - Nero ossidiana, anse nero opaco, L",
    "url": "https://www.amazon.it/dp/B0HGGNCKT3?tag=dealland02-21",
@@ -918,24 +954,6 @@
    "photo": "drawing",
    "photoDay": "2026-12-31",
    "image": "img/B0HGGNNR39.jpg"
-  },
-  {
-   "asin": "B0HGGR3MWZ",
-   "title": "Fitbit Cint. magnetico Edge di Google - Grigio, anse argento satinato, L",
-   "url": "https://www.amazon.it/dp/B0HGGR3MWZ?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 6.84,
-   "discountPct": 10,
-   "publishedAt": "2026-12-31T01:44:59.346Z",
-   "checkedAt": "2027-01-01T20:15:41.058Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-31",
-   "image": "img/B0HGGR3MWZ.jpg"
   },
   {
    "asin": "B09BZBR45Y",
