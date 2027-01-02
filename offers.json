@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T11:39:04+00:00",
+ "generatedAt": "2027-01-02T11:43:14+00:00",
  "offers": [
+  {
+   "asin": "B0G6KMGPL2",
+   "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio nebbia",
+   "url": "https://www.amazon.it/dp/B0G6KMGPL2?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 20,
+   "discountPct": 17,
+   "publishedAt": "2027-01-02T11:40:13.918Z",
+   "checkedAt": "2027-01-02T11:40:13.918Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cuffie, auricolari e accessori"
+   ],
+   "photo": "stock",
+   "photoDay": "2027-01-02",
+   "image": "img/B0G6KMGPL2.jpg"
+  },
   {
    "asin": "B0FJGBDM28",
    "title": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore - Leggeri, comodi e sicuri - Resistenti all'acqua - Compatibili con Bluetooth - Grigio verde",
@@ -1630,7 +1648,7 @@
    "saving": 15,
    "discountPct": 13,
    "publishedAt": "2026-12-28T15:00:35.506Z",
-   "checkedAt": "2027-01-02T00:21:06.403Z",
+   "checkedAt": "2027-01-02T11:39:23.476Z",
    "categoryPath": [
     "Elettronica",
     "Cuffie, auricolari e accessori"
