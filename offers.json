@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T15:20:48+00:00",
+ "generatedAt": "2027-01-02T15:24:59+00:00",
  "offers": [
+  {
+   "asin": "B0HGGNNR39",
+   "title": "Fitbit Cinturino sportivo Edge di Google - Rosa opaco, L",
+   "url": "https://www.amazon.it/dp/B0HGGNNR39?tag=dealland02-21",
+   "category": "Elettronica",
+   "referenceSource": "avg90",
+   "saving": 8.79,
+   "discountPct": 20,
+   "publishedAt": "2027-01-02T15:21:56.408Z",
+   "checkedAt": "2027-01-02T15:21:56.408Z",
+   "categoryPath": [
+    "Elettronica",
+    "Cellulari e accessori"
+   ],
+   "photo": "drawing",
+   "photoDay": "2026-12-31",
+   "image": "img/B0HGGNNR39.jpg"
+  },
   {
    "asin": "B01FNRWJNK",
    "title": "HP Z3700 Mouse Wireless, Sensore Preciso, Tecnologia LED Blue, 1200 DPI, 3 Pulsanti, Rotella Scorrimento, Ricevitore USB Wireless 2.4 GHz Incluso, Design Pratico e Confortevole, Blu",
@@ -1046,24 +1064,6 @@
    "image": "img/B0FBWGY5SZ.jpg"
   },
   {
-   "asin": "B0HGGNNR39",
-   "title": "Fitbit Cinturino sportivo Edge di Google - Rosa opaco, L",
-   "url": "https://www.amazon.it/dp/B0HGGNNR39?tag=dealland02-21",
-   "category": "Elettronica",
-   "referenceSource": "avg90",
-   "saving": 4.83,
-   "discountPct": 11,
-   "publishedAt": "2026-12-31T07:16:30.803Z",
-   "checkedAt": "2027-01-02T00:18:29.822Z",
-   "categoryPath": [
-    "Elettronica",
-    "Cellulari e accessori"
-   ],
-   "photo": "drawing",
-   "photoDay": "2026-12-31",
-   "image": "img/B0HGGNNR39.jpg"
-  },
-  {
    "asin": "B09BZBR45Y",
    "title": "ASUS Vivobook S16 S5652MA#B09BZBR45Y |Notebook con display 16\" IPS 144Hz | Intel® Core™ 5 Processor 320 | RAM 8GB | 512GB SSD | WIN11 HOME| SILVER",
    "url": "https://www.amazon.it/dp/B09BZBR45Y?tag=dealland02-21",
@@ -1879,10 +1879,10 @@
    "url": "https://www.amazon.it/dp/B0D2BJTX1L?tag=dealland02-21",
    "category": "Informatica",
    "referenceSource": "avg90",
-   "saving": 5.26,
+   "saving": 5.18,
    "discountPct": 15,
    "publishedAt": "2026-12-27T10:06:11.690Z",
-   "checkedAt": "2027-01-02T00:20:05.006Z",
+   "checkedAt": "2027-01-02T15:22:51.168Z",
    "categoryPath": [
     "Informatica",
     "Accessori"
@@ -2008,7 +2008,7 @@
    "saving": 7.01,
    "discountPct": 30,
    "publishedAt": "2026-12-24T13:08:29.045Z",
-   "checkedAt": "2027-01-02T00:17:27.745Z",
+   "checkedAt": "2027-01-02T15:20:53.927Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
