@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:10:46+00:00",
+ "generatedAt": "2027-01-02T01:18:56+00:00",
  "offers": [
   {
    "asin": "B0H7SNM3CH",
@@ -727,10 +727,10 @@
    "url": "https://www.amazon.it/dp/B0GXLBFLQP?tag=dealland02-21",
    "category": "Elettronica",
    "referenceSource": "avg90",
-   "saving": 116,
+   "saving": 115,
    "discountPct": 31,
    "publishedAt": "2026-12-31T09:22:06.796Z",
-   "checkedAt": "2027-01-01T11:18:48.178Z",
+   "checkedAt": "2027-01-02T01:18:07.089Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1576,7 +1576,7 @@
    "saving": 30,
    "discountPct": 10,
    "publishedAt": "2026-12-27T13:36:02.658Z",
-   "checkedAt": "2027-01-01T11:17:46.744Z",
+   "checkedAt": "2027-01-02T01:17:05.537Z",
    "categoryPath": [
     "Elettronica",
     "Tecnologia indossabile"
@@ -1594,7 +1594,7 @@
    "saving": 14,
    "discountPct": 12,
    "publishedAt": "2026-12-27T13:24:08.537Z",
-   "checkedAt": "2027-01-01T11:15:47.198Z",
+   "checkedAt": "2027-01-02T01:16:10.360Z",
    "categoryPath": [
     "Elettronica",
     "Cellulari e accessori"
@@ -1936,7 +1936,7 @@
    "saving": 7.38,
    "discountPct": 20,
    "publishedAt": "2026-12-23T08:16:24.212Z",
-   "checkedAt": "2027-01-01T11:06:31.375Z",
+   "checkedAt": "2027-01-02T01:15:18.045Z",
    "categoryPath": [
     "Informatica",
     "Periferiche di rete"
