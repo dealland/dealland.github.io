@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T12:29:09+00:00",
+ "generatedAt": "2027-01-02T12:37:14+00:00",
  "offers": [
+  {
+   "asin": "B0DS64QSFC",
+   "title": "Lexar Play Scheda Micro SD 256GB, microSDXC UHS-I, fino a 205 MB/s lettura, 140 MB/s scrittura, C10, U3, V30, A2, video 4K, scheda ad alta velocità per Switch/dispositivi di giocoportatili/smartphone",
+   "url": "https://www.amazon.it/dp/B0DS64QSFC?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 14,
+   "discountPct": 17,
+   "publishedAt": "2027-01-02T12:34:50.862Z",
+   "checkedAt": "2027-01-02T12:34:50.862Z",
+   "categoryPath": [
+    "Informatica",
+    "Dispositivi archiviazione dati"
+   ],
+   "photo": "icecat",
+   "photoDay": "2027-01-02",
+   "image": "img/B0DS64QSFC.jpg"
+  },
   {
    "asin": "B0HGGNCKT3",
    "title": "Fitbit Cint. magnetico Edge di Google - Nero ossidiana, anse nero opaco, L",
