@@ -1,6 +1,24 @@
 {
- "generatedAt": "2027-01-02T08:25:37+00:00",
+ "generatedAt": "2027-01-02T08:46:17+00:00",
  "offers": [
+  {
+   "asin": "B0HFJ5KLPX",
+   "title": "STRONG AV1000 Kit Powerline con Presa Integrata, Porte Gigabit, Kit da 2",
+   "url": "https://www.amazon.it/dp/B0HFJ5KLPX?tag=dealland02-21",
+   "category": "Informatica",
+   "referenceSource": "avg90",
+   "saving": 5.17,
+   "discountPct": 10,
+   "publishedAt": "2027-01-02T08:44:58.918Z",
+   "checkedAt": "2027-01-02T08:44:58.918Z",
+   "categoryPath": [
+    "Informatica",
+    "Periferiche di rete"
+   ],
+   "photo": "drawing",
+   "photoDay": "2027-01-02",
+   "image": "img/B0HFJ5KLPX.jpg"
+  },
   {
    "asin": "B0DCW9C85P",
    "title": "SanDisk 64GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon",
